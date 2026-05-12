@@ -1,0 +1,1603 @@
+Final stage impact assessment
+
+Title: Children’s Wellbeing and Schools Bill Impact Assessment
+
+
+Type of measure:             Primary Legislation
+
+
+
+Department or agency: Department for Education
+
+
+IA number:         DfE-CWSB-01
+
+
+RPC reference number:                  RPC-DfE-24016-IA (1)
+
+
+Contact for enquiries:              Legislation.division@education.gov.uk
+
+
+Date:      20th March 2025
+
+
+
+Contents
+Final stage impact assessment .............................................................................................1
+1. Children’s Wellbeing and Schools Bill Overview ................................................................3
+   1. Summary of proposal .....................................................................................................3
+   2. Strategic case for proposed regulation...........................................................................5
+      Part 1: Children’s Social Care – overall rationale for intervention ...................................5
+         1A. Keeping families together and children safe .........................................................6
+         1B. Supporting children with care experience to thrive ...............................................8
+         1C. Making the care system child-centred ................................................................11
+         1D. Improving the children’s social care placement market and tackling profiteering
+         ..................................................................................................................................12
+      Part 2: Schools – overall rationale for intervention .......................................................13
+         2A. Removing barriers to opportunity in schools .......................................................15
+         2B. Creating a safer and higher-quality education for every child .............................16
+         2C. Driving high and rising standards for every child ................................................17
+   3. SMART objectives for intervention ...............................................................................18
+   4. Options considered ......................................................................................................28
+
+
+                                                                    1
+2. Summary of the Bill’s Impacts .........................................................................................31
+   5. Policies and key impacts ..............................................................................................31
+      Methodology for analysis of impacts.............................................................................31
+      Summary of impacts .....................................................................................................33
+   6. Regulatory scorecard for the Bill ..................................................................................54
+      Part A: Overall and stakeholder impacts ......................................................................54
+      Part B: Impacts on wider government priorities ............................................................61
+   7. Small and micro business impacts ...............................................................................62
+   8. Wider Impacts ..............................................................................................................63
+3. Monitoring and Administrative/Compliance Costs ...........................................................66
+   9. Monitoring and evaluation of preferred option ..............................................................66
+   10. Minimising administrative and compliance costs for preferred option ........................69
+   Declaration .......................................................................................................................70
+
+
+
+
+                                                                  2
+1. Children’s Wellbeing and Schools Bill Overview
+1. Summary of proposal
+1. The Children’s Wellbeing and Schools Bill (“CWSB”, or “the Bill”) will put children and their
+   wellbeing at the centre of the education and children’s social care systems, and make changes
+   so that every child has a fulfilling childhood enabling them to achieve and thrive.
+
+2. The Bill will remove barriers to opportunity and raise school standards to ensure the school
+   system is fair for every child, no matter their background and will deliver manifesto commitments
+   on children’s social care to ensure that all children can thrive in safe, loving homes.
+
+3. This Bill-level Impact Assessment summarises the impacts of the Bill’s measures, which are
+   further analysed in Measure-level Impact Assessments published alongside this document.
+
+4. This first section outlines seven different groups of measures in the Bill. Each individual measure
+   is also listed in Section 3, Table 1. This section also identifies the subset of Bill measures that
+   are considered ‘Regulatory Provisions’ by the Better Regulation Framework, given their potential
+   to directly impact businesses and other external organisations or groups. The remaining
+   measures are not Regulatory Provisions because they regulate publicly-funded organisations
+   only (mainly schools and local authorities), and/or do not have direct impacts on businesses.
+   Only where provisions apply to both England and Wales, has the available data in relation to
+   Wales, and the anticipated impact of the provision, been included.
+
+
+5. The seven groups of measures in the Children’s Wellbeing and Schools Bill are as follows.
+
+   a. Keeping families together and children safe. The Bill includes measures that will help
+      more families to stay together where this is in the child's best interests by giving them the
+      support they need, and measures to improve child protection and safeguarding practice to
+      keep children safe. This includes: mandating local authorities to offer ‘Family Group Decision
+      Making’; improving information sharing by enabling a single unique identifier (‘consistent
+      identifier’), which aims to address a lack of joint working or information sharing between
+      agencies involved in children’s safeguarding; strengthening the role of education in
+      safeguarding; requiring multi-agency child protection teams; and ensuring children are
+      employed safely.
+
+   b. Supporting children with care experience to thrive. The Bill includes measures that will
+      enable children with experience of care (be it, currently in care, at risk of care, or care
+      leavers) to thrive and have the best life chances. This includes: requiring local authorities to
+      publish their local offer for children in kinship care and their carers; extending the virtual
+      school head role to children in kinship care as well as those with a social worker;
+      strengthening support for eligible care leavers through ‘Staying Close’; requiring local
+      authorities to publish information to ensure care leavers have a planned and supportive
+      transition to adulthood; and introducing new corporate parenting responsibilities for
+      corporate parents to improve the poor outcomes children in care and care leavers currently
+      experience across all aspects of their lives, and ensure that care leavers who are in scope of
+      the local authority’s corporate parenting duty and who are not looked after by a local
+      authority cannot be found to have become homeless intentionally.
+
+
+
+
+                                                  3
+    c. Making the care system child-centred. The Bill includes measures that will support every
+       child to have a loving, secure home. This includes: a statutory framework to enable children
+       with complex needs and who need to be deprived of their liberty to be placed in community
+       provision; empowering the regulator, Ofsted, to tackle breaches of the Care Standards Act
+       2000, including against unregistered children’s homes; limiting the use of agency social
+       workers; and closing a legal gap around low-level abuse (ill treatment or wilful neglect) of
+       children aged 16 and 17.
+
+    d. Improving the children’s social care placement market and tackle profiteering. The Bill
+       includes measures that will strengthen regulation so that children’s social care works in the
+       best interests of all children. This includes: establishing a ‘Financial Oversight Scheme’ to
+       increase financial and corporate transparency of difficult-to-replace care providers and their
+       corporate owners, as well as a ‘Provider Oversight Regime’; enabling the Secretary of State
+       for Education to implement a cap on the profits of non-local authority providers of children’s
+       social care in future, if other market intervention measures do not have the desired effect;
+       and supporting the creation of ‘Regional Care Co-operatives’ to improve the forecasting and
+       commissioning of placements. The Financial Oversight Scheme, Provider Oversight Regime,
+       and future profit capping powers are Regulatory Provisions, as they introduce regulations
+       that directly impact businesses.
+
+    e. Removing barriers to opportunity in schools. The Bill includes two measures that deliver
+       manifesto commitments on free breakfast clubs and limiting the number of branded uniform
+       items that schools can require. This is to support the government’s mission to break down
+       barriers to opportunity by supporting children to arrive at school ready to learn.
+
+    f.   Creating a safer and higher-quality education system for every child. The Bill includes
+         nine measures, some of which were originally introduced in the Schools Bill 2022 1: the duty
+         for local authorities to have and maintain Children Not in School registers; changes to the
+         regulation and inspection of independent education institutions; and improving investigation
+         of serious teacher misconduct. These measures support the government’s commitment to
+         raise school standards for every child by supporting attendance and quality education across
+         all institutions. The Children Not in School measures applied to England only on introduction,
+         have since been extended to include Wales. The Children Not in School, independent
+         education institution (hereafter “independent schools”), and teacher misconduct measures
+         are all Regulatory Provisions as they introduce regulations that directly impact businesses.
+
+    g. Driving high and rising standards for every child. The Bill includes ten measures aimed
+       at delivering high and rising school standards across the education system and make sure
+       that parents, wherever they live, will have a good local school for their child, and can be
+       confident they will achieve and thrive. Some measures deliver manifesto commitments on
+       school admissions, national curriculum and qualified teacher status. Alongside these, further
+       measures concern driving high and rising standards in all schools.
+
+6. The measures identified to be Regulatory Provisions are those for which impacts have been
+   analysed most extensively in accordance with the Better Regulation Framework guidance, and
+   include the use of economic appraisals and methodologies in the Green Book guidance. The
+   remaining measures still include an analysis of expected or estimated impacts, but that analysis
+
+
+1
+  Since the Schools Bill 2022, the measures have been updated. For example, changes to the Children Not in School
+measure include: a requirement for parents to seek LA consent before children are removed from school to be home
+educated if they are subject to certain conditions; a power whereby if a child is subject to a s47 Children Act enquiry or on
+a child protection plan and is already being home educated, the local authority will be able to require them to attend
+school; and amendments to the School Attendance Order process. Each is covered in more detail in the respective
+Measure-level Impact Assessment published alongside this document.
+
+
+                                                              4
+    is often more qualitative and does not apply the same appraisals as for Regulatory Provisions
+    due to no impacts on businesses or such impacts being indirect.
+
+7. This Bill-level Impact Assessment summarises the impacts across both sets of measures and
+    the Bill as a whole, including aggregated quantifiable impacts of the Regulatory Provisions.
+    Before doing so, it outlines the overall strategic case for government intervention at the Bill-level,
+    above and across groups of measures, in the next section.
+
+
+2. Strategic case for proposed regulation
+8. There are various problems that necessitate government intervention through the Children’s
+   Wellbeing and Schools Bill. This section of the regulatory impact assessment sets out a
+   summary of these problems – supported by evidence – why government intervention is
+   necessary, and what could occur if the government does not intervene.
+
+9. The structure of this section follows the layout of the Bill’s two parts – Children’s Social Care and
+   Schools – and, within each part, the seven groups of measures identified in Section 1.
+
+10. More detail on the problem each measure is aiming to address, evidence of problems, and
+    rationales for intervention, is included in the Measure-level Impact Assessments published
+    alongside this document.
+
+Part 1: Children’s Social Care – overall rationale for intervention
+
+11. Despite specific interventions across children’s social care over a number of decades (for
+    example, the introduction of Youth Offending Teams, Sure Start children’s centres, and Every
+    Child Matters), key reports and reviews have shown that the system is not delivering
+    consistently good outcomes for the children, young people, and families it serves. Reviews,
+    including the Independent Review of Children’s Social Care and a number of reviews into child
+    protection and safeguarding carried out by the Child Safeguarding Practice Review Panel have
+    shown that children have consistently poor outcomes, and that some services designed for
+    children and young people are not consistently meeting their needs or offering value for money
+    to the taxpayer.
+
+12. The Independent Review of Children’s Social Care (2022) assessed the needs, experiences and
+    outcomes of children supported by care. The report’s executive summary states that, “without a
+    dramatic whole system reset, outcomes for children and families will remain stubbornly poor and
+    by this time next decade there will be approaching 100,000 children in care (up from 80,000
+    today) and a flawed system will cost over £15 billion per year (up from £10 billion now)”. 2
+    Furthermore, this is shown in the latest data where overall local government spending on looked
+    after children has increased from £3.51 billion in 2012/13 to £8.17 billion in 2023/24.
+
+13. Furthermore, the review cites multiple statistics in relation to the outcomes of children in care or
+    children who have care experience, as set out on page 68, which evidence that despite
+    increased spending children in need and children who enter care achieve significantly worse
+    outcomes than those not in need or children who are not in care. For example “the lifetime
+
+2
+ The report states that, “these costs approximate children’s social care spend by local authorities. There is no agreed
+definition of children’s social care spend, but the aggregate presented here includes all those children’s and young
+people's services lines from the Section 251 return except: 3.4.5 Universal family support, 3.5.1 Universal services for
+young people, 3.0.1 Spend on individual Sure Start Children's Centres, 3.0.2 Spend for services delivered through Sure
+Start Children's Centres, 3.0.3 Spend on management costs relating to Sure Start Children's Centres, 3.0.4 Other spend
+on children under 5, and 3.6.1 Youth justice”.
+
+
+                                                            5
+      outcomes of children in need (most of whom never enter care) are not dissimilar to children who
+      enter care… in the year of exams, children in need were around 50% less likely to achieve a
+      strong pass in their English and Maths GCSEs. Pupils who were in need at some point in the
+      four years leading up to exams were 25-50% less likely to achieve a strong pass”. 3 During a
+      parliamentary debate in the House of Commons, the cost of adverse outcomes from children’s
+      social care was quantified at £23 billion a year. 4 This is derived from a report as part of the
+      Independent Review entitled, ‘Paying the Price: the social and financial costs of children’s social
+      care’, which provides the following tabular breakdown on page 16.
+
+
+                                          Children who need a social              Children looked after (or ‘in
+                                          worker (including children              care’) [i.e., one part of the
+                                          looked after, or ‘in care’) [i.e.,      overall figure, children in care
+                                          overall figure, children in need        only]
+                                          and in care]
+    Wellbeing impact                      £5.8 billion                            £1.2 billion
+    Loss in productivity                  £4 billion                              £1.2 billion
+    Cost of public services               £12.5 billion                           £6.2 billion
+    Other social costs                    £1 billion                              £260 million
+    Total                                 £23 billion                             £9 billion
+
+14. Investing in reform to children’s social care should be considered a public good because it is
+    investment will bring benefits to society as a whole and tackle escalating costs, including to
+    those delivering children’s services, such as local authorities (where local government spending
+    on looked after children has increased from £3.5 billion in 2012/13 to £8.1 billion in 2023/24)
+    Improving children’s social care will also reduce downstream costs to healthcare and/or criminal
+    justice which result from poor outcomes children in need and/or children in care experience (as
+    outlined in the aforementioned Independent Review). This makes children’s social care a ‘merit
+    good’ 5, because it is anticipated that reform to children’s social care will also result in societal
+    benefits, including better educational outcomes for children, as well as increased wellbeing and
+    life satisfaction for children. Reform to children’s social care is critical to giving hundreds of
+    thousands of children and young people the start in life they deserve. ‘Keeping Children Safe,
+    Helping Families Thrive’ was published in November 2024 and sets out plans to reform
+    children’s social care. The plans it sets out will ensure children can remain with their families
+    where it is in children’s interests to do so, support more children to live with kinship carers or in
+    fostering families and fix the broken care market to tackle profiteering and put children‘s needs
+    first. Within these plans for reform, some actions will require regulatory change which are
+    detailed below in thematic areas. Overall, it is for these reasons that the department is
+    intervening in children’s social care in the following ways.
+
+1A. Keeping families together and children safe
+
+15. Broadly, this group of five measures seeks to keep families together where it is in the child’s
+    best interest, and to also take forward a number of proposals to improve child protection and
+    safeguarding practice across the country. There is also an issue of information asymmetry, and
+    families not necessarily being aware of support that can help them and their children’s needs to
+    be met; and that current information sharing and safeguarding arrangements are not working as
+    efficiently as was originally intended.
+
+
+3
+  Independent review of children's social care: final report - GOV.UK
+4
+  By Rachael Maskell, MP (York Central, Lab/Co-op) Independent Review of Children’s Social Care - Hansard - UK
+Parliament
+5
+  Goods or services whose consumption is believed to confer benefits on society as a whole greater than those reflected
+in consumers' own preferences for them. A good may be classed as a merit good if it causes positive externalities (Oxford
+Reference)
+
+
+                                                            6
+16. Evidence supports these broad problem statements. They are explored and documented in
+    the Independent Review of Children’s Social Care (for example, respectively, section two ‘a
+    revolution in family help, from page 47, and section 3.4, ‘information sharing – a five year
+    challenge). Regarding safeguarding, the review draws on the Child Safeguarding Practice
+    Review Panel National Review to examine the circumstances leading up to the tragic deaths of
+    Arthur Labinjo-Hughes and Star Hobson.
+
+      a. Regarding family support, for example, research by Pro Bono Economics and the Children’s
+         Charity Coalition has found that more local authority expenditure on children in care is being
+         tilted towards later support and away from early intervention. They report, for example, that
+         “in 2022/23, local authorities in England spent £2.4 billion on residential care placements,
+         compared with £2.2 billion on all early intervention services that support families and help
+         prevent children entering care.” “There has been a drop of almost half (44%) of spending on
+         early intervention services for families by councils.” “The spending on late intervention
+         services when families reach crisis point has reached record levels, increasing by £3.6 billion
+         in 12 years (a 57% increase).” 6
+
+      b. Regarding safeguarding, for example, the Child Protection in England National Review
+         reported that, “Despite the intentions of recent reforms (and most recently the Children and
+         Social Work Act 2017), multi-agency safeguarding arrangements are not yet fit for purpose
+         everywhere. This results too often in blurred strategic and operational responsibilities,
+         creating fault lines in practice arrangements. This has major consequences for the ability of
+         practitioners across different agencies to work together skilfully and purposively to protect
+         children.” (page 5)
+
+      c. Ineffective multi-agency working is a key factor where child protection activity fails to keep
+         children safe. Following a review of child protection practice in England, The Child
+         Safeguarding Practice Review Panel (CSPRP) recommended introducing multi-agency child
+         protection units in every local authority area to address this.
+
+      d. Regarding information sharing, for example, the same Child Protection National Review
+         reported that “There needs to be much greater focus on creating the optimum conditions and
+         environment for what is very complex and high-risk decision making. The perennial problems
+         of sharing, seeking and using information about a child and a family persist. This must be
+         tackled. We cannot afford to revisit these problems again and again; new approaches are
+         required.” (page 6). The Independent Review of Children’s Social Care reported that, “Poor
+         critical information exchange was present in 40% of the serious incident notifications in
+         2018/19 and has featured in high profile inquiries, including the inquiries into the deaths of
+         Victoria Climbié and Peter Connelly (Child Safeguarding Practice Review Panel, 2020).
+         Information sharing is important not just because it protects children from significant harm,
+         but because it also helps identify lower level needs more clearly so that children are provided
+         with support (Crockett et al., 2013).”
+Rationale for intervention:
+
+17. The Independent Review reported that too often families enter care proceedings without a
+    ‘Family Group Decision-Making’ (FGDM) meeting having taken place and opportunities may
+    have been missed in identifying family network members who could act as a support system to
+    the parents to promote the wellbeing of the child or be considered as alternative care givers if
+    the need arose.
+
+
+6
+    childrens-services-spending_2010-2023.pdf
+
+
+                                                    7
+18. While we know that many local authorities (LAs) already deliver forms of meetings to consider
+    kinship options at different stages, the number of such meetings held by LAs has been found to
+    vary significantly. ranged from 5 to 800. 7 Government intervention is therefore required to bring
+    consistency to the FGDM approach, and to encourage a family-first culture. Without intervention
+    and a national duty, we have no evidence or indication to believe that the significant variability in
+    the number of FGDM meetings would change, and therefore regional inequalities in access to
+    early intervention would be likely to persist, leading to ‘under-consumption’ of family support in
+    some areas compared to others. Given the Independent Review found that children in care are
+    overrepresented from disadvantaged areas and families experiencing poverty, there is a risk that
+    areas with less early support are those that have the most children at risk of entering the care
+    system, so we consider government intervention to address regional inequality as essential.
+
+19. The sharing of data/information across services is a long-standing issue and has been well
+    documented in many reports and serious case reviews over decades. 8 Whilst the law permits
+    information sharing for the purposes of safeguarding, this is often interpreted as the section 47
+    threshold of suspecting that a child is suffering, or is likely to suffer, significant harm. This means
+    that information sharing is inconsistent, which can make it difficult for practitioners across the
+    health, social care, education and police sectors to understand how and when it is appropriate to
+    exercise these freedoms.
+
+20. Furthermore, while existing laws 9 go some way in supporting current policy on multi-agency
+    working in child protection, they fall short of legislating for it and instead, duties are currently
+    placed directly on LAs. With no specified legislation directing multi-agency work, the existing
+    policy position is reliant on statutory guidance and the goodwill of agencies other than the LA.
+    Similarly, multiple expert reviews have found that current multi-agency safeguarding
+    arrangements do not go far enough to ensure that education has an effective and proportionate
+    role. Reports describe inconsistent communication between education settings and children’s
+    social care, police, and health services, and a lack of strategic connections when making
+    decisions. Government intervention is required to address these issues, including to make sure
+    that crucial knowledge and insights of education settings are not missed from decision-making
+    by safeguarding partnerships.
+
+1B. Supporting children with care experience to thrive
+
+21. Broadly, this group of six measures seeks to address that a greater proportion of children in
+    need 10, children in care (also known as looked-after children) 11 and care leavers experience
+    poor outcomes across a range of metrics compared to children and adults not in these groups.
+
+22. These measures therefore seek to remove barriers to opportunity for children in care and care
+    leavers.
+
+
+
+7
+  Cascade research (2022) - CASCADE-Family-VOICE-survey-findings.pdf (cascadewales.org). in a 2022 study7, 83% of
+the LAs that participated reported providing a Family Group Conferencing (FGC) service, representing 54% of all LAs in
+England
+8
+  E.g., Improving Multi-Agency Information Sharing (July 2023) and Children’s social care data and digital strategy (Dec
+2023)
+9
+  The Children Act 1989 and The Children Act 2004
+10
+   A child in need is defined under the Children Act 1989 as a child who is unlikely to reach or maintain a satisfactory level
+of health or development, or their health or development will be significantly impaired without the provision of children's
+social care services, or the child is disabled.
+11
+   Under the Children Act 1989, a child is looked-after by a local authority (a ‘child in care’) if he or she falls into one of the
+following: i. is provided with accommodation, for a continuous period of more than 24 hours [Children Act 1989, Section 20
+and 21], ii. is subject to a care order [Children Act 1989, Part IV], iii. is subject to a placement order. Nb, all children in care
+are also children in need (but not all children in need are children in care).
+
+
+                                                                 8
+23. Extensive evidence supports this problem statement. Children in care and care leavers
+    have often experienced trauma, abuse or neglect before entering care, can experience
+    instability while in care due to multiple placements and when they leave care are often forced to
+    live independently at a much younger age than their peers in the general population, without the
+    family support networks that other young people can rely on. As a result, they have poorer
+    outcomes in relation to education, employment, health and housing than their peers.
+
+24. The most recent statistical publication on outcomes for children in need, including children
+    looked after by local authorities in England, reported that, “children on a child protection plan
+    and in each of the CIN social care groups at 31 March were half as likely to achieve the
+    expected standard in reading, writing and mathematics (combined) at Key Stage 2 compared to
+    the overall pupil population” and “children in the key social care groups perform less well than
+    their peers across all Key Stage 4 measures (with their overall average Attainment 8 score being
+    broadly less than half of that of the overall pupil population).”. Furthermore, the Children in Need
+    Review, published in 2019, found that 1.6 million children needed a social worker between
+    2012/13 and 2017/18, equivalent to 1 in 10 children, and that these children have worse
+    educational outcomes at every stage and poorer outcomes persist even after social care
+    involvement has ended.
+
+25. Furthermore, care leavers 12 face significant challenges when comparing core education and
+    wellbeing metrics to those of non-care leavers. Thirty-eight percent of care leavers aged 19-21
+    were not in education, employment, or training (NEET) at the year ending March 2023 13; care
+    leavers experience higher rates of poor emotional health and well-being; over half become
+    homeless during the two years following leaving care; and they are more likely than their peers
+    to report feeling lonely or isolated. This is also the case in relation to housing, where care
+    leavers are particularly vulnerable to becoming homeless, with the latest MHCLG H-CLIC annual
+    statistics for 2023-24, finding 8790 households that contained a care leaver were owed
+    homelessness duties, and that up to 410 households which included a care leaver were found to
+    be intentionally homeless. Ministry of Housing, Communities and Local Government (MHCLG)
+    data also shows us that the number of care leavers aged 18-20 becoming homeless has
+    increased by 54% in the past five years, that young care leavers are more likely to be found
+    intentionally homelessness, and that between 2022/23 and 2023/24 there was a significant
+    increase in the number of care leavers found intentionally homeless.
+
+
+Rationale for intervention
+
+26. The market mechanism is not incentivising investment in, or allocation of resources to improve,
+    better outcomes for children in need, in care and care leavers. This is likely to be because there
+    is not monetary reward for doing so and due to their statutory duty to support these cohorts,
+    local authorities have to purchase enough care placements (for which there is growing demand),
+    and do not have, and/or are unable to exercise due to information asymmetries (i.e., not
+    knowing the cost of neighbouring providers’ provision and their outcomes), buyer power to
+    balance against supplier power in driving better outcomes. Children’s social care should be
+    considered a public good because of the long-term benefits to society as a whole from children
+    achieving good outcomes and becoming adults more likely to be in education, employment or
+    training with greater productivity and improved life satisfaction. Therefore, first and foremost we
+    will achieve better outcomes for children in need, care and care leavers, as well as achieving
+    better value. In the absence of this being achieved through the market as it currently operates,
+    government intervention should be considered.
+
+
+12
+     The Children’s Commissioner website includes helpful definitions of care leavers.
+13 Written questions and answers - Written questions, answers and statements - UK Parliament
+
+
+
+
+                                                              9
+27. Regarding children in need, much non-legislative support is already ongoing and while it is
+    having a desired effect, to increase and accelerate its impact, there is a rationale for intervention
+    legislatively. Virtual School Heads (VSHs) are strategic leaders who promote the educational
+    outcomes of children with a social worker. The Children in Need Review recognised the crucial
+    role that VSHs have in helping schools/education settings and local authorities work together to
+    support the cohort of children and young people. This policy is already being delivered by local
+    authorities on a non-statutory basis and is an effective and critical service to improving
+    educational outcomes for children in need. From September 2024, the duties under this non-
+    statutory function include children in kinship care, to broaden the support to more children in
+    need. It is our assessment that continuing VSHs on a non-statutory basis only risks some local
+    authorities deprioritising the role given current local authority budgetary and staffing pressures
+    (which are well-documented in various published reports). This in turn would risk a postcode
+    lottery of support for children, with different local authorities offering different levels of support
+    dependent on local circumstances. We have seen that since the VSH role became statutory for
+    looked-after children and previously looked-after children, that VSHs have the seniority within
+    their local authorities to affect the outcomes of these children and young people. Intervention is
+    therefore required to ensure VSH provision is statutory, to support outcomes of children in need.
+    Failure to do so would risk the accessibility of, and disempowering the impact and seniority of,
+    VSHs for this cohort of children.
+
+28. Regarding care leavers, as outlined in Staying Close guidance, “many care leavers report
+    experiencing a ‘cliff-edge’ when they leave care and move into semi-independent
+    accommodation or an independent tenancy. They report not feeling equipped to deal with the
+    challenges of living independently and as a result, many care leavers get into debt and arrears
+    and lose their tenancies. Also, many young people leaving care do not have strong support
+    networks to help them with the transition to independent living. As a result, care leavers are
+    particularly at risk of homelessness due to a lack of transitional and practical support, and a lack
+    of suitable accommodation.” This is supported by some examples of evidence of relatively poor
+    outcomes for this cohort, above. Failure to address these challenges in the short-term, when
+    people become care leavers, leads to negative externalities of increased expenditure on
+    healthcare, housing and, in some cases, the criminal justice system, costing the taxpayer more
+    in the long-term, with an opportunity cost on other uses for this public expenditure. A publication
+    by Pro Bono Economics reported that, “since 2010-11, real terms expenditure on the care
+    system has increased by more than £2 billion, a rise of almost two-thirds (61%). Additional
+    spending of almost £500 million in 2021-22 meant more than one-fifth (22%) of that increase
+    occurred in 12 months alone. A 25% increase in the number of children in care in the last 12
+    years partially explains this, but a dramatic transformation in the kind of care that children
+    receive has also played a significant role… With almost universal acceptance that the current
+    system is failing, [there is] recognition that the system must be rebalanced away from cost-
+    intensive late intervention services and towards earlier support for families and children.” 14
+
+29. The department currently operates a grant funding scheme known as Staying Close which
+    began as a pilot in 2018 with 8 initiatives and has now expanded to 47 LAs. Staying Close is a
+    model which provides an enhanced support package for young people leaving care from
+    children’s homes and is designed to be a comparable offer to the option to Stay Put, which
+    supports young people in foster care to remain with their former foster carers until age 21.
+    Staying Close provides help to find and maintain accommodation, alongside a package of
+    practical and emotional support, provided by someone who they know and trust. These bespoke
+    packages of support help develop their confidence and skills for independent living, and for their
+    emotional health and wellbeing. Evaluation of the initial 8 pilot sites concluded that the
+    programme had a significant impact on increasing outcomes for care leavers including an
+
+14
+     The well-worn path: Children's services spending 2010-11 to 2021-22 | Pro Bono Economics
+
+
+                                                           10
+     increase in sustained tenancies, increased placement stability, a reduction of young people not
+     in education, employment, or training (NEET), and a significant increase in health and
+     wellbeing. 15 While, as is the case for VSHs, we could continue to support this provision on a
+     non-statutory basis, doing so would risk inconsistent provision and a postcode lottery of care
+     leaver support. Furthermore, there can be a disconnect between LA housing and care leaver
+     teams and while the department is aware of good practice, this is not consistent. We therefore
+     deem it necessary to intervene in the provision of information for care leavers, in addition to
+     Staying Close. This is to ensure each local authority includes the arrangements it has in place to
+     support and assist care leavers in their transition to adulthood and independent living as part of
+     that published local offer. Without this government intervention, there is a risk of continued
+     variable access to, for example, information about different local authority’s arrangements for
+     anticipating the future needs of care leavers in respect of accommodation and/or co-operation
+     with local housing authorities in its area in assisting former relevant children aged under 25 to
+     find and keep suitable accommodation.
+
+30. Regarding corporate parenting duties and removal of care leavers being regarded as becoming
+    homeless intentionally, the former required intervention because while local authorities play a
+    crucial role in delivering services for children in care and care leavers, they do not have all the
+    levers at their disposal to deal with all the difficult challenges they face, and to ensure that Care
+    Experienced Young People (CEYP) can achieve their full potential. Therefore, the proposed
+    legislation will introduce new corporate parenting responsibilities for corporate parents as well as
+    local authorities, which includes those whose policies and services have a significant impact on
+    children in care and care leavers’ experiences and outcomes. This is necessary to support local
+    authorities and improve the poor outcomes children in care and care leavers currently
+    experience across all aspects of their lives. Regarding intentional homelessness, in recognition
+    of the specific vulnerabilities of care leavers including their need for more support than most
+    young people due to them not having the benefit of parental guidance, the Government is clear
+    it wants to go further, and ensure that no care leavers in-scope of this corporate parenting duty
+    can be found to have become homeless intentionally.
+
+
+1C. Making the care system child-centred
+
+31. The four measures in this group aim to address system-wide problems affecting the quality of
+    children’s social care, including issues facing the children’s placements regulator, Ofsted.
+
+32. The first such problem is that currently where Ofsted has reasonable grounds to believe that
+    there are systemic concerns in more than one children’s social care setting owned by the same
+    provider group, they do not have powers to act at pace and scale to improve the quality of
+    provision. Additionally, where a provider of children’s social care settings or agencies (e.g.
+    children’s homes, fostering agencies) does not register with Ofsted – as they legally must –
+    Ofsted only has the power to prosecute individuals, which is resource-intensive and a lengthy
+    process. The second is that the use of agency social workers in children's social care is
+    increasing. The third is that current deprivation of liberty order (DOLO) placements do not have
+    a clear legal framework, there would be no opportunity to develop clear and specific
+    requirements for the provision, for example within Ofsted regulation, and a continued conflict of
+    rights when children with and without deprivations of liberty orders are held in the same settings
+
+33. Evidence supports these problem statements. Regarding unregistered settings, despite
+    investigations finding an increase in the number of children placed in such settings, 16 under the
+
+15
+  Evaluations are ongoing as of yet unpublished.
+16
+  A recent investigation by the Observer newspaper and Together Trust found an increase of 277% of children placed in
+unlawful unregistered children’s homes between 2020 and 2023.
+
+
+                                                         11
+      current system only one case has been brought to court for prosecution. Regarding agency
+      workers, there were 7,200 agency social workers in post on 30 September 2023, the highest
+      since the data series started in 2017 and representing an increase of 6.1% from 2022. Four in
+      five agency social workers (80.1%) were covering vacancies in 2023. 17 ‘The independent review
+      of children’s social care: final report’ was published in May 2022 and described the engagement
+      of agency social work resource as “costly and works against providing stable professional
+      relationships for children and families.
+Rationale for intervention
+
+34. Government intervention is necessary to address the problems evidenced in the previous
+    paragraph. Without intervention, there is no evidence to suggest that the trends in the increased
+    placement of children in unregistered settings or the use of agency workers in children’s social
+    care would reverse. Furthermore, there is no indication that existing placements of children in
+    DOLO placements without a clear framework for care would cease. Intervention here is required
+    to increase high-quality provision for looked after children with complex needs which maintain
+    their links with the community and are a space for care and therapeutic input and reduce the
+    usage of DOLOs, which were always intended to be used as a last resort rather than as a norm.
+
+
+1D. Improving the children’s social care placement market and tackling profiteering
+
+35. The four measures in this group seek to address the broad problem that the cost of placements
+    for children in care have rapidly increased over recent years, outstripped demand, failed to
+    deliver better outcomes and value for money, and are on an unsustainable trajectory without
+    intervention.
+
+36. Extensive evidence strongly supports this problem statement. Evidence has already been
+    set out in paragraphs 12-14 and, given three of the measures in this group are Regulatory
+    Provisions, is outlined extensively in Measure-level Impact Assessments published alongside
+    this document. This section does not therefore duplicate what is set out elsewhere.
+
+37. In summary of the evidence, in England LA spending for children’s social care placements has
+    increased 131% since 2012/13 (from £3.5 billion to £8.1 billion in 2023/24) 18, far outstripping the
+    23% increase in CLA over the same period. 19 Departmental concerns about this situation were
+    supported by an independent review. A Competition and Markets Authority (CMA) study of the
+    children’s social care placements market highlighted: a lack of placements of the right kind, in
+    the right places; materially higher prices and profits among the largest providers than the CMA
+    would expect to see in a well-functioning market; and very high levels of debt among some of
+    the largest private providers creating a risk of disruption to placements. 20 Regarding the second
+    point, on profits being made, the Competition and Markets Authority have estimated the
+    operating profit margins for large providers as 22.6% for children’s homes; 19.4% for
+    Independent Fostering Agencies and 35.5% for Supported Accommodation (between 2016 and
+    2020); and, according to the Local Government Association, in 2018/2019 there were 120
+    children in placements costing over £0.5 million every year, whereas by 2022/2023 the number
+    of placements costing this amount had risen to 1,500. One reason for these issues is the
+    structure of the market for children’s social care provision; the children’s homes market in
+
+17
+  Children's social work workforce, Reporting year 2023. Figures quoted are full-time equivalent (FTE) https://explore-
+education-statistics.service.gov.uk/find-statistics/children-s-social-work-workforce/2023
+
+18
+     LA and school expenditure, Financial year 2023-24 - Explore education statistics - GOV.UK
+19 As of 31st of March 2024, there were 83,630 Children Looked After (CLA) in England. This figure has risen steadily. By
+
+comparison, as of 31 March 2013, the number of CLA in England was 68,060.
+20
+   Children's social care market study final report - GOV.UK
+
+
+                                                           12
+      particular is dominated by private providers with 83% of children’s homes places provided by
+      private companies.
+Rationale for intervention
+
+38. Government intervention is necessary to address the significant pressure on children’s social
+    care budgets. We know from the aforementioned evidence that the placement market is not
+    functioning properly and costs to local authorities are rising unsustainably. In addition to the
+    CMA’s 2022 report, evidence from the Association of Directors of Children’s Services 21, the
+    Local Government Association 22, and Ofsted inspection, shows that children’s social care
+    budgets are under significant pressure, largely due to rapidly increasing placement costs for
+    children in care. Without government intervention, it is unclear whether or how these issues
+    would be addressed. As outlined above for ‘evidence’, given three of the measures in this group
+    are Regulatory Provisions, further rationales for intervention for each measure in this group are
+    outlined extensively in Measure-level Impact Assessments published alongside this document
+    and are therefore not duplicated here. The only measure that this does not apply to in this group
+    is ’Regional Care Co-operatives’ (RCCs), which are referred to as ’regional co-operation
+    arrangements’ in the legislation.
+
+39. For RCCs, as outlined more extensively in ‘Keeping children safe, helping families thrive’, and
+    as supported by CMA evidence above, there is currently a gap in the data around the underlying
+    costs of different types of children’s social care provision. It is difficult to access the data that
+    individual LAs hold on the prices paid for private placements and their cost breakdown, and
+    there is often only piecemeal sharing of this data across some local authority groupings. These
+    gaps create challenges for assessing whether prevailing price levels in the sector are
+    appropriate. LAs need more shared cost information to inform their commissioning practices and
+    enable them to negotiate effectively with providers to secure the best placement for children at
+    the lowest possible cost. The CMA and the Independent Review of Children’s Social Care both
+    recommended a regional approach to planning and commissioning children’s care places. In the
+    department’s view, it is sensible for central government to intervene to support this because
+    playing a coordinating role above and across all LAs, while retaining local flexibility, can
+    accelerate the adoption and efficiency of approaches taken by every LA to address these
+    challenges. The department is already intervening in a non-statutory way by working with two
+    RCC pathfinder areas in Greater Manchester and the South East to support the delivery of a
+    regional approach to planning and commissioning children’s social care places under current
+    legislation. We will continue to support local authorities to increase the number of RCCs over
+    time. However, as with Virtual School Heads and Staying Close above, we think it is important to
+    mitigate the risk of regional or local inequality. Therefore, as a last resort, the proposed
+    legislation would give the Secretary of State the power to direct local authorities to establish
+    regional co-operation arrangements.
+
+
+Part 2: Schools – overall rationale for intervention
+
+40. Education is a merit good because of the benefits to wider society from a more highly educated
+   population, which has been found to increase productivity, earnings and satisfaction. It is
+   therefore important to raise educational standards for all. Furthermore, pupils from some
+   backgrounds have achieve relatively worse outcomes. The Institute for Fiscal Studies reported,
+   “only 57% of children who are eligible for free school meals (FSM) are assessed as having a
+   good level of development in meeting early learning goals, compared with 74% of children from
+
+
+
+21
+     Safeguarding Pressures – ADCS
+22
+     High-cost children’s social care placements survey | Local Government Association
+
+
+                                                            13
+     better off households. These inequalities persist through primary school, into secondary school
+     and beyond” (September 2022).
+
+41. The cost of living and inflation is having an impact too. Evidence shows that over a third of low-
+    income parents reported cutting back on food for their children due to financial pressures, and a
+    notable increase in the number of households unable to afford basic items for their children due
+    to rising inflation and stagnant wages. 23 Essential expenses of energy, food and housing
+    represents a larger proportion of income for lower-income households. The National Foundation
+    for Education Research (NFER) has also reported that “pupil mental health and wellbeing needs
+    remain a significant concern for schools and a wide range of factors are likely to be contributing
+    to this sustained increase in mental health needs among pupils… For example, financial
+    pressures create additional stress for parents and cause families to cut back on essentials,
+    including food and energy, which may lead to instability and uncertainty at home”. 24
+
+42. The same NFER survey24 found, “most senior leaders (84 per cent or more across all settings)
+    agree or strongly agree that increases in the cost of living have driven an increase in the number
+    of pupils requiring additional support and the level of their needs” and “schools report an
+    increase in safeguarding concerns, behaviour incidents and pupil absence because of the
+    increased cost of living, particularly in secondary schools and more disadvantaged schools”.
+    These are examples of the evidenced problems that the government is seeking to intervene in to
+    support all children and young people to thrive.
+
+43. As well as barriers to opportunity, this Bill seeks to address problems concerning pupil absence,
+    safeguarding, and independent educational institutions. Firstly, regarding pupil absence,
+    departmental data on schools in England, for autumn and spring term 2023/24, show that in
+    these terms the overall absence rate was 6.9%, a reduction from 7.3% in 2022/23 but higher
+    than comparable pre-pandemic two term rates which were below 5%. It also reported that the
+    rate of persistently absent pupils decreased from 21.2% in autumn and spring 2022/23 to 19.2%
+    in autumn and spring 2023/34, but before the pandemic, in 2018/19, the persistent absence rate
+    was 10.5%. 25 Secondly, regarding safeguarding local authorities have a duty to establish the
+    identities of children in their area who are of compulsory school age, not registered at a school
+    and are not receiving a suitable education. Parents are responsible for ensuring that their child
+    is receiving a suitable education and can choose to do this by having their child attend a school
+    “or otherwise” – for example, home education. However, currently parents do not need to notify
+    their local authority that they are home educating, which can make it difficult for local authorities
+    to fulfil their duty. Lastly, regarding independent educational institutions, there are c2450
+    registered independent schools. While the current regulatory approach works well for most
+    independent schools, with a vast majority meeting the ISS at any given time (c.94%) and those
+    not meeting the ISS addressing issues swiftly; there are several problems with the existing
+    regulatory regime of independent schools, making oversight to ensure pupil safety, wellbeing,
+    and that pupils are receiving a safe and appropriate education, challenging. While these affect
+    relatively few settings and children, the impact on each can be significant.
+
+44. Lastly, evidence from inspections and outcome evidence shows that a majority of schools and
+    pupils achieve good outcomes, but that there is a consistent proportion of schools and pupils
+    that do not make expected progress across different school types. It is important to increase
+    standards for all. As of the 2023/24 academic year, “while 43.5% of all schools were academies,
+    over half of all pupils (56.2%) were attending an academy. This is due to higher proportions of
+    secondary schools being academies than primary, with typically much higher numbers of
+
+
+23
+   Cost of living crisis: Impact on schools - Full Report | NFER, ASK Research and the Nuffield Foundation, section 1
+24
+   The ongoing impact of the cost-of-living crisis on schools - NFER (page 6)
+25
+   Pupil absence in schools in England, Autumn and spring term 2023/24 - Explore education statistics - GOV.UK
+
+
+                                                           14
+     pupils”. 26 To support high and rising standards for all, the government wants to ensure that
+     pupils across all schools can benefit from best practice, for example by introducing a cutting-
+     edge national curriculum, ensuring new teachers are qualified and updating our pay and
+     conditions framework to give all teachers a core and guaranteed pay and conditions offer and
+     allow all schools the flexibility to create an attractive pay offer to recruit and retain the best
+     teachers.
+
+45. Given the arguments for education as a merit good (defined above), and the desire to avoid
+    negative externalities and longer-term costs on society of fewer young people or adults in
+    education, training or employment, it is important for the government to support families and
+    children experiencing these problems, to achieve benefits and avoid risks of longer-term costs
+    from worsening educational outcomes. Overall, it is for these reasons that the department is
+    intervening in schools in England in the following ways, summarised by three broad groups of
+    measures.
+
+2A. Removing barriers to opportunity in schools
+
+46. The two measures in this group aim to solve the problem that rising food insecurity, the high cost
+    of before-school childcare, and the cost of living are putting significant pressure on households
+    and impacting children’s ability to achieve and thrive at school.
+
+47. These problems are supported by extensive evidence. In the 2022/23 period, 17% of
+    children lived in food-insecure households, a sharp increase from 12% in 2021/22. 27
+    Furthermore, 38% of state school teachers reported a noticeable increase in the number of
+    pupils arriving at school hungry, 28 a trend closely linked to the ongoing cost-of-living crisis. In
+    addition to this, an external report from 2020 found that where parents had to buy two or more
+    uniform items from specific shops, the average cost of a primary school uniform was around
+    50% more expensive and, for secondary schools, where parents had to buy two or more items
+    of uniform from a specific supplier, costs were on average £75 per year higher. 29
+
+48. Government intervention is necessary to ensure breakfast clubs are available to all children
+    so that every child can benefit from the opportunities that breakfast clubs offer, including being
+    able to access a breakfast before school, to have the chance to socialise in a relaxed setting
+    before lessons begin, helping to develop social skills and a sense of community, and enabling
+    them to start the school day ready to learn and achieve their full potential. Breakfast clubs will
+    also support parents with the cost of living by removing or reducing the cost of before school
+    childcare, and by supporting them to work. In addition, government intervention is necessary to
+    enable children and parents to choose from a wider and less expensive range of uniform items,
+    to avoid longer-term costs to society from children avoiding school or physical education.
+
+49. There is no existing legislation that could be used to solve these problems. On breakfast clubs,
+    there is a duty on LAs to ensure sufficient childcare for working parents or in education for
+    children aged 0-14 (up to 18 for disabled children) and there are existing funded programmes
+    such as the Holiday Activities and Food Programme, but there is limited capacity to achieve the
+    former for all and the latter applies in school holidays only. Therefore, legislation is necessary to
+    ensure breakfast club provision across primary schools in England. On school uniform, Section
+    551A of The Education Act 1996 30 creates a duty on the Secretary of State for Education
+    (hereafter “Secretary of State”) to publish guidance on the cost of school uniform and requires
+
+26
+   Schools, pupils and their characteristics, Academic year 2023/24 - Explore education statistics - GOV.UK
+27
+   House of Commons Library (2024) Who is experiencing food insecurity in the UK?
+28
+   Sutton Trust (2022) Cost of Living and Education
+29
+   The Children’s Society Wrong Blazer report (2020)
+30
+   As inserted by the Education (Guidance about Costs of School Uniforms) Act 2021.
+
+
+                                                           15
+     schools to “have regard” to that guidance. Because it is open to schools to depart from statutory
+     guidance with good reason, simply adding a limit on the number of branded items a school could
+     require to the existing guidance would not meet our policy objectives. Legislating for a limit puts
+     the requirement on the strongest possible footing.
+
+2B. Creating a safer and higher-quality education for every child
+
+50. The nine measures in this group aim to solve problems concerning children receiving a safe
+    education.
+
+51. Extensive evidence supports this problem. Local authorities are unable to identify all children
+    in their areas who are not in school and not receiving a suitable education, limiting local
+    authorities’ ability to take action to support these children. Data shows that elective home
+    education (EHE) numbers in England have been increasing on an annual basis since data
+    collection began in 2016 by the Association of Directors of Children’s Services (ADCS). The
+    department took over the data collection from the ADCS in 2022. The department’s 2023/2024
+    EHE data publication shows that there were an estimated 92,000 children in EHE in England on
+    the Autumn census day in October 2023, up from 80,900 the previous year. 31 Data in Wales has
+    also shown a larger percentage increase with 6,156 32 children home educated on census day
+    for 2023/24, compared with 5,330 the year before. Most parents who home educate do so in
+    their children’s best interests, and many home educated children receive a suitable education
+    that supports them to thrive. However, increasingly, parents of children with complex needs are
+    choosing to home educate and may not be well prepared or equipped to provide a suitable
+    education. There are also concerns that rising numbers will mean a risk of more children being
+    out of sight of safeguarding professionals and potentially at risk of harm. Between April 2022
+    and March 2023, the Child Safeguarding Practice Review Panel (CSPRP) received 393 serious
+    incident notifications and rapid reviews. A high proportion of school aged children who died or
+    were seriously harmed were either not in school (11%) or reported to be regularly absent
+    (29%). 33 Intervention is therefore necessary to ensure children not in school are known to local
+    authorities, which means, where necessary, action can be taken to safeguard and support these
+    children.
+
+52. In Wales a formal review 34 published in 2021 by the then Children’s Commissioner for Wales
+    concluded that the Welsh Government had failed in its duty to protect the rights of children who
+    are home educated, and children in independent schools. The Commissioner highlighted the
+    need to strengthen home education legislation and noted the lack of action taken by the Welsh
+    Government following recommendations made in a Child Practice Review (CPR) published in
+    2016 in relation to the death of a home-educated child in Wales. In 2017, the National
+    Independent Safeguarding Board (NISB) commissioned the CASCADE report.
+    Recommendations included a significantly enhanced support service for home educated
+    children, and clearer assessment of the needs and well-being of home educated children. The
+    requirement included a register of home educated children, a more holistic assessment of the
+    well-being and education of home-educated children undertaken at regular intervals and in the
+    home as their place of education, and consideration of a legal expectation on parents.
+
+
+
+
+31
+   Elective home education, Academic year 2023/24 - Explore education statistics - GOV.UK. Nb, local authorities are
+concerned that the numbers they have provided for the department’s EHE data collection are underestimates of the
+number of children not in school in their area as parents do not need to notify them that they are home educating.
+32
+   Pupils educated other than at school: September 2023 to August 2024 (revised) [HTML] | GOV.WALES
+33
+   The Child Safeguarding Practice Review Panel Annual Report 2022-23
+34
+   https://www.childcomwales.org.uk/a-review-of-the-welsh-governments-exercise-of-its-functions-home-education-and-
+independent-schools/
+
+
+                                                         16
+53. Secondly, there are gaps in the current legislation which mean that not all teachers who have
+    committed misconduct are subject to the Teaching Regulation Agency’s (TRA) regulatory
+    regime. This means that some people who may be a threat to children’s wellbeing are permitted
+    to, or not prevented from, working with children in an educational setting.
+
+54. The third problem concerns independent educational institutions (hereafter “independent
+    schools”). The problems are that, firstly, while the department already takes regulatory and
+    enforcement action against schools which fail to meet the Independent School Standards (ISS),
+    in line with our published policy, at times the regulatory regime and enforcement action available
+    to the department has proven to be disproportionate. Evidence of this is outlined in the
+    independent education Measure-level Impact Assessment published alongside this document.
+    Secondly, a small number of independent schools currently operate without inspection,
+    regulation or oversight, meaning low assurance can be given that children who attend them are
+    receiving a safe and/or high-quality education. Government intervention is therefore necessary
+    to ensure there is assurance over the safety or quality of the education that is provided in these
+    settings, and that regulatory action is proportionate, flexible and where appropriate gives
+    institutions with problems an opportunity to resolve issues.
+
+2C. Driving high and rising standards for every child
+
+55. The ten measures in this group aim to solve the problems that local authorities do not always
+    have levers to fulfil duties related to schools in their areas, and that children attending different
+    types of school can experience differences in key areas of their education that drive high
+    standards for all.
+
+56. Three of the measures in this group concern school admissions and will give local authorities
+    greater powers and influence to deliver their admissions and place planning duties. For
+    example, local authorities have various statutory duties designed to ensure children of
+    compulsory school age have access to suitable education but the powers and levers currently
+    available to them to achieve this are not always effective, which can result in children being out
+    of school for too long and have serious consequences. Government intervention is necessary so
+    that local authorities are able to secure places for unplaced and vulnerable children more quickly
+    and efficiently, in the event that the usual admissions processes fail to secure a place.
+
+57. Furthermore, over 58% of pupils in state-funded education study in academies. Unlike
+    maintained schools, academies are not required to teach the national curriculum, although they
+    can choose to do so. Academy trusts have the freedom to set and deliver their own curriculum,
+    although they are obliged to meet the curriculum requirements of section 78 of the Education
+    Act 2002 – offering a “balanced and broadly based curriculum”. This leaves potential for
+    inconsistencies in education standards, opportunities and outcomes for students across different
+    types of state-funded schools. The government has committed to requiring all state schools to
+    teach the national curriculum after the Curriculum and Assessment Review has concluded, we
+    have considered its recommendations and reflected this in subject Programmes of Study.
+
+58. Academies are also not required to follow the School Teacher Pay and Conditions Document
+    (STPCD) when determining their pay and conditions offer for teachers, and although the majority
+    do tend to follow it, not all do. The government is creating a floor on teacher pay in all state
+    schools, and through changes to the STPCD the government will ensure there is no ceiling, as is
+    the case for academies, enabling healthy competition and innovation beyond a core framework
+    to improve all schools. We will require academies, for the first time, to have regard to the terms
+    and conditions in the STPCD, ensuring an established starting point for all schools, but giving
+    confidence that existing or future changes which benefit teachers and pupils continue.
+    Maintained schools will continue to follow the entire STPCD and they will see the benefit of
+
+
+                                                    17
+     further flexibilities that we will remit the School Teachers’ Review Body (STRB) to consider
+     following Royal Assent.
+
+59. Lastly, the government is committed to ensuring that new teachers entering the classroom have
+    or are working towards Qualified Teacher Status (QTS). Unqualified teacher rates are slightly
+    higher in academies (3.6%) compared to LA maintained schools (2.5%) based on 2023 data.
+    Intervention is needed to ensure that new teachers in state schools in England are well trained
+    and qualified and have an induction which supports their development.
+
+
+3. SMART objectives for intervention
+60. Following evidence of problems in Section 2, this section outlines SMART objectives from
+    government intervention in attempting to address these problems.
+
+61. Our overall, broad aims from legislative intervention in the form of the Children’s Wellbeing and
+    Schools Bill are to lay primary legislation that will enable the department to:
+
+     a. Deliver manifesto commitments to put children and their wellbeing at the centre of the
+        children’s social care and education systems, and make changes so that every child has a
+        fulfilling childhood enabling them to achieve and thrive.
+     b. Remove barriers to opportunity and raise school standards to ensure the school system is
+        fair for every child, no matter their background.
+
+62. These broad aims are not time-bound as the date by which we can deliver primary legislation
+    will be subject to parliamentary timetabling and procedure.
+
+63. Specific objectives for each measure are summarised in Table 1, with more detail in Measure-
+    level Impact Assessments which are published alongside this document. As is the case for our
+    broad aims, the date by which these objectives can be delivered will depend on parliamentary
+    timetabling and procedure which, for many measures requiring secondary legislation (see
+    Section 5, Table 2), will in turn determine when statutory instruments can begin to be laid. We
+    would be making too many estimates by making these objectives time bound now, but for all
+    measures requiring secondary legislation to be implemented, we will include desired dates to
+    achieve objectives by once impact assessments are updated going forward. For other measures
+    only requiring primary legislation, we have made objectives time bound, although these dates
+    are indicative due to the uncertainty and dependency on parliamentary procedure.
+Table 1. Objectives of Children’s Wellbeing and Schools Bill measures
+
+1A. Keeping families together and children safe.
+        Measure 35            Description of preferred way             Objective(s), to:
+                              forward, to:
+ 1      Family group          Mandate LAs to offer FGDM.               •    Increase the number of families at pre-
+        decision making       FGDM is an umbrella term to                   proceedings that receive the offer of
+        (FGDM)                describe family-led meetings                  FGDM – by mandating this consistent
+                              that allow a family network to                offer from LAs, we expect 67% families
+                              come together and make a plan                 will accept the offer.
+                              in response to concerns about a          •    Increase the number of families with the
+                              child’s safety and wellbeing.                 opportunity to form a plan for the child and
+                                                                            potentially avoid care proceedings.
+
+
+
+
+35
+   Where the description of a measure is slightly different in legislative terms in the Bill print, both its common name and
+legislative version (in brackets) are included.
+
+
+                                                             18
+    Measure 35          Description of preferred way           Objective(s), to:
+                        forward, to:
+2   Strengthen the      Strengthen the role of education       •   Ensure all education settings are named
+    role of education   in local multi-agency                      as relevant agencies by default so that
+    in safeguarding     safeguarding arrangements                  they are automatically included in
+    (‘inclusion of      (MASAs).                                   safeguarding arrangements in a local
+    childcare and                                                  area, to bring about better join-up between
+    education                                                      children’s social care, police, and health
+    agencies in local                                              services with education.
+    safeguarding                                               •   Ensure all local safeguarding
+    arrangements’)                                                 arrangements include educational
+                                                                   representation at both operational and
+                                                                   strategic decision-making levels, to
+                                                                   improve understanding of the thresholds
+                                                                   for referrals and intervention and the roles
+                                                                   of each agency.
+3   Multi-agency        Place a duty on safeguarding           •   Enable dedicated skilled multi-agency
+    child protection    partners in England to establish           front-line child protection practitioners from
+    teams               one or more MACPTs for their               the local authority, police and health and
+    (MACPTs)            area. MACPTs will consist of a             other relevant agencies to work together in
+                        prescribed membership                      an integrated way to accurately and
+                        including representation from              quickly identify actual or likely significant
+                        the local authority, police, health        harm and take rapid and effective
+                        and education. Other relevant              protective action.
+                        agencies would be required to
+                        co-operate as needed.
+4   Information         Improve data sharing for the           Following a pilot programme:
+    Sharing and         purposes of safeguarding and           • Promote timelier and more confident
+    Single Unique       promoting the welfare of children          sharing of information to help identify and
+    (‘Consistent’)      across multi-agency services;              address risks to a child’s safety and
+    Identifier for      and introduce a single unique              wellbeing and enable better provision of
+    children            identifier, known as a consistent          services to support their health and
+                        identifier in legislation, to better       wellbeing.
+                        support children and families.         • ⁠Give professionals more relevant
+                                                                   information on which to base their
+                                                                   assessment of a child’s needs and
+                                                                   decisions regarding appropriate services
+                                                                   to safeguard and promote the welfare if
+                                                                   the child.
+5   Employment of       Give the Secretary of State the        • Modernise and standardise child
+    children            power to make regulations in               employment restrictions to bring them in
+                        relation to child employment in            line with modern societal attitudes,
+                        England which will replace a               technological advancements and changes
+                        power which English local                  to work that may become either suitable or
+                        authorities have to make                   unsuitable for children.
+                        byelaws or similar. The measure        • Remove Sunday employment restrictions,
+                        also updates certain restrictions          allow children to work for an hour before
+                        contained in the Children and              school and an extra hour in the evening*,
+                        Young People Act 1933.                     require an employment permit. *Nb, the
+                                                                   total number of hours permitted to be
+                                                                   worked in a week will remain at 12 hours a
+                                                                   week when a child is required in school.
+
+
+
+
+                                                     19
+1B Supporting children with care experience to thrive
+
+      Measure22          Description of preferred way         Objective(s), to:
+                         forward, to:
+ 6    Kinship local      Introduce a duty for local           •   Ensure 100% of local authorities have a
+      offer              authorities to publish a kinship         clear and accessible published kinship
+      requirement        local offer.                             local offer.
+      (‘information:                                          •   Increase awareness of support available
+      children in                                                 to kinship carers and potential kinship
+      kinship care and                                            carers.
+      their carers’)
+ 7    Virtual school     Make VSH statutory for all           •   Improve educational achievements
+      head (VSH)         cohorts, to include kinship, and         (including attainment and attendance) of
+      (‘promoting        children on child in need plans          children in need and child protection plans
+      educational        and child protection plans which         and those in kinship care.
+      achievement’)      are not currently statutory.         •   Enhance collaboration between social
+                                                                  care and education establishments for
+                                                                  children with a social worker to improve
+                                                                  education outcomes.
+ 8    Staying Close      Create a duty on local               •   Ensure that when a young person leaves
+      (‘provision of     authorities to consider whether          their care placement, and at any point
+      advice and other   each former relevant child (up to        upon review of their pathway plan, that all
+      support’)          age 25) in their area requires a         local authorities will consider whether
+                         package of support known as              Staying Close support may be suitable for
+                         ‘Staying Close support’ and if           that young person, depending on their
+                         their welfare requires it, provide       needs and wider plans and aspirations.
+                         that support.
+ 9    Local offer for    Require each local authority to      •   Coordinate and plan the sufficiency of
+      care leavers       publish information on its               care leaver accommodation.
+                         internal processes and               • Ensure that 100% of local authorities set
+                         procedures to ensure a planned           out the offers available to care leavers.
+                         and supportive transition            • Reduce the risk of care leaver
+                         between care and independent             homelessness, specifically in the early
+                         living for care leavers.                 years of leaving care.
+ 10   Corporate          Introduce new corporate              Among other objectives (outlined in the Bill-
+      parenting          parenting responsibilities for       level non-regulatory IA):
+                         corporate parents to improve the     • Increased consideration of children in care
+                         poor outcomes children in care           and care leavers from corporate parents.
+                         and care leavers currently           • Increased engagement with children in
+                         experience across all aspects of         care and care leavers from corporate
+                         their lives.                             parents.
+                                                              • Children in care and care leavers feel
+                                                                  more considered, represented and
+                                                                  empowered by corporate parents.
+                                                              • Corporate parent policies better consider
+                                                                  the needs and vulnerabilities of children in
+                                                                  care and care leavers.
+ 11   Intentional        Amend section 191 of the             • Ensure that no care leavers in-scope of
+      homelessness       Housing Act 1996 to ensure that          this corporate parenting duty can be found
+                         care leavers who are in scope of         to have become homeless intentionally.
+                         the local authority’s corporate      • Support in-scope care leavers to
+                         parenting duty and who are not           successfully transition from care to
+                         looked after by a local authority        adulthood.
+                         cannot be found to have
+                         become homeless intentionally.
+
+1C. Making the care system child-centred
+
+
+
+
+                                                    20
+          Measure22             Description of preferred way           Objective(s), to:
+                                forward, to:
+ 12       Accommodation         Provide a statutory framework to       •    Significantly reduce the usage of
+          to deprive            authorise the deprivation of                deprivation of liberty orders, which should
+          children of           liberty of children in provision            be used as a last resort rather than as a
+          liberty               other than a secure children’s              norm.
+                                home, which will provide care          •    Create a framework of clear rights and
+                                and treatment and where                     safeguards for children subject to a
+                                restrictions that amount to                 deprivation of liberty order.
+                                deprivation of liberty can be          •    Increase high-quality provision for looked
+                                imposed, if required to keep                after children with complex needs which
+                                children safe. in connection with           maintain their links with the community
+                                the care and treatment being                and are a space for care and therapeutic
+                                provided.                                   input.
+
+ 13       Ofsted powers         Expand Ofsted powers for               •    Provide accountability to all services and
+          for breaches of       breaches of the Care Standards              settings delivering children’s social care, in
+          the Care              Act including in unregistered               line with all legislation and standards.
+          Standards Act         children’s homes - by giving           •    Act as a deterrent to those who wish to set
+          2000, and linked      powers to Ofsted to impose                  up and run children’s social care settings
+          regulations           monetary penalties to individuals           or services without legal oversight.
+                                who do not register their              •    Improve Ofsted’s capacity to act
+                                children’s social care setting or           proportionately and efficiently, by
+                                agency, and to registered                   facilitating a middle step between no
+                                providers/provider groups that              action and prosecution.
+                                commit offences/do not comply
+                                with requirements.
+ 14       Children’s social     Introduce a regulation making          •    Create a more sustainable workforce in
+          care agency           power to govern the use of                  children’s social care by creating the
+          workers               agency workers in local                     circumstances which allow English local
+                                authority’s children’s social care.         authorities to invest more resource in
+                                                                            developing and maintaining their
+                                                                            permanent workforces.
+                                                                       •    Improve the stability and quality of the
+                                                                            agency workforce and support workers to
+                                                                            build quality relationships with children
+                                                                            and families that can lead to better
+                                                                            outcomes.
+ 15       Legal protection      Close a legal gap to make ill-         •    Enable the prosecution of
+          for children          treatment or wilful neglect of              workers/providers of children’s social care
+          aged 16 and 17        children aged 16 and 17 in                  and youth detention accommodation
+          from ill-             children’s social care settings a           involved in ill-treatment or wilful neglect
+          treatment or          prosecutable offence. 36                    against children of all ages.
+          wilful neglect
+
+1D. Improving the children’s social care placement market and tackling profiteering
+
+
+
+
+36
+     The current legislative framework only covers children under 16 and adults in social care who are over 18.
+
+
+                                                              21
+      Measure22         Description of preferred way         Objective(s), to:
+                        forward, to:
+ 16   Regional Care     Regionalise the commissioning,       Support local authorities through RCCs’:
+      Cooperatives      analysis, and sufficiency            • Assessing current and future requirements
+      (RCCs)            practices of local authorities, by      for the accommodation of children being
+      (‘regional co-    giving the Secretary of State the       looked after by the local authority;
+      operation         power to direct them to join         • Developing and publishing strategies for
+      arrangements’)    together to establish regional          meeting those requirements;
+                        commissioning arrangements,          • Commissioning the provision of
+                        harnessing their collective             accommodation for children being looked
+                        buying power.                           after by the local authority;
+                                                             • Recruiting prospective local authority
+                                                                foster parents and supporting local
+                                                                authority foster parents;
+                                                             • Developing, or facilitating the development
+                                                                of, new provision for the accommodation
+                                                                of children being looked after by the local
+                                                                authority.
+ 17   Provider          Establish a ‘Provider Oversight      • Ensure that Ofsted can take action to
+      Oversight         Regime’ to strengthen Ofsted’s          secure change in multiple settings where
+      Regime:           regulatory power of children’s          Ofsted have reasonable grounds to
+      Children's        social care settings at a group         believe that there are systemic issues that
+      Social Care       level when quality issues have          relate to safeguarding and welfare
+      (Regulatory       been identified in two or more          concerns.
+      Provision)        individual settings                  • Improve quality of care in settings more
+                                                                quickly, without needing to rely on
+                                                                individual Ofsted inspections of settings.
+ 18   Financial         Establish a ‘Financial Oversight     • Guard against sudden or disorderly
+      Oversight         Scheme’ covering the largest            market exit of ‘difficult to replace’ providers
+      Scheme:           and most ‘difficult to replace’         due to financial failure.
+      Children's        children's social care placement     • Support local authorities to meet their
+      Social Care       providers. The scheme will              statutory duties to ensure there is
+      (Regulatory       monitor risk of financial distress      sufficient provision in their area to meet
+      Provision)        and failure and require                 the needs of children in their care and
+                        contingency planning by                 arrange care/support and accommodation
+                        providers to increase their             that best meets the needs of the child.
+                        accountability when managing
+                        company financial distress or
+                        market exit.
+ 18   Future            Introduce legislation that allows    If the profit cap is implemented in the future,
+      children’s        for a future cap on the profits of   the objectives would be to:
+      social care       non-local authority Ofsted-
+      profit cap        registered providers of children’s   •   Reduce excessive profit-making in the
+      (Regulatory       homes, supported                         children’s social care market.
+      Provision)        accommodation and                    •   Reduce placement costs and provide
+                        independent fostering agencies           better value for money for LAs, which will
+                        if we do not see a decrease in           increase their financial sustainability.
+                        profiteering through other
+                        market intervention measures.
+
+2A. Removing barriers to opportunity in schools
+
+
+
+
+                                                    22
+     Measure22         Description of preferred way         Objective(s), to:
+                       forward, to:
+20   Breakfast clubs   Introduce free breakfast clubs in    Upon commencement of the clause, across all
+                       all primary schools.                 state-funded schools with primary aged
+                                                            children in England, to:
+
+                                                            •  reduce the number of children starting
+                                                               their school day hungry;
+                                                            • decrease the amount that families spend
+                                                               on food and before-school childcare;
+                                                            • increase the accessibility of supervision
+                                                               before the start of the school day, giving
+                                                               parents greater flexibility to pursue
+                                                               employment opportunities and ensuring all
+                                                               children have access to the benefits of a
+                                                               soft and supportive start to the school day
+                                                               that sets them up ready to learn.
+21   Uniform limit     Introduce a numerical limit on       From AY 2026/27, across all state-funded
+                       the number of branded uniform        schools in England, to:
+                       and PE items schools can             • reduce the number of compulsory branded
+                       require in their uniform policies.      items parents are required to buy.
+                       The limit will be 3 items, with      • increase the proportion of generic items
+                       secondary schools permitted an          parents can purchase, allowing them
+                       additional branded school tie.          greater choice to make the spending
+                                                               decisions which reflect their individual
+                                                               circumstances.
+
+
+
+
+                                                   23
+2B. Creating a safer and higher-quality education system for every child
+
+       Measure22           Description of preferred way         Objective(s), to:
+                           forward, to:
+ 22    Children Not in     Introduce compulsory local           •   Enable LAs to identify all children not in
+       School              authority (LA)-maintained                school in their areas.
+       Registers and       Children Not in School registers.    •   Improve LAs’ ability to take action where
+       associated          Also introduce a requirement for         they identify children who are not receiving
+       safeguarding        parents to seek consent to home          a safe, suitable education and/or are of
+       measures            educate if children are subject to       wider safeguarding concern.
+       (Regulatory         a section 47 enquiry, on a Child
+       Provision)          Protection Plan, or are attending
+                           a special school maintained by a
+                           LA, special academy or non-
+                           maintained special school, or
+                           attending an independent
+                           special school which is named in
+                           their Education Health and Care
+                           (EHC) plan (England) or
+                           Individual Development Plan
+                           (IDP) (Wales).
+
+                           Broaden the School Attendance
+                           Order process to require LAs to
+                           consider the home and any
+                           other learning environment
+                           when determining whether not
+                           children should be required to
+                           attend school.
+ 23    Independent         Grant a power to the Secretary       •   Enable temporary suspension of
+       schools:            of State to suspend registration         independent schools that fail to comply
+       suspension          for up to 12 weeks if a registered       with the ISS and put children at risk of
+       powers              independent school is failing to         harm, where the department could assure
+       (Regulatory         meet the Independent School              a Justice of the Peace that the threat to
+       Provision)          Standards (“ISS”) and placing            children’s wellbeing was significant and
+                           children at risk of significant          immediate. 37
+                           harm.
+ 24    Independent         Make changes to the regime for       •   Be able to impose a ‘relevant restriction’
+       schools:            independent schools to seek              (not only ‘de-registration’ of the school, as
+       material            Secretary of State approval              at present) on independent schools that
+       change              before making material changes           make an unauthorised material change, to
+       approvals           (e.g. to the school capacity), to        improve safeguarding.
+       (Regulatory         ensure continued compliance          •   Reduce the risk and use of unsafe school
+       Provision)          with the ISS.                            buildings by introducing a new
+                                                                    requirement for independent schools to tell
+                                                                    us about the use of “additional premises”.
+ 25    Independent         Make changes to how an               •   Reshape how the tribunal exercises its
+       schools:            independent school may appeal            discretion on an appeal against a decision
+       appeals             against a decision to deregister.        to deregister a school in some specific
+       against de-                                                  circumstances where schools have failed
+       registration                                                 to meet the required standards for a long
+       (Regulatory                                                  time.
+       Provision)                                               •   Resolve appeals in these cases more
+                                                                    quickly and close failing schools sooner.
+
+
+
+
+37
+   Our estimate is that we will consider using this power is 5 to 10 times per year across all c2450 registered
+independent schools.
+
+
+                                                       24
+     Measure22         Description of preferred way       Objective(s), to:
+                       forward, to:
+26   Independent       Expand existing Secretary of       •   Reduce the number of independent school
+     schools:          State powers, enabling                 proprietors who are approved despite
+     suitability of    a wider set of due diligence           departmental concerns about their
+     proprietors       checks on a person seeking to          previous behaviour or track record to zero,
+     (Regulatory       run an independent school and          from a small baseline at present
+     Provision)        to remove a previously approved        (estimated at <5).
+                       proprietor whose behaviour or
+                       conduct has been found to be
+                       unsuitable.
+27   Independent       Extend enhanced powers to          •   Reduce to zero the number of section 97
+     schools:          Ofsted to address the issue of         inspections which are unable to reach a
+     Inspectorate      non-cooperation by proprietors         decision about whether a criminal offence
+     (Ofsted)          of settings believed to be             is being committed (from roughly <10), by
+     powers            operating as an unlawful,              facilitating an entry into, and inspection of,
+     (Regulatory       unregistered independent               a setting believed to be acting unlawfully
+     Provision)        school.                                and remove the deterrent for non-
+                                                              cooperation.
+28   Independent       Expand the definition of           •   Regulate more independent educational
+     schools:          independent schools to require         institutions, which currently do not meet
+     registration of   more settings to register and          the legal definition of an “independent
+     full-time         become subject to the                  school”, because of the narrowness of
+     settings          requirement to meet the ISS.           their curriculum, and therefore operate
+     (Regulatory                                              without regulation.
+     Provision)                                           •   Place the definition of “full time education”
+                                                              on to a statutory basis to assist proprietors
+                                                              of educational settings with determining
+                                                              whether they need to register with the
+                                                              Secretary of State.
+29   Independent       Make changes to the                •   Facilitate improved, quicker joint working
+     schools: Ofsted   relationship between Ofsted and        between the two approved inspectorates
+     Information       the Independent School                 of independent schools.
+     Sharing           Inspectorate (ISI) by permitting
+                       Ofsted to share information with
+                       ISI and changing the existing
+                       obligation on Ofsted to report
+                       annually on ISI's performance.
+30   Strengthening     Broaden the scope of the           •   Extend the regime to explicitly capture
+     the Teacher       existing teacher misconduct            anyone who has ever been ‘employed or
+     Misconduct        regulatory regime to include           engaged’ in teaching work, to permit more
+     Regime            more individuals and settings.         people to be subject to the Teaching
+     (Regulatory                                              Regulation Agency (“TRA”) for: i. referral,
+     Provision)                                               ii. investigation, and iii. prohibition.
+                                                          •   Cover misconduct in a wider range of
+                                                              settings, by bringing the following settings
+                                                              into regulation: Further Education
+                                                              colleges, 120+ Special Post 16
+                                                              Institutions, c1300 Independent Training
+                                                              Providers (ITPs), and an online education
+                                                              setting.
+                                                          •   Allow departmental officials to make
+                                                              referrals to the TRA if relevant information
+                                                              is brought to their attention, where the
+                                                              misconduct is uncovered during their
+                                                              normal day to day duties.
+
+
+
+
+                                                 25
+2C. Driving high and rising standards for every child
+
+        Measure22            Description of preferred way            Objective(s), to:
+                             forward, to:
+ 31     School teachers’     Ensure new teachers entering            •   Ensure that new teachers employed in
+        qualifications       the classroom have, or are                  state funded primary and secondary
+        and induction        working towards, Qualified                  settings in England have, or are working
+                             Teacher Status (QTS) 38, and an             towards, QTS.
+                             extension of statutory induction        •   Once teachers achieve QTS, for teachers
+                             to academies.                               to undertake the statutory induction.
+ 32     Curriculum           Introduce a requirement for             •   By the time the Curriculum and
+                             academies to follow the national            Assessment Review is complete and
+                             curriculum.                                 subsequent reforms are reflected in
+                                                                         subject Programmes of Study, to require
+                                                                         all academies to teach the national
+                                                                         curriculum, ensuring a core, high-quality
+                                                                         curriculum across all state-funded schools.
+                                                                     •   Provide assurance and transparency to
+                                                                         parents, who will know the details of what
+                                                                         their child should be taught, regardless of
+                                                                         the school they attend.
+ 33     Academy              Extends statutory power to              •   Remove ambiguity around an academy’s
+        schools:             academy schools through                     power to use off-site direction and set a
+        educational          section 29A of the Education Act            consistent standard of acceptable practice
+        provision for        2002 to direct pupils off-site to           for directing pupils off-site between
+        improving            another location (such as                   academy schools and maintained schools.
+        behaviour            another education setting) to           •   Ensure that pupils are treated fairly and
+                             improve their behaviour.                    consistently between academy schools
+                                                                         and maintained schools when they are
+                                                                         placed off-site to improve their behaviour.
+ 34     Academies:           A power to direct academies             •   Ensure that academy trusts act in a way
+        power to secure      which are not complying with                which complies with the law and is
+        performance of       legal duties or unreasonably                reasonable.
+        proprietor's         exercising their legal powers.          •   Increase the department’s effectiveness
+        duties etc                                                       as the principal regulator of academies.
+ 35     Repeal of duty       Conversion of the Secretary of          •   Ensure the Secretary of State is better
+        to make              State duty to issue an academy              placed to take the most appropriate
+        Academy order        order to Inadequate maintained              intervention action in each school’s
+        in relation to       schools to a discretionary                  specific circumstances, which in many
+        school causing       power, so the most appropriate              cases will still be to become a sponsored
+        concern              intervention action is able to be           academy but might also be through a
+                             taken for each school.                      different intervention action or through
+                                                                         providing targeted support to the school.
+
+
+
+
+38
+   Unqualified teachers will not require QTS to work in further education, 14–19 and 16-19 academies, university technical
+colleges, studio schools and non-maintained school early years settings.
+
+
+                                                           26
+     Measure22         Description of preferred way         Objective(s), to:
+                       forward, to:
+36   Pay and           Introduce a power for the            •   Introduce a floor on teacher pay for all
+     conditions of     Secretary of State to determine          schools, and our subsequent reforms to
+     academy           minimum levels of pay through            the STPCD will ensure there is no ceiling
+     teachers          secondary legislation for                for all schools to enable innovation beyond
+                       academy schools and                      a core framework. This will provide a core
+                       alternative provision academies,         pay offer for teachers, which is subject to
+                       and a duty requiring them to             scrutiny and consultation through the pay
+                       have regard to the terms and             review process.
+                       conditions in the STPCD.             •   Recognise and encourage innovation and
+                       Following Royal Assent, we are           healthy competition in all schools to help
+                       making changes, through                  them attract and retain the best teachers.
+                       secondary legislation, to the        •   Establish a starting point for all schools by
+                       STPCD to spread innovation               requiring academies to have regard to the
+                       and best practice in all schools.        STPCD, but giving academies confidence
+                       It is only after we have made            that existing or future changes that benefit
+                       these changes will academies             teachers and pupils can continue.
+                       be required to have regard to        •   Committing to making changes to the
+                       the rest of the STPCD.                   STPCD to enable innovation and best
+                                                                practice to spread in all schools.
+37   School            Introduce new duties on schools      •   Foster greater co-operation between local
+     admissions:       and LAs to cooperate regarding           authorities and schools regarding
+     duties to co-     their respective admissions’             admissions and place planning so that the
+     operate           functions and for schools to             system functions more effectively, and
+     regarding         cooperate with local authorities         both parties better work together to deliver
+     admissions and    regarding their place planning           their statutory responsibilities and help
+     place planning    functions.                               meet their local communities’ needs.
+                                                            •   Ensure that where co-operation breaks
+                                                                down or fails, the Secretary of State can
+                                                                intervene and seek to ensure that
+                                                                admissions and place planning functions
+                                                                can be fulfilled.
+38   School            Enable LAs to direct the             •   Ensure that LAs have the necessary
+     admissions:       admission of an individual child         levers to fulfil their statutory duties of
+     local authority   into an academy, as they can             ensuring education for all children in their
+     (LA) direction    currently do for maintained              area, in a timely manner.
+     powers            schools. This will include powers    •   Rationalise and streamline existing
+                       for LAs to direct admissions for         direction processes, to ensure that school
+                       vulnerable children, including           places for unplaced and vulnerable
+                       previously looked after children         children are secured more quickly and
+                       and other groups, including              efficiently.
+                       those with special educational
+                       needs and disabilities (SEND)
+                       (but without education, health
+                       and care plans) to
+                       reduce/prevent children being
+                       left without a suitable placement.
+
+
+
+
+                                                  27
+       Measure22        Description of preferred way       Objective(s), to:
+                        forward, to:
+ 39    School           Introduce a power for the          •   Support a change we intend to make in
+       admissions:      Schools Adjudicator to                 regulations to extend local authorities
+       Published        determine school admission             (LAs)’ ability to object to the Adjudicator
+       admission        numbers as a result of upholding       about PANs set by other admission
+       numbers (PANs)   an objection or referral.              authorities. This will:
+       and objections                                              o Support all LAs to fulfil their
+       to the Schools                                                    statutory duty to secure sufficient
+       Adjudicator                                                       school places in their area, where
+                                                                         there is a capacity issue;
+                                                                   o Support all LAs experiencing
+                                                                         issues around surplus capacity to
+                                                                         better manage this, and decrease
+                                                                         the pressure it puts on school
+                                                                         finances and, in the worst case,
+                                                                         school failure.
+                                                           •   Provide greater clarity, transparency and
+                                                               an independent arbiter to resolve disputes.
+                                                               Make clear to all parties the PAN that
+                                                               must be determined where an objection is
+                                                               upheld, to reduce bureaucracy and ensure
+                                                               that changes are made quickly.
+ 40    Opening new      Change the legal framework that    •   Support 100% of LAs to better fulfil their
+       schools          local authorities (LAs) follow         statutory responsibility to secure sufficient
+                        when they have identified the          school places, and help ensure new
+                        need for a new school; removing        schools are opened in the right place at
+                        the requirement that when a            the right time by the provider with the best
+                        new school is needed a LA              offer for local children and families.
+                        should first seek proposals to
+                        establish an academy.
+
+
+
+
+4. Options considered
+64. This section of the Bill-level Impact Assessment presents a summary of the types of options that
+    were considered to solve the problems evidenced in Section 2 and achieve the SMART
+    objectives identified in Section 3. Further detail about alternative options for each measure and
+    their appraisals are included in Measure-level Impact Assessments published alongside this
+    document.
+
+65. Given this is an Impact Assessment for the Children’s Wellbeing and Schools Bill, it follows that
+    for all measures included in this Impact Assessment, we ultimately concluded that, on balance,
+    primary legislation is the preferred option to deliver the policy objectives.
+
+66. However, for a number of areas that do not appear in the Bill, primary legislation was considered
+    as an option but this was deemed unnecessary to achieve our objectives, and/or costs would
+    have outweighed benefits, at this time. One such example is that further intervention was
+    considered to support children in care, in the form of the Children’s Social Care National
+    Framework. On balance, the department did not think it was right to legislate for the National
+    Framework at this stage, through this Bill (e.g., through a “have regard to” requirement in
+    primary legislation now), because we are working with local authorities to implement the
+    statutory guidance following a year-long implementation period which ended in December 2024.
+    Instead, as set out in the recent Keeping Children Safe, Helping Families to Thrive policy paper,
+    the department will prioritise investment in supporting outcomes the Framework sets out and
+    continue to support local authorities through partnership working to improve how they deliver
+
+
+                                                  28
+   children’s social care through our improvement and intervention work. This will require
+   investment but not further primary legislation and is therefore not covered in the Bill.
+
+67. Across all Bill measures we considered the following options:
+
+   a.   Do nothing (retain the status quo)
+   b.   Improve or increase communications, including of guidance
+   c.   Strengthen non-statutory guidance
+   d.   Increase funding
+   e.   Establish grant funding conditions
+   f.   Amend statutory guidance
+   g.   Amend academy trust funding agreements
+   h.   Primary legislation
+
+68. We considered a ‘do nothing’ option for most measures, notwithstanding where retaining the
+    status quo would not deliver a direct manifesto commitment (for example the school uniform
+    limit) or risk a manifesto commitment being delivered inconsistently without legal requirements
+    (for example ensuring breakfast clubs in every primary school). We also ruled out ‘do nothing’
+    options for measures considered critical to protecting the safety of children which required
+    updates to the legislative framework.
+
+69. In some cases, initiatives are already ongoing on a non-statutory basis and we considered an
+    option to build on the status quo by supporting, or increasing support for, existing non-statutory
+    provision. For example, we considered supporting local authorities to make provisions for VSHs
+    to support children in need and those in kinship arrangements on a non-statutory basis.
+    However, where we deemed that the risk of not intervening in the problems outlined in section 2
+    were too costly and outweighed by benefits of attempting to intervene, in this example’s case to
+    improve outcomes for children in need, we ruled such options out. As another example, we
+    considered broadening the pilot of Staying Close sites in different areas of England on a non-
+    statutory basis. However, our assessment was that while this option would allow for a further
+    expansion of the service to care leavers nationally, it would not allow for it to become a
+    requirement of all LAs to offer to the programme and therefore there could be a risk of gaps in
+    provision that a statutory duty would prevent.
+
+70. We did not consider options beyond ‘do nothing’ or ‘primary legislation’ for a small subset of
+    measures in the group of measures titled, ‘2C. Driving high and rising standards for every child’,
+    specifically on school intervention and opening new schools. This is because these matters are
+    highly technical such that other options or variations of a legislative option simply were not
+    realistically available. Furthermore, whilst we considered alternative options for the measure
+    ‘conferring a power on the Secretary of State to make child employment regulations’. This is an
+    example where alternative options (e.g. guidance, or ‘doing nothing’) were quickly ruled out from
+    not meeting our policy aims because the existing legislation from 1933 which was since
+    superseded by European Union

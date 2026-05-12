@@ -1,0 +1,1877 @@
+From Local to National: A New
+Model for Policing
+
+January 2026
+
+
+
+
+CP 1489
+                             Home Office
+
+
+
+
+   From Local to National: A
+    New Model for Policing
+                       Presented to Parliament
+          by the Secretary of State for the Home Department
+                     by Command of His Majesty
+
+                           January 2026
+
+
+
+
+CP 1489
+© Crown copyright 2026
+
+This publication is licensed under the terms of the Open Government Licence v3.0 except
+where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-
+government-licence/version/3.
+
+Where we have identified any third party copyright information you will need to obtain
+permission from the copyright holders concerned.
+
+This publication is available at www.gov.uk/official-documents.
+
+Any enquiries regarding this publication should be sent to us at:
+
+Public.Enquiries@homeoffice.gov.uk
+
+or
+
+Home Office
+2 Marsham Street
+London
+SW1P 4DF
+
+ISBN 978-1-5286-6149-2
+E03530868 01/26
+
+Printed on paper containing 40% recycled fibre content minimum
+
+Printed in the UK by HH Associates Ltd. on behalf of the Controller of His Majesty’s
+Stationery Office
+                                                    Contents
+Foreword from the Home Secretary ............................................................. 6
+Police Reform – Executive Summary ........................................................... 8
+Chapter 1: Case for Change ........................................................................ 15
+Chapter 2: Better policing for local communities ..................................... 21
+   Part 1. Neighbourhood policing .................................................................. 21
+   Part 2. Removing the barriers that stop the police focusing on the public’s
+   priorities ...................................................................................................... 28
+   Part 3. A new system of local police governance ...................................... 32
+Chapter 3: A Stronger Policing System ..................................................... 40
+   Part 1. Police force structures .................................................................... 41
+   Part 2. The National Police Service ............................................................ 45
+   Part 3. Police Funding ................................................................................ 55
+Chapter 4: Consistently high standards .................................................... 56
+   Part 1. A more active Home Office ............................................................. 56
+   Part 2. Improving police performance ......................................................... 59
+   Part 3. Raising Individual Standards .......................................................... 69
+Chapter 5: A more capable police service ................................................. 74
+   Part 1. The Future Workforce ..................................................................... 74
+   Part 2. Unleashing the Power of Our People Through Data and Technology
+   ................................................................................................................... 83
+   Part 3. Smarter crime prevention................................................................ 92
+Summary of proposals ................................................................................ 97
+Glossary………… ....................................................................................... 103
+
+
+
+
+                                                                                                                       5
+           Foreword from the Home Secretary
+
+In 1828, Sir Robert Peel told Parliament: “The time is
+come... when we may fairly pronounce that the country
+has outgrown her police institutions.”
+Nearly two centuries later, those words might have been
+spoken today. In recent years, the world has changed
+rapidly and dramatically, but policing has not kept pace.
+
+This White Paper sets out overdue reforms to policing in
+this country. Taken together, they are the most significant
+modernisation in nearly 200 years.
+To argue policing is broken, as some have, is an
+exaggeration. Last year, the police made over three
+quarters of a million arrests, up 5 percent on the year
+before. Some of the most serious crimes are now falling.
+Knife crime is down by 5 percent, with knife homicides down nearly 20
+percent. Murder in our capital is at a historic low.
+
+Yet across the country, things feel very different. We face an epidemic of everyday
+crime. The crimes that tear at the fabric of our communities – like shoplifting, theft
+and anti-social behaviour – often go without consequence. Criminals know this. In
+the years since 2010, shop theft has risen by 72 percent, and phone theft by 58
+percent.
+
+Meanwhile, crime itself is evolving. Criminals are operating with more sophistication
+than ever before, within this country, across our borders and in the online world.
+Serious and organised crime is growing, and nine in every ten crimes now has a
+digital component.
+
+Under this Government, the work of reforming policing has already begun. This
+Government has restored a focus on neighbourhood policing, eroded under the last
+Government. We have set a target of 13,000 more neighbourhood officers by the
+end of the Parliament, with the first 3,000 in place by March of this year.
+However, more significant and structural reform is required if we are to address both
+the volume and changing nature of modern crime. It is time to modernise what
+remains the last, great unreformed public service.
+
+This White Paper sets out a new model for policing to ensure policing in this country
+is fit for the modern world, driven by two goals. Firstly, ensuring local police forces
+are equipped to make their local communities safer. And secondly, introducing a new
+approach to national policing that protects us all.
+
+
+
+
+                                                                                   6
+We will establish a National Police Service. In time, this will handle all national
+policing responsibilities, creating a world-class force focused on counter-terror,
+serious and organised crime and fraud. At the same time, the new force will lift the
+burden of delivering national responsibilities from local forces, ensuring that their
+focus is entirely on policing their streets.
+
+Structural reform of our existing forces is long overdue. The 43-force model, nearly
+unchanged in 60 years, is no longer fit for purpose. Some forces are too small to
+handle complex investigations or major incidents. Duplication of support functions
+draws money away from neighbourhood policing. To ensure the sacred bond
+between the public and their police is strengthened, we will create new Local Police
+Areas within each force, bringing policing closer to the communities they serve. The
+precise number and nature of each force will be subject to a review that will report
+back in the summer of this year.
+
+This White Paper also sets out further modernisation of policing. We will ensure that
+every force is adopting the latest technology to make policing both more effective
+and efficient. Some forces are already adopting new technology to great effect, such
+as Live Facial Recognition. But others lag behind, using analogue methods to fight
+crime in this digital age.
+
+For too long, force performance has been allowed to vary across the country. This
+White Paper restores Government's historic role setting standards and holding forces
+to account for their performance. We will restore national targets for police forces
+and set minimum standards that forces must abide by. Where performance falls,
+Government will act. In the most extreme cases of leadership failure, we will restore
+the Home Secretary’s power to dismiss a Chief Constable.
+
+These are, without question, major reforms. They represent the most significant
+changes to policing in this country in nearly 200 years. But the volume and nature of
+crime in this country demands we adopt a new model for policing, ensuring local
+forces protect their communities, and national policing protects us all.
+
+
+
+
+                           Rt Hon Shabana Mahmood MP
+
+
+
+
+                                                                                        7
+Police Reform – Executive Summary
+1.     Policing needs reform if it is to tackle the crimes that blight local communities
+       and threaten our national security. We will put more officers on the beat in
+       neighbourhood policing and we will strip away the bureaucracy that prevents
+       the police from focusing on the public’s priorities. We will create a more
+       consistent service by holding the police to account for delivering a set of Local
+       Policing Guarantees, backed up by new powers to intervene where forces fall
+       short. We will focus local forces on local crime, while strengthening our ability to
+       tackle serious and organised crime and threats to national security by creating
+       a new national force, the National Police Service. We will save money and
+       strengthen specialist crime fighting capabilities by reducing the number of
+       police forces. We will equip the police for the future with a modern workforce
+       and the best technology to catch criminals. We will reform policing so that local
+       forces protect your community, while national policing protects us all.
+
+2.     Police officers and staff work hard every day to keep us safe. However, police
+       performance as measured by detection rates and levels of victim satisfaction
+       has declined and is highly inconsistent across the country. Public confidence in
+       the police fell from 79% in 2015/16 to 67% in 2024/251. Crime is changing
+       radically: fraud alone now makes up 44% of all crime2 and 90% of crime3 today
+       has a digital element. Without reform, the gap between the threats we face and
+       the ability of the police to protect the public will grow ever wider.
+
+3.     These problems have arisen because:
+i.     Policing has become too distant from local communities, with the percentage of
+       people reporting that they never see the police on foot patrol in their area rising
+       from 25% in 2010/11 to 54% in 2024/254.
+ii.    The way we organise policing is based around 43 local police forces and an
+       incoherent mix of national organisations. This has not changed to keep pace
+       with the modern world.
+iii.   Between 2010 and 2024 the government stopped setting clear national
+       standards and lost focus on holding the police to account for delivery.
+iv.    Policing has fallen behind the criminals, lacking the capabilities to protect our
+       communities from radically changing threats.
+
+
+
+
+1 Office for National Statistics (2025)  Perception and experience of police and criminal justice system, England
+and Wales - Office for National Statistics (viewed on 9 January 2026)
+2 Office for National Statistics (2025), Crime in England and Wales: Appendix tables - Office for National
+
+Statistics (viewed on 24 January 2026)
+3 Association of Police and Crime Commissioners and National Police Chiefs’ Council (2020), National-Policing-
+
+Digital-Strategy-2020-2030.pdf (viewed on 24 January 2026)
+4 Office for National Statistics (2025), Perception and experience of police and criminal justice system, England
+
+and Wales – Office for National Statistics (viewed on 21 January 2026)
+
+                                                                                                                    8
+4.     To address these problems we cannot ‘tinker around the edges’ or implement
+       piecemeal change. This White Paper therefore sets out the most radical
+       programme of police reform in 200 years. It aims to create a police service that
+       is 1) more rooted in local communities and focused on their needs, 2)
+       more coherent in the way it is organised, 3) more consistent in achieving
+       high standards, and 4) more capable in terms of its workforce, technology, use
+       of data and ability to prevent crime. This White Paper commits to the following:
+
+
+Better policing for local communities
+
+5.     We will re-energise neighbourhood policing, by delivering 13,000 more
+       officers into neighbourhood roles. We will deliver visible local policing, with
+       officers embedded in communities, focusing on local issues, and restoring
+       public confidence.
+
+6.     We will remove the barriers that prevent the police from focusing on what
+       matters to the public. We will clear away bureaucratic barriers, such as those
+       linked to crime and incident recording standards. We will modernise legislation,
+       such as the Public Order Act 1986, to ensure that the police are clearer about
+       where the line stands between freedom of speech and criminality. We will roll-
+       out Artificial Intelligence (AI) powered tools and software to automate manual
+       processes, saving the police valuable time that can be redirected towards
+       serving the public.
+
+7.     We will strengthen police governance to ensure it is better placed to
+       deliver for local people. While individual Police and Crime Commissioners
+       (PCCs)5 have made an important contribution to serving their communities, the
+       model has not lived up to expectations. Having a system of police governance
+       that is separate from the existing structures of local government has created
+       unnecessary silos. Mayors and local government leaders are better placed to
+       promote joined-up working to cut crime. We will therefore abolish PCCs,
+       replacing them with directly elected mayors, and where mayors do not yet exist,
+       with Policing and Crime Boards made up of local council leaders. This new
+       system of police governance will reintegrate policing back into the system of
+       local government in England and Wales, enabling greater collaboration across
+       local services.
+
+
+
+
+5 From here on, references to PCCs should be taken to include PFCCs, Mayors with PCC functions (including
+
+Combined Authority Mayors and Combined County Authority Mayors). London has its own special arrangements.
+The Mayor's Office for Policing and Crime is the local policing body for the metropolitan police district, while the
+Court of Common Council remains the police authority for the City of London police area.
+
+                                                                                                                  9
+A stronger policing system
+
+8.   We will radically reform the way that policing is organised so that it is set
+     up to succeed in a rapidly changing world. Policing is and will remain a
+     local public service, with our Neighbourhood Policing Guarantee ensuring the
+     police are focused on local people’s concerns. However, local policing will be
+     better supported by a much more coherent organisational structure regionally
+     and nationally.
+
+9.   The current force structure has been in place for 60 years but is no longer fit for
+     purpose. Having 43 separate police headquarters, each providing back-office
+     functions to local policing, means we are wasting money that could be
+     reinvested in the frontline. Fewer forces would provide more effective specialist
+     services in areas like major crime and firearms, while also being better able to
+     deal with surges in demand and major incidents. Over this Parliament and the
+     next we will radically reform the structure of policing, significantly
+     reducing the number of police forces.
+
+10. Under this streamlined structure, responsive local policing will be guaranteed
+    through Local Policing Areas (LPAs) sitting under local police commanders
+    delivering on priorities set locally. The LPAs will deliver the policing that the
+    public are most likely to call upon: emergency response, local crime
+    investigation and neighbourhood policing at a consistent standard across
+    England and Wales. Our Neighbourhood Policing Guarantee will ensure that
+    the public will experience stronger, visible and more responsive policing.
+
+11. We will immediately set up an independent review of police force structures,
+    which will report in the summer. The review will examine the optimal
+    configuration of police forces and the best approach to implementation.
+
+12. We will also radically reform the national tier of policing by creating a new
+    police force: the National Police Service (NPS). There are currently too
+    many organisations overseeing different elements of policing, none of whom
+    have the necessary powers to drive change. The NPS will bring together
+    existing national bodies, including the National Police Chiefs’ Council (NPCC),
+    the College of Policing, the National Crime Agency (NCA) and Counter
+    Terrorism Policing (CTP), into a single organisation with a clear mandate and
+    the powers to get things done.
+
+
+
+
+                                                                                        10
+13. The NPS will do four things:
+i.   Provide a single source of strategic leadership for the police service, replacing
+     the confused mix of existing institutions.
+ii.  By setting stronger national standards, it will ensure a more consistent service
+     is received by the public regardless of where they live. The NPS will be
+     empowered to set mandatory standards in areas such as professional practice,
+     training, technology, data and workforce planning.
+iii. Provide local policing with better enabling and support services. It will deliver a
+     new national forensics service. Efficiencies will be realised by buying
+     technology and equipment nationally, delivering savings that will be reinvested
+     in the frontline. The NPS will provide a platform for developing new
+     technologies and deploying them more quickly across the country. It will deliver
+     a national workforce strategy to ensure we are developing the right mix of
+     officers and staff to meet future needs.
+iv. Strengthen our ability to tackle terrorism and serious and organised crime.
+     Criminals are agile and unrestricted by geographic boundaries. We need an
+     organisational platform that gives the police the same degree of agility. By
+     bringing together the NCA, CTP and the nationally focused capabilities within
+     the Regional Organised Crime Units (ROCU) into a new national police force,
+     we will be better able to share technology, intelligence and people across the
+     range of serious threats we face. In this new system local police forces will be
+     more focused on serving their local communities, while the National Police
+     Service will protect us all.
+
+14. These reforms to our policing system have significant consequences for the
+    way policing is funded. Therefore, we will review the police funding formula
+    and the distribution of police funding. This will be undertaken once the
+    implementation of reform is underway so that the new formula reflects the new
+    police force structures. In the interim, we will work in partnership with policing to
+    explore the structure and scope of the police funding settlement and consider
+    what steps can be taken in the short term to better align funding allocations with
+    the Government’s policing priorities
+
+
+Consistently high standards
+
+15. We will raise performance and standards across the board to deliver a
+    consistently high level of service. Better use of data across the system,
+    collected under a new Police Performance Framework, will enable the
+    Government to spot trends early and drive improvement, making evidence-
+    based decisions to protect the public. We will establish a set of national policing
+    guarantees, showing the public what they can expect from the police force no
+    matter where they live. This will be supported by a small number of targets to
+    ensure that the police deliver a consistent level of service.
+
+                                                                                      11
+16. Robust data, captured once, and a consistent sector-wide picture of
+    performance will help stamp out poor performance and drive-up standards
+    across the country. Where forces head towards poor performance, it will be
+    promptly identified, and clear support mechanisms will be put in place to deliver
+    rapid improvement. We will introduce new turnaround teams to support forces
+    which are struggling and there will be stronger levers for the Home Secretary
+    and His Majesty’s Inspectorate of Constabulary and Fire & Rescue Services
+    (HMICFRS) to drive improvements.
+
+17. We will raise individual standards in policing to deal with the issues of
+    criminality and misconduct we have seen in recent years. We have already
+    introduced new regulations to strengthen the vetting, misconduct and
+    performance systems, including a new power for Chief Constables to remove
+    those officers who fail to maintain vetting. We will introduce further legislation to
+    place vetting standards on a statutory footing and strengthen the basis upon
+    which forces can suspend police officers who are under investigation for
+    domestic abuse or sexual offences.
+
+
+Modern capabilities
+
+18. We will develop a well-led workforce with the skills to deal with future
+    threats. In recent years there has been an excessive focus on the number of
+    police officers employed rather than the outcomes achieved for the public. This
+    has led to officers being put into back-office roles, sitting behind desks rather
+    than being out on the beat. We will change this approach. Instead of being paid
+    to employ an overall number of officers, forces will be incentivised to deliver
+    more officers into neighbourhood policing, with more police out on the beat
+    where the public want them.
+
+19. A new national workforce strategy will ensure we develop a police workforce
+    with the skills needed to tackle current and future crimes. We will bring in more
+    people with specialist skills and experience in other sectors, through the first
+    multi-route specialised pathway into policing. In order to ensure policing is well
+    led we have asked Lord Blunkett and Lord Herbert to carry out an independent
+    review of police leadership at all levels, which will report in summer 2026.
+
+20. To support the learning and development of police professionals and to accredit
+    them for their skills, we will introduce a Licence to Practise for police officers,
+    renewing the office of constable for the 21st century. We will work with the
+    National Police Wellbeing Service to support the physical and mental wellbeing
+    of our officers, staff and volunteers to tackle the causes of stress, trauma and
+    illness in the police workforce.
+
+                                                                                      12
+21. We will equip the police with the data and technology they need to keep
+    pace with criminality and provide the best possible service to the public.
+    By introducing a new National Centre for AI in Policing (“Police.AI”) and
+    investing £115 million over the next 3 years, we will create a platform for
+    identifying, testing and then scaling AI technology, as well as enabling Chief
+    Constables to deploy AI responsibly and in a way which builds and maintains
+    public consent. Our investment will mean we can catch more criminals, speed
+    up investigations, reduce the administrative burden on policing and give victims
+    and witnesses a better service. We will also fund 40 new Live Facial
+    Recognition (LFR) vans, as part of a nationally coordinated LFR capability, to
+    intercept violent and sexual offenders in high crime areas across the country. In
+    all cases, we will give the police the resources and expertise to deploy AI in an
+    ethical, robust and responsible way, supported by a new regulatory framework
+    with strong oversight and accountability. Through Police.AI we will also create a
+    public facing registry of the AI being deployed by police forces and the steps
+    they have taken to ensure the reliability of tools before being used for
+    operations.
+
+22. Modern technology has the potential to link data sources and analyse these in
+    seconds rather than weeks, spotting patterns of offending and dangerous
+    behaviour. Forces are already innovating in this way, and we will ensure all
+    areas benefit from these cutting-edge approaches. In doing so we will lay the
+    foundations for a next generation national intelligence service.
+
+23. We will ensure the police and partners have stronger capabilities to
+    prevent crime as well as respond to it. Although prevention is widely
+    recognised as better than cure, what is missing is a coherent system linking
+    national priorities to local delivery. We will aim to build an effective crime
+    prevention framework across England and Wales, with central government and
+    local areas working together on top priorities. As a first step, we have
+    established a Crime Prevention Unit within the Home Office to better
+    understand national crime trends, support local areas, and share best practice.
+
+24. Locally, we will review the current fragmented landscape of partnerships and
+    bodies to create a more focused approach. Too many young people remain at
+    risk of crime without early intervention. Through the Young Futures
+    Programme, we will identify vulnerable children and connect them to
+    appropriate support. We will also strengthen efforts to prevent online crime and
+    reduce opportunities for theft and fraud. To tackle this evolving threat, we will
+    publish a new Fraud Strategy outlining how we will work with regulators and
+    industry to close gaps and protect the public.
+
+
+
+                                                                                   13
+25. Our police service was formed nearly 200 years ago, but the threats facing our
+    communities have changed radically. Without reform, the gap between the
+    crimes we face and our ability to protect the public will grow wider. With the
+    reforms set out in this White Paper we will renew the British model of policing
+    for the 21st century.
+
+
+
+
+                                                                                 14
+                       Chapter 1: Case for Change
+26. The Government’s ambition is to set the police up to succeed, so they can
+    protect the public, both now and in the future.
+
+27. Policing is a job like no other. It demands skill, bravery, and a selfless sense of
+    duty. Every day, police officers, staff and volunteers put themselves in harm’s
+    way to keep the rest of us safe. They put the needs and welfare of the public
+    ahead of their own, protecting some of the most vulnerable in society. They
+    serve with distinction, professionalism, and integrity, enforcing the law
+    impartially without fear or favour.
+
+28. However, the system they work in remains much as it was in the 1960s. Since
+    then, the nature of policing has changed dramatically. The demand for police
+    services has grown. Crime now crosses international borders. Public scrutiny
+    has intensified. As a result of these and other factors, an outdated policing
+    system has started to buckle under the strain.
+
+29. The policing model in England and Wales6 is cherished at home and respected
+    abroad. It was founded on the Peelian principles, which describe a model of
+    policing by consent, whereby the police should work closely with and for the
+    communities they serve. Those principles are as important today as when they
+    were conceived almost 200 years ago. However, it is our contention that while
+    the values that should shape our approach to policing remain the same, the
+    world in which the police operate has changed radically. Our aim in this White
+    Paper is to renew the Peelian model of policing for the very different conditions
+    of the twenty-first century.
+
+30. The Government has already set out plans to improve public confidence in the
+    police and to cut crime through its Safer Streets Mission, which aims to restore
+    neighbourhood policing teams and halve knife crime and Violence Against
+    Women and Girls (VAWG) within a decade, with a VAWG strategy published on
+    18 December 20257.
+
+31. We are already taking action by:
+i.  Investing in policing – at the Spending Review the Chancellor committed to a
+    real terms increase in police funding over the next three years. In 26-27, the
+    provisional settlement set out there will be up to £18.3 billion of funding for
+    police forces, which is an increase of £746 million compared to last year.
+
+6 Except where noted this White Paper refers to policing in England and Wales, but the government will also work
+
+closely with devolved partners in Scotland and Northern Ireland to ensure
+the effectiveness of policing across the UK.
+7 The Home Office (2025), Freedom from violence and abuse: a cross-government strategy - GOV.UK (viewed on 22
+
+January 2026)
+
+                                                                                                                15
+       Despite the challenging fiscal inheritance, the government has prioritised
+       investment in policing, providing close to £2 billion additional funding to police
+       forces since being elected Restoring neighbourhood policing and committing to
+       delivering 13,000 additional neighbourhood policing personnel by the end of the
+       Parliament.
+ii.    Tackling the most serious violence, including knife crime and VAWG, with
+       cross-government action to drive down offending, punish those responsible and
+       prevent these crimes from happening in the first place.
+iii.   Boosting standards by enabling forces to remove officers unable to meet
+       vetting requirements.
+iv.    Making sure that every penny spent within policing delivers improvement for the
+       public through a Police Efficiency and Collaboration Programme, putting around
+       £350 million of savings back into frontline policing.
+v.     Establishing a new Performance Unit in the Home Office to drive-up standards
+       and improve police performance.
+
+32. But we must go further if we want to restore public confidence and cut crime.
+    For the first time in decades, policing leaders and the Government are in
+    agreement on the need for change and have worked together on this ambitious
+    programme of reform.
+
+
+The case for change
+
+33. Radical reform is required for three reasons:
+i.   Public confidence in the police is falling.
+ii.  Police performance has declined and is inconsistent across England and
+     Wales.
+iii. Crime is changing radically, and the police are struggling to keep pace.
+
+
+Public confidence in the police is falling
+
+34. Compared to other public institutions, trust in the police is still relatively high8.
+    This is to the credit of the hard work and professional commitment of the police
+    and their partners. But the recent trajectory is concerning:
+i.  Trust in the police fell from 80% in 2015/16 to 71% in 2024/259,
+ii. Confidence in local police fell from 79% in 2015/16 to 67% in 2024/2510.
+
+
+
+8 Office for National Statistics (2023) Trust in government, UK - Office for National Statistics (viewed on 9
+
+January 2026)
+9 Office for National Statistics (2025) Crime in England and Wales: Annual supplementary tables - Office for
+
+National Statistics this has fallen from 80% in 2015/16 to 71% in 2024-25 (viewed on 9 January 2026)
+10 Office for National Statistics (2025) Perception and experience of police and criminal justice system, England
+
+and Wales - Office for National Statistics (viewed on 9 January 2026)
+
+                                                                                                                16
+ 35. Without reform, the trust and confidence that communities have in law
+     enforcement risks being eroded, undermining the legitimacy and effectiveness
+     of policing itself.
+
+
+Police performance has declined and is inconsistent across England and Wales
+
+ 36. Police performance has declined in recent years. Incidents in which victims
+     reported they were ‘very satisfied’ with the police declined from 41% in 2015/16
+     to 23% in 2024/25; while those ‘not satisfied’ with the police increased from
+     28% in 2015/16 to 49% in 2024/2511.
+
+ 37. At the same time, there is an unacceptable level of variation in standards
+     around the country that means the public receive a different level of service
+     depending on where they live. In 2024/25 the proportion of people who thought
+     their local police force was doing a good or excellent job ranged from 39% to
+     62% across England and Wales12.
+
+
+Crime is changing radically
+
+ 38. Crime has been transformed by the technological revolution and wider changes
+     in society and yet the police have not kept pace. In too many areas the
+     criminals are now ahead of the police.
+
+ 39. While traditional crime has been on a long-term downward trend, crimes that
+     can be facilitated online, such as fraud and cybercrime, have increased
+     significantly. Furthermore, VAWG and child sexual abuse, are now also
+     recorded in much higher numbers, suggesting improved confidence to bring
+     harms, which we know often go unreported, to the attention of the police.
+
+ 40. There were an estimated 4,072,000 incidents of fraud in the year ending June
+     2025, an increase of 14% on the previous year and fraud continues to be the
+     largest crime type (44% of CSEW crime). Sexual crimes recorded by the police
+     increased by 74% between 2016 and 202413 and 15% of recorded crime in the
+     year ending December 2024 was flagged as domestic abuse related 14.
+
+
+
+
+ 11 Office for National Statistics (2025) Perception and experience of police and criminal justice system, England
+
+ and Wales - Office for National Statistics (viewed on 9 January 2026)
+ 12 Office for National Statistics (2025) Crime Survey for England and Wales (CSEW) estimates of personal and
+
+ household crime, anti-social behaviour, and public perceptions, by police force area, year ending March 2025 -
+ Office for National Statistics (viewed on 9 January 2026)
+ 13 Gov.uk (2025), Police recorded crime and outcomes open data tables - GOV.UK
+ 14 Office for National Statistics (2025), Crime in England and Wales - Office for National Statistics (viewed on 9
+
+ January 2026)
+
+                                                                                                                  17
+41. From online crime which is essentially borderless, to improvements in the
+    reporting and detection of sexual offences, the system’s capacity and capability
+    is being stretched. Cases are increasingly complex, taking longer to investigate,
+    and victims are losing confidence that justice will be served. Latest estimates
+    suggest that less than half of crime is reported to the police. Of those victims
+    that do report, few (42%) are confident they will receive justice from reporting a
+    crime15.
+
+42. Over 90% of crimes are now estimated to involve a digital element16, yet police
+    forces struggle to keep pace with rapid technological change. A lack of strategic
+    coordination and funding across forces has hindered their ability to manage
+    growing volumes of digital evidence, resulting in significant demand pressures
+    and a backlog of approximately 20,000 devices awaiting forensic analysis17.
+
+
+Diagnosis: policing is not set up to succeed
+
+43. These problems of falling confidence, inconsistent performance and an inability
+    to keep pace with criminals are caused in turn by 1) a growing gap between the
+    police and local communities, 2) an outdated policing system that is incoherent
+    and fragmented, 3) a failure to set clear national standards and to hold policing
+    to account for delivery, and 4) a lack of the capabilities required (skills,
+    technology, data) to keep pace with changing threats.
+
+
+A lack of focus on the needs of local communities
+
+44. The fall in public confidence in the police is linked to the decline of visible
+    neighbourhood policing. The percentage of people who reported that they
+    never see police or Police Community Support Officers (PCSOs) on foot patrol
+    in their local area rising from 25% in 2010/11 to 54% in 2024/2518.
+
+45. Just 11% of people reported seeing police on foot patrol in their local area at
+    least once a week in 2024/25 compared with 39% in 2010/1119. The numbers of
+    PCSOs and special constable numbers (FTE and headcount respectively)
+    declined by 57% and 64% respectively between March 2010 and March
+    202520.
+
+15 Victims Commissioner (2025), Annual Victims’ Survey 2024 (viewed on 9 January 2026)
+16 Association of Police and Crime Commissioners (2020), https://pds.police.uk/wp-
+
+content/uploads/2020/01/National-Policing-Digital-Strategy-2020-2030.pdf (viewed on 12 January 2026)
+17 Data held by the Forensic Capability Network.
+18 Office for National Statistics (2025) Perception and experience of police and criminal justice system, England
+
+and Wales - Office for National Statistics (viewed on 9 January 2026)
+19 Office of National Statistics, Perception and experience of police and criminal justice system, England and
+
+Wales - Office for National Statistics (viewed on 9 January 2026)
+20 The Home Office (2025), https://www.gov.uk/government/statistics/police-workforce-england-and-wales-31-
+
+march-2025 Special Constables have declined by 57% and 64% respectively between March 2010 and March
+2025 (viewed on 12 January 2026)
+
+                                                                                                               18
+46. In addition, there is evidence that the police have been prevented from focusing
+    on the issues that matter to the public by excessive bureaucracy and outdated
+    laws. Rules around crime and incident recording and criminal justice
+    paperwork have become an increasing burden. The police have also found
+    themselves being sucked into policing online spaces using outdated legislation.
+    Laws written to deal with public disorder on the street are now being applied to
+    deal with online disputes, often involving offensive language. The public have
+    been left wondering whether the police have drifted too far from their core
+    mission.
+
+An outdated policing system that is incoherent and fragmented
+
+47. We have a policing structure that was last reformed in the 1960s, when the
+    basis of the current 43 force model was established. Smaller police forces lack
+    the ability to deliver effective specialist services and to manage major incidents.
+    Many of them lack financial resilience. Police forces are facing common
+    problems but are designing solutions separately several times over, leading to
+    unnecessary spending. Forces purchase local IT systems which operate in
+    silos and cannot interact or share information. This locks away useful data and
+    restricts our ability to make informed decisions at a national level. We are not
+    getting the right information into the right hands at the right time.
+
+
+48. Criminals move at pace, using the latest technologies and operating with ease
+    across local and international borders. To deal with this requires national
+    action, and yet our fragmented policing structure makes it hard to act in a
+    coordinated way. The system relies on voluntary collaboration, part time
+    national leadership (via local chiefs with national portfolios) and decision
+    making requiring agreement between 86 decision-makers (Police and Crime
+    Commissioners (PCCs) and Chief Constables). At the national level there are
+    several organisations with overlapping remits, none of whom have any real
+    power to drive collaboration between forces.
+
+
+A failure to set clear national standards and to hold policing to account for
+delivery
+
+49. Under previous Governments, the Home Office stepped-back from managing
+    police performance. A lack of clarity around national expectations has left both
+    the public and the police confused as to the mission and focus of policing. The
+    absence of high-quality, consistent data across forces is hindering our ability to
+    make informed strategic and operational decisions.
+
+
+
+                                                                                    19
+50. We cannot afford missed opportunities to use data to spot trends and produce
+    a richer picture of offenders, victims, and evolving crime patterns. A new
+    approach, with a hands-on Home Office, is needed to improve performance
+    and raise standards.
+
+
+A lack of the capabilities required to keep pace with changing threats
+
+51. Rather than asking what kind of police workforce is required to keep the public
+    safe in the future, the previous Government focused excessively on how many
+    police officers there were. Police forces were paid simply to maintain officer
+    numbers, which resulted in many officers being put into back-office roles rather
+    than being out on the beat. In the absence of a national workforce strategy
+    insufficient attention has been paid to how policing can attract the specialist
+    skills it requires to deal with more complex forms of crime.
+
+52. The use of new technology, such as facial recognition or AI, varies markedly
+    across forces – with each force making its own decisions and investments. As a
+    result, policing is radically under-utilising technology and data.
+
+53. The police and partners are spending most of their time responding to crime
+    once it has occurred rather than preventing it from happening in the first place.
+    We are not doing enough to use the power of data to target the causes of
+    crime. Crime prevention work remains far too ad hoc, rather than being a core
+    part of the mission of the police or other public services.
+
+54. To address these problems our reforms aim to create a police service that 1) is
+    more focused on the needs of local communities, 2) is supported by a more
+    coherent organisational structure, 3) more consistently delivers high standards
+    and 4) possesses the capabilities required to keep pace with criminals.
+
+55. Sir Robert Peel’s great insight 200 years ago was that policing is at its best
+    when it is done with rather than to communities. The police and the public need
+    to work together to make our country safe. We believe that this insight is as true
+    today as it was during the Industrial Revolution. The reforms we set out in this
+    White Paper are intended to renew that Peelian model of policing so that it is
+    set up to succeed in the very different conditions of the twenty first century.
+
+
+
+
+                                                                                   20
+                    Chapter 2: Better policing for local
+                               communities
+56. Our aim in this White Paper is to strengthen and re-energise the local tier of
+    policing to make sure it is responsive to local people’s priorities. To ensure
+    policing is focused on the needs of local communities we will re-build
+    neighbourhood policing, strip away the barriers that prevent the police from
+    focusing on what matters to the public and radically reform the system of local
+    police governance.
+
+
+Part 1. Neighbourhood policing
+
+57. Neighbourhood policing is a powerful antidote to local crime and the scourge of
+    anti-social behaviour, which can blight communities and town centres across
+    England and Wales. When properly resourced and embedded, neighbourhood
+    policing fosters strong relationships between officers and the public, deterring
+    crime and anti-social behaviour (ASB) and helping people feel safe. Core to this
+    is problem solving, which involves the police, partners and the community
+    working together to address long term issues affecting communities and in turn
+    prevent crime.
+
+58. Moreover, neighbourhood policing is vital for officers to see first-hand the
+    issues affecting the public. Issues like vandalism, public disorder, shop theft,
+    persistent drug-related crime and ASB are more than just a nuisance; they
+    corrode public confidence, weaken community cohesion and fuel further
+    criminality21. A strong, visible, locally accountable police presence is essential
+    to tackling these issues head-on and restoring confidence in policing22.
+
+59. Over the past decade and a half, visible neighbourhood policing has been
+    diminished and deprioritised, leaving communities more exposed to crime and
+    disorder. In particular, there was a 57% decline in the number of PCSOs
+    between March 2010 and March 202523; PCSOs play a critically important role
+    in providing visible policing, proactive prevention work and community
+    engagement.
+
+
+
+
+21 Jackson, J & Bradford, B (2009), Crime, Policing and Social Order: On the expressive nature of public
+
+confidence in policing (viewed on 7 November 2025)
+22 HMICFRS (2024) HMICFRS, The Policing Response to Anti-Social Behaviour: PEEL Spotlight report, 2024
+
+(viewed on 7 November 2025)
+23 The Home Office, (2025), https://www.gov.uk/government/statistics/police-workforce-england-and-wales-31-
+
+march-2025 Special Constables have declined by 57% and 64% respectively between March 2010 and March
+2025 (viewed on 12 January 2026)
+
+                                                                                                           21
+60. As a result, communities are too often left with reactive policing that merely
+    responds to crime after it occurs rather than prioritising prevention and early
+    intervention. Neighbourhood policing has been perceived as a discretionary
+    function rather than an operational necessity, resulting in variation in its
+    implementation across forces. Every citizen deserves to feel safe, knowing their
+    local officers are embedded within their communities, engaging with residents,
+    addressing concerns proactively and preventing crime before it escalates.
+
+61. On 10 April 2025, the Prime Minister announced the Neighbourhood Policing
+    Guarantee (the Guarantee) 24. The foundation commitments have already been
+    delivered, meaning that every neighbourhood area now has named and
+    contactable officers, as well as a named ASB lead and increased patrols.
+
+
+  We have:
+   • Delivered the foundation commitments of the Neighbourhood Policing
+      Guarantee including that:
+          o Every neighbourhood now has named, contactable officers
+             dedicated to tackling the issues in their neighbourhood,
+          o There are guaranteed response times to neighbourhood
+             queries of 72 hours, with the commitment being transparent to
+             the public when they submit a neighbourhood query,
+          o Every force has an Anti-Social Behaviour lead and has
+             increased patrols in town centres and other hotspots based
+             on local demand and intelligence.
+   • A neighbourhood policing performance framework has been
+      published which sets out how we will be monitoring and evaluating the
+      delivery of the Guarantee.
+
+  We will go further and by the end of the Parliament, we will:
+   • Deliver visible, accessible and community-focused policing,
+     including delivering 13,000 additional neighbourhood policing personnel
+     in police forces across England and Wales.
+   • Design new standards so that neighbourhood officers are not
+     routinely abstracted to other areas.
+   • Ensure that shop theft and assaults on shopworkers will no longer
+     go unpunished by bringing in new powers and providing additional
+     funding to policing, working with retailers, to take further action.
+   • Professionalise neighbourhood policing with every neighbourhood
+     police officer and Police Community Support Officer (PCSO)
+     completing enhanced additional training.
+   • Publish a dashboard to measure and monitor performance of the
+     Neighbourhood Policing Guarantee commitments.
+
+
+
+
+24 Cooper, Y. (2025), Home Secretary Letter to Chief Constables and Police and Crime Commissioners (viewed
+
+on 13 June 2025)
+
+                                                                                                        22
+62. To support the Guarantee the government announced funding of £200 million in
+    2025-26 to provide an early boost to personnel numbers in neighbourhood
+    policing teams across England and Wales.
+
+63. The Guarantee is being delivered through six pillars:
+
+
+
+                               Pillar 1: Police Back on the Beat
+                              Pillar 2: Community Led Policing
+                               Pillar 3: Professional Excellence
+                       Pillar 4: Crackdown on Anti-Social Behaviour
+                                 Pillar 5: Safer Town Centres
+                               Pillar 6: Volunteering in Policing
+
+
+
+
+64. Working collaboratively with policing colleagues, we have underpinned the
+    Guarantee with a performance framework25. This framework enhances
+    transparency for the public, ensuring data is available for forces to be held to
+    account. Measures outlined in the framework include increasing neighbourhood
+    policing, visible police presence and town centre crime outcomes. The
+    Neighbourhood Policing Guarantee Performance Framework measures will
+    operate within the wider Police Performance Framework (see Chapter Four on
+    ‘Improving police performance’).
+
+Pillar 1: Police back on the beat
+
+65. We will deliver 13,000 additional neighbourhood policing personnel in forces
+    across England and Wales by the end of this Parliament. We are committed to
+    growing neighbourhood policing over the course of this parliament to ensure
+    that, wherever possible, officers are freed up from non-operational roles to
+    visible, pro-active and accessible neighbourhood roles, tackling the issues that
+    matter most to communities. Neighbourhood policing areas will consist of a
+    team of officers and PCSOs dedicated to covering that area and who spend
+    most of their time providing a visible policing presence. By working together to
+    problem solve, relationships with local communities will be built and developed.
+    We will also work with police forces to define and implement neighbourhood
+    areas to ensure they are of a size that makes sense locally and are
+    recognisable to communities. Ultimately we aim to have neighbourhood areas
+    aligned with local council wards.
+
+25 The Home Office (2025) Neighbourhood Policing Guarantee performance framework, (viewed on 13 June
+
+2025)
+
+                                                                                                       23
+66. Neighbourhood policing has faced significant operational pressures, with
+    officers frequently pulled away to cover gaps elsewhere. This is known as
+    abstraction. We will work to ensure that routine abstraction of neighbourhood
+    officers is minimised and will establish a national process to monitor this
+    commitment.
+
+67. A key element of the Neighbourhood Policing Guarantee is increased patrols in
+    town centres and other hotspots based on local demand and intelligence. The
+    government has worked with forces to trial, develop and strengthen hotspot
+    patrolling over multiple years – we will now work together to ensure that it is
+    embedded as mainstream business as usual, with crime in key hotspots
+    monitored, together with hours of patrolling so that police presence is guided by
+    the data to most effectively reduce key crimes and increase public confidence.
+
+68. Police forces are now providing a 72-hour response time to neighbourhood
+    queries from both communities and businesses. Online contact is
+    complemented by other forms of contact such as via 101 or speaking to officers
+    while they carry out visible patrols. Although many community problems will not
+    be fully solvable in 72 hours, the public has a right to know what action is and
+    will be taken, including action taken alongside local partners.
+
+Pillar 2: Community led policing
+
+69. Every neighbourhood now has named and contactable officers dedicated to
+    tackling issues facing their communities. The details provided to the public are
+    accurate, up-to-date, and reflect the reality of who is deployed on the ground
+    and encountered by the public, including on visible patrols.
+
+70. Police forces are required to ensure they are publishing local neighbourhood
+    policing priorities online and regularly updating these to ensure transparency
+    and accountability. Forces are also now ensuring that communities and
+    businesses have clear, accessible and well-publicised opportunities to engage
+    with their local policing teams both in person and online. To build trust and
+    increase accessibility, officers will also maintain a visible presence in local
+    hubs, schools and community spaces, fostering relationships as approachable
+    community partners rather than solely as law enforcers.
+
+71. We will standardise public contact with neighbourhood teams and adopt digital
+    tools, such as messaging services, to enable meaningful interactions. This will
+    ensure that everyone has opportunities to access reliable communication
+    channels.
+
+
+
+                                                                                    24
+Pillar 3: Professional excellence
+
+72. An effective police force requires skilled, well-supported officers who have the
+    right skills and capabilities (see Chapter Five on ‘The future workforce’).
+    However, to date dedicated training has not been provided to neighbourhood
+    policing officers. The Home Office has provided funding26 to the College of
+    Policing to deliver the Neighbourhood Policing Pathway, a specialist training
+    pathway for officers in dedicated neighbourhood policing roles. The first part of
+    this training, which is digital learning on Community Engagement, Problem
+    Solving and Tackling Anti-social Behaviour, was rolled out in June 2025 during
+    the Neighbourhood Policing Week of Action. The training will help officers build
+    on the core skills they need to tackle the issues communities face every day.
+
+73. We will put in place national standards to underpin what it means to be a
+    neighbourhood officer. These will improve consistency and accountability for
+    communities.
+
+
+Pillar 4: Crackdown on Anti-Social Behaviour
+
+74. Every force now has a dedicated ASB Lead. These Leads will have oversight of
+    how the force prevents and tackles anti-social behaviour and will be
+    responsible for ensuring that there is effective multi-agency collaboration to
+    identify and address the primary issues of anti-social behaviour in the local
+    area. These leads work with communities to develop local Anti-Social
+    Behaviour Action Plans, with victims at the forefront.
+
+75. Neighbourhood policing teams will be equipped with enhanced powers through
+    the Crime and Policing Bill to tackle persistent anti-social behaviour, working in
+    collaboration with other agencies. This includes the new Respect Order27,
+    which will enable courts to ban perpetrators from engaging in harmful anti-
+    social behaviour and can compel offenders to take action to address the root
+    cause of their behaviour, with tough consequences if the Order is breached.
+
+
+Pillar 5: Safer Town Centres
+
+76. The latest available data28 shows street crime29 has seen a small decrease in
+    the last year. Retail crime30 continues to increase and is now at a record high,
+    with industry surveys reporting how offenders are increasingly using violence
+
+26 In the financial year 2025-2026.
+27 The Respect Order is currently being legislated in the Crime and Policing Bill.
+28 Office for National Statistics (2025), Crime in England and Wales: Appendix tables (viewed on 7 November
+
+2025)
+29 Defined as Theft from the Person and Robbery of Personal Property.
+30 Defined as shop theft and robbery of business property.
+
+
+
+                                                                                                              25
+       and abuse against shopworkers31. In addition, anti-social behaviour continues
+       to be a big concern for the public, with 24% perceiving anti-social behaviour to
+       be a problem in their local area32.
+
+77. The Neighbourhood Policing Guarantee will visibly demonstrate to the public
+    that we are collectively tackling criminality and anti-social behaviour in town
+    centres. This started with an intense crackdown to keep town centres safe in
+    summer 2025 through our Safer Streets Summer Initiative. Forces increased
+    patrols in town centres and other hotspots, based on local demand and
+    intelligence, tackling key local issues such as anti-social behaviour, shop theft
+    and vandalism.
+
+78. The Winter of Action began on 1 December 2025 and will run to 31 January
+    2026 across England and Wales. It will focus on retail crime, prolific offenders,
+    and night-time safety - building on the momentum from the summer initiative.
+    The Winter of Action provides a valuable opportunity to deliver visible activity
+    and strengthen partnerships to improve safety. Insights from both the Summer
+    and Winter Initiatives will help inform what long-term policy may be needed to
+    help create and sustain safer town centres.
+
+79. We are bringing in a new offence of assaulting a retail worker to protect the
+    hardworking and dedicated staff that work in store. This also includes the
+    repeal of legislation which makes shop theft of £200 and below a summary-only
+    offence, sending a clear message that any level of shop theft is illegal and will
+    be taken seriously.
+
+80. We will continue to support police in their drive to tackle retail crime, including
+    through the new police and sector-led Tackling Retail Crime Together
+    strategy33. We will provide £5 million over the next three years to continue to
+    fund Opal, the National Policing Intelligence Unit for serious organised
+    acquisitive crime to better understand the tactics used by organised retail crime
+    gangs and identify more offenders. We will also invest £2 million over the next
+    three years in the National Business Crime Centre which provides a resource
+    for both police and businesses to learn, share and support each other to
+    prevent and combat crime. And we will provide £100,000 to the NPCC to
+    identify best practice and support their efforts to tackle retail crime.
+
+
+
+
+31 British Retail Consortium (2025), 2025 Crime Survey, p.8 (viewed on 13 June 2025)
+32 Office for National Statistics (2025), Crime in England and Wales: Appendix tables, (viewed on 13 June 2025)
+
+In the year ending June 2025.
+33
+   National Business Crime Centre, Tackling Retail Crime Together | National Business Crime Centre (viewed on
+9 October 2025)
+
+                                                                                                             26
+Pillar 6. Volunteering in policing
+
+
+81. Policing has always been supported by the vital contributions of volunteers.
+    Volunteers bring fresh perspectives, skills and increased diversity into policing,
+    while embodying the Peelian principle that the police are the public and the
+    public are the police. As part of our Guarantee, we are committed to increasing
+    the number of volunteers in neighbourhood policing to build a resilient,
+    community-focused policing model.
+
+82. Special constables are central to this ambition. The Special Constabulary is a
+    force of warranted, uniformed volunteer police officers. They provide a visible
+    presence in neighbourhoods, offer additional support at peak times and bring
+    valuable local knowledge and insight, often being local residents themselves.
+
+83. Special constable numbers have declined year-on-year since 2012, down 73%
+    from 20,343 in March 2012 to 5,534 as of 31 March 2025 (headcount) 34. Our
+    ambition is to stabilise and grow their numbers.
+
+84. The Home Office and policing are working closely to identify ways of achieving
+    this. This includes efforts to attract new special constables, improving and
+    streamlining the recruitment process and better integrating special constables
+    into wider policing. We will work with policing partners and organisations such
+    as the Fire Service and the Armed Forces to assess alternative and innovative
+    volunteering models, learning lessons to inform the continued development of
+    police volunteering.
+
+85. We will also look to expand opportunities for wider volunteering, such as
+    volunteer PCSOs and other Police Support Volunteer roles. These approaches
+    will create more flexible and inclusive pathways for people to contribute,
+    ensuring volunteering reflects the diversity of local communities.
+
+
+
+
+34 The Home Office (2025), Police workforce, England and Wales: 31 March 2025 (second edition) - GOV.UK
+
+(viewed on 12 January 2026)
+
+                                                                                                          27
+Part 2. Removing the barriers that stop the police focusing on the
+public’s priorities
+
+86.    It is vital that the police are able to focus on the public’s priorities: reducing
+      crime, tackling anti-social behaviour and apprehending those who break the
+      law. Too often the police find themselves fighting crime with one hand tied
+      behind their backs, dealing with excessive bureaucracy, obsolete technology
+      and outdated legislation. The government is determined to strip away the
+      barriers that are preventing the police from focusing on their core mission.
+
+
+  To make sure that officers are free to focus on fighting crime, we will:
+     • Work with key criminal justice partners to explore how to reduce
+       the burden on policing, including continuing to support the roll-
+       out of Right Care, Right Person to all parts of the country.
+     • Set out a definition of police productivity and work with policing to
+       develop a core set of Productivity Priorities.
+     • Explore how we can use AI to free up officers for the front line.
+     • Work closely with sector partners to streamline training,
+       including integrating it into everyday work where possible.
+
+
+Less time spent on policing social media debate and reducing unnecessary
+recording burdens
+
+87. There have been numerous examples in recent years of the police investigating
+    crimes and making arrests following allegations of offensive behaviour
+    online. Many people have felt that the police response to these alleged
+    offences, often involving comments made as part of social media debates, has
+    been disproportionate. To ensure that we are drawing the line appropriately
+    between what is offensive but permissible in a free society and what is criminal,
+    the Home Secretary announced an independent review of public order and hate
+    crime legislation on 5 October. The review will ensure police powers remain fit
+    for purpose, are used consistently, and strike the right balance between
+    protecting the public and upholding the right to lawful protest.
+
+88. For understandable reasons the police are a highly regulated profession.
+    However, it is important to continually assess whether the rules and regulations
+    surrounding their work are proportionate and to strip away unnecessary
+    burdens.
+
+89. Over time there has been a more stringent focus on compliance with national
+    standards for crime and incident recording. This followed police failings to
+    support vulnerable victims. While this focus was legitimate, there are concerns
+
+
+                                                                                            28
+      it has led to a risk averse approach leading to unnecessary recording and time
+      wasted on form filling. We are reviewing the proportionality of
+      current crime recording standards as part of the work looking at offensive
+      behaviour online.
+
+90. The College of Policing and NPCC have undertaken a review of how the police
+    record ‘non crime hate incidents’ to assess whether these practices are
+    proportionate to the threats communities face and whether there are alternative
+    ways for the police to get an accurate picture of community tensions. Following
+    the publication of an interim report in October 2025, the government will
+    respond to the final recommendations made by the College and NPCC when
+    they are received.
+
+91. Another area of extensive paperwork in policing comes from the requirements
+    of the criminal justice system. In the months ahead we will work with the
+    Ministry of Justice and the Crown Prosecution Service (alongside the Attorney
+    General’s Office) to examine changes that could reduce the burden on
+    policing. As part of this work, we will look at a number of areas including the
+    disclosure regime and redaction, the use of out of court resolutions, charging
+    and joint police-prosecution performance metrics. We will do this alongside
+    consideration of any new or emerging evidence, such as the implications of the
+    Independent Review of Disclosure and Sir Brian Leveson’s recommendations
+    for criminal court reform.
+
+Improving Productivity
+
+92. Efforts to improve productivity in policing have so far been held back the lack of
+    a streamlined process for identifying best practice, inconsistent approaches to
+    rolling out things that work across the whole police service, and an inability to
+    consistently measure productivity benefits. This was highlighted by the recent
+    National Audit Office report into Police Productivity35.
+
+93. The Police Efficiency and Collaboration Programme (see Chapter Three on
+    ‘The National Police Service’) is focused on tackling these foundational issues,
+    with a target of freeing up of thousands of hours of officers’ time by 2028-29. To
+    achieve this we will:
+
+
+i.    Set out a definition of police productivity that can form part of our new
+      Performance Framework so we can measure how well forces are doing.
+ii.   Develop a set of Productivity Priorities and provide resource to support the roll
+      out of these innovative solutions based on what works locally. This will include
+
+
+35 This was also highlighted by the Policing Productivity Review, published November 2023.
+
+
+
+                                                                                             29
+       the much more widespread deployment of AI across policing (see Chapter Five
+       on ‘Unleashing the Power of Our People Through Data and Technology’).
+iii.   Support the Centre for Police Productivity within the College of Policing. They
+       will build on their recent work to support police forces through fast-tracking
+       proven innovations.
+iv.    Continue our Data Reform Project (see Chapter Five on ‘Unleashing the Power
+       of Our People Through Data and Technology’) which will make sure officers
+       spend less time searching for data and information.
+
+
+Simplifying training
+
+
+94. Good quality training is vital to ensuring the highest standards in
+    policing. However, we should also work to ensure training is streamlined and
+    avoids unnecessary repetition.
+
+95. The College of Policing is working to ensure training requirements are
+    proportionate and evidence based. As a start, the College is scoping the
+    potential impact of reducing the frequency at which frontline officers are
+    required to attend public & personal safety training (PPST).
+
+96. The College is also working to focus training on core skills. For example,
+    through the National Centre for VAWG and Public Protection, it is developing a
+    public protection programme for frontline officers that focuses on the core skills
+    needed to respond across crime types like domestic abuse, sexual violence,
+    stalking and harassment.
+
+97. The College is working on a more work-based approach to initial constable
+    training. Although some classroom-based work will always be necessary, there
+    are real benefits from integrating training into operational work.
+
+
+Getting the right care and support to those in need
+
+98. Police officers spend too much time dealing with issues outside their core
+    responsibilities, such as responding to people with health and social care
+    needs. People in a mental health crisis need professional medical support and
+    this is best provided by healthcare professionals rather than police officers.
+    Failure to deal with this means vulnerable members of the public do not get the
+    support they need and police officers are pulled from dealing with the issues of
+    criminality the public would expect them to be tackling.
+
+99. The Right Care, Right Person approach is designed to help ensure that health
+    and social care professionals respond in cases where they have the right skills
+    and training to best meet the needs of the caller. Working in partnership with
+
+                                                                                    30
+health and social care agencies, police will continue to respond where there is
+a need to deal with a crime that has occurred or is occurring, or to protect
+people when there is a real and immediate risk of death or serious harm. We
+continue to support the roll-out of Right Care, Right Person which all territorial
+forces in England and Wales have either implemented or are in the process of
+implementing.
+
+
+
+
+                                                                                 31
+Part 3. A new system of local police governance
+
+100. The British model of policing by consent relies on a strong relationship between
+     the public and the police. Within that relationship there is a critical role for local
+     accountability to ensure policing is responsive to local needs and that police
+     forces are delivering effectively and efficiently on behalf of their communities.
+
+101. We want a system of police governance that maintains consistently high
+     standards of oversight, which is joined up with other local services and that the
+     public can trust. Getting the right balance in the tripartite system of oversight of
+     policing between the Home Secretary, local accountability structures and Chief
+     Constables is key to successful policing that delivers for the public. The Home
+     Secretary will play a stronger role (see Chapter Four) to drive performance
+     and standards and we will create new structures to improve the delivery of
+     operational policing (see Chapter Three). Our aim in this White Paper is to
+     strengthen the system of local police governance as part of this reformed
+     system.
+
+102. Police and Crime Commissioners (PCCs) have been responsible for holding
+     Chief Constables to account since they were first elected in November 2012.
+     The idea behind the introduction of PCCs was to build a greater connection
+     between policing and local communities by having a single public official,
+     directly elected by the public, responsible for holding their Chief Constable to
+     account, setting the local police budget and agreeing strategic priorities for their
+     force through their Police and Crime Plan. The model was based on PCCs
+     providing communities a stronger local voice and giving the public a visible
+     local figure to represent their crime and policing priorities.
+
+103. Individual PCCs have worked hard to reduce crime and hold the police to
+     account. However, public understanding of, and engagement with,
+     PCCs remains low despite efforts to raise their profile and there have been
+     criticisms that the relationship between PCCs and Chief Constables has
+     not facilitated effective management of police forces. In 2024, the Home Affairs
+     Select Committee said the PCC model should not rely entirely on positive
+     relationships between individual Chief Constables and their PCCs to succeed.
+     Unfortunately, in some forces, there have been tensions in the one-to-one
+     relationship which can be to the detriment of local communities. We address
+     issues around the appointment, suspension and dismissal of Chief Constables
+     below and the need for improved standards of police leadership.
+
+104. We want to seize this opportunity to improve the quality of governance across
+     policing, alongside our other proposals to drive greater consistency and
+     standards across the policing system.
+
+
+                                                                                        32
+  We will:
+   •   Abolish Police and Crime Commissioners, transferring police
+       governance in 2028 to Strategic Authority Mayors and local council
+       leaders through Policing and Crime Boards. Over time, these Boards will
+       then be adapted to provide the governance of future fewer, larger police
+       forces.
+   •   Require every Policing and Crime Board to appoint a Policing and
+       Crime Lead. This will ensure Boards have the day-to-day support they need
+       to provide dynamic and robust oversight of policing.
+   •   Improve the process of appointing, suspending and dismissing Chief
+       Constables so that it is fair, transparent and has the confidence of the
+       public and policing.
+   •   Engage with the Welsh Government and Welsh policing and criminal
+       justice partners on what the desired governance end state for policing
+       is in Wales to ensure it reflects the different partnership and governance
+       arrangements.
+   •   Set out what functions Policing and Crime Boards and their supporting
+       secretariats should have. This will reduce the cost of corporate
+       governance and bring greater consistency as Offices of Police and Crime
+       Commissioners have grown based upon PCC wishes.
+
+
+
+105. The Government will abolish the PCC model at the end of PCCs’ current term
+     of office in May 2028 and transfer police governance functions to existing local
+     government structures. Functions will transfer to Strategic Authority Mayors
+     wherever possible, or to elected council leaders where it is not, through Policing
+     and Crime Boards.
+
+106. The Government’s long-term ambition is to have fewer, larger police forces
+     (see Chapter Three on ‘Police force structures’). An Independent Review of
+     police structures (see Chapter Three on ‘Police force structures’) will give
+     further consideration to the governance of merged forces, including ensuring
+     the principles of strong local accountability are maintained.
+
+107. We believe that transferring oversight of policing to local government has many
+     advantages, not least because Strategic Authority Mayors and council leaders
+     sit across a range of policy areas and budgets. This makes them better
+     positioned to promote collaboration across services such as health,
+     employment support and housing to prevent crime.
+
+
+
+
+                                                                                    33
+108. Policing and Crime Boards will comprise the Strategic Authority Mayors and/or
+     council leaders so that all the force area is represented by elected individuals.
+     Each board will also have co-optees to provide additional skills and experience.
+     Furthermore, we will mandate each board to appoint a Policing and Crime
+     Lead, akin to a Deputy Mayor for Policing and Crime, who can provide day to
+     day accountability.
+
+109. The governance principles of Policing and Crime Boards can be scaled to cover
+     any expanded force area and Boards covering merged forces will include upper
+     tier elected local government leaders in the force area and Strategic Authority
+     Mayors. They will also appoint a day to day lead for policing and crime.
+
+110. As part of our work to strengthen local policing, we will ensure that
+     accountability is rooted in local communities. Boards and Mayors will hold the
+     Chief Constable to account at the force-level, but will set each Local Policing
+     Area in the force area (further detail on which is set out in Chapter
+     Three) their own priorities based upon what their communities need. The
+     force’s Chief Constable and the area’s local police commander will be
+     responsible for the delivery of these priorities, with oversight from both
+     the Mayor or Policing and Crime Board and the local elected leader of the Local
+     Policing Area. The size, composition and accountability arrangements for Local
+     Policing Areas will be considered further as part of the Independent Review of
+     police structures.
+
+111. We wish to replicate arrangements as far as possible across England and
+     Wales to ensure effective policing across the single jurisdiction. We will work
+     closely with Welsh local government and the Welsh Government, police forces
+     and other partners to ensure these new arrangements provide strong and
+     effective local governance for Wales, recognising the distinct nature of local
+     and regional arrangements.
+
+112. Policing and Crime Boards will have the necessary powers and levers to
+     support their governance role and hold Chief Constables to account for their
+     force’s performance. In our final chapter, we state that we will consider further
+     the key role that local policing bodies should play in the crime prevention
+     system to create more streamlined and effective arrangements.
+
+113. Where governance of fire and rescue is currently held by a Police, Fire and
+     Crime Commissioner, this function will be transferred together with policing to
+     successor arrangements in 2028.
+
+
+
+
+                                                                                     34
+Transferring Policing to Local Government
+
+114. Effective governance of policing is vital to uphold performance and increase
+     standards. It is also vital that public services work effectively together to reduce
+     crime and make our communities safer. An unintended consequence of the
+     PCC model has seen policing governed in a silo. We need to enable our public
+     services to work better in collaboration with each other to raise standards, grow
+     partnerships, share outcomes and use the skills and levers to better prevent
+     and respond to crime, drive efficiencies and deliver growth
+
+115. We believe transferring policing to local government – to Strategic Authority
+     Mayors and council leaders – will provide for a better form of local police
+     governance. Both Mayors and council leaders sit across a range of different
+     policy areas and budgets, which means they are better positioned to promote
+     collaboration across services, which is especially important when it comes to
+     preventing crime.
+
+
+116. Subject to Royal Assent, the English Devolution and Community Empowerment
+     Bill which is currently before Parliament, will create powers to transfer police
+     governance functions to Mayors by default, where boundaries align, and a
+     power to amend force boundaries at the same time as the transfer of police
+     governance functions to Mayors. This will streamline the process and unlock
+     more opportunities for future transfers of functions.
+
+117. Police governance functions can only be currently transferred to Strategic
+     Authority Mayors where the area of the mayoral combined authority or
+     combined county authority is coterminous with the corresponding police force
+     area. To support the transfer of police governance functions to as many Mayors
+     as possible, we further propose that where a force area is wholly within the
+     area of a Strategic Authority Mayor, that Mayor should become responsible for
+     its governance.
+
+
+Policing and Crime Boards
+
+118. At the end of PCCs’ current term of office in May 2028, where is it not possible
+     to transfer functions to Mayors, the Government will give functions to existing
+     elected leaders who will be brought together through Policing and Crime
+     Boards. We expect these Boards to have broadly the same powers as PCCs
+     and Mayors with PCC functions, including powers to appoint, suspend and
+     dismiss the Chief Constable; set the police force budget and agree the policing
+     precept; and set a Police and Crime Plan for their area.
+
+
+
+                                                                                      35
+119. Boards will be scalable depending on the size of the force area, including
+     covering future merged forces. We envisage that these Boards will be made up
+     of Strategic Authority Mayors and/or council leaders from the constituting upper
+     tier and/or unitary local authorities in the force area. The local government
+     leaders, who will be crucial to the join up of local services and budgets, will be
+     complemented by independent co-optees who will bring expertise and
+     knowledge in specialist subjects as needed. Boards will appoint a separate
+     Policing and Crime Lead to provide day to day oversight of the force and a
+     secretariat to support them in their work. This is not a return to the bureaucratic,
+     invisible, committee-based oversight of policing that existed prior to PCCs, and
+     Boards will be more agile than previous police authorities.
+
+
+120. A member of the Board will be appointed as Chair. The Policing and Crime
+     Lead will take on certain duties that in other areas would be performed by the
+     Deputy Mayor for Policing and Crime, such as chairing partnerships and
+     making some day to day delegated decisions. We will clarify these
+     responsibilities in statute where appropriate.
+
+
+A stronger and more streamlined system
+
+121. It is vital that the police are robustly held to account. However, current levels of
+     expenditure on police governance are too high. Given the constraints on the
+     public finances, every penny spent should be delivering value for communities.
+
+122. Corporate governance cost around £93 million in 2023/2436 employing over
+     1,000 people. The size of PCC offices varies hugely, with some having more
+     than 40 staff. As we move away from PCCs we must ensure that the system
+     that replaces them costs less with savings reinvested in delivering stronger
+     neighbourhood policing.
+
+123. We expect spending on corporate governance to be significantly reduced and
+     we will work with governance bodies to achieve this. This will include setting out
+     what governance bodies are responsible for and, in doing so, requiring some
+     functions to be stopped or moved elsewhere.
+
+
+
+
+36 Figure extrapolated from each PCC’s audited accounts for 2023/24
+
+
+
+                                                                                       36
+124. We will also consider creating a specific grant for governance which will control
+     spending. We will consider ways to increase the transparency and reporting of
+     governance spending so that local communities can hold their leaders to
+     account. Cancelling future PCC elections will also achieve significant savings to
+     the taxpayer. MHCLG has estimated the cost of PCC elections in 2024 as
+     approximately £87 million37.
+
+125. We will explore whether some governance functions provided locally could be
+     more effectively delivered nationally, potentially linked to the governance
+     structure of the National Police Service (see Chapter Three on ‘The National
+     Police Service’). This could be more cost effective and could also help to link
+     the local and national levels, providing stronger governance for the system as a
+     whole.
+
+
+Scrutiny and oversight
+
+126. Those responsible for policing governance are currently under a duty to publish
+     certain information38 to ensure transparency of their decision making and
+     financial arrangements and enable the public to hold them to account. These
+     arrangements will continue and will apply to new function holders, and we will
+     review them to ensure they require all necessary information to be published.
+
+127. Police and Crime Panels were established at the same time as PCCs to
+     provide both support and challenge and bring some additional balance to a
+     system in which so much power was vested in a single elected official. There
+     have long been questions over their effectiveness as scrutiny bodies and how
+     successful they have been in carrying out a tricky balancing act in both
+     challenging and supporting their PCCs on their decisions and actions39.
+
+128. Under our new system, these Panels will no longer be necessary. The support
+     and challenge previously provided by Panels will instead be delivered by the
+     existing overview and scrutiny functions of each Board member’s authority. We
+     will not make any changes to scrutiny arrangements in London. We will also
+     discuss with HMICFRS their role in the new system, as well as consider
+     including Policing and Crime Boards within the scope of the Best Value Duty as
+     part of the Local Government Act 1999. Police authorities were subject to this
+     duty before their abolition.
+
+37 The final cost of the 2024 PCC elections will not be known until all the claims have been reviewed and settled.
+
+The total estimated cost is set out in the relevant Charges Order at £87 million; future savings would likely
+exceed this figure once inflation and other factors are taken into account. The Charges Order can be found at
+The Police and Crime Commissioner Elections (Local Returning Officers’ and Police Area Returning Officers’
+Charges) Order 2024.
+38 Requirements are included in The Elected Local Policing Bodies (Specified Information) Order 2011
+39 House of Lords Library (2023),
+                                Police and crime panels: Structure, purpose and powers - House of Lords
+Library(viewed on 12 January 2026)
+
+                                                                                                                37
+Victims championing and accountability
+
+129. PCCs and Mayors with PCC functions play a vital role as the local advocate for
+     victims, ensuring their needs are met and their voices are heard within policing
+     and the wider criminal justice system. We will work closely with other
+     government departments, the Association of Police and Crime Commissioners
+     (APCC) and the Victim’s Commissioner to ensure effective support for victims
+     and witnesses, and to address perpetrator behaviour within the new police
+     governance system. Regardless of changes to police governance, we will retain
+     this important focus on victims, with more than half a billion pounds due to be
+     injected into vital support services to help victims and witnesses through the
+     justice process over the next three years.
+
+130. PCCs and Mayors also play a leading role in bringing criminal justice partners
+     together to improve the efficiency and effectiveness of the criminal justice
+     system in their force area. Local Criminal Justice Boards (LCJBs) are a crucial
+     forum for enabling this collaboration to tackle shared challenges across the
+     system and improve the experience of victims and witnesses. With the Ministry
+     of Justice, who lead on LCJB policy, we will consider how LCJBs should
+     operate and their alignment with future policing structures, in light of our
+     governance reforms and alongside any new or emerging evidence from Sir
+     Brian Leveson’s recommendations for criminal court reform.
+
+
+Standards of practice
+
+131. The public should be able to expect consistency and high standards in how
+     elected representatives exercise their functions on behalf of the public. There
+     will rightly be some local variation in how Policing and Crime Boards operate.
+     However, we believe there is value in setting agreed expectations – for
+     example, on how to hold their Chief Constable to account, their conduct, board
+     arrangements including during periods of absence, complaint handling, the data
+     they should be considering and the partnerships they should be forming – in
+     order to ensure a greater level of consistency.
+
+132. We will work with representative bodies to provide guidance setting out how
+     standards can be raised, including agreeing what areas of practice these
+     standards should cover. We will also drive improvement by introducing
+     legislation allowing the Home Secretary to set standards in relation to how local
+     policing bodies operate.
+
+
+
+
+                                                                                   38
+Chief Constable appointments, suspensions and dismissals
+
+133. The relationship between Mayors and Policing and Crime Boards and their
+     Chief Constable will be vital to the effective oversight of policing. Through
+     changes to the Policing Protocol, we will put on a firmer footing how the
+     relationship should work, ensuring each complement one another and act in the
+     best interests of their local community.
+
+134. We will reform the process for the appointment, suspension and dismissal of
+     Chief Constables to introduce greater fairness, transparency and balance into
+     the process. This will include introducing a requirement for Mayors and Policing
+     and Crime Boards to seek views from His Majesty’s Chief Inspector of
+     Constabulary before taking any action to suspend the Chief Constable, to give
+     the Chief Constable written notice (including a statement of the proposed
+     grounds for suspending or removing them) and to introduce a time limit/review
+     interval on a Chief Constable’s suspension from office. Further reforms
+     regarding the dismissal of Chief Constables are set out in Chapter Four under
+     ‘Improving Police Performance’.
+
+135. We will also introduce a national senior appointments panel to help introduce a
+     more consistent approach to the selection and appointment of Chief
+     Constables. This is discussed in Chapter Five under ‘The Future Workforce’.
+
+
+
+
+                                                                                  39
+        Chapter 3: A Stronger Policing System
+136. Our policing system requires radical re-design. A system designed in the
+     1960s, based around 43 local police forces, is no longer fit for purpose. Having
+     43 police force headquarters each providing their own support functions to local
+     policing is ineffective and inefficient. We are wasting money by procuring
+     technology and equipment 43 different ways. Smaller forces often lack the
+     ability to deliver the specialist services they need. Where national action is
+     required, we rely on voluntary collaboration, part time leadership and protracted
+     decision making in which 86 different people (Chief Constables and PCCs)
+     have a veto. The organisations at the centre are fragmented and lack the power
+     to get things done. The results are a system which wastes money, under-
+     utilises technology and data and lacks the agility to keep pace with rapidly
+     changing national and international threats.
+
+137. Working with policing leaders, we have developed a clear consensus on the
+     need for reform. To keep communities safe and respond to fast-changing
+     threats, policing will work as a more coherent system. Local policing will be
+     delivered by LPAs generally at the level of towns, boroughs and cities,
+     responsive to local people and delivering our Neighbourhood Policing
+     Guarantee. These LPAs will operate as part of larger, more strategic police
+     forces which will provide specialist and support functions. Over this Parliament
+     and the next we will move to a smaller number of forces. This will save money
+     and provide a more effective response to major crime and serious incidents.
+
+138. Nationally we will abolish the plethora of existing central bodies and replace
+     them with a new national police force, the National Police Service (NPS).
+
+139. This will provide strategic leadership, set standards and provide education,
+     equipment and technology to police forces. It will also provide a much stronger
+     response to fast-changing serious, cross-border and online crime. This
+     represents the biggest reform to the way policing is organised in 200 years.
+
+
+
+
+                                                                                      40
+Part 1. Police force structures
+
+140. The current policing structure in England and Wales, made up of 43 separate
+     police forces, is the product of historical evolution rather than deliberate design.
+     As the demands on policing become increasingly complex and increasingly
+     require collaboration across borders, we cannot continue with an organisational
+     structure established in the 1960s and 70s.
+
+141. At present, forces range in officer numbers from just over 1,000 to more than
+     8,00040 (excluding the Metropolitan Police Service (MPS)), and crime demand
+     varies significantly from around 40,000 reported crimes in the smallest force41
+     (excluding City of London Police) to over 300,000 in the largest (excluding the
+     MPS)42. Operational leaders have long highlighted the limitations of the current
+     fragmented model. Maintaining 43 independent forces, each with its own
+     leadership, priorities and infrastructure, wastes money, produces inconsistent
+     levels of service and creates barriers to collaboration.
+
+142. In a world where criminals operate across boundaries, the persistence of 43
+     silos leaves the public less protected and the police less able to deliver the
+     consistent, high-quality service that communities deserve. Without reform, we
+     will struggle to address the rising tide of cross-border and technology-enabled
+     crime.
+
+
+        We will:
+         • Stand up an independent review of force structures, to design an
+           end-state with policing which will equip forces to deliver high quality
+           public service and tackle modern day crime and threats.
+         • Reduce fragmentation and inefficiency by significantly reducing the
+           number of police forces by the end of next parliament.
+         • Simplify the Home Secretary's powers to alter force boundaries,
+           smoothing the path towards new force geographies.
+         • Identify opportunities to deliver a pathfinder merger this parliament,
+           to make progress towards our ultimate ambition for fewer, larger forces.
+
+
+
+
+40 The Home Office (2025), Police workforce, England and Wales: 31 March 2025 (second edition) - GOV.UK
+
+(viewed on 22 January 2026)
+41 Office for National Statistics (2025), Crime in England and Wales: Police Force Area data tables - Office for
+
+National Statistics (viewed on 22 January 2026)
+42 As of March 2025, Warwickshire Police had 1,141 FTE police officers, against Greater Manchester Police with
+
+8,156 FTE officers”
+
+                                                                                                             41
+The case for fewer police forces
+
+143. There are five reasons for moving to fewer police forces. First, the current
+     structure is highly inefficient, with each of the 43 forces having its own
+     headquarters, management teams, operational and business support functions
+     and many specialist capabilities. These costs are particularly high in smaller
+     forces, some of whom are struggling to maintain financial resilience.
+
+144. Second, it is ineffective to disperse specialist policing functions across a large
+     number of police forces. The evidence suggests that concentrating functions
+     such as cybercrime, firearms, major crime and roads policing in fewer ‘centres
+     of excellence’ will improve learning and development by bringing together
+     expertise and will enable better targeting of resource, with specialist units being
+     deployed across a wider area.
+
+145. Third, the current model results in wide variation in service quality, with victims’
+     experiences and investigative outcomes differing markedly depending on
+     geographic location. Fewer forces will enable higher-quality investigations and
+     more consistent support for victims, helping to bring offenders to justice and
+     rebuild public trust.
+
+146. Fourth, larger forces are better equipped to respond to major incidents and
+     mass-deployment events. Currently, smaller forces routinely struggle to handle
+     major crime investigations or respond to critical incidents, often relying on
+     mutual aid from others.
+
+147. Finally, it is harder to achieve national coordination and collaboration in a
+     system with 86 decision-makers (Chief Constables and PCCs).
+
+148. Moving to a system of fewer police forces will therefore improve policing for the
+     public by: 1) saving money through reduced duplication and management
+     costs, 2) providing a more effective service in areas such as major crime, roads
+     policing and firearms, 3) helping to ensure more consistency in the service the
+     public receive from the police, 4) equipping local policing with a greater ability
+     to surge resource and respond to major events, and 5) making it easier to
+     coordinate and collaborate across forces nationally.
+
+
+Strengthening local policing
+
+149. Local policing will continue to be delivered through Local Policing Areas (LPAs),
+     tailored to local geographies and communities. These local areas will deliver
+     the majority of the policing the public see and experience - emergency
+     response, crime investigation, neighbourhood policing, and safeguarding our
+
+                                                                                       42
+     most vulnerable. We envisage that these LPAs will operate at the level of local
+     towns, cities and boroughs, but the precise geography will be examined by the
+     Independent Review of Force Structures (see below).
+
+150. By moving to a streamlined structure of fewer forces, we can reduce duplication
+     and bureaucracy at higher levels, freeing up resources and capacity for the
+     frontline. The money saved will be reinvested in local frontline policing. This
+     means preserving strong local policing teams that will have more time to focus
+     on what matters most to communities: visible patrols, rapid response, effective
+     problem solving and building trust with residents.
+
+151. In line with our Neighbourhood Policing Guarantee, locally officers will remain
+     visible, accessible and responsive. Building relationships, understanding local
+     priorities and delivering the personalised policing service that the public expects
+     and deserves.
+
+
+An independent review
+
+152. We recognise that mergers are complex and have been attempted before.
+     These proposals for significant structural reform will naturally be of interest to
+     officers, staff and communities. That is why we will take the opportunity to work
+     with policing stakeholders to co-design the right geographies, informed by
+     those who know the system best.
+
+153. To start this process, we will set up an independent review of police structures
+     immediately which will report in the summer. The independent review will
+     examine the optimal configuration of regional police forces and the best
+     approach to implementation.
+
+154. Led by an independent chair, this review will engage closely with policing and
+     other stakeholders, drawing on the expertise and experience of frontline officers
+     as well as operational leaders and other representative bodies. It will examine
+     how police forces across England and Wales should be structured; timing and
+     delivery options, including how to make progress towards an end-state in this
+     parliament; and suitable governance arrangements for fewer larger forces,
+     among other topics.
+
+155. In considering the optimal configuration of police forces and the best approach
+     to implementation, consideration will be given to alignment with other public
+     sector boundaries, including local government and criminal justice. Particular
+     thought will be given by the review to coterminosity with existing and potential
+     Mayoral Strategic Authorities and Foundation Strategic Authorities. This
+     recognises the model of police governance provided by a single mayor being
+
+
+                                                                                     43
+     responsible for oversight of a police force in promoting joined up working to cut
+     crime, reintegrating policing into local government structures and providing that
+     critical local accountability to ensure policing is responsive to local needs.
+
+156. The review’s recommendations will inform the final design and delivery of the
+     new forces, ensuring the reform programme is evidence-based and responsive
+     to stakeholder input. The full Terms of Reference of the review will be
+     published, and we expect the review to report in Summer 2026.
+
+157. To make progress towards achieving this ambition, we will simplify the Home
+     Secretary’s powers to alter force boundaries. We will also take advice from the
+     independent review on where mergers may be achievable this parliament and
+     deliver these as pathfinders towards the end-state. We will stand up a delivery
+     programme equipped to deliver the full suite of mergers by the end of the next
+     parliament.
+
+158. To achieve this ambitious reform, we will require close collaboration with
+     policing leaders, local partners and crucially police officers and staff. It’s only
+     with their practical knowledge and understanding that we can we build a
+     policing system that is sustainable, effective and trusted by the public.
+
+
+
+
+                                                                                           44
+Part 2. The National Police Service
+
+159. To create a police system that is better able to cut crime and provide a
+     consistently high standard of service to the public, we will establish a National
+     Police Service (NPS). The NPS will replace the large number of organisations
+     at the centre of policing with a single national police force. The NPS will do four
+     things:
+
+i.     Provide clearer strategic leadership for the police service, replacing the large
+       number of existing bodies with overlapping remits. It will set strategy, ensure
+       the delivery of national priorities, provide policing with a single source of policy
+       and guidance and constitute a single national voice to improve communication
+       with the public.
+
+ii.    Set stronger national standards, ensuring a more consistent service is received
+       by the public regardless of where they live. In place of the many existing
+       national bodies whose powers are weak and fragmented, the NPS will be
+       empowered to set standards in the national interest on data, technology and
+       training.
+
+iii.   Provide a suite of enabling and support services to local forces. Through
+       national procurement the NPS will buy technology and equipment once rather
+       than 43 different ways, saving money through economies of scale. It will also
+       enable the more rapid deployment of the latest technologies to cut crime and
+       protect the public. This will include a more consistent and resilient national
+       forensics service.
+
+iv.    Strengthen our ability to tackle serious and organised crime and threats to
+       national security. By bringing together CTP, the NCA, and ROCUs into a new
+       national police force, we will be better able to share technology, intelligence
+       and people across the range of serious threats we face. Local police forces will
+       be more focused on serving their local communities, while the NPS will protect
+       us all.
+
+
+
+
+                                                                                         45
+      We will:
+            •    Provide a stronger policing system by establishing a new
+                 national police force, the National Police Service (NPS).
+            •    Empower the NPS to provide a single source of strategic
+                 leadership for the police service and set standards in areas like
+                 data, technology and training.
+            •    Bring together the delivery of national enabling capabilities
+                 within the NPS (e.g. consolidating delivery and oversight of
+                 national IT and commercial services).
+            •    Consolidate accountabilities and decision-making authority for the
+                 delivery of police forensics in the NPS and establish the legal
+                 mandate to deliver forensics as a national service to policing
+                 and ultimately benefit victims and the criminal justice system.
+            •    In the final phase expand the NPS to be the single national
+                 operational law enforcement body, including Counter-Terrorism
+                 Policing, the National Crime Agency, Regional Organised Crime
+                 Units, and the Senior National Coordinator role for public order
+                 policing.
+
+
+
+The case for change
+
+160. The national tier of policing needs reform because:
+
+i.       There are currently too many organisations at the centre, creating overlap and
+         confusion,
+ii.      Few of the organisations at the centre have any real powers over local Chief
+         Constables. As a result, the centre is weak and has to rely on voluntary
+         agreement to deliver major programmes or joint operations,
+iii.     The delivery of key areas of national coordination, such as in digital, data and
+         technology, are reliant on insufficient part time leadership by local Chief
+         Constables,
+iv.      The response to serious and organised crime and threats to national security is
+         strong, but is provided by a range of different organisations, including the NCA,
+         CTP, ROCUs and City of London Police. As threats have evolved and become
+         more interconnected, a more joined-up

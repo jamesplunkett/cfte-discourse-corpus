@@ -1,0 +1,1714 @@
+What is Community Wellbeing?
+Conceptual review
+September 2017
+
+
+
+
+Review team:
+
+Sarah Atkinson1 Anne-Marie Bagnall2, Rhiannon Corcoran3, Jane South2
+With: Sarah Curtis1, Salvatore di Martino2, Gerlinde Pilkington4
+
+   1      Durham University, Department of Geography and Centre for Medical Humanities
+   2      Leeds Beckett University, Centre for Health Promotion Research
+   3      Institute of Psychology, Health and Society, University of Liverpool
+   4      Public Health Institute, Liverpool John Moores University
+
+
+
+
+info@whatworkswellbeing
+@whatworkswellbeing
+whatworkswellbeing.org
+                                      What is Community Wellbeing? | September 2017
+
+
+
+
+Contents
+Summary……………………….. ..................................................................................................................... 4
+
+Introduction…………….. ........................................................................................................................... 7
+
+Part I Mobilisation ............................................................................................................................... 11
+   1.1 Existing Understandings and Uses of Community Wellbeing ..................................................... 11
+   1.2 Assumptions, Questions and Gaps in Current Practice............................................................... 23
+
+Part II Conceptualisation ..................................................................................................................... 27
+   2.1 What Community? Territorial, Categorical, Multiple, Marginal ................................................. 27
+   Population sub-categories .................................................................................................................. 27
+   Settings ................................................................................................................................................ 28
+   Scale ..................................................................................................................................................... 34
+   2.2 Directionality ................................................................................................................................. 35
+   2.3 Inter-subjectivity, Relationality, Assemblage............................................................................... 36
+   Inter-subjectivity ................................................................................................................................. 37
+   Relationality ......................................................................................................................................... 40
+   Assemblage .......................................................................................................................................... 41
+   2.4 Temporalities of Community Wellbeing ...................................................................................... 42
+   Sustainability........................................................................................................................................ 42
+   Inter-generational relations ................................................................................................................ 44
+   2.5 Deliberative practices and co-production ................................................................................... 45
+
+Part III Moving forward ....................................................................................................................... 46
+
+REFERENCES………………........................................................................................................................ 50
+
+WEB-SITES………….. .............................................................................................................................. 57
+
+APPENDICES……………........................................................................................................................... 59
+   Appendix 1. Dronvalli and Thompson (2015) Five ‘Excellent’ Measurement Tools to Evaluate
+   Health and Wellbeing in Community-based Interventions ............................................................... 60
+   Appendix 2 Summary of Selected Frameworks ................................................................................. 61
+   Appendix 3: Glossary…………………………………………………………………………………………………………………..62
+
+
+
+
+                                                                                                                                                               2
+                       What is Community Wellbeing? | September 2017
+
+
+TABLES AND FIGURES
+
+TABLES
+1. Key questions for conceptualising community wellbeing                                       6
+2. Potential data types by scope and level of analysis based on OECD’s ‘How’s Life’ domains    18
+3. The advantages and disadvantages of constructing a composite index                          24
+
+FIGURES
+1. Building comprehensive community wellbeing                                                  9
+2. Individual, community and national wellbeing                                                13
+3. Scope and scale of analysis in community wellbeing                                          14
+4. Individual and community wellbeing                                                          19
+5. Community wellbeing domains                                                                 16
+6. Territorially defined (single setting) individual (IWB) and community wellbeing (CWB)       28
+7. Settings approach (multiple settings) individual (S-IWB) and community wellbeing (CWB)      29
+8. Inter-subjectivity and community wellbeing                                                  34
+9. Capturing intersubjective community wellbeing                                               36
+10. The OECD framework for measuring wellbeing                                                 39
+
+
+
+ACRONYMS and ABBREVIATIONS
+
+COWB          Community Objective Wellbeing
+CSWB          Community Subjective Wellbeing
+CWB           Community Wellbeing (Subjective and Objective)
+CWEP          Community Wellbeing Evidence Programme
+DEFRA         Department for Environment, Food and Rural Affairs (UK Government)
+HRQOL         Health Related Quality of Life
+ICWB          Individual Objective Wellbeing
+ISWB          Individual Subjective Wellbeing
+IWB           Individual Wellbeing (Subjective and Objective)
+Nef           New Economics Foundation
+OECD          Organization for European Cooperation and Development
+OWB           Objective Wellbeing
+PWB           Population Wellbeing (aggregated individual assessments of individual domains)
+PWI           Personal Wellbeing Index
+QOLS          Quality of Life Scale
+S-IWB         Settings Individual Wellbeing
+SWB           Subjective Wellbeing
+UNESCO        United Nations Educational, Scientific and Cultural Organization
+WHO           World Health Organization
+WHOQUOL       WHO Quality of Life
+WWWC          What Works Wellbeing Centre (UK)
+
+
+
+                                                                                                3
+                         What is Community Wellbeing? | September 2017
+
+Summary
+
+The ‘Conceptual Review of Community Wellbeing’ from the UK’s What Works Wellbeing Centre
+Community Wellbeing Evidence Programme (CWEP) pulls together thinking and practice on how
+to think about and assess community wellbeing. The primary purpose is to stimulate greater
+attention and debate to what we are terming ‘being well together’. There have been many
+reviews of how the concept of wellbeing has gained renewed prominence, the way the use of the
+concept has changed and the range of different modes of theorising the concept (see for example,
+Fleuret and Atkinson, 2007; Gough and McGregor, 2007; Kahnemann et al., 1999; Nussbaum,
+2000; Scott, 2012; Sointu, 2005). It is not possible here to review all the different engagements
+with individual wellbeing as our primary concern is with how to develop a conceptualisation of
+community wellbeing.
+
+We envisage two audiences for this review: an academic-oriented audience with an interest in
+concepts, which may well include policy-makers, and a practitioner or community activist
+audience with an interest in the potential value of assessing community wellbeing for particular
+purposes. We have also published a blog and a briefing document for those in the second
+audience group with limited time for greater reflective engagement. Community wellbeing
+complements those wellbeing assessments for individuals, regions and nation-states in which
+individual subjective and objective wellbeing scores are aggregated to regional and national scales.
+Community wellbeing can be understood as a middle-scale measure between these. However,
+‘community’ involves more than a simple aggregation of individual values at a larger scale;
+community conveys the sense of something shared by a group, whether defined by shared
+residential area or shared values or both. The review draws primarily on research and debates that
+are live in the United Kingdom and other Anglophone high income countries. As such, it is beyond
+the scope of the review to address the complex diversity of cultural contexts of wellbeing and their
+implications for conceptualising community wellbeing (see for example, WHO, 2015, 2016, 2017).
+
+1. There is a wide range of current practice with rather different underpinning assumptions and
+   ideologies. The two key terms, community and wellbeing, are both subject to considerable
+   debate as regards their definition, the ways they are mobilised and the associated implications
+   for policy. While there are calls to standardise the definition and practice of important
+   governance terms such as community wellbeing so as to facilitate comparison by sectors,
+   territorial units, socio-economic groups and so forth, the advantage of a looser definition is
+   that the terms are useful for promoting discussions around policy aims and outcomes. We
+   offer a broad working definition for community wellbeing taken from Wiseman and Brasher
+   (2008) and adopted by the University of Minnesota
+   (https://www.takingcharge.csh.umn.edu/community-wellbeing). This definition allows local
+   specification of the detail of community wellbeing in response to local circumstances and
+   priority issues:
+
+‘Community wellbeing is the combination of social, economic, environmental, cultural, and political
+conditions identified by individuals and their communities as essential for them to flourish and fulfil
+their potential.’ [Wiseman and Brasher, 2008: 358]
+
+2. It is useful to distinguish different ways that the concept of community wellbeing is
+   understood and used, what we have termed in this report ‘mobilisations’. A particularly
+   important distinction concerns the primary interest or purpose in considering community
+                                                                                                     4
+                        What is Community Wellbeing? | September 2017
+
+   wellbeing. Community wellbeing may refer to living well together at a community scale or it
+   the role that community scale aspects of living have in facilitating local individual wellbeing.
+   The definition by Wiseman and Brasher suggests both are of interest and may be mobilised
+   within a community wellbeing framework. This distinction, and the blurring of it conceptually,
+   was also reflected by the CWEP stakeholders who considered community wellbeing to be
+   something greater than the sum of a community’s individual members but were less certain
+   whether the outcome of interest was the wellbeing of the community of its individual
+   members (CWEP, 2015). Underpinning this distinction is whether wellbeing is always and only
+   a property of the individual or whether wellbeing may emerge from the relations between
+   individuals, between individuals and place, individuals and cultural values and heritage and so
+   forth. The challenge in designing assessments of community wellbeing is describing and
+   capturing the extra ‘something’. The majority of existing processes are premised on the
+   centrality of an autonomous and independently acting or feeling individual and a primary
+   interest in how community aspects of life impact on individual wellbeing tends to be
+   dominant. However, social theory offers alternative understandings of the individual as
+   relational and interdependent with others which aligns with an interest in community and
+   demands different ways of thinking about wellbeing and wellbeing assessments.
+
+3. Community wellbeing can be assessed across a large range of possible domains of life, but
+   almost always includes some variant of health, economy, social relations and security. Four
+   important considerations are often left out that are central to capturing a meaningful concept
+   of community wellbeing; these are sustainability, inequality, considerations of intangible
+   cultural heritage and inter-generational relations. There are, in turn, complex concepts that
+   can be understood and operationalised in a variety of ways.
+
+4. Individual wellbeing assessments can be made from individuals across individual scale
+   domains through both subjective (eg feelings about life) and objective data (eg level of
+   education, employment status) and aggregated up to the scale of the given community. We
+   propose this aggregated individual wellbeing data should be referred to as population
+   wellbeing. Individuals can also assess community scale domains (eg trust, safety, aesthetic)
+   which when aggregated up to community scale describe an aspect of community wellbeing
+   beyond the individual, albeit assessed by individuals. Finally, information at community scale
+   on local life (eg crime rates, availability of various resources) will already exist or can be
+   collected from key informants. However, capturing subjective aspects of local life that are not
+   simply individual but reflect the ways in which people function and feel together is more
+   challenging. Alternative forms of data collection grounded in different theories of knowledge
+   offer the potential for this, such as through deliberative processes or the analysis of narrative
+   and other local cultural outputs.
+
+5. The most important first step in designing a framework for assessing community wellbeing is
+   always to consider its purpose in terms of the options for action that it can assess or
+   distinguish. Whether the purpose is to identify how community scale activities might impact
+   on, or ‘nudge’, normative desirable individual behaviours, to reduce inequalities between and
+   within communities or across generations, this is not a technical decision but an ideological
+   and political one which needs to be made locally.
+
+6. The development of a framework for assessing and intervening to improve community
+   wellbeing thus needs a series of decisions to be made about the assumptions of the approach
+
+                                                                                                       5
+                         What is Community Wellbeing? | September 2017
+
+   taken, the desired end-points and the extent that existing structures of power and voice can
+   be challenged. Key questions for conceptualising and starting to design frameworks for
+   community wellbeing are summarised in Table 1.
+
+Table 1. Key Questions for Conceptualising Community Wellbeing
+What is the end-point of a community wellbeing framework?
+Individual wellbeing of community               Community wellbeing in its own right
+members
+Aspects of community wellbeing are              Individual scale aspects as components of
+determinants of individual wellbeing            community wellbeing
+‘Population’ wellbeing comprising               Community wellbeing understood as
+aggregated individual wellbeing scores          something more than the sum of the
+                                                individual parts
+Which components make up a community wellbeing framework?
+These are best determined in relation to local circumstances and challenges but typically
+will cover a range of domains usually characterised as social, political, economic, cultural.
+It may be useful to think simultaneously about the people, the place and the power
+relations.
+People                          Place                           Power
+eg. Forms of social support     eg emotional attachments        eg political voice and
+through friends,                such as a sense of              participation, inclusion,
+neighbours, membership of belonging, memories,                  inequalities of access to
+organisations, available        cultural heritage, aesthetics; local resources and
+formal support through          available opportunities such opportunities, a sense of
+services and facilities.        as employment and earning collective control and
+                                potential, education,           influence
+                                transport, housing, leisure,
+                                shops, personal safety,
+                                crime rates, secure futures,
+                                sustainability
+How can we capture the inter-personal nature of subjective wellbeing that constitutes
+community wellbeing?
+Quantitative                                    Beyond numbers
+Individual assessments of community scale Individual stories, narratives or case studies
+factors (eg local government, provision of      of particular institutions in the community
+services, available green space etc.) can be or of interventions provide more nuanced
+aggregated.                                     and detailed information on local processes
+                                                and pathways to community wellbeing
+If the community is understood as               Group discussions allow deliberation,
+something that thinks, functions, feels in      possible consensus or identification of
+some way ‘together’ rather than as              points of disagreement around community
+individuals who share individual                wellbeing. Different group discussions can
+experiences of the same things, or,             be held with different constituencies in the
+pragmatically as both, then group data          community (eg different age groups,
+collection may be more appropriate.             neighbourhood groups, gender groups etc)
+                                                Local media, social media, other cultural
+                                                fora and local policy documents all shape
+                                                and reflect local values; these sources
+
+                                                                                                  6
+                        What is Community Wellbeing? | September 2017
+
+                                               about local collective life can be used as
+                                               sources of information.
+
+
+Introduction
+
+The Evidence Programme on community wellbeing is part of the What Works: Wellbeing Centre
+(WWWC), a member of the ‘What Works Centres’ in the United Kingdom, and will be referred to
+hereon as CWEP: (http://whatworkswellbeing.org). The CWEP draws together existing evidence on
+best practice for improving wellbeing, in this case, community wellbeing, through a series of
+outputs that synthesise evidence on selected aspects of community wellbeing, including housing,
+social relations, local participatory processes and the five ways to wellbeing. Alongside this work
+on synthesising evidence, this report offers a review of how community wellbeing is defined and
+measured, the assumptions underlying the dominant modes of doing this and possible alternative
+understandings for reflection. This conceptual review is a companion piece to two other outputs: a
+review of indicators used to assess community wellbeing (Bagnall et al., 2016) and a theory of
+change for building community wellbeing (South et al., forthcoming). Assessments of community
+wellbeing aim to gauge what is currently being experienced with a view to taking action in the
+public and social sectors along with private partners to achieve desirable goals. However, since
+community wellbeing is ‘a relatively new idea in social science, it still lacks the theoretical
+structure for explanatory purposes’ (Sung and Phillips, 2016:2).
+
+There has been growing attention to using first-hand accounts of how people feel their life is
+going, but there is a variable use of terminology in the literature to describe different approaches
+to individual and community wellbeing. This report will use the following terminology:
+
+   •   Subjective Wellbeing (SWB) describes an individual’s perceptions and feelings about
+       different aspects of their life. This includes what the United Kingdom’s Office of National
+       Statistics term ‘personal wellbeing’ which is based on four questions about satisfaction
+       with life, levels of happiness and anxiety
+       (https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/pers
+       onalwellbeingsurveyuserguide). An important distinction needs to be made between the
+       feelings people have about personal aspects of their life and feelings about their
+       immediate context and their wider social, political and physical environment. This
+       distinction is recorded as individual subjective wellbeing (ISWB) and community subjective
+       wellbeing (CSWB) where the qualifier, individual or community, refers to the scale of what
+       is being assessed.
+
+   •   Objective wellbeing (OWB) assessments cover aspects for which reliable and valid data
+       exist or can be collected, or which can be accurately reported by an appropriate informant.
+       Again, it is important to distinguish assessments for and at individual scale (IOWB) and
+       assessments for the community scale (COWB).
+
+
+                                                                                                       7
+                         What is Community Wellbeing? | September 2017
+
+   •   Individual Wellbeing (IWB) describes the range of wellbeing measures, both subjective and
+       objective (including objective measures that are reported by the informant) for the
+       individual. Thus, IWB combines ISWB and IOWB such as individual income, individual
+       education level, individual networks etc.
+
+   •   Domain refers to different categories of indicators, such as education, safety, social
+       relations etc., and a comprehensive approach refers to frameworks that use a wide range
+       of domains and drawing on both subjective and objective assessments.
+
+   •   Community Wellbeing (CWB) is the subject of this report and can comprise various
+       combinations of these terms as illustrated in Figure 1.
+
+A consultation with stakeholders across the country made by CWEP identified understandings of
+community wellbeing as being ‘about social connectedness…. [and] having one’s voice heard’
+(CWEP, 2017: 6). Wiseman and Brasher (2008) stress that ‘any definition of wellbeing needs to be
+contextualised within communities of population and interest as well as of place’ (p357). As such,
+they propose a broad definition that stresses the importance of local voice; we propose adopting
+this as a useful initial working definition:
+        ‘Community wellbeing is the combination of social, economic, environmental, cultural, and
+        political conditions identified by individuals and their communities as essential for them to
+        flourish and fulfil their potential.’ [Wiseman and Brasher, 2008: 358]
+
+The report is based on three sources of information on existing practice and conceptual framing.
+1) A comprehensive and systematic review of indicators of community wellbeing in the United
+Kingdom collated by the CWEP partner team at Leeds Beckett University (Bagnall et al., 2016).
+Bagnall et al. searched for community wellbeing and a series of related terms and identified 47
+data-sets.
+2) The review of indicators has been supplemented with examples that are widely referenced in
+the international literature and identified by search for the use of the term ‘community wellbeing’
+specifically using google scholar.
+3) Critical engagements with mainstream approaches to wellbeing are introduced and discussed in
+relation to their application to community wellbeing so as to identify additional issues in
+conceptualising community wellbeing.
+
+The report is presented in three sections. Part 1 –‘Mobilisation’ reviews how community wellbeing
+is understood and operationalised in existing practice. It identifies common elements and
+differences in the most widely used approaches and draws out some of the underlying
+assumptions. Part 2 – ‘Conceptualisation’ introduces three types of social theory, each of which
+offers a different way of understanding the nature of personhood or the self. These different
+theories in turn shape understanding of the relationships between the internal self and the
+external environment (including social, political, cultural, physical etc.), and as such describe
+different ways of conceptualising community wellbeing. Part 3 – ‘Moving Forward’ discusses how
+
+                                                                                                        8
+                        What is Community Wellbeing? | September 2017
+
+to consolidate understandings to enable the most useful and practical advances in the practice of
+community wellbeing.
+
+
+
+
+                                                                                                    9
+                                       What is Community Wellbeing? | September 2017
+
+
+Figure 1. Building Comprehensive Community Wellbeing
+
+
+                                                                                                                             Different options for CWB
+
+                                                Individual
+
+
+
+
+                                                                                                                                                          All contribute to Community Wellbeing
+                                                Subjective                       Personal
+                                                Wellbeing
+
+
+
+
+                                                                                                      Individual Wellbeing
+                                                                                  View                                          Individual   Individual
+                                                         Individual
+                                                         Objective               External                                       Wellbeing    Wellbeing
+                                                         Wellbeing                Data
+                   Comprehensive
+                     Community
+                      Wellbeing                          Community               Personal
+                                                         Subjective                                                                              Both
+                                                         Wellbeing                View
+
+
+                                                                                                   Community                    Community    Community
+                                                                                   External Data
+                                                Community
+                                                Objective
+                                                Wellbeing                                          Wellbeing                     Wellbeing    Wellbeing
+
+
+
+
+                                                                                                                                                                                                  10
+                         What is Community Wellbeing? | September 2017
+
+
+
+Part I Mobilisation
+
+It is a commonplace observation in reviews of measurements and indicators for wellbeing that
+there exists an enormous number of indicator sets, and this is equally so for community wellbeing.
+This report makes no claim to a fully comprehensive coverage, but rather aims to draw out those
+approaches that are prominent in the literature and recognised as sound. In this first section, a
+descriptive summary of different measurement schemes first identifies commonalities and
+differences and, secondly, draws out the assumptions upon which the different measurements are
+based. This leads into Part II in which different theoretical resources for conceptualising
+community wellbeing are introduced.
+
+1.1 Existing Understandings and Uses of Community Wellbeing
+The concept of community wellbeing comprises two terms, both of which are highly contested
+with no or little agreed consensus on how to define either of them.
+
+The social sciences have a long history of debating what constitutes a community. The traditional
+distinction between a community of residence and a community of shared values or interests
+(gesellschaft and gemeinshaft in Tönnies, 1957) has been expanded through awareness of the
+many ‘communities’ within which any one person may enact their everyday lives. Moreover,
+contemporary usage includes virtual communities of on-line and imaginative spaces. As such, how
+a residential location intersects with multiple other ‘communities’ is an important consideration
+for policy making as recognised, for example, in the WHO’s attention to a settings-based approach
+in the 1990s (see WHO, 1991). Nonetheless, contemporary governance is still organised and
+managed predominantly through the territorial units of local government and so attention tends
+to focus on residentially defined communities. The CWEP has, therefore, its primary focus on
+community define through such territorial units: the neighbourhood and the local authority, with
+comparisons across urban and rural areas, sub-national regions and devolved governments (ONS
+https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringnational
+wellbeing/oct2015tosept2016). There is an immediate issue here that a local authority, for which
+data are most readily available, rarely constitute what might be thought of as a community; that
+said, what those in the territory do share is the experience of the local authority, its policies and
+their implementation, which is of crucial interest in supporting community wellbeing.
+
+There is a large literature on defining wellbeing where emphasis has been placed on the overlap
+with a series of affiliated concepts including quality of life, satisfaction, happiness or flourishing
+(see Allin and Hand, 2014, chapter 2). As a set, these concepts document the uptake of an
+argument that public policy primarily targeting economic growth only addresses the means rather
+than the end point of a good life. Instead, public policy should define its end-point in terms of
+what is important to people in their everyday lives. One of the major players in making this
+argument, the New Economics Foundation (nef) summarises it thus:
+
+
+                                                                                                    11
+                        What is Community Wellbeing? | September 2017
+
+       ‘When we understand what makes people’s lives go well, see the positive things people
+       bring to situations, and understand people’s emotional and social needs, projects and
+       services can be better designed to respond to the many aspects that make up people’s
+       lives.’ (nef, 2012: 8).
+
+The various terms in circulation all capture aspects of a policy end-point that is focused on
+people’s lives going well; the recent growth of attention to subjective assessments is the logical
+result of this argument and acknowledges that only people themselves can assess how they feel
+their lives are going. The range of terms has been confusing and the range of different
+understandings of any one of these terms equally so. The common argument for agreeing a fixed,
+shared definition of wellbeing follows a logic that variation leads to confusion and conflict across
+policy sectors, that a standardised definition will enable inter-sectoral working and agreed
+indicators for cross-programme evaluation and comparison (Ereaut and Whiting, 2008). Studies of
+policy processes offer a counter-argument by showing how policy-relevant concepts that are
+loosely defined, such as wellbeing, function as border concepts through which deliberative
+processes are enabled across different interests and political positions (Atkinson and Joyce, 2011;
+Hajer and Laws, 2006; Scott and Bell, 2013). The recent rise in attention to wellbeing also fits
+within a wider contemporary political landscape. The dominant understanding and usage of the
+term wellbeing has changed over the last thirty years, moving away from a collective term for the
+economy or for social indicators and towards an individual and subjective entity (see Conradson,
+2012). Indeed, the only trace to be found in current uses of wellbeing of a more collective
+understanding remains in relation to environmental sustainability (Atkinson and Joyce, 2011). This
+change in meaning and usage accompanies a wider shift in which individuals are tasked with
+responsibility for self-care and self-development as part of the emergence of contemporary forms
+of neoliberalism and governance (Rose and Miller, 2008; Sointu, 2005). Some have argued that
+what was once a radical argument for a wellbeing-driven policy agenda, and particularly through
+subjective wellbeing, risks being hijacked by this wider agenda for self-management (Barnett,
+2003; Larner, 2005).
+
+The rise of subjective wellbeing as a monitoring and planning tool for local communities, regions
+and nations, has generated a number of concerns in relation to this risk of being hijacked in how it
+is used. These concerns are worth rehearsing here as, in turn, they influence how community
+wellbeing is to be understood and where the attention of policy-making and intervention may be
+directed. Sarah White from the Wellbeing-in-Development group at Bath University argues that,
+first, subjective wellbeing may end up being treated as something of a luxury only to be
+considered once basic needs are met. Secondly, claims for welfare or safety nets can be
+undermined if wellbeing is captured through an emotional assessment in which people
+experiencing disadvantage can express good wellbeing. Thirdly, on the other hand, if wellbeing is
+treated as a broad and comprehensive term, it becomes of little use in policy analysis (White,
+2010). However, the most trenchant criticisms are directed at those mobilisations of wellbeing
+which interpret it as an inherently liberal and individualistic concept through which an ideology for
+individual responsibility, meritocracy and ‘victim-blaming’ are supported (Lee and Kim, 2015;
+                                                                                                  12
+                        What is Community Wellbeing? | September 2017
+
+White, 2010). Attention to subjective wellbeing, which is by definition individual and intimate, can
+be associated with a tendency to examine the determinants of wellbeing at a similarly individual
+or local scale, in turn supporting shifts in policy directions similarly focussed on individual
+behaviour and responsibility. Moreover, this individual perspective may be exacerbated by over-
+reliance on participatory approaches, despite their being initiated for admirable reasons in order
+to identify local criteria for subjective wellbeing and to allow for contextual variations in what is
+important to people. Participatory approaches work well for eliciting the identification of what are
+called the ‘intentional’ aspects of life that that participants are most aware of and confront on a
+daily basis (see for example discussions by Pain and Francis, 2003; Williams, 2004). However, these
+same approaches are often less good at identifying the systems and determinants that operate
+beyond our everyday lives. Finally, concern has been expressed that subjective wellbeing is
+assessed in terms of pre-defined qualities and attitudes, that is, ways of being which effectively
+prescribe what is desirable in a good citizen (see for example Ahmed, 2010). Taken together these
+concerns relate to the potential use of wellbeing as a tool through which to shape and govern
+individual desire and conduct such that having poor wellbeing is seen as a failure of responsible
+citizenship. Seen through this lens, subjective wellbeing is an outcome of individual agency rather
+than societal structures, inequalities or context (Atkinson, 2013). In relation to community
+wellbeing, an understanding of wellbeing as primarily residing with the individual and as largely
+internal to the individual leads to community level interventions to address individual attitudes,
+individual choices and individual behaviours (see for example the classic work on ‘nudge theory’
+by Thaler and Sunstein, 2008, or on attitude training amongst the unemployed by Friedli and
+Stearn, 2015). The issue here is not whether behaviours might usefully be redirected or not, but
+whether this should become the dominant focus for policy action. Policy resources are always
+finite; the important point here is that their allocation may be directed not only by evidence of
+‘What Works’ but by how the problem is conceptualised in the first place.
+
+The dangers of co-option to a particular agenda does not, however, in itself invalidate the use of
+subjective wellbeing but rather makes clear the importance of being clear in our assumptions, uses
+and intended goals. Michaelson (2015) for example, offers a robust defence of using subjective
+wellbeing that can access first-hand accounts of people’s experiences and offers examples of how
+such evidence has prompted policy responses that attend explicitly to structural, rather than
+behavioural, changes. The development of performance frameworks for the devolved national
+governments of Scotland, Wales and Northern Ireland also engage the notions of both community
+and collective wellbeing as important alternatives to economic performance in thinking about
+social progress (http://www.gov.scot/About/Performance/scotPerforms/outcome;
+http://gov.wales/topics/planning/planningstats/performance-framework/?lang=en;
+https://www.northernireland.gov.uk/consultations/draft-programme-government-framework-
+2016-21-and-questionnaire). Of particular note is the initiative, ‘What Works Scotland’ which aims
+‘to use evidence to transform public services for all of Scotland’s communities to flourish.’
+(Brunner and Watson, 2015: 2). Whilst the focus is not strictly on wellbeing per se, the goal of all
+communities flourishing comes very close.
+
+
+                                                                                                  13
+                         What is Community Wellbeing? | September 2017
+
+The combination of community and wellbeing effectively uses the term ‘community’ to qualify
+wellbeing as being of interest at the scale of ‘community’ as opposed to that of individuals,
+devolved governmental units, nation-states or international comparisons (see Figure 2). In
+contemporary engagements with wellbeing, wellbeing of large territorial units, such as regions,
+devolved governments or the nation-states, most often represents an aggregation of individual
+and territorial data on wellbeing for a selected set of domains. Thus, the UK measures of national
+wellbeing combine national information (e.g. inflation rate) with aggregated individual data (e.g. %
+reporting a long term illness or disability). These aggregated individual data are measures of
+population wellbeing, in this case the population being the nation-state. Community wellbeing
+may be rather different depending on whether the primary interest is in some notion of the
+wellbeing of collective life at community level or the impact of community life on individual
+wellbeing. If our interest in community wellbeing is as a significant determinant of the individual
+wellbeing of the community’s members, then aggregating individual wellbeing scores is an
+appropriate approach. However, ‘community’ is frequently understood as an entity that is more
+than the sum of its parts and that captures aspects of life of a social grouping as they are lived and
+experienced together. And assessing this collective aspect of life demands a different approach
+from assessing individual or aggregated individual population wellbeing.
+
+Figure 2. Individual, Community and National Wellbeing
+
+
+
+
+                                                                                                   14
+                        What is Community Wellbeing? | September 2017
+
+
+One example where this question is explicitly tackled is in work by Lee and Kim (2015) who offer
+an analytical matrix in which community describes the scale of analysis and wellbeing describes
+the scope of analysis. In this framework, each element comprises a spectrum of options for
+mobilisation such that community, as the scale of analysis, has options ranging from individual to
+collective and wellbeing, as the scope of analysis has options ranging from partial to
+comprehensive (see Figure 3). Lee and Kim map a selection of research papers against this matrix
+to argue that the elements of individual and partial do not capture community wellbeing. Across
+the other three quadrants, most approaches draw on a range of domains of everyday life but vary
+as to whether these are assessed as individual or collective expressions. A number of approaches
+combine a mix of individual and community level indicators across a range of domains and as such
+sit across the two quadrants on the right side of the figure. However, Lee and Kim argue that it is
+useful to distinguish individual from collective wellbeing and, as such, that community wellbeing
+refers only to the top right quadrant of both collective and comprehensive. This argument reflects
+the observation that a collective scale of analysis addresses something that is more than the sum
+of its parts and so, in this case, community wellbeing is more than the sum of individual wellbeing
+(Lee and Kim, 2015).
+
+Figure 3. Scope and Scale of Analysis in Community Wellbeing (adapted from Lee and Kim, 2015)
+
+
+                                         Scale
+
+
+                                        Collective
+
+
+
+
+                           Collective              Collective
+                            Partial              Comprehensive
+
+
+
+                                                                                                 Scope
+   Partial                                                               Comprehensive
+
+
+
+                           Individual              Individual
+                             Partial             Comprehensive
+
+
+
+
+                                        Individual
+
+
+
+
+                                                                                                 15
+                         What is Community Wellbeing? | September 2017
+
+The key issue here is how the notion of community is built from an assessment of subjective
+wellbeing. Figure 4 illustrates two pathways through which community wellbeing may be
+constructed. Central to this is an important distinction between subjective assessments of the
+domains of our individual lives (how we feel about our own house, our own job or our own levels
+of stress and happiness etc.) and subjective assessments of the domains of collective living (how
+we feel about local transport, the local economy or local safety, and local social factors such as
+level of trust in the community etc.). Alongside the subjective wellbeing measures are objective
+measures of wellbeing which can similarly describe either individual factors (individual education
+level, individual or household income level etc.) or community level factors (local crime rates, local
+health indicators, local economy etc.).
+
+Following Lee and Kim’s typology, it is useful to distinguish these different kinds of indicators and
+scales in order to be clear what it is that is being measured and discussed and indeed what the
+relationships between these different aspects of wellbeing may be. Thus Figure 4 uses the
+terminology as described in the introduction: individual subjective wellbeing (ISWB) and individual
+objective wellbeing (IOWB) together constitute individual wellbeing (IWB). Whilst subjective
+wellbeing is always an individual expression, here individual refers to the scale of the domains
+being assessed. Scale here is used to describe both the place in a system and something of the
+relationships across different scales. The relationships between different scales may be
+understood as distinct levels within a hierarchical system, often depicted as a pyramid. On the
+other hand, the complexities of relationships across scales may be better captured through a
+metaphor of a mosaic. The way in which we understand, define and relate to different scales is
+part of our social processes and, at the same time, also productive of those social processes.
+Appreciating different understandings of scale is important because these are mediated through
+power relations; different interests, such as those in flows of capital, invest in particular, often
+hierarchical, constructions of scale. But such constructions are not fixed as we have seen in the
+rapid social changes associated with the term globalisation which both reflect and produce
+profound restructuring in the scales through which economic and social life is organised (Brenner,
+2001)
+
+In order to build an assessment of community wellbeing, the individual scale assessments of each
+person in the given community are aggregated (ICWB). This follows standard practice in
+population surveys, including for example health surveys. While this does capture something
+about a population’s wellbeing at the scale of the defined community, it is only able to capture the
+collective processes that actually make a community in rather an indirect manner (for example
+through aggregating individual social networks or individual use of facilities). From a certain
+perspective, this indicator based on aggregated individual assessments might be better termed
+‘population wellbeing.’ By contrast, assessments made of community scale activities and resources
+explicitly address what it means to live collectively. When referring to assessments of community
+scale factors, the terminology in Figure 4 is: community subjective wellbeing (CSWB) and
+community objective wellbeing (COWB) together constituting an assessment of community
+wellbeing (CWB). In practice, many schemes for assessing community wellbeing draw on both
+                                                                                                   16
+                         What is Community Wellbeing? | September 2017
+
+approaches, but conceptually and methodologically they are distinct with particular aspects of
+community life being captured. A set of potential examples of data sources and type structured
+through the OECD domains and organised by level and scope of analysis are presented in Table 2.
+
+Given the apparent difficulties of pinning down the key terms of community wellbeing, an
+alternative way of ‘defining’ policy terms and concepts is to start with how they are being used, or
+mobilised, within policy and practice and to work backwards to identify the underlying premises
+and definitions. Bagnall et al., (2016), who reviewed the variety of practice in the United Kingdom,
+note that government agencies were more likely to use indicator sets based on pragmatic options,
+whereas academic institutions and non-government organisations were more likely to build the
+work on conceptual frameworks and academics were most likely to use indicator measurements
+and scales that had been tested and validated. There are advantages and disadvantages to the
+approaches based on pragmatism or prior research. While an approach underpinned by prior
+research may appear a sounder approach for proceeding, without an explicitly detailed set of
+assumptions underpinning the conceptual framework, we remain unaware of what biases in
+thinking informed what indicators, measurements and scales were selected for testing in the first
+place. Bagnall et al. also note that indicators and frameworks explicitly using the language of
+community wellbeing are few (they report only five examples) and they expanded the scope of
+their review by including a range of closely related terms:
+        family and community wellbeing; local wellbeing; community health and wellbeing; asset
+        based approaches; public/community health; social outcomes/social integration/collective
+        efficacy/fear of crime; resilience/evolutionary resilience of place; neighbourhood
+        satisfaction; neighbourliness; social capital; community capital; social inclusion; social and
+        digital inclusion/exclusion; community engagement; community cohesion; community
+        development; national success; social settlement; city liveability; sustainable community;
+        sustainable development; social change; community capacity building; community
+        prosperity. [Bagnall et al., 2016:14-16]
+
+
+
+
+                                                                                                   17
+                                                           What is Community Wellbeing? | September 2017
+
+Figure 4. Individual and Community Wellbeing
+
+
+                           Individual
+                           subjective
+                           wellbeing
+                                                                                                        Community
+                                                                                                         Subjective
+                                                                                                         Wellbeing
+
+
+
+
+                                                     Individual
+                           Individual               Community                                                                                   Community
+                           Wellbeing                                                                                                            Community
+                                                     Wellbeing
+                                                                                                                                                 Wellbeing
+
+
+
+                                                                                                        Community
+                                                                                                         Objective
+                           Individual                                                                    Wellbeing
+                           Objective
+                           Wellbeing
+
+
+
+Key:
+ISWB: subjective assessment of individual aspects of wellbeing (how well feel life is going broken down into component elements)
+IOWB: objective assessment of individual aspects of wellbeing where there are external data or data that can be reported accurately (income, education level, marital status etc.)
+IWB: an assessment or mapping of individual level wellbeing that combines subjective and objective measures
+PWB: community wellbeing constructed from the aggregated individual wellbeing assessments across a given population. This is better termed population wellbeing in keeping
+with other aggregated measures such as population health status
+
+CSWB: subjective assessment of collective aspects of the defined area or population group (how do you feel about the neighbourhood, broken down into component elements,
+including safety, trust, local facilities etc.)
+COWB: objective indicators of collective aspects of wellbeing for which there are external data or which can be accurately reported by key informants (crime rates, health status,
+use of facilities, transport, economy etc.)
+CWB: an assessment or mapping of community wellbeing including both subjective and objective measures.
+                                                                                                                                                                                 18
+                                                 What is Community Wellbeing? | September 2017
+
+Table 2. Examples of Potential Data Types by Scope of Analysis and Level of Analysis Using the Domains of the OECD’s ‘How’s Life’
+(OECD itself uses secondary data sources)
+OECD: How’s Life         Scope of Analysis                                                      Level of Analysis
+Domains
+Quality of Life          Distribution of data, comparison by social categories such as gender, age etc. as relevant across all data
+Personal security        Homicides                     Police data                              Objective                 Collective
+                         Feeling safe at night         Individual survey                        Subjective                Individual aggregated
+Subjective wellbeing     Life satisfaction,            individual survey                        Subjective                Individual aggregated
+Civic engagement and Stakeholder engagement            Local authority data                     Objective                 Collective
+governance               Voter turnout                 Electoral data                           Objective                 Collective
+Social connections       Social support                Individual survey                        Subjective                Individual aggregated
+Education and skills     Cognitive skills              Individual survey                        Subjective                Individual aggregated
+                         Years in education            Individual survey                        Objective /reported       Individual aggregated
+                         Educational attainment        Individual survey                        Objective /reported       Individual aggregated
+Health status            Perceived health              Individual survey                        Subjective                Individual aggregated
+                         Life expectancy               Health service data                      Objective                 Collective
+Work-life balance        Working hours                 Individual survey                        Objective /reported       Individual aggregated
+                         Time off                      Individual survey                        Objective /reported       Individual aggregated
+Material Conditions      Distribution of data, comparison by social categories such as gender, age etc. as relevant across all data
+Income and wealth        Household income              Individual /household survey             Objective /reported       Collective
+                         Financial wealth              Individual /household survey /banking Objective /reported          Collective
+                                                       or tax data
+Jobs and earnings        Employment                    Individual survey /government data       Objective /reported       Collective
+                         Earnings                      Individual survey /government data       Objective /reported       Collective
+                         Labour market insecurity      Government data                          Objective                 Collective
+                         Long-term unemployment Government /social services data                Objective                 Collective
+Housing                  Rooms per person              Individual survey                        Objective /reported       Individual aggregated
+                         Housing affordability         Government data                          Objective                 Collective
+                         Basic sanitation              Individual /household survey             Objective /reported       Collective
+Environmental quality Air quality                      Environmental monitoring                 Objective                 Collective
+                         Water quality                 Environmental monitoring                 Objective                 Collective
+                                                                                                                                                  19
+                                     What is Community Wellbeing? | September 2017
+
+In their review of indicators used in relation to these terms in the United Kingdom, Bagnall et al.
+(2016) identify 43 measures or indicators or frameworks. The indicators are mobilised across a
+wide range of domains, shown in Figure 5, although health and wellbeing, economy, services and
+infrastructure, environment and a range of variants on social associations and inclusion are the
+most dominant.
+
+Figure 5. Community Wellbeing Domains [From Bagnall et al., 2016]
+
+
+                               COMMUNITY WELLBEING DOMAINS
+
+
+                                                               Co-prod.
+                                                        Transp   1% Trust
+                                       Opp.&Res. Part..                 1%       Health & wellbeing
+                                                  2%      2%
+                                          2%                                            11%
+                              Citizen.2%
+                             Infrast.
+                               2%
+                   Cult & Leis
+                       2%                                                                                 Economy
+                    Gov.                                                                                     9%
+         Resilience 2%
+           &
+      Empowerment
+          3%
+        Education
+           3%                                                                                                        Inclusion
+                                                                                                                         &
+Justice, Fairness &                                                                                                 Integration
+      Equality                                                                                                          8%
+         3%
+
+    Social Capital
+         3%
+
+
+              Housing                                                                                          Relationships
+                3%                                                                                                  7%
+
+               Engagement
+                   4%
+
+
+                            Safety                                                                    Environment
+                             4%                                                                            7%
+                                     Services
+                                       4%                                          Sense of Belonging
+                                                  Work                                     &
+                                                                  Demographics
+                                                   5%                                  Cohesion
+                                                                      5%
+                                                                                          6%
+
+
+      Health & wellbeing                         Economy                                Inclusion & Integration
+      Relationships                              Environment                            Sense of Belonging & Cohesion
+      Demographics                               Work                                   Services
+      Safety                                     Engagement                             Housing
+      Social Capital                             Justice, Fairness & Equality           Education
+      Resilience & Empowerment                   Governance                             Culture & Leisure
+      Infrastructures                            Citizenship                            Opportunities & Resources
+      Participation                              Transports                             Co-production
+      Trust                                                                                                                       20
+                         What is Community Wellbeing? | September 2017
+
+A systematic review of measurement tools for health and wellbeing for application to evaluate
+community based interventions identified 27 different measurement tools but rated only five as
+excellent based on an assessment of validity, reliability, responsiveness, length, use in cross-
+cultural settings, global scale assessment, inclusion of subjective measures, clarity, cost (Dronvelli
+and Thompson, 2015). The five scales rated as excellent are summarised in Appendix 1 and are:
+    • Quality of Life Scale (QOLS) (Burckhardt and Anderson, 2003);
+    • Personal Wellbeing Index (PWI) (Cummins, 2013);
+    • Community Wellbeing Index (CWI) (Forjaz et al., 2011);
+    • WHO Quality of Life – brief version (WHOQOL-BREF) (Skevinton et al., 2004);
+    • Health Related Quality of Life from the Dartmouth Cooperative Information Project
+        (HRQOL – from COOP/WONCA charts) (Martin-Diaz et al., 2006).
+
+Dronvalli and Thompson summarise the uses of their top five: WHOQOL-BREF is ideal for detailed
+assessment and has been extensively tested, while QOLS is also suitable but less able to be
+generalised to diverse settings. PWI and HRQOL are both easy to administer as they are relatively
+brief but may not perform as strongly in their ability to discriminate different experiences. The
+HRQOL measure has many advantages because it is picture based and in particular, the use of
+pictures may overcome language barriers, may make assessment more standardised and may
+facilitate the easy administration of the tool. Finally, the Spanish CWI is purely a measure of local
+community based on individual assessments of their surrounding community. As such, the tool is
+useful for assessments of a community or of interventions that have their effects at the
+community level. In many ways, the last of these is closer to the concerns of the community
+wellbeing evidence programme and the identification of ways to assess community wellbeing.
+
+Three other key indicator sets that appear frequently in the literature are the OECD ‘How’s Life’
+(2015), the Gallup ‘Healthways’ wellbeing index (2008-) and the Canadian index of Wellbeing
+(2009-2012, University of Waterloo). These sets explicitly assess individual wellbeing and
+aggregate the data to construct territorially defined reports. Further measures explicitly using the
+term ‘community wellbeing’ are found in Canada’s Indigenous and Northern Affairs (2012), the
+University of Minnesota and Victoria, Australia (Cox et al., 2010). These approaches have a greater
+emphasis on community level indicators, albeit some based on aggregate individual assessments.
+Variations in terminology are seen in the earlier work by Kusel (1996) and Doak and Kusel (1997),
+both in Ribova (2000) in the Arctic areas of Canada who articulate their assessments through a
+concept of community capacity. The concept of community capacity is also drawn on in the ‘Happy
+City Index’ and in the Scottish Government’s ‘Place Standard’, perhaps reflecting the fact that
+interventions at the community scale are also often framed in the language of building community
+capacity. These examples are summarised in Appendix 2 and web-links provided at the end of the
+reference list.
+
+The sets of domains identified in Bagnall et al., (2016) demonstrate that range of aspects of life to
+be considered if a ‘comprehensive’ assessment of community wellbeing is to be made. In setting
+up an assessment of community wellbeing, the domains may be defined and limited by available
+                                                                                                    21
+                         What is Community Wellbeing? | September 2017
+
+data and practicalities of resource, including cost and time. The real challenge, however, lies in the
+detail of what elements and their associated indicators or measures are to be covered within each
+domain. One of the less contentious domains is that of the physical environment, and a substantial
+body of work has demonstrated the benefits to wellbeing of green-space (POST, 2016) and similar
+arguments are beginning to be made in relation to ‘blue-space’ of water bodies (Völker and
+Kistemann, 2011). By contrast, arguably social relations is the most problematic domain to pin
+down into a meaningful set of assessments and is also the most important in capturing the sense
+of connectedness implied by the notion of community. Concepts typically mobilised for this
+domain include: social networks, social support, social inclusion and exclusion, social capital, social
+justice, sense of belonging, sense of solidarity, respect and tolerance for diversity, gender equality,
+trust, reciprocity, security and safety, collaborative activities, local participation, political
+participation. These domains reflect collective processes which contribute to building communities
+and offer entry points for interventions that aim to enhance community wellbeing, for example
+through community capacity building (see Trickett, et al., 2011).
+
+The concept of social capital has received a good deal of attention after being picked up by the
+World Bank. The seminal work argued that different forms of social association (weak, horizontal
+ties, bridging, bonding and linking forms etc.; see Coleman, 1990; Putnam, 1993) constitute a
+resource that can be conceptualised as capital. Related to this is assessment of the kinds of spaces
+that facilitate building social capital, such as community organisations or public spaces in which
+people might run into one another informally (see Cattell et al., 2008). Much of the work on social
+capital arguably loses this key focus on the resource as capital, but nonetheless has demonstrated
+the significance of all kinds of social association in negotiating the ups-and-downs of everyday life
+and with assessments of subjective wellbeing (Helliwell and Putnam, 2004). A different approach
+to social capital gives the primary focus to the availability of and access to resources within the
+territorially defined community such that the attention is less on categorising the forms of
+relationship but the processes through which availability and access are procured (for example,
+proximity, prices, rights and informal reciprocity, Bernard et al., 2007). A counter literature
+opposes the privileging of the concept to capture social association. The criticisms include an
+argument that all capital is inherently social and that to label one aspect of everyday life in this
+way serves to undermine this crucial insight and depoliticise the contribution of social analysis (see
+Fine, 2010) and an argument that the networks of social association referenced by social capital
+underwrite as much exclusion as inclusion (Portes, 2014). A second concept that has received
+attention although has proved more difficult to mobilise is that of trust. City mapping through the
+percentage of wallets returned has become a staple of city reports (despite a number of design
+flaws), but capturing local feelings of trust is more challenging. Helliwell and Wang (2010) use data
+from Gallup and from the Canadian General Social Survey to argue the importance of trust to
+individual subjective wellbeing. The most important ‘community’ of trust was trust in co-workers
+in the workplace, followed by trust in neighbours, trust in the police and trust in strangers. Trust in
+all these groups could have an impact of as much as 18% on individual subjective wellbeing. In this
+work, the question we started with emerges again: is the interest in community wellbeing
+primarily to improve the impact of community level features on individual wellbeing (subjective or
+                                                                                                    22
+                         What is Community Wellbeing? | September 2017
+
+objective; Helliwell and Wang’s work on trust provides a good example of this) or is the interest
+broader in building something called community wellbeing for its own sake?
+
+1.2 Assumptions, Questions and Gaps in Current Practice
+The review of indicators and frameworks reveal that there is a dominant approach to trying to
+capture community wellbeing. First, all approaches to community wellbeing (or its associated
+terms) follow a components approach. This means that the object of inquiry (ie community
+wellbeing) is accessed and made manageable by breaking it down into its component parts or
+domains. This components approach may also allow for a more useful assessment of community
+wellbeing in providing a more nuanced description of potential mechanisms and intervention
+points. Secondly, assessments draw on a mix of objective and subjective indicators which are used
+to represent the community either as an aggregate of individual attributes (whether objectively or
+subjectively assessed) or as descriptors of the territorial characteristics. Thirdly, within this, there
+is variation in which domains are treated as part of community wellbeing itself and which are
+treated as determinants of community wellbeing, mirroring similar variation with respect to
+individual wellbeing (see Atkinson et al., 2012). However, almost all approaches include some
+variant of the economic, of social relationships, of work conditions, of safety and of health.
+
+This variation in turn reflects whether the community wellbeing is understood primarily as an
+individual attribute that can be aggregated for a specified population group, or as something more
+than the individual reflecting a collective experience in the context of community. Those
+contributing to the CWEP stakeholder consultation commonly viewed community wellbeing as
+more than the sum of individual wellbeing and, as such, treated community conditions as an
+important element in community wellbeing itself (nef, 2014). The CWEP team also, on the whole,
+engage community wellbeing through an ecological metaphor in which inter-connections are
+central, and especially those between people, places and power. Thus, all formulations of
+community wellbeing include objectively assessed community level characteristics that are in
+nature experiential, such as crime rates, life expectancy or employment rates, but may exclude
+community level characteristics that are in nature material, such as environmental quality or local
+infrastructure, treating these instead as part of the determinants.
+
+Finally, there are some notable and surprising omissions in the mainstream domain sets. There are
+very few inclusions of cultural aspects, of what UNESCO term ‘intangible cultural heritage’ and
+only two formulations that references equality or equity (the Happy City approach and the
+University of Minnesota) and only one formulation, the Happy City approach, that references
+sustainability as intrinsic aspects of defining and measuring community wellbeing.
+
+Inequality is particularly interesting as not only might it be included as an indicator in its own right
+to represent social justice, but there is an on-going debate about the importance of absolute and
+relative values for a range of material wellbeing indicators in terms of their association with
+national wealth, local health and subjective wellbeing outcomes (Wilkinson and Pickett, 2009).
+Moreover, the intersection between inequality and other aspects of community wellbeing are
+
+                                                                                                      23
+                        What is Community Wellbeing? | September 2017
+
+likely to be significant given there is a social gradient across many indicators of people’s
+participation in civic life. The What Works Scotland initiative intentionally puts inequalities and
+social justice as central to its goals and draws on Sen’s capabilities approach in developing an
+approach to assess delivery of public services (Brunner and Watson, 2015). Closely related to
+intangible cultural heritage, a specific consideration that similarly is lost in most schema is any
+notion of a sense of place or community (Kee and Nam, 2016) and the histories of place that
+somehow goes beyond, or certainly deeper, than assessments of individual emotional
+attachments to place (see Andrews et al., 2014; Gesler and Kearns, 2002; Searle et al., 2009). A
+further omission is any consideration of how a community may maintain and protect existing
+wellbeing, however defined. Frameworks predominantly focus on assessment and measurement,
+on the potential interventions to improve and grow wellbeing, whether as the percentage of
+individuals reporting satisfied or as rates of crime or quality of service provision etc. This bias
+towards improvement reveals a mind-set that only considers progress. However, histories of post-
+industrial economic decline, environmental degradation or green belt housing developments, and
+population relocation schemes all attest to the processes through which community wellbeing can
+deteriorate. Local communities need to consider strategies to protect and sustain existing
+resources and opportunities whilst also managing existing practices that may be discriminatory or
+harmful to certain sub-groups. There is a parallel conceptual and practical debate about what it is
+that makes communities more ‘resilient’; for example, what is the role in this of good local
+organisation for participation and voice.
+
+The most popular approaches combine individual and collective scales, individually aggregated
+‘population’ wellbeing and community-based community wellbeing. An area of debate is whether
+domains are best presented separately, what Stiglitz et al., (2009) term a dashboard of measures
+or what others treat as multi-domain mapping through spider diagrams (see for example
+http://www.nationalaccountsofwellbeing.org/) or whether some composite index can be
+constructed that provides an easy handle on the overall picture (see for example Michalos et al.,
+2011). The advantages and disadvantages of the single composite index are summarised by
+Michalos et al. (2011) and presented here in Table 3. However, the acknowledgement that there is
+little underlying justification, conceptually or statistically, for combining different elements of
+wellbeing into a single composite index still weighs against the advantages of doing this.
+
+
+
+
+                                                                                                 24
+                         What is Community Wellbeing? | September 2017
+
+Table 3. The advantages and disadvantages of constructing a composite index
+
+Advantages                                          Disadvantages
+1. Single composite index w single numerical        1. Single index oversimplifies complexity
+    value = excellent communications tool           2. Requires all issues to be significantly
+2. Provide simple targets helps focus                   comparable
+    attention                                       3. Oversimplification gives misleading policy
+3. Simplicity facilitates necessary negotiations        directions and poor policies and
+    re practical value and usefulness                   programmes
+4. Reduced transaction costs of negotiations        4. Encourages invidious comparisons across
+    w single, increases efficiency and                  community, states, regions, nations etc
+    effectiveness, probably leading to better       5. Ad hoc selection of domains, variables,
+    policy and programming                              weighting and aggregation functions
+5. Means for simplifying complex                    6. Ad hoc selections increase influence of
+    multidimensional phenomena and                      statisticians and technically trained at
+    measures                                            expense of democratically elected and
+6. Make it easier to measure and visually               ordinary citizens
+    represent trends over time or space or pop      7. Still be politically motivated biased
+    groups                                              selections
+7. Increase in ease of measuring and                8. Redundant variables and double-counting
+    representing increases ability to predict           occur
+    and manage future trends                        9. Some issues buried in composite figures,
+8. Means to compare diverse phenomena                   inc. changes in component variables that
+    and assess relative importance status or            significant increase or decrease composite
+    standing                                            figures
+9. Increases comparability leads to increases       10. Variation and inequalities buried in
+    in capacity to make holistic assessments            composite and averages
+    and balanced judgements                         11. GDP per cap contains as much info as any
+10. Increases capacity to do #9 reduces                 alternative composite
+    likelihood of public agenda being unduly        12. If alternative found, leads to same sort of
+    influenced by relatively narrow interests of        group-think surrounding GDP
+    few at expense of broader interests of          13. Index values have no clear meaning
+    many                                            14. Values of domains, variables and indices
+11. As require construction based on                    vary over time
+    conventions agreed by potential users,          15. Ends and means improperly mixed
+    have considerable flexibility to include        16. Composite figures lack practical value,
+    desired and excluding undesired features            resulting from all their difficulties
+12. In constructing comprehensive indices over      17. Search for composite measures may lead
+    diverse phenomena, researchers case                 to political paralysis while doing so.
+    exploratory resources and concepts
+    broadly leading to collaboration among
+    disciplines and richer explanatory scientific
+    theories.
+(From Michalos et al., 2011)
+
+While some processes indicate the use of some complementary qualitative information, there is
+little wider discussion of how this might inform, extend or even frame more quantitatively based
+assessments. In the United Kingdom, this dominant approach to community wellbeing, in practice,
+                                                                                                      25
+                        What is Community Wellbeing? | September 2017
+
+bears very little difference to previous local government approaches to local performance. The
+national indicator set previously authorised by central government enabled local authorities to
+augment core mandatory data collection with additional variables relevant to the challenges in
+their particular jurisdiction monitoring (see for example DCLG, 2007, 2008; Rydin, 2007; Scott,
+2012). The language that was used in this government monitoring shifted towards social,
+economic and environmental wellbeing and, to all intents and purposes, the new language of
+‘community wellbeing’ may merely replace and reactivate this approach. What may be new within
+local authority indicators is the inclusion of more subjective assessments, although satisfaction
+surveys and questions related to a sense of belonging are certainly already familiar to local
+authorities. Nonetheless, introducing a new language of community wellbeing may then merely
+generate an unnecessary anxiety in local organisations about how to operationalise it. On the
+other hand, the concept may offer what currently is a missed opportunity to think about
+community, policy and governance in rather different ways from the dominant approach.
+
+The current dominant approach retains a version of the self as a largely independent,
+autonomous, intentional individual. None of the approaches is really able to capture the quality of
+relationality, which some would argue is the key attribute of anything we want to term community
+wellbeing. Contemporary social theory challenges this model of the autonomous individual
+through the focus on systems approaches, work on inter-subjectivity, on assemblage and on
+performativity. These theoretical contributions have great significance for understanding
+community wellbeing. Participants in the CWEP stakeholder consultation viewed relational aspects
+of the locality as defining features of community wellbeing. The next section describes these
+alternative modes of thinking about self and others, opens up dialogue on what an approach to
+capture relationality might look like and offers differentiated pathway models drawing on
+different initial assumptions for deciding on how to conceive of and then appropriately assess
+community wellbeing.
+
+
+
+
+                                                                                                26
+                        What is Community Wellbeing? | September 2017
+
+Part II Conceptualisation
+
+2.1 What Community? Territorial, Categorical, Multiple, Marginal
+The concept of community has a long history of debate about its meaning since Tönnies first
+defined two forms of ‘community’ and ‘society’ in 1887, as indicated in Part I. Hillery, by 1955,
+already identified 94 different definitions, although most of these shared a sense of community as
+comprising persons in social interaction within a geographical area with one or more additional
+common ties. By the turn of the Millennium, community was still understood largely in terms of
+two major types, geographical and functional, but with both sharing the common characteristic
+that people engaged in face-to-face communication, exchange and interaction (Fellin, 2001). Since
+then, new forms of virtual and digital interaction, communication and relationship through the
+internet and social media have opened new spaces and potential expressions and interpretations
+of what a community might be. Alongside the rise of virtual interaction, the greater
+interconnectivity across different ‘scales’ from local to global that is captured under the general
+label of globalisation, makes clear that our understandings and experiences of what is ‘local’ and
+what is ‘community’ are no longer easily fixed in territorial terms. Nonetheless, Lee and Kim (2015)
+argue that the application of community in relation to wellbeing is still usefully taken as a
+geographically bounded group of people at a local scale who are subject to direct or indirect
+interaction with one another. This reflects the dominant mobilisation of community wellbeing
+which largely draws on a territorial definition. That said, many of the existing approaches need not
+of necessity be limited to territorial or residential forms of community and, indeed, some are
+explicitly presented for application to project based interventions (see for example nef, 2012). This
+section reflects on the limitations of taking a territorially defined community as the primary focus
+for assessing community wellbeing and flags important social groupings that may, through this
+dominant focus, be missed from our assessments.
+
+Population sub-categories
+The community wellbeing of defined population sub-groups can be assessed where survey data
+have been collected at an individual level which can be aggregated up as long as the surveys have
+collected qualifying data on age, gender, ethnicity, income, employment status, disability and so
+forth. There is a debate here as to whether socio-economic or demographic groups really
+constitute a community or whether what we are interested in here might be more accurately
+termed population sub-group wellbeing. Either way, the socio-economic and demographic
+categories identified within any society are highly significant groupings for wellbeing. First, these
+are categories that can be strongly associated with differentiated everyday experiences as a result
+of the social meanings, values and attitudes that adhere to what are often visible expression.
+Secondly, such categories capture multiple positions and experiences within society and through
+which people’s own identities are informed. Thirdly, some combinations of such multiple layers
+describe the most abject experiences in society and which are often also those most difficult to
+reach through surveys through their relative invisibility. This is an important point to emphasise; a
+community wellbeing measure that excludes, for example, trafficked and undocumented sex
+workers, who we may assume to have some of the lowest rates of wellbeing imaginable and to
+
+                                                                                                   27
+                         What is Community Wellbeing? | September 2017
+
+exist in most urban areas, fails to measure the facilitating contexts and enabling practices of such
+experiences. Current approaches to community as territorial and as populations accessed most
+typically through various instruments of household survey will inevitably miss those who are
+within in the territory but marginalised or invisible to the community. While those in the most
+abject of circumstances may always be invisible, and often intentionally so, an awareness of the
+limitations of the tool is important for at least two reasons. First, the size of a sub-population
+group living ‘below the radar’ will vary by territory. Comparisons of units of community wellbeing
+may be seriously misleading where one community has a far lower representation than another.
+Secondly, while the invisibility of certain groups is unavoidable, their experiences are likely to
+reflect local inequalities that we can detect. Community wellbeing measures need to be amenable
+to disaggregation to socio-economic, demographic and sub-territorial levels in order to provide an
+additional community wellbeing measure of inequality across the territory. Aggregated individual
+assessments of individual and community scale domains can be aggregated for sub-territorial
+groupings but community level measures will need to be intentionally collected by sub-categories
+or sub-territories for this purpose. The challenges of disaggregating territorially based data
+notwithstanding, a community with good aggregate wellbeing scores but which mask large sub-
+territorial inequalities does not align with most people’s idea of good community wellbeing. A
+community characterised by inequalities is a community characterised by social injustice in the
+distribution of resources and opportunities. It is important, then, that assessment of inequalities in
+the wellbeing across community sub-groups is included as a key indicator in assessing the
+wellbeing of the community as a whole.
+
+Settings
+Attention to socio-economic and demographic sub-groups raises questions about how to treat
+those groupings with shared identities or solidarity both within and beyond the territorially
+defined community. The WHO ‘settings’ approach, developed to advance health promotion,
+(Dooris, 2009) starts out from asking where and with whom people spend their time. In this
+approach, an individual may be part of several communities associated with different settings. This
+multiple communities approach has intuitive value for modern living: a person may be part of a
+residential community, a workplace community, a leisure communities, online communities etc. If
+the various categories of a person’s significant socio-economic and demographic identities are
+added to these, the communities to which we belong functionally and affectively build wellbeing
+from multiple sources and places, creating an individual wellbeing that may be best captured
+through the metaphor of a kaleidoscope. The distinction between a territorial community
+wellbeing and a settings community wellbeing is illustrated in Figure 6 and Figure 7. Figure 6
+shows the aggregation of individual wellbeing assessments for an indicative range of domains in
+just one setting as represented by one yellow circle. Figure 7 depicts a single individual assessing
+wellbeing for the different domains across their different settings (S-IWB) which are represented
+by multiple yellow circles. The issue for defining community wellbeing is whether to select just one
+of these multiple communities and ignore the complexity of life across different settings as in
+Figure 6, or whether to try to capture the more meaningful, but broader, range of belongings. But
+the challenge for the settings approach of Figure 7 is whether it is meaningful to aggregate
+
+                                                                                                   28
+                        What is Community Wellbeing? | September 2017
+
+individual settings based wellbeing (S-IWB) given each individuals’ suite of settings may differ from
+each other.
+
+
+
+
+                                                                                                  29
+                                                 What is Community Wellbeing? | September 2017
+
+Figure 6. Territorially defined (Single Setting) Individual Wellbeing (IWB) and Community Wellbeing (CWB)
+
+
+
+
+                                                                                                            30
+                                       What is Community Wellbeing? | September 2017
+
+
+
+
+                                                                              CWB = ∑IWB (/domain)
+
+
+
+Domain
+Examples                          Economy                             Environment
+
+
+
+     Health
+                                                                                                      Political Voice
+           Global
+           Influences
+                  National
+                  Influences
+                                                   +       +     +
+                               Local
+                               Influences               CWB
+
+
+
+
+                                                                                                     Education
+       Equality
+
+
+                                    Cultural                             Security
+                                    Heritage
+
+
+
+                                                                                                                        31
+                                                What is Community Wellbeing? | September 2017
+
+Figure 7. Setting Approach (Multiple Settings) Individual Wellbeing (S-IWB) and Hypothetical Community Wellbeing
+(CWB)
+
+
+
+
+                                                                                                                   32
+                                         What is Community Wellbeing? | September 2017
+
+
+
+                                                                                 S-IWB = ∑settings IWB
+                                                                                 CWB = ∑ S-IWB
+
+
+Domain                         Economy                                           Environment
+Examples
+
+
+     Health
+                                                                                                          Political Voice
+           Global
+           Influences
+                  National
+                  Influences
+                                                         +           +
+                                Local            S-IWB       S-IWB       S-IWB
+                                Influences
+                                (Settings)                   CWB
+
+
+                                                                                                         Education
+       Equality
+
+
+                                     Cultural                                    Security
+                                     Heritage
+
+
+
+                                                                                                                            33
+                         What is Community Wellbeing? | September 2017
+
+If the individual’s wellbeing is shaped within different non-overlapping settings, then there is no
+one bounded community with whom to aggregate the multiple settings assessments. On the other
+hand, if the individual wellbeing is only aggregated with the other members of a bounded
+community (whether residence, workplace or leisure group), much of the individual wellbeing may
+not be attributable to this single community. So there is a difficulty conceptually whichever way
+community wellbeing is approached. If, on the other hand, community wellbeing has as its primary
+focus the collective aspect of the term and is to be assessed through collective level measures,
+then arguably the wellbeing inheres to the scale of the analysis, whether local, site-specific or
+population group specific, and, as such, does not demand consideration of individual multiple
+settings. Both, however, do require consideration about the relationships with different scales of
+analysis.
+
+Scale
+There is an important spatial consideration in conceptualising and assessing community wellbeing
+surrounding the decision about how to treat the different scales, that is where to place those non-
+local wellbeing indicators, those aspects of life that do not strictly measure personal wellbeing but
+do describe the conditions that enable people to flourish and which have to be impacted on at a
+collective scale. At the community level, local government and governance explicitly think in terms
+of indicators relevant to policy and practices that are ‘place-shaping’, that is ‘the creative use of
+powers and influence to promote the general wellbeing of a community and its citizens’ (Lyons,
+2000). Such community, national and global wellbeing indicators can be considered either as part
+of community wellbeing or as influences on community wellbeing. The CWEP describes these
+inter-relations in the theory of change for building community wellbeing (South et al.,
+forthcoming).
+
+The classic approach to different scales of wellbeing is to treat most as influences on the core
+measure of interest (whether it be community subjective wellbeing or community wellbeing more
+broadly). Work on what influences wellbeing mirrors work on social determinants of health in
+which determinants are conceptualised as operating in different domains and scales and are
+depicted as a set of nested concentric circles (inherent, individual, household or community)
+embedding the core ‘wellbeing’ measure (see for example Dahlgren and Whitehead’s classic
+diagram, 1993).
+
+Spatial differences in wellbeing have been described at a range of scales commonly investigated in
+geographical inquiries: international, national, interurban, intra-urban, neighbourhood,
+understanding space as having both physical and social dimensions. Subjective wellbeing tends to
+be lower in more densely populated, urban locations although not consistently and countered by a
+tendency for wellbeing to be higher with easier access to shops, schools, transport, health facilities
+and so forth. There is also a reported tendency for deprivation, prosperity and resource
+availability, both at local and national levels, to influence local and individual subjective wellbeing
+(summarized in Schwanen and Wang, 2014). These studies reflect an approach of hierarchical
+scales, in which ‘higher’ scales of analysis influence and shape ‘lower’ scales of analysis. Other
+
+                                                                                                    34
+                         What is Community Wellbeing? | September 2017
+
+work reports how cultural traditions in non-western countries in which community cohesion and
+unity are valued are coming into tension with an emergent individualization of aspiration and
+consumption in the new economies of the growing peri-urban neighbourhoods of Latin America
+and Asia (see Calestani, 2012; Schaaf, 2012). Here, the relationship between different scales is
+more complicated; trends at a global scale are built from actions at the local scale but, in turn, the
+changes and tensions at the local scale reflect influences from the global scale. This resonates with
+an alternative multi-scalar understanding of wellbeing in which different scales are simultaneously
+interconnected and interacting in the production of wellbeing and of each other (Schwanen and
+Wang, 2014: 83). This sits intentionally in opposition to a conventional hierarchical approach in
+which the larger scale may influence and impact on the local but rarely vice versa (Marston et al.,
+2005).
+
+As intimated above, research attention to the complexities of scale and place has mostly focused
+on how different scales interact in shaping subjective wellbeing. This work provides important and
+critical insights on multi-scalar considerations beyond the immediate neighbourhood or
+community. First, comparison across very different settings exposes cultural factors that can affect
+the extent to which subjective wellbeing or happiness is expressed or even valued. Secondly, there
+is an important policy debate about whether relative inequality and social comparison is or is not
+more important than absolute levels in measuring determinants of subjective wellbeing. A multi-
+scalar approach demands greater specification of which population groups and which scales
+comparison is most appropriately made. While a focus on community wellbeing tends to examine
+relative inequality locally within the neighbourhood, Ballas and Dorling (2013) suggest it is
+comparison across the nation-state that is crucial. Third, the determinants identified as the most
+important for subjective wellbeing may vary across space and across time. Spatially informed
+research using large European data-sets aimed to identify key influences on subjective wellbeing
+for a range of macro-scale factors. An important result was that whether the absolute or the
+relative value in income and other indicators had greater influence on subjective wellbeing varied
+across different regions and countries (Aslam and Corrado, 2012). This study highlights that
+particular macro-political, economic and historical trajectories of a given setting are highly
+influential for understanding territorial subjective wellbeing. These kinds of studies, working with
+large data-sets, both emphasise the complexities in developing and evaluating policy interventions
+and expose a range of issues that need consideration across different scales of governance.
+
+2.2 Directionality
+The importance of considering wellbeing as multi-scalar counters an emerging new mainstream
+approach within the wellbeing literature. In this, wellbeing, and particularly subjective wellbeing,
+is presented as, first, resulting from internal processes (e.g. mind-set, attitude, personality) rather
+than external influences and, secondly, as influencing other levels of wellbeing including individual
+objective wellbeing(e.g. indicators of ‘success’). This reversal of directionality in wellbeing takes its
+rationale from the work of the positive psychology movement in which psychology’s interests have
+moved away from deficient to positive mental states. While the main proponents of this approach
+flag the importance of the social and of context (see for example, Seligman, 2011), the core
+
+                                                                                                      35
+                         What is Community Wellbeing? | September 2017
+
+argument is that positive thinking, positive attitudes or ‘optimism’ can be learnt and taught. This,
+in turn, impacts on other aspects of individual wellbeing. Since the rise of the positive psychology
+movement, there has been an explosion of self-help books for happiness associated with success
+and ‘get[ting] the life you want’ (Lyuborminsky, 2011) or ‘fuel[ling] success and performance at
+work’ (Achor, 2010) alongside an equally marked increase in practices and courses to improve the
+inner self. Perhaps most notable of these is the rapid growth of interest in mindfulness. The
+redirection of intellectual and popular attention to the inner self rather than the external social
+context may also be associated with a redirection of both private and public resources. In a model
+in which the primary attention is given to the inner self, community wellbeing is positioned as an
+outcome of individualised processes. In the more extreme versions of the mindfulness ideology,
+the path to individual wellbeing is to escape the influence of the social altogether, that to escape
+the influence of other people, which leaves community wellbeing largely irrelevant. This shift to a
+self-help wellbeing may represent ‘new opportunities for human fulfilment, more (cost) effective
+policy impact through ‘behaviour change’, and more ‘people-centred’ policy’ or a ‘smokescreen
+for austerity or simple marketing ploy’ with ‘the potential to depoliticise by shifting attention from
+the level and quality of welfare provision to emotions and the self’ (White, 2017: 1). Whichever it
+is, something important is happening here in terms of repositioning the place of the social and of
+the community. White (2017) describes a widespread cultural anxiety which she diagnoses as
+resulting from the erosion of the value of social aspects of our lives. Whippman (2016) offers a
+similar critique, amassing the substantial evidence on the importance of the social to human
+wellbeing alongside a critique of the move to retreat and isolationism characteristic of some of the
+popular, contemporary inward-looking practices.
+
+The policy implications of an inward-looking wellbeing are also differently positioned to the more
+conventional approaches in which wellbeing is at the centre of a hierarchy of scales. If the
+important site for wellbeing is the inner self, then the important site for intervention is the same.
+Friedli and Stearn (2015) critique what they describe as a move from welfare to wellbeing in which
+those unemployed in the UK are obliged to attend courses for attitude training. This policy is
+underpinned by an assumption that it is only a lack of inner positivity that prevents securing a job.
+Again, in these forms of inward-looking wellbeing, it is less than clear what the form, position or
+role for any assessment of community wellbeing might be, other than to document territorial
+success or otherwise in effective influence over individual behaviours.
+
+2.3 Inter-subjectivity, Relationality, Assemblage
+The majority of approaches to defining and measuring community wellbeing have, at their core, an
+emphasis on individual wellbeing. One important criterion for individual wellbeing consistently
+emerges as experiencing good quality social relationships. Where community wellbeing is founded
+and built up from individual assessment, relationship is captured in terms of individual networks,
+numbers of significant associations or individual membership of local organisations. Similarly,
+individuals can be asked to rate collective and relational entities such as trust or belonging,
+reciprocity, social integration or neighbourhood cohesion which are then aggregated to provide
+community and contextual measures of social aspects of the area (Helliwell and Wang, 2010;
+
+                                                                                                   36
+                         What is Community Wellbeing? | September 2017
+
+Uphoff et al., 2013). However, a significant tranche of contemporary social theorisation of identity
+and everyday being as inherently relational is ignored in the dominant approach that positions
+each individual as an autonomous unit (see for example, Donati and Archer, 2015; Gergen, 2009).
+The development of measurable indicators for individual wellbeing and their aggregation to
+describe community wellbeing is premised on a very particular and rather limited understanding
+of subjectivity which ignores how our very being is shaped through how we live collectively, that is
+socially and interactively.
+
+There are a number of variants of social theory that describe the person as relational and as
+interdependent, rather than independent and autonomous. Interdependency and relationality are
+terms that reference our connections not only with other people but also with all aspects of the
+external environment - physical or material, discursive, cultural, historical, affective, social and so
+forth. Here we will discuss three engagements with the human as intrinsically relational: inter-
+subjectivity; relationality more widely and assemblage.
+
+Inter-subjectivity
+It is a truism to say that humans are first and foremost social. The large bodies of literature on our
+processes of socialisation, on culture and social mores and on historical change, all attest to how
+we exist and act as social entities. The core business of the social sciences is, to a large extent, the
+exploration of the interface of the individual with their interior and exterior worlds and has been
+expressed through a range of debates including questions of structure and agency, group
+behaviour, identity formation, processes of social change, nature and culture, objective and
+subjective and so forth. And these debates are evident in different approaches to wellbeing and
+particularly to community or collective wellbeing. The introduction of the concept of inter-
+subjectivity refers to the ways in which human interaction informs our internal (e.g. empathy) and
+external (e.g. culture) worlds. As such, the meanings each of us gives to our experiences and,
+indeed, all knowledge we hold of the world, is not the product of an individual set of senses and
+cognitions but built inter-subjectively through our relations with other, mediated through our
+interactions, involving a reciprocity of perspectives and informed by our specific social and cultural
+reference points in the world (Anderson, 2008). The term also draws attention to a range of what
+must be understood as public resources through which we make meanings, including concepts
+and language. An explicit expression of inter-subjective processes is the ways in which infants
+develop through imitation. Daniel Stern extended insights from his work on child development
+and inter-subjectivity to argue for an inter-subjective, narrative self (Stern, 1985, 1998). An
+alternative ‘inter-subjective’ model of wellbeing is illustrated in Figure 8, in which no individual
+wellbeing exists without reference to community or collective wellbeing and influences; wellbeing
+is always an effect of interaction with others in particular times and places.
+
+
+
+
+                                                                                                     37
+                                                 What is Community Wellbeing? | September 2017
+
+Figure 8. Inter-subjectivity and community wellbeing
+
+
+
+
+                                                                                                 38
+                          What is Community Wellbeing? | September 2017
+
+Measuring wellbeing as inherently inter-subjective is challenging and may in part explain why
+wellbeing practitioners avoid trying. There is one exception to this blanket neglect of inter-
+subjective theories within quantitative studies of community wellbeing. Lee and Kim (2016)
+critique existing dominant approaches to assessments of community wellbeing based on
+subjective and individual wellbeing (IWB) as,
+
+       ‘mainly focused on the individual and are unable to provide an accurate assessment of
+       CWB. While a community is certainly a collection of individuals, it is also more than the
+       simple sum of individuals. IWB can give some indication of the level of CWB, but they are
+       not identical. On a practical level, local governments can take note of subjective well-being,
+       happiness, or life satisfaction levels of individuals to assess the presence of problems, but
+       these indicators do not give direction to what areas the local government can or should
+       focus on improving. Second, community indicators mostly offer objective information and
+       lack subjective information. We acknowledge that objective conditions and resources are
+       important ingredients for CWB, but equally important is the community’s assessment of
+       these resources and how they are being used.’ (Lee and Kim, 2016: 17)
+
+Lee and Kim (2016) present an approach to inter-subjective community wellbeing (IS-CWB)
+alongside individual wellbeing (IWB) and community wellbeing (CWB). They also propose that
+policy makers should give greater weight to the CWB measures than IWB. The pragmatic mode of
+capturing IS-CWB is to make a distinction in measurement between satisfaction (individual
+wellbeing) and evaluation (intersubjective community wellbeing) in relation to aspects of
+community life. They use an example of traffic conditions to illustrate the distinction between
+objective provision, subjective satisfaction and intersubjective evaluation:
+    ‘I may be dissatisfied with the level of traffic in my district, but at the same time I can be aware
+    that the reason there is congestion in my district is because it is a desirable place to live. This is
+    a relatively more objective way of thinking, because I can recognise the congestion as a given
+    community parameter. At the same time, I can recognise that in comparison to other districts,
+    my district is making adequate efforts for dealing with traffic congestion …. My satisfaction
+    with the traffic situation can be different from my evaluation of it. We call the former (ie
+    satisfaction) subjective CWB and the latter (i.e. evaluation) intersubjective CWB.’ (Lee and Kim,
+    2016: 20).
+Whilst the introduction of new terminology, not to mention the particular use of existing
+terminology, seems to confuse further, the distinction between satisfaction and evaluation offers
+a useful practical solution to addressing a complex issue. However, the mobilisation of inter-
+subjectivity is still based on the reports of the individual subjective respondent. The sense of an
+inter-subjective or relational identity remains elusive. The relationships of objective and subjective
+wellbeing, individual and community including the inter-subjective category are represented in
+Figure 9. Conceptualising the individual self as inter-subjective allows for a separate and
+autonomous self, but one that is dependent on the influence of others. The next section envisages
+the self as even more interconnected, challenging us to consider further how we can capture the
+experiences of ‘thinking together’ or ‘feeling together’.
+
+                                                                                                       39
+                         What is Community Wellbeing? | September 2017
+
+
+
+
+Figure 9. Capturing inter-subjective community wellbeing (Lee and Kim, 2016: 19)
+
+                                         Community
+
+
+
+
+Relationality
+A similar mode of trying to capture the collective as more than the sum of the individual parts is
+offered by other schema. Approaches emphasising place-based approaches to community and
+collective wellbeing argue that a relational approach in which different domains fully intersect
+enriches understanding and intervention for community wellbeing (see Fleuret and Atkinson,
+2007; Winterton et al., 2014). In psychology, Isaac Prilleltensky has posited three sites of wellbeing
+or, in his terminology, ‘wellness’, the personal, the relational and the collective, extended with
+attention to concerns of power, oppression and liberation (2008; 2012):
+         ‘Wellness entails the simultaneous fulfillment of the three types of needs. Personal needs
+         (e.g., health, self-determination, meaning, spirituality, and opportunities for growth), are
+         intimately tied to the satisfaction of collective needs such as adequate health care,
+         environmental protection, welfare policies, and a measure of economic equality; for
+         citizens require public resources to pursue private aspirations and maintain their health…..
+         The third side of wellness concerns relational needs. Individual and group agendas are
+         often in conflict. Indeed, like power, conflict is immanent in relationships. To achieve
+         wellness, then, I claim that we have to attend to relationality as well. Two sets of needs are
+
+                                                                                                    40
+                          What is Community Wellbeing? | September 2017
+
+       primordial in pursuing healthy relationships among individuals and groups: respect for
+       diversity and collaboration and democratic participation. Respect for diversity ensures that
+       people’s unique identities are affirmed by others, while democratic participation enables
+       community members to have a say in decisions affecting their lives’ (Prilleltensky, 2008:
+       122-123)
+
+Prilleltensky’s three sites of what he terms ‘wellness’ each has equal status and equal inter-
+dependence. White (2017) endorses this attention to the inter-dependency of different sites as
+strongly resonating with her empirically grounded field studies across countries in both the global
+south and north. In her words:
+         ‘Wellbeing is understood as arising from the common life, the shared enterprise of living in
+         community – in whatever sense – with others. Relationships thus form a central focus, as
+         both the means through which (psychological, symbolic, social and material) goods are
+         distributed and met, and as intrinsic to the constitution and experience of wellbeing.
+         Subjective perceptions are anchored in material and relational contexts, producing a
+         sense……of ‘life within limits’’ (White, 2017: 8).
+
+All of the wellbeing schemes, individual or community, flag the importance of social relationships.
+This body of work is doing something that is distinctive and different from the established
+mainstream in important ways. Where there is a primary emphasis on the individual, individual
+social associations, individual social networks, the relationships are positioned as a resource for
+individual wellbeing, that is, as primarily instrumental to the independent, autonomously acting
+individual to realise their capacities or their potentialities. Here, relations are very different in that
+relationality is inherent to who the individual is. As White puts it, drawing on the influential work
+on relational being by Kenneth Gergen (2009), ‘This flips the switch, as it were, from seeing
+individuals as forging relationships, to viewing (multiple) relationships as forging individuals.’
+(White, 2017: 9).
+
+Assemblage
+A third variant of relational thinking offers a way of conceptualising how multiple relationalities,
+that is with people, structures, affects, materiality, places, other life forms and so forth, may
+combine to be intrinsically generative of identity, of stability, of change and of both individual and
+community wellbeing. Theorists such as Deleuze and Guattari (1987) and Delanda (2016) have
+elaborated the concept of the assemblage, the coming together of diverse aspects of life in
+particular times and spaces such that all are equal participants in the assemblage. In this, each
+moment constitutes and is constituted by a particular assemblage and as such daily life is
+intrinsically unstable. However, multiple processes tend towards repetitive practices and
+assemblage, the repertoires of everyday habit and, as such, generate stability and predictability.
+The approach, however, allows for disruption, degeneration or transformation and the
+regeneration of new arrangements and habits for better or worse. The introduction of time as an
+important part of an assemblage includes historical trajectories and enables consideration of the
+ways in which inequalities are reproduced both structurally and affectively. Whilst this complex
+
+                                                                                                        41
+                        What is Community Wellbeing? | September 2017
+
+approach is not easy to operationalise into a monitoring system, it does provide ways of
+conceptualising multiple entry points at which intervention may shift, destabilise and reassemble
+the generative processes of individual or community wellbeing (Atkinson and Scott, 2015). The
+assemblage is most often engaged through qualitative and ethnographic methods. For example,
+research understanding the constellations of places that are restorative or enhancing in relation to
+wellbeing (see Conradson, 2005) has been promoted through the geographical concepts of
+therapeutic landscapes (Gesler, 1992) and spaces (Williams, 2007). While the focus of such work is
+primarily on the individual and subjective wellbeing, the interaction with place is two way,
+relational and comprehensive and as such effectively constitutes an assemblage (Duff, 2015).
+
+2.4 Temporalities of Community Wellbeing
+The previous section started to bring issues of temporality into considerations of community
+wellbeing. Strangely, despite the avowed intent of schemes for community wellbeing to monitor
+performance and progress, very few explicitly include any conceptualisation of how community
+wellbeing may relate to time.
+
+Sustainability
+One of the earliest engagements in the UK with the current renewed interest in wellbeing was by
+DEFRA (the Department for Environment, Food and Rural Affairs). DEFRA explicitly asked whether
+wellbeing might serve as a useful concept in negotiating the tensions between policies for
+environmental sustainability and those for economic growth (see nef, 2005). The importance of
+sustainability was thus at the heart of any consideration of wellbeing, and wellbeing in turn, was
+viewed as inseparably connected with the twin drivers for a healthy future economy and a healthy
+future environment. Current frameworks for wellbeing give little explicit attention either to
+sustainability or to the temporal frameworks within which wellbeing might be amenable to
+consolidation or change. Two exceptions are the OECD framework (Figure 10) for measuring
+wellbeing and the Happy City Framework which both position sustainability as a primary
+dimension. The Happy City formulation references sustainability as progress towards
+environmental sustainability in terms of CO2 emissions, local recycling and energy consumption.
+By contrast, the OECD framework references sustainability as the continued availability of key
+resources, viewed as forms of capital (social, human, natural and economic) which result from the
+community wellbeing and in turn support it in a continuous feedback loop. Whilst other
+frameworks may nod to sustainability in passing, OECD appears to be one of the few that continue
+to formally build this into their understanding of community wellbeing. The latest variant of global
+development goals are reformulated as ‘sustainable development goals’ encouraging a renewed
+interest in the meaning and processes that inform sustainability, despite policy trends in the
+opposite direction.
+
+
+
+
+                                                                                                 42
+                         What is Community Wellbeing? | September 2017
+
+Figure 10. The OECD framework for measuring well-being
+
+
+
+
+The distinction made in the psychological literature between hedonic and eudaimonic wellbeing,
+the wellbeing from pleasure or meaning and purpose respectively, is of note in this regard.
+Achieving an acceptable and adaptive level of wellbeing requires both. However, there is debate
+about how these relate to one another, how much of each is optimal, which is dominant and what
+the implications are of the different forms at individual level for wider considerations such as
+community wellbeing. Some have argued that eudaimonic wellbeing will always override the
+short-term gains of pleasure (see for example Muirhead’s study of environmental volunteerism,
+2012). However, psychologists describe a consistent and robust preference in human subjects for
+smaller, immediate rewards over larger, but deferred, rewards. If hedonic wellbeing consistently
+dominates eudaimonic wellbeing, there are longer term costs for both individuals, communities
+and even the planet. The pursuit of hedonic wellbeing is resource depleting and unsustainable,
+especially when pleasure is obtained through substance use, over-spending etc. Just as this is
+unsustainable for individuals, so it is for communities where ‘gig’ and party economies mean that
+places suffer net costs (e.g. relatively higher levels of ill-health, incivility, and maintenance bills).
+
+                                                                                                       43
+                        What is Community Wellbeing? | September 2017
+
+Carlisle et al. (2012) argue that it is modern culture, characterised by the consumerism of
+contemporary capitalism, which promotes and values hedonic wellbeing over the longer term
+gains of meaning and purpose. In doing so, they explicitly include sustainability as a domain of
+collective wellbeing. The perils of an unsustainable lifestyle are regularly aired through
+environmental warnings, economic crises and intra-national and inter-national conflicts. The
+tensions between these two expressions of wellbeing can be seen to play out locally, where local
+governments may favour ‘quick wins’ over longer-term strategies for lasting improvements. If, on
+the other hand, eudaimonic wellbeing through meaning and purpose became the primary policy
+goal, overriding the pursuit of immediate pleasure, planning for the future and the sustainable
+allocation of resources become the default processes and outcomes. Consistent with Cresswell’s
+(2014) definition of places as spaces endowed with meaning, at the level of community a
+eudaimonic approach explicitly aims to create places with purpose where heritage, culture,
+geography and/or industry define the actions of people in place are associated with more resilient
+economies and with greater capacity to withstand setbacks as they play out over time.
+
+Foregrounding sustainability, or temporal processes more generally, is important to
+conceptualising and thinking about how to monitor community wellbeing. Thinking about
+temporal sequences draws attention to a range of local conflicts and interests in the allocation of
+resources and the benefits to wellbeing. The Happy City recognises this through their emphasis on
+both sustainability and equality alongside the city conditions. First, how benefits to wellbeing are
+distributed and how this distribution changes over time is an important aspect of monitoring
+community wellbeing. Secondly, as the sustainability agenda makes clear, wellbeing gains for the
+community should not be at the cost of wellbeing of future communities and, as such, more
+attention is needed to questions of inter-generational community wellbeing.
+
+Inter-generational relations
+Inter-generational community wellbeing has

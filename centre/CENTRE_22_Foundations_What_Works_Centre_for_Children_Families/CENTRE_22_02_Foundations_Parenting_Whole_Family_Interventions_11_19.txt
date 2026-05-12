@@ -1,0 +1,2207 @@
+December 2025 | Report
+
+
+
+
+A mixed-methods
+systematic review
+PARENTING AND WHOLE-FAMILY
+INTERVENTIONS FOR FAMILIES
+WITH MULTIPLE & COMPLEX
+NEEDS WITH CHILDREN & YOUNG
+PEOPLE 11 TO 19
+
+
+
+                         foundations.org.uk
+Authors
+Lisa Jones*, Reader in Public Health, Faculty of Health, Innovation, Technology and Science and
+Public Health Institute, Liverpool John Moores University
+
+Dr Jane Harris*, Research Fellow, School of Public and Allied Health and Public Health
+Institute, Liverpool John Moores University
+
+Menna Abdelgawad, Research Support Assistant, Faculty of Health, Innovation, Technology
+and Science and Public Health Institute, Liverpool John Moores University
+
+Alice Booth-Rosamond, Research Support Assistant, Faculty of Health, Innovation, Technology
+and Science and Public Health Institute, Liverpool John Moores University
+
+Emily Smith, Research Assistant, Faculty of Health, Innovation, Technology and Science and
+Public Health Institute, Liverpool John Moores University
+
+Ellie McCoy, Senior Research Fellow, School of Nursing and Advanced Practice and Public
+Health Institute, Liverpool John Moores University
+
+Dr Emma Ashworth, Reader in Child and Adolescent Mental Health, School of Psychology,
+Liverpool John Moores University
+
+Professor Zara Quigg, Professor in Behavioural Epidemiology and Director of the World Health
+Organization Collaborating Centre for Violence Prevention, School of Public and Allied Health and
+Public Health Institute, Liverpool John Moores University
+
+*Joint lead authors
+
+Acknowledgments
+We would like to thank the experts who participated in the Advisory Group meeting. We are
+grateful for their help in shaping our emerging findings. We would also like to thank colleagues
+from Foundations, the national What Works Centre for Children & Families for its support
+throughout the project.
+
+Funding and competing interests
+Foundations provided funding to Liverpool John Moores University to carry out this systematic
+review. Foundations is funded by the Department for Education, England.
+
+About Foundations, the national What Works Centre for
+Children & Families
+Foundations, the national What Works Centre for Children & Families, believes all children should
+have the foundational relationships they need to thrive in life. By researching and evaluating the
+effectiveness of family support services and interventions, we’re generating the actionable evidence
+needed to improve them, so more vulnerable children can live safely and happily at home with the
+foundations they need to reach their full potential.
+                                                 2
+About Liverpool John Moores University
+Liverpool John Moores University is a distinctive, unique institution, based in the Liverpool City
+Region but with a global presence. The University works with the people of the city of Liverpool
+and supports communities nationally and globally to make a difference to people’s lives. The
+University takes a multi-disciplinary approach to population health research, and we work in
+partnership with health services, local authorities, judicial bodies, environmental services, and
+community groups to influence service design, delivery and policy.
+
+
+
+
+                                                 3
+CONTENTS
+Glossary of terms/Abbreviations & acronyms ............................................................ 5
+
+Plain language summary ............................................................................................ 8
+
+Executive summary .................................................................................................. 10
+
+Main report .............................................................................................................. 13
+ Introduction ................................................................................................................................... 13
+ Objectives ....................................................................................................................................... 16
+ Methods .......................................................................................................................................... 17
+ Key findings ....................................................................................................................................26
+ Discussion .....................................................................................................................................119
+
+Bibliography ........................................................................................................... 125
+
+
+
+
+For appendices to this review please go to: https://foundations.org.uk/wp-content/uploads/2025/12/appendices-
+systematic-review-parenting-through-adversity-11-18-practice-guide.pdf
+
+
+
+                                                                          4
+GLOSSARY OF TERMS/ABBREVIATIONS &
+ACRONYMS
+
+Abbreviation /
+                                                   Description
+acronym / terms
+
+ADHD              Attention Deficit Hyperactivity Disorder
+
+AF-CBT            Alternative for Families – CBT
+
+ASD               Autism Spectrum Disorder
+
+BSFT              Brief Strategic Family Therapy
+
+BT-IHFS           Boys Town In-Home Family Services
+
+CASP              Critical Appraisal Skills Programme
+
+CBCL              Child Behaviour Checklist
+
+CI                Confidence Interval
+
+CLUSTER           Citations, Lead authors, Unpublished materials, Scholar searches, Theories,
+                  Early examples, and Related projects
+
+CTS               Conflict Tactics Scale
+
+CYP HR QoL        Children and Young People's Health-Related Quality of Life
+
+DSM               Diagnostic and Statistical Manual of Mental Disorders
+
+EBFT              Ecologically Based Family Therapy
+
+EOT               Enhanced Outpatient Treatment
+
+FCU               Family Check Up
+
+FFP               Functional Family Parole
+
+FFT               Functional Family Therapy
+
+
+
+                                           5
+Abbreviation /
+                                                  Description
+acronym / terms
+
+FG-CBI            Family Group Cognitive Behavioural Intervention
+
+FTI               Family Talk intervention
+
+GRADE             Grading of Recommendations Assessment, Development and Evaluation
+
+GRADE-CERQual     Confidence in the Evidence from Reviews of Qualitative Research
+
+I-FAST            Integrated Families and Systems Treatment
+
+ITT               Intention to treat
+
+LGBTQ             Lesbian, Gay, Bisexual, Transgender, Queer
+
+LTC               Let’s Talk about Children
+
+MAU               Management As Usual
+
+MDFT              Multidimensional Family Therapy
+
+MFT               Multifamily Therapy
+
+MMAT              Mixed Methods Appraisal Tool
+
+MST               Multisystemic Therapy
+
+MST-CAN           Multisystemic Therapy for Child Abuse and Neglect
+
+MVPP              Multisite Violence Prevention Project
+
+NRSI              Non-Randomised Studies of Interventions
+
+NVR               Non-Violent Resistance
+
+OCD               Obsessive-Compulsive Disorder
+
+ODD               Oppositional Defiant Disorder
+
+PMTO              Parent Management Training Oregon
+
+PRISMA            Preferred Reporting Items for Systematic Reviews and Meta-Analyses
+
+
+                                             6
+Abbreviation /
+                                                 Description
+acronym / terms
+
+PSP               Positive Systemic Practice
+
+RCT               Randomised controlled trial
+
+REML              Restricted Maximum Likelihood
+
+RoB               Risk of bias
+
+SB-PFT            Scene-Based Psychodramatic Family Therapy
+
+SDQ               Strengths and Difficulties Questionnaire
+
+STRIVE            Support to Reunite Involve and Value Each other
+
+STTP              Standard Teen Triple P
+
+TAU               Treatment As Usual
+
+TIDieR            Template for Intervention Description and Replication
+
+UC-FT             Usual Care—Family Therapy
+
+WHO               World Health Organization
+
+YSR               Youth Self Report
+
+
+
+
+                                           7
+PLAIN LANGUAGE SUMMARY
+What is this review about?
+This review looks at parenting and whole-family interventions that support families facing multiple
+and complex challenges, such as poverty, mental health issues, substance use, or involvement with
+children’s services. It focuses on families with children and young people aged 11 to 19. Findings
+from this review will inform the development of a Practice Guide on parenting and whole family
+interventions for families with multiple and complex needs with children aged 11 to 19. This will
+form part of a set of Practice Guides aimed at supporting the implementation of the Children’s
+Social Care National Framework. The Independent Review of Children's Social Care recommended
+the National Framework to establish the purpose, principles, and outcomes of the children’s social
+care system.
+
+
+What is the aim of the review?
+The aim was to find out whether these interventions work, who they work for, how they work, how
+they are delivered in practice, and what parents and carers think about them.
+
+
+What studies are included?
+The review included 57 studies that tested how well the interventions worked and 59 studies that
+looked at how interventions were delivered. Most of the studies were from outside the UK, but we
+included nine UK-based studies that explored parents’ and carers’ views of parenting and whole-
+family interventions.
+
+
+What are the main findings of the review?
+The review found that parenting and whole-family interventions can help improve outcomes for
+families with multiple and complex needs, but the effects are generally small and vary depending
+on the outcome. The strongest evidence was for reducing parenting stress and improving young
+people’s emotional wellbeing (such as anxiety or low mood). There was less consistent evidence
+that these programmes reduce harsh parenting or behaviour problems like aggression or defiance.
+
+Some types of interventions worked better for certain families. For example, parent training
+showed slightly stronger effects than family therapy for young people with behavioural problems. A
+few specific programmes, such as MST-CAN (Multisystemic Therapy for Child Abuse and Neglect),
+showed promising results for families involved with children’s services.
+
+The way interventions are delivered also matters. Strong relationships between families and
+practitioners, cultural sensitivity, and flexible formats (like online or home-based sessions) helped
+families stay engaged. However, many services may struggle to deliver these interventions well
+
+                                                  8
+without the right support, such as staff training, supervision, and joined-up working across
+agencies.
+
+Finally, the review found that many studies didn’t report enough information about different
+groups of families, such as those with disabilities, from minoritised ethnic backgrounds, or with
+different family structures. This lack of information on different groups of families makes it harder
+to know who benefits most and how to make interventions more inclusive.
+
+
+What do the findings of the review mean?
+These interventions can make a positive difference, but they are not likely to be a quick fix. Support
+needs to be tailored to each family’s situation, and services need to be ready and well-supported to
+deliver them. More UK-based research is needed to understand what works best in local contexts,
+and future interventions should do more to include and reflect the needs of all families.
+
+
+
+
+                                                  9
+EXECUTIVE SUMMARY
+Introduction
+This systematic review examined the effectiveness, implementation and acceptability of parenting
+and whole-family interventions for families with complex and multiple needs, focusing on children
+and young people aged 11 to 19. In line with the WHO and Foundations, we defined parenting
+interventions as structured sets of activities or services directed at parents and caregivers to
+improve parent-child interactions and the overall quality of parenting, with the aims of reducing
+maltreatment and harsh parenting, enhancing the parent-child relationship, and preventing poor
+parent mental health and child emotional/behavioural problems. Within this, we distinguished
+between behavioural, parent-focused programmes (skills-based, grounded in behavioural/social
+learning theory) and therapeutic, whole-family approaches (systemic/family-therapy based,
+involving multiple family members and family relationships as the target of change). The review
+addressed five research questions (RQs) exploring what works, for whom, how and why,
+implementation barriers and enablers, and user perspectives.
+
+
+Objectives
+The review aimed to:
+
+   •   Assess the effectiveness of parenting and whole-family interventions (RQ1)
+   •   Identify differential effects across population groups (RQ2)
+   •   Explore which intervention components and practice elements are associated with success
+       (RQ3)
+   •   Understand the barriers and enablers to implementation (RQ4)
+   •   Capture the views of parents and carers on the acceptability and usefulness of interventions
+       (RQ5).
+
+
+Methods
+A mixed methods approach was used, combining narrative synthesis, meta-analysis, and
+qualitative thematic analysis. The review included:
+
+   •   57 studies of 35 unique trials for the review of effectiveness (RQ1-RQ3)
+   •   59 studies for the review of implementation (RQ4)
+   •   Nine UK-based studies for the review of acceptability (RQ5).
+
+Eligibility criteria focused on families with complex needs and children aged 11-19 years old, in
+high income countries. Studies were appraised using Cochrane RoB2, ROBINS-I, MMAT, CASP
+and GRADE CERQual tools.
+
+
+
+                                                 10
+Key findings
+The review found that parenting and whole-family interventions for families with multiple and
+complex needs can lead to meaningful, though generally modest, improvements in outcomes for
+both parents and young people aged 11 to 19. The strongest evidence was for reductions in
+parenting stress, with a moderate and statistically significant effect observed across studies.
+Interventions also showed a small but significant improvement in internalising behaviours among
+children and young people. Improvements in negative parenting practices were also evident,
+though the effect size was smaller. Effects on externalising behaviour problems and positive
+parenting behaviours were smaller and not statistically significant. When internalising and
+externalising outcomes were combined, the overall effect was moderate to large, though this
+finding was accompanied by high heterogeneity, suggesting variability in how interventions work
+across different contexts. There was some evidence that effectiveness varied by population. Parent
+training programmes appeared to have slightly stronger effects than family therapy models for
+adolescent behavioural problems. Multisystemic Therapy for Child Abuse and Neglect (MST-CAN)
+showed particular promise for families involved with child welfare services, while some
+interventions targeting families with parental depression demonstrated short-term benefits.
+
+The implementation findings highlighted the importance of context and delivery. There was high
+confidence that a strong therapeutic alliance, characterised by empathy, consistency, and non-
+judgement, was central to engaging families. Organisational readiness, including supportive
+policies and interagency collaboration, was also critical, as was the provision of ongoing training
+and reflective supervision to support staff confidence and fidelity. Moderate confidence was placed
+in the importance of cultural adaptation, hybrid delivery formats, practitioner characteristics, and
+leadership. However, there was lower confidence in the role of group delivery, manualisation,
+information systems, and broader ecological system factors, due to limited or inconsistent
+evidence.
+
+From the perspective of parents and carers, the acceptability of interventions was strongly linked to
+the quality of relationships with facilitators. Trusting, respectful, and non-judgemental
+relationships were seen as essential for engagement. Parents also reported that interventions
+helped improve communication within the family and increased their confidence in managing their
+child’s behaviour. There was moderate confidence in the benefits of group delivery and flexible
+formats, though complex family needs and life circumstances could present barriers to sustained
+engagement.
+
+
+Recommendations and next steps
+The findings of this review highlight several important considerations for the design, delivery, and
+evaluation of parenting and whole-family interventions for families with multiple and complex
+needs. The following key messages and recommendations are drawn from the evidence:
+
+   •   Parenting and whole-family interventions can deliver benefits, but effects are
+       modest and vary by outcome. The strongest evidence was for reducing parenting stress
+       and internalising behaviours among children and young people. The effects on
+
+                                                 11
+        maltreatment (including harsh parenting), externalising behaviours and positive parenting
+        were smaller, inconsistent or not statistically significant. This suggests that while
+        interventions can be beneficial, expectations around impact should be realistic and
+        outcomes should be monitored over time.
+    •   One size does not fit all. Families with multiple and complex needs are highly
+        heterogeneous. The severity, persistence and interaction of adversities, as well as contextual
+        factors such as criminal justice involvement or parental mental health, likely influence how
+        families engage with and benefit from interventions. Future commissioning and delivery
+        should prioritise flexible, needs-led approaches that can be tailored to different family
+        profiles and levels of risk.
+    •   Relational approaches matter. Across both the effectiveness and implementation
+        evidence, the quality of relationships between practitioners and families emerged as a
+        critical factor. A strong therapeutic alliance, characterised by empathy, consistency and
+        non-judgement, was central to engagement and perceived usefulness. Interventions that are
+        culturally responsive, trauma-informed and delivered flexibly are more likely to be
+        acceptable and effective
+    •   Implementation support is essential. Even interventions with a robust evidence base
+        may fail to achieve their intended outcomes without adequate implementation
+        infrastructure. Organisational readiness, structured training, reflective supervision, and
+        interagency collaboration were all identified as key enablers of fidelity and sustainability.
+        Local authorities and service providers should ensure that these supports are in place when
+        adopting or scaling interventions.
+    •   Equity and tailoring need more attention. Limited reporting of PROGRESS-Plus 1
+        characteristics and minimal subgroup analyses restricted our understanding of who
+        benefits most from parenting and whole-family interventions. This limited reporting is
+        particularly concerning given the overrepresentation of marginalised groups in child
+        welfare and early help systems. Future programmes should embed equity-focused design
+        and evaluation principles, including the routine collection and analysis of disaggregated
+        data, to ensure interventions are inclusive, responsive, and effective for all families.
+    •   More UK-based effectiveness research is needed. While the review prioritised UK-
+        based qualitative studies for implementation and acceptability, the quantitative evidence
+        base was predominantly international. Only a small number of UK-based RCTs were
+        identified, which limits the generalisability of the effectiveness findings to UK policy and
+        service contexts. Future research should prioritise UK-based trials and evaluations that
+        reflect the complexity of real-world service delivery.
+
+
+
+
+1 Place of residence, Race/ethnicity/culture/language, Occupation, Gender/sex, Religion, Education, Socioeconomic
+
+ status, and Social capital (PROGRESS) Plus.
+
+                                                         12
+MAIN REPORT
+Introduction
+Background and policy context
+Policy reforms
+Recent reforms to the children’s social care system include the introduction of the Children’s Social
+Care National Framework (Department for Education, 2023) and the integration of early help and
+child-in-need services into a single, multidisciplinary Family Help model. Parenting and whole-
+family interventions are central to this model, sitting within the Family Help tier delivered by local
+authority-led, multi-agency teams. Within this setting, parenting and whole-family interventions
+play an important role in strengthening family functioning, improving parenting capacity and
+preventing escalation to statutory care. Findings from this review will inform the development of a
+Practice Guide to support the implementation of evidence-based parenting and whole-family
+interventions in local authority-led services.
+
+Why focus on families with multiple and complex needs?
+Families with multiple and complex needs are defined as those facing two or more severe,
+interacting difficulties, including:
+
+   •   Poverty and material deprivation or financial hardship
+   •   Poor parental mental or physical health
+   •   Substance misuse
+   •   Domestic abuse and family conflict
+   •   Parenting difficulties and child safeguarding or maltreatment concerns
+   •   Housing problems and homelessness
+   •   Criminal justice involvement
+   •   Social isolation and lack of support networks.
+
+(Bevington et al., 2023; Cordis Bright, 2024; Davidson et al., 2012)
+
+These adversities may be persistent and cumulative, in that they often span generations of families
+(Davidson et al., 2012). These families typically require support from multiple professionals, often
+across different organisations, and this can lead to fragmented or crisis-driven care, duplication of
+care and overlooked needs (Piroddi et al., 2025). These adversities often co-occur with high levels
+of parenting stress, inconsistent discipline and harsh parenting practices. For children growing up
+within these families, together these factors increase the risk of experiencing maltreatment and
+other safeguarding concerns, behavioural difficulties and poor educational outcomes. Parenting
+and whole-family interventions aim to directly target these mechanisms by improving parenting
+capacity, strengthening family functioning and addressing parental wellbeing.
+
+
+                                                  13
+What are parenting and whole-family interventions?
+Consistent with the World Health Organization (WHO) guidelines (2022) on parenting
+interventions and Foundation’s practice definitions, parenting interventions are a structured,
+manualisable set of activities or services offered to parents/caregivers, with the objective of
+improving parent-child interactions and the overall quality of parenting a child receives. A whole-
+family approach involves both children and parents in a family-led strategy aimed at fostering a
+safe, supportive, and stable environment (Asmussen et al., 2017; National Center for Parent,
+Family and Community Engagement, 2015).
+
+Parenting and whole-family approaches encompass a range of behavioural and non-behavioural
+interventions designed to engage parents, children, and wider family members. Behavioural
+interventions typically focus on reshaping parenting behaviours, modelling healthy strategies,
+addressing behavioural challenges in both adults and children, and supporting parental mental and
+physical health. The ultimate goal is to enhance child outcomes and parental wellbeing. Delivery
+formats vary and may include group-based or individual sessions. Programmes often integrate
+multiple components such as professional feedback, skill-building, therapeutic support, and role-
+playing exercises (Bunting, 2004). Therapeutic, whole-family approaches involve multiple family
+members and target family relationships, communication, problem-solving and interactional
+patterns.
+
+Why focus on children and young people aged 11–19?
+While many parenting interventions focus on early childhood, given the critical
+neurodevelopmental periods in the first years of life (WHO, UNICEF & World Bank Group, 2018),
+there is increasing recognition of the need for a life-course approach that extends into adolescence
+(Sanders et al., 2022). Adolescence represents a second key developmental window, marked by the
+maturation of higher-order functions such as memory and self-regulation (Balvin & Banati, 2017;
+Graf et al., 2021). Parenting practices remain influential during this stage, with authoritative
+parenting shown to support positive adolescent-parent relationships (Liddle et al., 1998; Smetana
+& Rote, 2019).
+
+Existing evidence and gaps
+A substantial body of evidence, including numerous systematic reviews and meta-analyses,
+supports the effectiveness of parenting and whole-family interventions (Sanders et al., 2022). They
+are endorsed by global policy organisations like the WHO and have been prioritised in UK policy
+since the 2000s, both as universal and targeted interventions for families with varying levels of
+need.
+
+Most existing reviews focus on families with younger children (under 12 years) (Malmberg-
+Heimonen et al., 2024; van der Put et al., 2018; Gubbels et al., 2019; Temcheff et al., 2018) but
+they consistently report positive effects, including preventing and reducing childhood
+maltreatment (van der Put et al., 2018; Gubbels et al., 2019; Chen & Chan, 2016), enhancing
+parenting behaviour (Backhaus et al., 2023) improving parent mental health (Backhaus et al.,
+2023) and reducing child internalising and externalising behaviours (Buchanan-Pascall et al.,
+2018; Zarakoviti et al., 2021).
+
+                                                 14
+Evidence about which components of parenting interventions contribute to positive outcomes
+suggests that content and delivery may be more critical than format. Structural features of
+interventions such as duration and number of sessions show little association with effect size (Baan
+et al., 2025; Gubbels et al., 2019; van der Put et al., 2018). Components linked to better outcomes
+for curative child maltreatment interventions include building parenting skills, addressing parental
+mental health problems, providing social/emotional support and improving child wellbeing (van
+der Put et al., 2018). However, findings are not uniform. Another review of interventions to reduce
+maltreatment (Gubbels et al., 2019) found that no single component significantly contributed to
+intervention effectiveness.
+
+Previous reviews have reached different conclusions regarding whether income (Baan et al., 2025;
+Backhaus et al., 2023) and ethnicity affect the extent to which participants benefit from parenting
+interventions (Baan et al., 2025; Backhaus et al., 2023; Gardner et al., 2019; Gubbels et al., 2021).
+Furthermore, although some evidence suggests that parenting interventions may be less effective
+for fathers, most studies predominantly include mothers, and some interventions are designed
+exclusively for them (Gubbels et al., 2019).
+
+Several limitations persist in the existing literature. There is a notable gap regarding
+comprehensive reviews of parenting and whole-family interventions for adolescents. Existing
+reviews tend to focus narrowly on adolescent problem behaviours (Medlow et al., 2016; Wolfenden
+et al., 2001). Moreover, it remains unclear whether intervention models and components effective
+for younger children are equally applicable to adolescents, given their distinct developmental needs
+and family dynamics. Preliminary evidence suggests that parenting interventions can be beneficial
+during adolescence (Medlow et al., 2016; Woolfenden et al., 2001); however, a systematic synthesis
+of the evidence is needed.
+
+Contribution of this review
+Foundations commissioned a previous systematic review by Baan et al. (2025) to inform policy and
+practice for families with multiple and complex needs. The review synthesised evidence on
+parenting interventions for parents of children aged 0–10 years, finding small to moderate positive
+effects on parenting behaviours, parental mental health and child outcomes. This review, therefore,
+builds on this previous work to address a critical gap in the evidence by focusing on parenting and
+whole-family interventions for families with multiple and complex needs with children aged 11–19
+years. Few previous reviews have synthesised evidence on parenting and whole-family
+interventions for families of older children and adolescents, a distinct developmental stage in
+which parenting remains influential. Further, it examines effectiveness, implementation and
+acceptability, providing a range of insights for policy and practice.
+
+Design and aims
+This systematic review was commissioned by Foundations to explore the evidence on the
+effectiveness of different types of parenting and whole-family interventions for families with
+multiple and complex needs, including children and young people aged 11–19. The aims of this
+systematic review were to:
+
+   •   Explore and understand how programmes can be effectively targeted and delivered
+
+                                                  15
+   •   Identify what effective practice looks like
+   •   Identify barriers and enablers to successful implementation.
+
+Findings from this review will inform the development of a Practice Guide on the best-available
+evidence on parenting interventions for families with multiple and complex needs, including
+children and young people aged 11–19.
+
+
+Objectives
+The objectives of the systematic review were to address the following research questions. The scope
+of the systematic review with regards to the populations, interventions and outcomes of interest are
+described further in the Methods section.
+
+   •   What works (RQ1): How effective are different types of parenting interventions in
+       promoting good outcomes among families with multiple and complex needs, including
+       children and young people aged 11–19?
+   •   For whom (RQ2): What are the different types of parenting interventions or models, how
+       are they defined, and which models are effective for different populations of children and
+       young people aged 11–19?
+   •   How and why (RQ3): What practice elements and intervention components are
+       associated with successful interventions with this population of parents, carers, and
+       children and young people?
+   •   Implementation (RQ4): What are the enablers and barriers to successful
+       implementation of effective parenting interventions for this population of parents, carers,
+       and children and young people?
+   •   User perspectives and needs (RQ5): What are the views of parents and carers with
+       multiple and complex needs about the acceptability and usefulness of parenting
+       interventions?
+
+
+
+
+                                                16
+Methods
+Our review adopted a combined narrative synthesis and qualitative approach (Petticrew et al.,
+2013) applied across two stages, consistent with the Preferred Reporting Items for Systematic
+reviews and Meta-Analyses (PRISMA) standards and equity extension for PRISMA (PRISMA-E
+2012, see Welch et al., 2016).
+
+Protocol registration
+A protocol was developed and published on Foundation’s website (https://foundations.org.uk/wp-
+content/uploads/2025/02/protocol-systematic-review-effective-interventions-practices-parents-
+complex-multiple-needs-11-19.pdf) and on the Open Science Framework (https://osf.io/jmf42).
+
+Eligibility criteria
+Population
+The population of interest for this systematic review were families that met a definition of ‘high-
+need’, in that they were experiencing multiple and complex problems (including families where
+there was a risk of child maltreatment) and where at least one child or young person in the family
+was aged 11–19.
+
+The population focus for this review specified that families involved in the study should be
+considered to have multiple, complex needs and that either there was a risk of maltreatment
+occurring within the family, the family was eligible for early help, or the family was otherwise
+involved with child social services. We therefore aimed to include studies of families identified to
+have multiple and complex needs based on the following established risk factors for child
+maltreatment:
+
+   1. parental substance abuse
+   2. parental mental health
+   3. teenage parenthood
+   4. parental intellectual disability
+   5. parental incarceration
+   6. the presence of intimate partner or domestic violence
+   7. parental experience of adverse childhood experiences
+   8. traveller/refugee/asylum seeker or (ix) undocumented migrant status, socio-economic
+      disadvantage, and the presence of serious child conduct problems.
+
+However, in practice we found that the evidence base did not reflect this definition. On piloting the
+search strategy, we found that few studies targeted more than one risk factor simultaneously and
+that interventions were typically designed for families with a primary presenting problem, even
+when other adversities may have been present. To ensure the review remained inclusive of
+interventions relevant to our target population, we made a pragmatic adjustment to our inclusion
+criteria and decisions were based on the primary presenting problem. We therefore retained
+
+
+
+                                                  17
+studies where families were clearly experiencing adversity and the intervention addressed at least
+one of the aforementioned risk factors for child maltreatment.
+
+Intervention/Comparator
+We included studies of parenting and whole-family programmes, interventions and approaches as
+defined by the WHO (2022). That is: “structured interventions directed at parents or other
+caregivers of the child that are designed to improve parent–child interaction and the overall quality
+of parenting that a child receives”. We required that at least 50% of the intervention content be
+directed at or require engagement from the parents or the whole family. Studies needed to include
+a comparator, which could be:
+
+•       treatment as usual (TAU) or a waiting list control
+•       “no practice/no intervention”
+•       or an active comparator intervention.
+
+We excluded studies of parenting interventions that fell under the category of ‘universal’ need (i.e.
+offered to all families, regardless of risk). Studies falling under the category of ‘targeted-selective’
+or ‘targeted-indicated’ were eligible for inclusion.
+
+We adopted a pragmatic typology aligned with the WHO and Foundations definitions to categorise
+interventions into two overarching groups (Table 1): (1) behavioural, parent-focused programmes
+(referred to as ‘parent training’), which targeted the parent as the primary agent for change; and
+(2) therapeutic, whole-family approaches (referred to as ‘family therapy’), which involved multiple
+family members.
+
+Table 1. Definition of primary intervention categories
+
+
+                  Parent training                            Family therapy
+
+
+                  Structured, manualised interventions
+                                                             Interventions that worked with the whole
+                  aimed at improving parenting skills,
+                                                             family system, addressing patterns of
+ Definition       knowledge and behaviours to promote
+                                                             interaction, communication, and
+                  positive child development and reduce
+                                                             relationships among family members
+                  emotional and behavioural problems
+
+
+                  •   Focus on parents as the primary
+                      agents of change                       •   Based on systemic or relational
+ Core
+                  •   Typically based on behavioural or          theories
+ features
+                      social learning theory                 •   Include multiple family members
+                  •   Delivered in individual or group       •   Focus on family dynamics, problem
+                      formats                                    solving and relational patterns
+                  •   Emphasise skills practice
+
+
+                                                             Improve overall family functioning and
+                  Improve parenting practices to enhance
+ Primary goal                                                relationships to reduce risk factors and
+                  child outcomes
+                                                             support resilience
+
+
+                                                   18
+Outcomes
+Within the included studies, outcome measures were eligible if they drew on (i) dichotomous or
+continuous variables; and/or (ii) self-report or observational data. The following outcomes were of
+interest: (i) parenting behaviours (maltreatment, positive parenting, negative parenting, family
+functioning); (ii) outcomes for parents (parent mental health, parenting stress); (iii) child
+behaviours (externalising/behavioural problems, internalising problems); or (iv) other outcomes
+for children (e.g. wellbeing). We also included studies that reported outcomes related to child
+welfare (e.g. out-of-home placement).
+
+Study design
+To address RQ1–RQ3, randomised, non-randomised or partially randomised or non-randomised
+pre-/post-controlled intervention studies were eligible. To address RQ4 and RQ5, qualitative,
+quantitative, or mixed-method implementation and process evaluation studies were eligible.
+
+Context
+Studies from high income countries (as per World Bank classification) were eligible.
+
+Language
+We included studies published in the English language.
+
+Information sources
+Search strategy
+
+Review of effectiveness (RQ–RQ3)
+
+We carried out systematic searches of academic/bibliographic databases, grey literature sources,
+and existing UK and international reviews in February 2025. Preliminary searches were piloted,
+and they informed the development of a final comprehensive search strategy (Appendix A) that was
+used to search the following databases:
+
+   •   MEDLINE via Ovid
+   •   APA PsycINFO via ProQuest
+   •   CINAHL via EBSCOhost
+   •   Cochrane Central Register of Controlled Trials (CENTRAL)
+   •   Web of Science
+
+We also searched the following additional sources: the Early Intervention Foundation guidebook;
+the Social Mobility Commission’s rapid evidence assessment of family and parenting programmes;
+the California Evidence-Based Clearinghouse for Child Welfare; and the Title IV-E Prevention
+Services Clearinghouse.
+
+
+
+
+                                                19
+Review of implementation (RQ4)
+
+We used the CLUSTER 2 search methodology developed by Booth et al. (2013) to identify papers
+that could increase our understanding of contextual and implementation issues related to each
+parenting intervention included in RQs 1–3. For each parenting intervention, we followed up
+Citations, traced Lead authors via institutional and Google scholar profiles, identified Unpublished
+materials, searched Google Scholar, tracked Theories, undertook ancestry searching for Early
+examples and followed up Related projects (CLUSTER).
+
+Review of acceptability (RQ5)
+
+We carried out systematic searches of academic/bibliographic databases, grey literature sources
+and existing reviews for UK-based qualitative studies. A comprehensive search strategy (Appendix
+A) was used to search MEDLINE via Ovid, CINAHL via EBSCOhost and Education Resources
+Information Center (ERIC) via EBSCOhost. We also searched grey literature sources, including
+Community Care Inform Children, Open Grey, What Works Centre repositories (Foundations,
+Youth Endowment Fund, Early Intervention Foundation), and targeted Google Scholar searches
+and the websites of selected government and charitable organisations, as well as UK Higher
+Education repositories.
+
+Selection process
+
+Review of effectiveness (RQ1-RQ3)
+
+Titles and abstracts were screened independently by two reviewers from a team of four (MA, ABR,
+ES and LJ) and Covidence was used to manage the review screening processes. Disagreements
+during this process were resolved through discussion, and the lead reviewer within the same team
+of four (LJ) was used to resolve any uncertainties that remained. Full-text articles of potentially
+relevant studies were obtained, and the studies were screened independently by two reviewers,
+again from the team of four (MA, ABR, ES and LJ).
+
+Review of implementation (RQ4)
+
+Full texts identified through the CLUSTER searches were screened by one reviewer (JH) and 10%
+were independently screened by a second reviewer (LJ).
+
+Review of acceptability (RQ5)
+
+Title and abstracts were independently screened by two reviewers (JH, ABR) to identify potentially
+relevant studies. Covidence was used to manage the review screening process. A third reviewer (LJ)
+resolved disagreements. Full-text articles of potentially relevant studies were independently
+screened by two reviewers (JH and ABR) and disagreements were resolved through discussion.
+
+
+
+
+2 Citations, Lead authors, Unpublished materials, Scholar searches, Theories, Early examples, and Related projects
+
+
+
+                                                          20
+Data collection process
+We used different data collection processes to gather the evidence required to answer the five
+research questions.
+
+Review of effectiveness (RQ1–RQ3)
+
+A data extraction template was developed in Excel to extract study and intervention details from
+the included quantitative studies. A single reviewer (MA, ABR or ES) extracted the data, which and
+a second reviewer from the same team of three checked for accuracy. We also extracted detailed
+demographic data along relevant dimensions of identity as defined by the PROGRESS-Plus
+framework (place of residence, race/ethnicity/culture/language, occupation, gender/sex, religion,
+social capital, socioeconomic position, age, disability, sexual orientation, other vulnerable groups)
+(O’Neill et al., 2014; Oliver et al., 2008). The 12-item Template for Intervention Description and
+Replication (TIDieR) checklist (Hoffman et al., 2014) was used to aid the extraction of detailed
+information about each intervention model. As the target for the intervention was related to
+concerns about complex and multiple problems within the family, we were also interested in
+intervention intensity, and how they were embedded within a wider system of care and/or formed
+part of a comprehensive package of support (Molloy & Waddell, 2021).
+
+Review of implementation (RQ4)
+
+Studies were coded in NVivo (version 15) using framework synthesis by one reviewer (JH). Due to
+our focus on the implementation of parenting interventions, we coded both quotes from
+participants (staff, parents, children and young people [first-order data]) and paraphrases or
+observations offered by the authors of the primary studies (implementers, evaluators [second-
+order data]). Further information is provided under 'Synthesis methods'.
+
+Review of acceptability (RQ5)
+
+Studies were coded in Nvivo (version 15) using inductive thematic analysis by one reviewer (ABR).
+We prioritised extracting quotations from parents and carers (first-order data), with interpretation
+by the authors of the studies (second-order data) extracted when verbatim quotations were not
+provided to substantiate thematic statements. Further information is provided under 'Synthesis
+methods'.
+
+Data management and processing
+Covidence was used for all title and abstract screening and full-text screening. Bibliography
+referencing details were held in Endnote.
+
+Data items
+We defined the outcomes of interest for the review of effectiveness (RQ1–RQ3) as described in
+Table 2. Data reported at post-test and all follow-up timepoints were extracted.
+
+Table 2. Definitions for outcomes of interest
+
+
+                                                 21
+ Outcome                 Definition
+
+ Child maltreatment      We followed Baan et al. (2025) and defined child maltreatment as parenting
+ including harsh         behaviours on a spectrum from harsh to severely abusive parenting. We
+ parenting               therefore included any parenting behaviours as maltreatment that referred into
+                         any form of physical or emotional violence and neglectful behaviours, including
+                         measures of recurrence.
+
+ Positive parenting      Parenting behaviours that promote a positive parent-adolescent relationship,
+                         such as offering encouragement and positive reinforcement.
+
+ Negative parenting      Parenting behaviours that are ineffective, harmful or indicative of a poor
+                         parent-adolescent relationship, such as forms of coercive parenting,
+                         inconsistent discipline and laxness.
+
+ Family functioning      Structural, emotional and relational processes within the family system. A
+                         broad outcome that encompasses how family members communicate, solve
+                         problems, fulfil roles, regulate emotions, and maintain cohesion and control.
+
+ Parent mental           Included measures of depression, anxiety and psychiatric distress.
+ health
+
+ Parenting stress        The stress experienced by caregivers when they perceive that the demands of
+                         parenting have exceeded their resources or coping abilities.
+
+ Externalising child     Outwardly directed behaviours including symptoms associated with conduct
+ and young people        disorder, oppositional defiant disorder (ODD), attention-deficit hyperactivity
+ behaviours              disorder (ADHD), and aggression.
+
+ Internalising child     Psychological symptoms that are directed inward, including anxious,
+ and young people        withdrawing, psychosomatic or depressed behaviours.
+ behaviours
+
+
+Risk of bias assessment
+Review of effectiveness (RQ1–RQ3)
+Studies were assessed with the Cochrane RoB2 tool for randomised trials (RCTs) (Higgins et al.,
+2016; Sterne et al., 2019) and the ROBINS-I tool for non-randomised studies of interventions
+(NRSI) (Sterne et al., 2016). Assessments were conducted at the study level using the primary
+study outcome as representative. Where multiple outcomes were reported, the outcome with the
+most complete data and relevance to our review questions was selected. We acknowledge that this
+approach may underestimate bias affecting secondary outcomes.
+
+Two reviewers (MA and LJ) conducted the risk of bias (RoB) assessment on a sample of studies
+(10%), and judgments were discussed to ensure consistency and accuracy in how the criteria were
+being applied, which also helped to explore and resolve disagreements. Following this process, one
+reviewer (MA) carried out the remaining assessments independently and a second reviewer (LJ)
+checked for accuracy. The signalling questions/tool algorithms were used to reach domain-level
+judgements and an overall judgement on RoB. The RoB assessment informed the syntheses.
+
+
+
+                                                  22
+Review of implementation (RQ4)
+The MMAT critical appraisal tool (Hong et al., 2018) was used to appraise the quality of studies.
+The MMAT tool screens all study types for (i) clarity of research questions and (ii) appropriateness
+of data to answer research questions. Studies meeting these criteria are then appraised according
+to study design with a subset of five questions for each of the following study types: (i) qualitative
+studies; (ii) RCTs; (iii) quantitative non-randomised studies; (iv) quantitative descriptive studies;
+and (v) mixed methods studies.
+
+For each study, an overall quality score was developed with five stars representing 100% of quality
+criteria met, four stars representing 80%, three stars representing 60%,two stars representing 40%
+and one star representing 20%. MMAT does not recommend using this scoring system to exclude
+studies. Instead, we collected detailed information on each criterion and considered each study
+based on methodological quality and by contrasting results. MMAT is not suitable for theoretical
+papers. However, a small number of papers describing individual parenting intervention theory
+and implementation were considered pertinent to the review. These papers are indicated (*) on the
+MMAT summary tables. One reviewer (ABR) carried out the assessments independently and a
+second reviewer (JH) checked them.
+
+Review of acceptability (RQ5)
+The Critical Appraisal Skills Programme (CASP) Qualitative Checklist was used to appraise the
+methodological quality of the included qualitative studies. The CASP checklist is used to appraise
+all types of qualitative studies across 10 questions. The CASP tool does not produce an overall
+assessment of quality, so study quality was decided using a ‘tipping point’ criterion based on what
+was considered important for the review aims and context (Long et al., 2020). One reviewer (ABR)
+carried out the assessments and a second reviewer (JH) checked them.
+
+Effect measures
+We calculated a standardised effect size, Cohen’s d 3, where feasible, for each reported outcome.
+The standardised effect size was calculated based on the intervention and control group sample
+sizes, and the means and standard deviations reported at post-test and follow-up. Where possible,
+we used adjusted means and standard deviations, but we often used unadjusted (raw) means and
+standard deviations when adjusted data was unavailable. We used findings from intention-to-treat
+analyses where available.
+
+Synthesis methods
+Review of effectiveness (R1–RQ3)
+For RQ1, we combined findings from studies to examine the pooled summary effect of parenting
+and whole-family interventions across all our outcomes of interest, where feasible. Our outcomes
+
+
+
+3 Cohen’s d thresholds were interpreted as small (≈0.2), medium (≈0.5), and large (≈0.8) as recommended by Cohen
+
+ (1988).
+
+                                                        23
+of interest were predominantly measured on continuous scales, so as described above, we first
+calculated a standardised effect size for each study in the form of Cohen’s d and the corresponding
+standard error.
+
+As in other reviews of parenting interventions (e.g. Baan et al., 2025), most studies reported
+multiple data for the same outcome (e.g. both adolescent- and parent-reported outcomes) or the
+same outcome measured by different instruments. Although the approach has limitations, we used
+decision rules to select the most relevant outcome available in each of the outcome domains. In
+practice, this involved making decisions where multiple informants reported on the same outcome.
+We prioritised parent-reported outcomes in the meta-analysis over child/young person- and
+teacher-reported outcomes when available. We did this to (i) preserve statistical independence
+(avoid double counting of correlated outcomes within trials) and to (ii) maximise comparability
+across trials as parent-reported data was more consistently available across trials, measures and
+timepoints. Child/young person-reported data was retained for narrative synthesis and is
+presented alongside parent-reported outcomes for parenting skills and family functioning, and in a
+separate effect direction plot for child and young person externalising/internalising problems.
+
+Studies were prepared for meta-analysis and fit to a random-effects model in R software using the
+restricted maximum likelihood (REML) method. Not all the included studies reported data that we
+could use to calculate a standardised effect size, so we also developed effect direction plots (Boon &
+Thomson, 2021) to support the synthesis and visualisation of the data.
+
+For RQ2, we examined evidence of differential effects across different populations based on
+selected PROGRESS-Plus categories (gender/sex; race/ethnicity; parental or maternal/paternal
+characteristics; child welfare involvement) and study quality (e.g. RCT vs NRSI).
+
+Review of implementation (RQ4)
+One reviewer (JH) used framework synthesis methods to guide within study coding and analysis of
+the factors influencing implementation. A coding framework was developed based on the Dynamic
+Sustainability Framework (DSF) (Chambers et al., 2013). The DSF considers intervention
+implementation at three levels: (i) intervention, (ii) practice setting (context), and (iii) ecological
+system (with subdomains at each level). Critically, the DSF recognises that the development of
+interventions does not stop at the point at which efficacy has been established, but instead evolves
+during their implementation into real-world settings and should be adapted and optimised to
+reflect this. For quantitative implementation studies, narrative data that gave insight into
+implementation was extracted from the results and discussion sections. The selected studies were
+first inductively coded in Nvivo (version 15) before being deductively mapped to the domains of the
+DSF by one reviewer (JH). The framework was reviewed and refined through discussions with a
+second reviewer (LJ). Findings were presented narratively and overall confidence was assessed for
+each element of the framework using GRADE CERQual (Lewin et al., 2018).
+
+Review of acceptability (RQ5)
+Selected qualitative papers that reflected parent or carer views on the acceptability,
+appropriateness and usefulness of parenting interventions were coded using inductive thematic
+analysis. Papers were coded in Nvivo (version 15) by one reviewer (ABR) and refined following
+
+
+                                                  24
+discussion with a second reviewer (JH). Findings were presented narratively and overall
+confidence assessed in each element of the framework using GRADE CERQual (Lewin et al., 2018).
+
+Reporting bias assessment
+We generated funnel plots for each meta-analysis that included at least 10 studies. For a meta-
+analysis with fewer than 10 studies, funnel plots are not recommended as any apparent asymmetry
+may be due to chance. One reviewer (MA) examined funnel plots visually to assess the presence of
+publication bias arising due to missing results.
+
+Certainty assessment
+Review of effectiveness (RQ1-RQ3)
+We used rapid methods to summarise the certainty of the effectiveness evidence based on
+limitations in study design and execution (based on the RoB assessment), inconsistency and
+imprecision. Overall, a narrative assessment was provided based on a single reviewer’s judgement
+(LJ) of the evidence. We rated the certainty at the outcome level using the standard categories of
+high, moderate, low and very low.
+
+Review of implementation (RQ4)
+The GRADE-CERQual (Confidence in the Evidence from Reviews of Qualitative Research) tool was
+used to assess how much confidence to place in the findings (Lewin et al., 2018). GRADE CERQual
+provides a framework for assessing confidence based on: (i) methodological limitations, (ii)
+coherence, (iii) adequacy of data, and (iv) relevance. Based on the assessment of these four
+components, an overall assessment of confidence was made in each review finding.
+
+Despite this being a mixed-methods review, GRADE CERQual was still considered insightful for
+answering RQ4 and indicated confidence in the findings relating to implementation. For
+quantitative implementation studies, narrative data that gave insight into implementation was
+extracted from results and discussion sections (as quantitative outcomes were considered in
+greater detail in R3). One reviewer (JH) extracted and assessed the findings. MMAT star ratings
+were used to inform methodological limitations judgements in Grade CERQual assessments, with
+detailed summaries for each implementation factor provided in Appendix F.
+
+Review of acceptability (RQ5)
+As above, the GRADE-CERQUAL tool was used to assess confidence in the findings of the
+qualitative studies and assessments undertaken by one reviewer (JH).
+
+
+
+
+                                                25
+Key findings
+Study selection
+Review of effectiveness (RQ1–RQ3)
+The study selection process is summarised in Figure 1. The searches identified 7,975 references
+published since 2010, and 5,465 remained after the removal of duplicates. These studies were
+screened on titles and abstracts, and 600 studies were assessed for eligibility based on their full
+texts. A total of 51 studies were included in the review from the databases searches.
+
+Following the initial identification of studies through the database searches, we reviewed each
+study for trial identifiers (e.g. registration numbers, author names and affiliations, study titles and
+acronyms) to identify instances where multiple publications reported on the same trial. Using this
+information, we mapped the crossover and grouped articles accordingly. This process resulted in
+the identification of 35 unique trials, with several trial reported across multiple publications. We
+also conducted targeted searches for additional reports related to the included trials, which led to
+the inclusion of six additional studies. In total, we included 57 studies in the review of effectiveness.
+
+Review of implementation (RQ4)
+CLUSTER searches identified 107 studies, and 1 duplicate (which described implementation of two
+parenting interventions) was removed. After full-text screening, we selected 59 for inclusion.
+
+Review of acceptability (RQ5)
+The searches identified 548 studies published since 2010. Before screening, 138 duplicate records
+were removed, resulting in 410 records being screened at title and abstract stage and 11 reports
+retrieved for full-text screening. Nine records were included in the review following the screening.
+
+
+
+
+                                                   26
+Figure 1. PRISMA flow diagram
+
+
+
+
+                                27
+Characteristics of included studies
+Review of effectiveness (RQ1–RQ3)
+A full reference list of the included studies can be found in the Bibliography and a summary of the
+35 parenting interventions is provided comprising 25 unique trials of family therapy interventions
+in Table 5 and 10 unique trials of parent training programmes in Table 6.
+
+Trials were conducted across 15 countries. Seventeen trials were conducted in the USA 4, three trials
+were conducted in Sweden (Ghaderi et al., 2018; Jalling et al., 2016; Wirehag Nordh et al., 2023),
+and two each in the UK (Fonagy et al., 2018; Fonagy et al., 2020a; Humayun et al., 2017), Spain
+(Maya et al., 2020; Pérez-García et al., 2020) and Ireland (Cassells et al., 2015; Hartnett et al.,
+2016). One trial (Schaub et al., 2014) was conducted across multiple European countries
+(Germany, Belgium, Switzerland, Netherlands and France) and one trial each was conducted in
+Australia (Salari et al., 2014), Finland (Solantaus et al., 2010), France (Fongaro et al., 2023),
+Germany (Löchner et al., 2021; Löchner et al., 2023), Greece (Giannakopoulos et al., 2021), the
+Netherlands (Asscher et al., 2013; Asscher et al., 2014), Norway (Olseth et al., 2024) and Singapore
+(Gan et al., 2021).
+
+Population
+
+Across the included studies, different populations were targeted for intervention. Although our
+eligibility criteria aimed to capture families experiencing multiple and complex needs, the included
+studies addressed a single dominant presenting problem. To enable meaningful synthesis, studies
+were grouped based on their primary presenting problem and this resulted in four broad
+population categories:
+
+    •    Adolescent behavioural problems, criminal justice involvement and/or substance use; n=
+         26 trials, including:
+             - Behavioural problems (Asscher et al., 2013; Barone et al., 2021; Cassells et al., 2015;
+                 Duppong Hurley et al., 2020; Fonagy et al., 2018; Fonagy et al., 2020a; Ghaderi et
+                 al., 2018; Hartnett et al., 2016; Irvine et al., 2015; Jalling et al., 2016; Maya et al.,
+                 2020; MVPP, 2013; Olseth et al., 2024; Salari et al., 2014; Smith et al., 2015).
+             - Diagnosed behavioural problems, such as ODD or conduct disorder (Fongaro et al.,
+                 2023; Hogue et al., 2015; Lee et al., 2013; Pérez-García et al., 2020).
+             - Child/young person was involved in the criminal justice system (Darnell & Schuler,
+                 2015; Gan et al., 2021; Humayun et al., 2017; Sexton & Turner, 2010).
+             - Child/young person in residential or outpatient substance use treatment (Robbins et
+                 al., 2011; Schaub et al., 2014).
+
+
+
+4 Akin et al., 2018; Akin & McDonald, 2018; Barone et al., 2021; Compas et al., 2010; Compas et al., 2011; Compas et al.,
+
+ 2015; Bettis et al., 2018; Sullivan et al., 2018; Ciriegio et al., 2025; Darnell & Schuler, 2015; Duppong Hurley et al.,
+ 2020; Hogue et al., 2015; Irvine et al., 2015; Kolko et al., 2012; Kolko et al., 2018; Lee et al., 2013; Milburn et al., 2012;
+ Robbins et al., 2011; Horigian et al., 2015a; Horigian et al., 2015b; Sexton & Turner, 2010; Slesnick & Zhang, 2016;
+ Zhang & Slesnick, 2017; Zhang & Slesnick, 2018; Wu & Slesnick, 2019; Slesnick et al., 2013; Smith et al., 2015; Swenson
+ et al., 2010; MVPP, 2013; MVPP, 2014a; MVPP 2014b; Matjasko et al., 2013
+
+                                                             28
+           -   Child/young person had runaway or was homeless (Milburn et al., 2012; Slesnick et
+               al., 2013).
+
+•   Child welfare involvement: n=3 trials including families at risk or with a history of child
+    physical abuse (Kolko et al., 2018); parents of children in foster care (Akin et al., 2018);
+    families implicated in child protective services reports (Swenson et al., 2010).
+•   Families with parental depression: n=5 trials including parents with current or past major
+    depressive disorder (Compas et al., 2011; Löchner et al., 2021), parents with ICD‑10 mood
+    disorder diagnoses (Giannakopoulos et al., 2021; Wirehag Nordh et al., 2023), families
+    receiving services at community mental health agencies (Solantaus et al., 2010).
+•   Parental substance use: n=1 trial of mothers seeking outpatient substance use treatment
+    (Slesnick & Zhang, 2016).
+
+Referral source
+
+The service pathway or referral source for the programme was reported in 14 trials, all but one of
+which targeted adolescent behavioural problems, criminal justice involvement and/or substance
+use. Across these 14 trials, families were referred from a range of services linked to their primary
+presenting problem, including:
+
+    •   Youth justice/offending/probation or court-linked services; n=9 trials (Asscher et al., 2013;
+        Darnell & Schuler, 2015; Fonagy et al., 2018; Fonagy et al., 2020a; Gan et al., 2021;
+        Hartnett et al., 2016; Hogue et al., 2015; Humayun et al., 2017; Lee et al., 2013; Schaub et
+        al., 2014).
+    •   Social/child welfare/family services; n=6 trials (Asscher et al., 2013; Fonagy et al., 2018;
+        Fonagy et al., 2018; Fonagy et al., 2020a; Hogue et al., 2015; Lee et al., 2013; Maya et al.,
+        2020; Swenson et al., 2010).
+    •   Mental health services; n=3 trials (Fonagy et al., 2018; Fonagy et al., 2020a; Fongaro et al.,
+        2023; Barone et al., 2021).
+    •   Schools; n=5 trials (Fonagy et al., 2018; Fonagy et al., 2020a; Hartnett et al., 2016; Hogue
+        et al., 2015; Lee et al., 2013; Barone et al., 2021).
+    •   Self-referral; n=5 trials (Asscher et al., 2013; Fongaro et al., 2023; Hartnett et al., 2016;
+        Schaub et al., 2014; Duppong Hurley et al., 2020).
+
+Interventions
+
+In total, we identified 25 distinct parenting and whole-family interventions targeting families with
+complex needs. Eighteen parenting and whole-family interventions were evaluated in a single trial
+(Tables 5 and 6). The most commonly evaluated intervention was Functional Family Therapy
+(FFT), which was examined in six trials (Darnell & Schuler, 2015; Gan et al., 2021; Hartnett et al.,
+2016; Humayun et al., 2017; Olseth et al., 2024; Sexton & Turner, 2010). Three trials evaluated the
+Family Talk Intervention (FTI; Giannakopoulos et al., 2021; Solantaus et al., 2010; Wirehag Nordh
+et al., 2023) and two trials each evaluated Ecologically Based Family Therapy (EBFT; Slesnick &
+Zhang, 2016; Slesnick et al., 2013), Family Check Up (FCU; Ghaderi et al., 2018; Smith et al.,
+2015), Family Group Cognitive Behavioural Intervention (FG-CBI; Compas et al., 2011; Löchner et
+
+
+
+                                                  29
+al., 2021), and Multisystemic Therapy (MST); Asscher et al., 2013; Fonagy et al., 2018; Fonagy et
+al., 2020a).
+
+Theoretical foundation
+
+We first grouped interventions into overarching categories according to whether they met the
+definition of a Family Therapy programme or a Parent Training programme (Table 1). Within these
+categories, we further classified interventions as behavioural on non-behavioural based on their
+theoretical foundation. Behavioural parenting interventions were those grounded in cognitive-
+behavioural principles, parent management training or social learning theory, and focused on
+observable behaviour change through structured techniques. Non-behavioural parenting
+interventions were those based on systemic, relational or attachment-focused models and that
+aimed to improve family dynamics, emotional regulation and communication. The theoretical
+foundation of the included interventions is summarised in Table 3.
+
+Table 3. Theoretical foundation of included interventions (RQ1–RQ3)
+
+
+ Theoretical
+                                       Description                                  Interventions
+ foundation
+
+ Non-behavioural
+
+ Systems theory and         Conceptualise behavioural problems as     •   Brief Strategic Family Therapy (BSFT;
+ strategic family therapy   embedded within broader family and            Robbins et al., 2011)
+ 12 interventions           social systems. They aim to shift         •   Ecologically Based Family Therapy (EBFT;
+                            dysfunctional interaction patterns,           Slesnick & Zhang, 2016; Slesnick et al.,
+                            enhance parenting skills, and improve         2013)
+                            communication and problem-solving         •   Functional Family Therapy (FFT; Darnell &
+                            within the family unit. Key techniques        Schuler, 2015; Gan et al., 2021; Hartnett et
+                            included: convening multiple family           al., 2016; Humayun et al., 2017; Olseth et
+                            members in sessions; in-session               al., 2024; Sexton & Turner, 2010)
+                            restructuring of family dynamics; goal-   •   Family Talk Intervention (FTI;
+                            setting focused on family-level change;       Giannakopoulos et al., 2021; Solantaus et
+                            and therapist-led modelling and               al., 2010; Wirehag Nordh et al., 2023)
+                            coaching.                                 •   Integrated families and systems treatment
+                                                                          (I-FAST; Lee et al., 2013)
+                                                                      •   Multidimensional Family Therapy (MDFT;
+                                                                          Schaub et al., 2014)
+                                                                      •   Multifamily therapy (MFT; Pérez-García et
+                                                                          al., 2020)
+                                                                      •   Multisystemic Therapy (MST; Asscher et
+                                                                          al., 2013; Asscher et al., 2014; Fonagy et al.,
+                                                                          2018; Fonagy et al., 2020a)
+                                                                      •   Multisystemic Therapy for Child Abuse and
+                                                                          Neglect (MST-CAN; Swenson et al., 2010)
+                                                                      •   Non-Violent Resistance programme (NVR;
+                                                                          Fongaro et al., 2023)
+                                                                      •   Positive Systemic Practice (PSP; Cassells et
+                                                                          al., 2015)
+                                                                      •   Structural-Strategic Family Therapy (SS-
+                                                                          FT; Hogue et al., 2015).
+
+
+
+
+                                                          30
+ Theoretical
+                                     Description                                   Interventions
+ foundation
+
+ Attachment theory       These models are grounded in the            •   Connect Parenting Programme (Barone et
+ 2 interventions         understanding that secure parent-child          al., 2021)
+                         relationships are foundational to           •   Scene-Based Psychodramatic Family
+                         healthy emotional and behavioural               Therapy (SB-PFT; Maya et al., 2020).
+                         development. They aim to strengthen
+                         the emotional bond between parent and
+                         child, enhance parental sensitivity and
+                         responsiveness, and reduce relational
+                         trauma. Techniques often include
+                         reflective parenting, emotion coaching,
+                         and therapeutic work focused on
+                         repairing disrupted attachment
+                         patterns.
+
+ Behavioural
+
+ Parent management       These interventions aim to reshape          •   Boys Town In-Home Family Services (BT-
+ training and social     parenting behaviours through                    IHFS; Duppong Hurley et al., 2020)
+ learning theory         modelling, rehearsal, feedback and          •   Comet 12–18 and ParentSteps (Jalling et
+ 7 interventions         reinforcement. They often use video             al., 2016)
+                         vignettes, role-play and homework as        •   Family Check Up (FCU; Ghaderi et al.,
+                         delivery mechanisms.                            2018; Smith et al., 2015)
+                                                                     •   GREAT Families Programme (MVPP,
+                                                                         2013)
+                                                                     •   Parent Management Training Oregon
+                                                                         (PMTO; Akin et al., 2018)
+                                                                     •   Parenting Toolkit (Irvine et al., 2015)
+                                                                     •   Standard Teen Triple P (STTP; Salari et al.,
+                                                                         2014).
+
+ Cognitive behavioural   These models focus on identifying and       •   Alternative for Families – CBT (AF-CBT;
+ therapy                 modifying maladaptive thoughts and              Kolko et al., 2018)
+ 3 interventions         behaviours, often combining individual      •   Family Group Cognitive Behavioural
+                         and family sessions. They emphasise             Intervention (FG-CBI; Compas et al., 2011;
+                         skill-building, emotional regulation, and       Löchner et al., 2021)
+                         structured problem-solving.                 •   STRIVE (Support to Reunite, Involve and
+                                                                         Value Each Other) intervention (Milburn et
+                                                                         al., 2012).
+
+
+Intervention setting and delivery
+
+The interventions varied by setting, delivery format (face-to-face, online, group, or individual), and
+duration (ranging from 3 sessions to 12 months). The most common setting for intervention
+delivery (eight trials of eight interventions: AF-CBT; Connect; FCU; FFT; I-FAST; MFT; PSP; SS-
+FT) was community mental health services (Barone et al., 2021; Cassells et al., 2015; Hartnett et
+al., 2016; Hogue et al., 2015; Kolko et al., 2018; Lee et al., 2013; Pérez-García et al., 2020; Smith et
+al., 2015). A further eight trials (six interventions: BT-IHFS; FG-CBI; MST; Parenting Toolkit;
+STRIVE; STTP) did not report a clear intervention setting or were based in unspecified community
+services (Asscher et al., 2013; Compas et al., 2011; Duppong Hurley et al., 2020; Fonagy et al.,
+2018; Fonagy et al., 2020a; Irvine et al., 2015; Löchner et al., 2021; Milburn et al., 2012; Salari et
+al., 2014). Of the remaining trials, four (one intervention: FFT) were based within youth justice
+
+                                                        31
+system services (Darnell & Schuler, 2015; Gan et al., 2021; Humayun et al., 2017; Sexton & Turner,
+2010), a further seven (eight interventions: AF-CBT; Comet 12–18/ParentSteps; FCU; FFT; MST-
+CAN; PMTO; SB-PFT) were based in child welfare or social services (Akin et al., 2018; Ghaderi et
+al., 2018; Jalling et al., 2016; Kolko et al., 2018; Maya et al., 2020; Olseth et al., 2024; Swenson et
+al., 2010), and two (two interventions: BSFT; MDFT) were based in community-based addiction
+services for young people (Robbins et al., 2011; Schaub et al., 2014). The settings for one trial each
+were child and young people psychiatric services (NVR programme; Fongaro et al., 2023), a crisis
+shelter for children and young people (EBFT; Slesnick et al., 2013) and schools (GREAT families
+Programme; MVPP, 2013). For four trials (two interventions: EBFT; FTI), adult services (mental
+health, psychiatric or substance use treatment services) were the setting for intervention delivery.
+
+Seven trials (six interventions: PMTO; BT-IHFS; MST; FFT; I-FAST; STRIVE) reported that
+intervention sessions were delivered in-home (Akin et al., 2018; Duppong Hurley et al., 2020;
+Fonagy et al., 2018; Fonagy et al., 2020a; Humayun et al., 2017; Lee et al., 2013; Milburn et al.,
+2012; Sexton & Turner, 2010) and in two further trials (two interventions: MST; FFT), intervention
+sessions were delivered both in-home or in community settings (Asscher et al., 2013; Hartnett et
+al., 2016). All but one of the interventions involved face-to-face delivery of intervention sessions;
+Irvine et al. (2015) examined the Parenting Toolkit, an asynchronous scenario-based e-learning
+programme. One further trial (Ghaderi et al., 2018) included iComet, an internet-adapted version
+of the Comet parenting programme, as the comparator.
+
+Most interventions were delivered to individual families (n=27 trials). Of these, intervention
+sessions involved the whole family in 23 trials 5 and in 4 trials of parent training interventions (3
+interventions: FCU, Parenting Toolkit, STTP), only parents were included (Ghaderi et al., 2018;
+Irvine et al., 2015; Salari et al., 2014; Smith et al., 2015). In eight trials (five interventions: AF-CBT;
+EBFT; FTI; MDFT; PSP), intervention sessions targeted the whole family, as well as the parents
+and the child/young person in individually targeted sessions (Cassells et al., 2015; Kolko et al.,
+2012; Kolko et al., 2018; Schaub et al., 2014; Slesnick & Zhang, 2016; Slesnick et al., 2013;
+Giannakopoulos et al., 2021; Solantaus et al., 2010; Wirehag Nordh et al., 2023).
+
+Eight trials (eight interventions: Comet 12–18/ParentSteps; Connect; FG-CBI; GREAT Families
+Programme; MFT; NVR programme; SB-PFT) were of group-based interventions (Barone et al.,
+2021; Compas et al., 2011; Fongaro et al., 2023; Jalling et al., 2016; Löchner et al., 2021; Maya et
+al., 2020; Pérez-García et al., 2020; MVPP, 2013). In five trials (four interventions: FG-CBI;
+GREAT Families; MFT; SB-PFT), intervention sessions involved the whole family (Compas et al.,
+2011; Löchner et al., 2021; Maya et al., 2020; Pérez-García et al., 2020; MVPP, 2013). FG-CBI
+(Compas et al., 2011; Löchner et al., 2021) also involved the parents and the child/young person in
+separate group-based sessions. In three trials (four interventions: Comet 12–18/ParentSteps;
+
+
+
+
+5 (14 interventions: AF-CBT; BSFT; BT-IHFS; EBFT; FFT; FTI; I-FAST; MDFT; MST; MST-CAN; PMTO; PSP; STRIVE
+
+ and SS-FT). Akin et al., 2018; Asscher et al., 2013; Cassells et al., 2015; Darnell & Schuler, 2015; Duppong Hurley et al.,
+ 2020; Fonagy et al., 2018; Fonagy et al., 2020a; Gan et al., 2021; Giannakopoulos et al., 2021; Hartnett et al., 2016;
+ Hogue et al., 2015; Humayun et al., 2017; Kolko et al., 2018; Lee et al., 2013; Milburn et al., 2012; Olseth et al., 2024;
+ Robbins et al., 2011; Schaub et al., 2014; Sexton & Turner, 2010; Slesnick & Zhang, 2016; Slesnick et al., 2013;
+ Solantaus et al., 2010; Swenson et al., 2010; Wirehag Nordh et al., 2023
+
+                                                            32
+Connect; NVR programme), only parents participated in the group-based sessions (Barone et al.,
+2021; Fongaro et al., 2023; Jalling et al., 2016).
+
+Intervention components
+
+Across the interventions, several common components emerged, as summarised in Table 4. We
+have listed therapeutic alliance here as an intervention component, as for some interventions it was
+explicitly considered as such and is explored under RQ2. It is also considered under RQ4 as it
+emerged as a critical delivery factor influencing implementation.
+
+Table 4. Summary of intervention components (RQ1–RQ3)
+
+  Intervention component
+                                                             Intervention(s)
+        description
+
+                                 •   Brief Strategic Family Therapy (BSFT; Robbins et al., 2011)
+                                 •   Functional Family Therapy (FFT: Hartnett et al., 2016; Humayun et
+ Therapeutic alliance                al., 2017; Olseth et al., 2024)
+ Emphasised across models as     •   GREAT Families Programme (MVPP, 2013)
+ foundational to engagement      •   Integrated families and systems treatment (I-FAST; Lee et al., 2013)
+ and change.                     •   Multisystemic Therapy (MST; Fonagy et al., 2018; Fonagy et al.,
+                                     2020a)
+                                 •   Positive Systemic Practice (PSP; Cassells et al., 2015).
+ Parenting skills training       •   Boys Town In-Home Family Services (BT-IHFS; Duppong Hurley et
+ Core to parent management           al., 2020)
+ training and CBT-based          •   Family Check Up (FCU; Ghaderi et al., 2018; Smith et al., 2015)
+ models; includes positive       •   GREAT Families Programme (MVPP, 2013)
+ reinforcement, discipline and   •   Parent Management Training Oregon (PMTO; Akin et al., 2018)
+ monitoring.                     •   Parenting Toolkit (Irvine et al., 2015)
+                                 •   Standard Teen Triple P (STTP; Salari et al., 2014)
+                                 •   Alternative for Families – CBT (AF-CBT; Kolko et al., 2018)
+                                 •   Family Group Cognitive Behavioural Intervention (FG-CBI; Compas
+                                     et al., 2011; Löchner et al., 2021)
+                                 •   STRIVE (Support to Reunite, Involve and Value Each Other)
+                                     intervention (Milburn et al., 2012)
+                                 •   Comet 12–18/ParentSteps (Jalling et al., 2016).
+
+ Family communication            •   Family Talk Intervention (FTI; Giannakopoulos et al., 2021;
+ and problem-solving                 Solantaus et al., 2010; Wirehag Nordh et al., 2023)
+ Central to systems-based        •   Functional Family Therapy (FFT; Darnell & Schuler, 2015; Gan et
+ models; often addressed             al., 2021; Hartnett et al., 2016; Humayun et al., 2017; Olseth et al.,
+ through in-session                  2024; Sexton & Turner, 2010)
+ restructuring.                  •   Multisystemic Therapy (MST; Asscher et al., 2013; Fonagy et al.,
+                                     2018; Fonagy et al., 2020a)
+                                 •   Scene-Based Psychodramatic Family Therapy (SB-PFT; Maya et al.,
+                                     2020)
+                                 •   Structural-Strategic Family Therapy (SS-FT; Hogue et al., 2015).
+
+ Psychoeducation                 •   Positive Systemic Practice (PSP; Cassells et al., 2015)
+ Used to increase                •   Family Group Cognitive Behavioural Intervention (FG-CBI; Compas
+ understanding of mental             et al., 2011; Löchner et al., 2021)
+
+
+
+                                                   33
+  Intervention component
+                                                               Intervention(s)
+        description
+
+ health, behaviour and family       •   Family Talk Intervention (FTI; Giannakopoulos et al., 2021;
+ dynamics.                              Solantaus et al., 2010; Wirehag Nordh et al., 2023).
+
+ Cultural and contextual            •   Non-Violent Resistance programme (NVR; Fongaro et al., 2023)
+ tailoring                          •   Connect Parenting Programme (Barone et al., 2021)
+ Some models adapted content        •   Parent Management Training Oregon (PMTO; Akin et al., 2018).
+ and delivery to reflect cultural
+ norms and family complexity.
+
+ Multi-component delivery           •   Positive Systemic Practice (PSP; Cassells et al., 2015)
+ Many interventions combined        •   Alternative for Families – CBT (AF-CBT; Kolko et al., 2018)
+ individual, parent-only, and       •   Multidimensional Family Therapy (MDFT; Schaub et al., 2014)
+ family sessions.                   •   Ecologically Based Family Therapy (EBFT; Slesnick & Zhang, 2016;
+                                        Slesnick et al., 2013)
+                                    •   Family Talk Intervention (FTI; Giannakopoulos et al., 2021;
+                                        Solantaus et al., 2010; Wirehag Nordh et al., 2023)
+
+Providers, training and fidelity
+
+Across the included trials, delivery was largely undertaken by qualified professionals,
+predominantly from mental health and social care backgrounds. Many interventions were
+delivered by qualified clinicians, such as licensed therapists, psychologists, and social workers,
+often with postgraduate training or specialist family therapy expertise. Some interventions had
+dual-provider formats (e.g. PSP; Cassells et al., 2015). Structured training and supervision was
+embedded across most interventions to ensure fidelity. Where reported, training ranged in
+intensity from brief manual familiarisation (e.g. BSFT; Robbins et al., 2011 and PSP; Cassells et al.,
+2015) to longer commitments including six months (AF-CBT; Kolko et al., 2018) and two years
+(FTI; Solantaus et al., 2010).
+
+The family therapy interventions were delivered by a range of professionals, with training
+requirements varying in intensity and structure across programmes:
+
+Alternatives for Families: Cognitive Behavioural Therapy (AF-CBT) was delivered by
+community-based providers drawn from mental health and child welfare services. These
+practitioners underwent an extensive 6-month training programme, which included a 4-day basic
+workshop and 10 consultation visits (Kolko et al., 2018).
+
+Brief Strategic Family Therapy (BSFT) was implemented by therapists, most of whom held a
+master’s degree (Robbins et al., 2011). Training for BSFT was manual based, with therapists
+familiarising themselves with the intervention through the programme manual.
+
+Ecologically Based Family Therapy (EBFT) was delivered by licensed counsellors or clinical
+graduate students. Training was multi-tiered, involving review of intervention videos, study of the
+EBFT manual, and theoretical sessions on programme delivery (Slesnick & Zhang, 2016; Slesnick
+et al., 2013).
+
+
+                                                      34
+Functional Family Therapy (FFT) was delivered by mental health professionals, though
+qualifications and training protocols varied across trials. In the US, clinicians trained in the FFT
+model provided the intervention (Darnell & Schuler, 2015; Sexton & Turner, 2010), and training
+followed the treatment manual protocol (including clinical training, follow-up training, and
+ongoing supervision). In Singapore (Gan et al., 2021), therapists, psychologists, and social workers
+with at least two years’ experience completed a structured three-phase training and
+implementation protocol. In Ireland (Hartnett et al., 2016), FFT therapists with primary or
+postgraduate qualifications in mental health professions completed the systematic FFT Clinical
+Training Programme, which included training and supervision. In the UK trial of FFT (Humayun et
+al., 2017), experienced family therapists, all trained to master’s level, were trained and supervised
+by the programme development team in the US. In Norway, therapists received training and
+quality assurance from FFT LLC (Olseth et al., 2024).
+
+Family Group Cognitive Behavioural Intervention (FG-CBI) was facilitated by clinical
+social workers or doctoral students in clinical psychology in a US trial (Compas et al., 2011), who
+received approximately 30 hours of training using the manual and pilot session audiotapes. In a
+German trial (Löchner et al., 2021), group leaders included psychology doctoral students and
+trainee clinicians, all of whom received training and regular supervision after every session.
+
+The Family Talk Intervention (FTI) was delivered by mental health professionals across
+multiple countries. In Greece, providers were trained and supervised, though details were limited
+(Giannakopoulos et al., 2021). In Finland, clinicians underwent an intensive 2-year training
+programme comprising 17 training days annually, alongside supervision (Solantaus et al., 2010). In
+Sweden, trained professionals with over 10 years’ experience delivered the intervention, though
+training details were not specified (Wirehag Nordh et al., 2023).
+
+Integrated Families and Systems Treatment (I-FAST) was implemented by practitioners
+from community mental health agencies, who were trained in the I-FAST model and supported by
+agency supervisors with expertise in the approach (Lee et al., 2013).
+
+Multidimensional Family Therapy (MDFT) was delivered by licensed therapists who
+completed a two-week training course on the MDFT manual, supplemented by site visits and
+ongoing supervision (Schaub et al., 2014).
+
+Multifamily Group Therapy (MFT) was facilitated by clinical psychologists and
+psychotherapists trained as mental health experts (Pérez-García, 2020).
+
+Multisystemic Therapy (MST) was delivered by MST therapists following the MST training
+protocol (Asscher et al., 2013). In the UK START trial, therapists also received weekly group
+supervision from an MST expert (Fonagy et al., 2018; 2020a). The MST-CAN adaptation for child
+abuse and neglect was delivered by psychiatrists with expertise in evidence-based
+pharmacotherapy, who were trained in MST and received two weekly two-hour supervision
+sessions (Swenson et al., 2010).
+
+The Non-Violence Resistance (NVR) programme was delivered by a psychiatrist and
+psychologist trained using the NVR manual (Fongaro et al., 2023).
+
+
+
+                                                 35
+Positive Systemic Practice (PSP) involved two counsellors working with each parent–child
+dyad, trained through the PSP treatment manual (Cassells et al., 2015).
+
+Scene-Based Psychodramatic Family Therapy (SB-PFT) was delivered by two
+psychotherapists trained in systemic therapy and psychodrama (Maya, 2020).
+
+Structural-Strategic Family Therapy (SS-FT) was implemented by licensed marriage and
+family therapists, social workers, or trainees, all of whom had prior family therapy training (Hogue
+et al., 2015).
+
+The parenting training interventions were also delivered by different types of professionals, with a
+range of training requirements:
+
+Boys Town In-Home Family Services (BT-IHFS) was implemented by Family Consultants,
+who were trained service providers with at least a bachelor’s degree in human services (Duppong
+Hurley et al., 2020). Training was extensive, comprising 80 hours of preservice instruction, weekly
+individual supervision (including observation, coaching, and fidelity checks), and ongoing
+professional development.
+
+Comet 12-18 was delivered by two certified leaders, each completing 6 days of training plus two
+booster days before facilitating nine 2.5-hour sessions (Jalling et al., 2016). Similarly, the Connect
+programme relied on two certified leaders per mental health centre, trained through a
+standardised protocol to deliver 10 90-minute sessions over 10 weeks (Barone et al., 2021).
+
+Family Check-Up (FCU) was implemented by professionals in social services and community
+mental health. In a Swedish trial, providers completed four days of introductory training and two
+days of expert seminars, followed by ongoing seminars during delivery (Ghaderi et al., 2018). In
+the US trial, therapists with experience in parent management interventions attended a two-day
+workshop and received supervision from a licensed psychologist (Smith et al., 2015).
+
+The GREAT Families Programme (part of the Multisite Violence Prevention Project) was
+facilitated by family group leaders, most of whom had master’s-level qualifications in psychology,
+social work, or related fields and prior training in family systems theory. Training included
+approximately 20 hours of instruction, weekly individual supervision, and participation in weekly
+staff meetings (MVPP, 2013).
+
+Parent Management Training, Oregon (PMTO) was delivered by master’s-level clinicians
+within dedicated foster care units. Training was highly structured, involving eight days of
+preservice workshops, 10 additional training days over 6 to 8 months, and two days of in-person
+coaching, supplemented by bi-monthly observation-based feedback (Akin et al., 2018).
+
+Other interventions reported less detail. STRIVE was delivered by trained facilitators, though
+training specifics were not provided (Milburn, 2012). Similarly, Standard Teen Triple P
+(STTP) was implemented by interns who received training, but no further details were reported
+(Salari et al., 2014).
+
+
+
+
+                                                 36
+Table 5. Study characteristics for effectiveness studies (RQ1–RQ3): family therapy
+
+Author            Population         Intervention        Comparator           Outcomes
+Country
+Study design                                                                  Child & YP      Parent         Parenting          Other
+(sample size)                                                                 behaviours      outcomes       skills
+
+Adolescent behavioural problems, criminal justice involvement and/or substance use
+
+Asscher et        Severe and         Multisystemic       Treatment as         Externalising   Parenting      Family             CYP wellbeing
+al., 2013         persistent         Therapy (MST)       usual (TAU);         /behavioural    stress         functioning        CYP other (self-
+Asscher et al.,   behavioural                            alternative          problems                       Parenting skills   esteem, peers)
+2014              problems                               treatment                                           Maltreatment,      CYP
+                                                         including                                           including harsh    delinquency
+Netherlands                                              individual                                          parenting          CYP criminal
+                                                         treatment or                                                           justice
+RCT (n=256)                                              family-based                                                           involvement
+                                                         interventions
+
+Cassells et       Families with      Positive Systemic   Waiting list         Internalising   Not reported   Family             Not reported
+al., 2015         adolescents with   Practice (PSP)                           &                              functioning
+                  clinically                                                  externalising
+Ireland           significant                                                 problems
+                  behavioural and
+NRSI (n=262)      emotional
+                  problems
+
+Darnell &         Young people       Functional Family   Treatment as         Not reported    Not reported   Not reported       Out-of-home
+Schuler,          involved in the    Therapy (FFT)       usual (TAU);                                                           placements
+2015              criminal justice                       received
+                  system                                 standard
+USA                                                      probation
+                                                         supervision
+NRSI (n=539)
+
+
+
+
+                                                                         37
+Author           Population           Intervention        Comparator          Outcomes
+Country
+Study design                                                                  Child & YP      Parent          Parenting          Other
+(sample size)                                                                 behaviours      outcomes        skills
+
+Fonagy et al.,   Severe and           Multisystemic       Management as       Externalising   Not reported    Family             CYP criminal
+2018; Fonagy     enduring violent     Therapy (MST)       usual (MAU);        /behavioural                    functioning        justice
+et al., 2020a    behaviour with                           standard care       problems                        Parenting skills   involvement
+Fonagy et al.,   high risk of harm,                                                                           Maltreatment,
+2020b            recent offending                                                                             including harsh
+                 history,                                                                                     parenting
+UK               diagnosed
+                 externalising
+RCT (n=684)      disorder with
+                 prior treatment
+                 failure, or
+                 permanent school
+                 exclusion
+
+Fongaro et       Adolescents with     Non-Violent         Treatment as        Externalising   Parental        Not reported       CYP prosocial
+al., 2023        a diagnosis of       Resistance (NVR)    usual (TAU);        /behavioural    mental health                      behaviour
+                 intra-familial       programme           non-                problems        Parenting                          CYP other
+France           ODD/severe                               pharmacological     Internalising   stress                             (SDQ impact)
+                 tyrannical                               and                 problems
+RCT (n=82)       behaviour (DSM-                          pharmacological     Internalising
+                 5 criteria)                              treatments          &
+                                                                              externalising
+                                                                              problems
+
+Gan et al.,      Young people         Functional Family   Treatment as        Internalising   Not reported    Family             Not reported
+2021             involved in the      Therapy (FFT)       usual (TAU);        &                               functioning
+                 criminal justice                         standard            externalising
+Singapore        system on                                probation           problems
+                 community                                services
+RCT (n=120)      probation
+
+Hartnett et      Socially             Functional Family   Waiting list        Internalising   Not reported    Family             Not reported
+al., 2016        disadvantaged        Therapy (FFT)                           &                               functioning
+
+                                                                         38
+Author          Population           Intervention        Comparator         Outcomes
+Country
+Study design                                                                Child & YP      Parent         Parenting          Other
+(sample size)                                                               behaviours      outcomes       skills
+
+                families of                                                 externalising
+Ireland         children and                                                problems
+                adolescents with
+RCT (n=97)      behavioural
+                problems
+
+Hogue et al.,   Adolescents          Structural-         Usual care (UC);   Externalising   Not reported   Not reported       CYP
+2015            meeting either       strategic family    widely available   /behavioural                                      delinquency
+                DSM criteria for     therapy/Usual       outpatient         problems                                          CYP sexual
+USA             ODD or conduct       Care-Family         treatment          Internalising                                     behaviours
+                disorder or          Therapy (UC-FT)     options            problems
+RCT (n=205)     outpatient
+                substance use
+                treatment criteria
+
+Humayun et      Young people         Functional Family   Management as      Externalising   Not reported   Family             CYP
+al., 2017       involved in the      Therapy (FFT)       usual (MAU);       /behavioural                   functioning        delinquency
+                criminal justice                         delivered by       problems                       Parenting skills   CYP criminal
+UK              system                                   referring                                                            justice
+                                                         agencies                                                             involvement
+RCT (n=111)                                              through a case
+                                                         worker using a
+                                                         support and
+                                                         counselling
+                                                         model and
+                                                         constructive and
+                                                         diversionary
+                                                         pursuits
+
+Lee et al.,     Youth with DSM-      Integrated          Multisystemic      Internalising   Not reported   Not reported       Not reported
+2013            IV diagnosis;        Families and        therapy (MST)      &
+                predominantly        Systems                                externalising
+USA             ADHD and                                                    problems
+
+                                                                     39
+Author           Population          Intervention        Comparator          Outcomes
+Country
+Study design                                                                 Child & YP      Parent         Parenting      Other
+(sample size)                                                                behaviours      outcomes       skills
+
+                 disruptive          Treatment (I-
+NRSI (n=126)     behaviour           FAST)
+                 disorders
+
+Maya et al.,     Families with       Scene‐Based         Unclear; no         Externalising   Not reported   Family         CYP other
+2020             adolescents with    Psychodramatic      intervention        /behavioural                   functioning    (emotional
+Maya et al.,     problematic         Family Therapy      provided            problems                                      intelligence,
+2018             behaviours from     (SB-PFT)                                                                              peer
+                 ‘priority                                                                                                 attachment)
+Spain            neighbourhoods’
+
+NRSI (n=216)
+
+
+Olseth et al.,   Referred to Child   Functional Family   Treatment as        Externalising   Not reported   Not reported   CYP
+2024             Welfare Services    Therapy (FFT)       usual (TAU);        /behavioural                                  delinquency
+                 because the youth                       regular services    problems                                      CYP other
+Norway           exhibited severe                        including other     Internalising                                 (social skills,
+                 disruptive                              interventions       problems                                      academic
+RCT (n=161)      behaviour                               (e.g. MST)                                                        performance,
+                                                                                                                           adaptive
+                                                                                                                           functioning,
+                                                                                                                           negative peers)
+
+Pérez-García     Adolescents with    Multifamily         Treatment as        Externalising   Not reported   Not reported   CYP
+et al., 2020     diagnoses of        Therapy (MFT)       usual (TAU);        /behavioural                                  delinquency
+                 behavioural                             individual          problems
+Spain            problems                                psychotherapy       Internalising
+                                                         (cognitive-         problems
+RCT (n=116)                                              behavioural
+                                                         approach)
+
+
+
+                                                                        40
+Author             Population         Intervention        Comparator          Outcomes
+Country
+Study design                                                                  Child & YP      Parent          Parenting      Other
+(sample size)                                                                 behaviours      outcomes        skills
+
+Robbins et         Adolescent         Brief Strategic     Treatment as        Externalising   Parent          Family         CYP criminal
+al., 2011          receiving          Family Therapy      usual (TAU);        /behavioural    substance use   functioning    justice
+Horigian et al.,   substance use      (BSFT)              included            problems                                       involvement
+2015a;             treatment from                         individual                                                         CYP substance
+Horigian et al.,   an outpatient                          and/or group                                                       use
+2015b              community                              therapy, parent                                                    CYP
+                   treatment                              training groups,                                                   employment
+USA                provider                               non-manualised
+                                                          family therapy,
+RCT (n=471)                                               and case
+                                                          management
+
+Schaub et al.,     Adolescents with   Multidimensional    Individual          Externalising   Not reported    Family         Not reported
+2014               cannabis use       Family Therapy      psychotherapy       /behavioural                    functioning
+                   disorder           (MDFT)                                  problems
+Europe                                                                        Internalising
+(Germany,                                                                     problems
+Belgium,
+Switzerland,
+Netherlands
+and France)
+
+RCT (n=450)
+
+Sexton &           Young people       Functional Family   Treatment as        Not reported    Not reported    Not reported   CYP criminal
+Turner, 2010       involved in the    Therapy (FFT)       usual (TAU);                                                       justice
+                   criminal justice                       received                                                           involvement
+USA                system                                 traditional
+                                                          probation
+RCT (n=917)                                               services
+
+
+
+
+                                                                         41
+Author          Population            Intervention        Comparator         Outcomes
+Country
+Study design                                                                 Child & YP      Parent          Parenting          Other
+(sample size)                                                                behaviours      outcomes        skills
+
+Slesnick et     Adolescents who       Ecologically        Motivational       Externalising   Not reported    Not reported       Not reported
+al., 2013       had run away          Based Family        Interviewing       /behavioural
+                from home and         Therapy (EBFT)      (MI) or            problems
+USA             met DSM-IV                                Community          Internalising
+                criteria for                              Reinforcement      problems
+RCT (n=179)     alcohol or drug                           Approach (CRA)
+                abuse or
+                dependence
+
+Child welfare involvement
+
+Kolko et al.,   Families at risk of   Alternatives for    Treatment as       Externalising   Not reported    Family             Not reported
+2018            or with histories     Families:           usual (TAU);       /behavioural                    functioning
+Kolko et al.,   of child physical     Cognitive           training as        problems                        Parenting skills
+2012            abuse                 Behavioural         usual, but no                                      Maltreatment,
+                                      Therapy (AF-        further details                                    including harsh
+USA                                   CBT)                                                                   parenting
+
+RCT (n=195)
+
+Swenson et      Youth and parent      Multisystemic       Enhanced           Externalising   Parental        Maltreatment,      CYP other
+al., 2010       implicated in         Therapy for Child   outpatient         /behavioural    mental health   including harsh    (social skills)
+                Child Protective      Abuse and           treatment:         problems        Parenting       parenting
+USA             Services report of    Neglect (MST-       standard           Internalising   stress
+                physical abuse        CAN)                services           problems
+RCT (n=86)                                                provided as well
+                                                          as enhanced
+                                                          engagement and
+                                                          parent training
+                                                          interventions
+
+
+
+
+                                                                       42
+Author             Population          Intervention         Comparator         Outcomes
+Country
+Study design                                                                   Child & YP      Parent          Parenting          Other
+(sample size)                                                                  behaviours      outcomes        skills
+
+Families with parental depression
+
+Compas et          Parents with        Family Group         Written            Externalising   Parental        Parenting skills   CYP psychiatric
+al., 2011          current or past     Cognitive            information        /behavioural    mental health   Family             outcomes
+Compas et al.,     major depressive    Behavioural          (WI); modelled     problems                        functioning        CYP wellbeing
+2010; Compas       disorder during     intervention (FG-    on a self-study    Internalising
+et al., 2015;      the lifetime of     CBI)                 programme          problems
+Bettis et al.,     their child or
+2018; Sullivan     children
+et al., 2018;
+Ciriegio et al.,
+2025
+
+USA
+
+RCT (n=180)
+
+Giannakopo         Parents with a      Family Talk          Let’s Talk about   Internalising   Parental        Family             CYP prosocial
+ulos et al.,       single episode or   intervention (FTI)   Children (LTC)     &               mental health   functioning        behaviour
+2021               recurrent major                                             externalising                                      CYP HR
+                   depressive                                                  problems                                           QoL
+Greece             disorder                                                    Internalising
+                   clinician-based                                             problems
+RCT (n=62)         diagnoses (ICD-
+                   10)
+
+Löchner et         Parents with        Family Group         Usual Care         Externalising   Parental        Parenting skills   CYP emotional
+al., 2021          current or past     Cognitive            (UC); no           /behavioural    mental health                      regulation
+Löchner et al.,    major depressive    Behavioural          intervention but   problems                                           CYP other
+2023               disorder during     intervention (FG-    were entitled to   Internalising
+                   the lifetime of     CBI / ‘GuG-Auf’)     receive support    problems
+Germany                                                     from the usual
+
+
+                                                                         43
+Author            Population           Intervention         Comparator          Outcomes
+Country
+Study design                                                                    Child & YP      Parent          Parenting      Other
+(sample size)                                                                   behaviours      outcomes        skills
+
+                  their child or                            healthcare
+RCT (n=100)       children                                  system
+
+Solantaus et      Families             Family Talk          Let’s Talk about    Internalising   Parental        Not reported   Not reported
+al., 2010         receiving services   intervention (FTI)   Children (LTC);     problems        mental health
+                  at community                              close to practice
+Finland           mental health                             as usual
+                  agencies
+RCT (n=119)
+
+Wirehag           Parents              Family Talk          Treatment as        Internalising   Parental        Family         Not reported
+Nordh et al.,     diagnosed with       intervention (FTI)   usual (TAU);        &               mental health   functioning
+2023              depression,          and Let’s Talk       other               externalising
+                  anxiety, or          about Children       interventions       problems
+Sweden            bipolar disorder     (LTC)                available in
+                  and in routine                            routine care
+NRSI (n=62)       psychiatric care
+
+Parental substance use
+
+Slesnick &        Mothers who          Ecologically         Women’s health      Internalising   Parent          Family         Not reported
+Zhang, 2016       sought outpatient    Based Family         education           &               substance use   functioning
+Zhang &           substance use        Therapy (EBFT)       (WHE)               externalising   Parent mental
+Slesnick, 2017;   treatment                                                     problems        health
+Zhang &
+Slesnick, 2018;
+Wu & Slesnick,
+2019
+
+USA
+
+RCT (n=183)
+
+                                                                          44
+Table 6. Study characteristics for effectiveness studies (RQ1-RQ3): parent training
+
+ Author        Population        Intervention    Comparator         Outcomes
+ Country
+ Study                                                              Child and YP      Parent             Parenting          Other
+ design                                                             behaviour         outcomes           skills
+ (sample
+ size)
+ Adolescent behavioural problems, criminal justice involvement and/or substance use
+ Barone et     Mothers           Connect         Waiting list       Externalising/    Not reported       Not reported       CYP wellbeing
+ al., 2021     seeking           parenting                          behavioural                                             (anxious and
+               consultation      programme                          problems                                                avoidant
+ Italy         for their                                            Internalising                                           attachment)
+               adolescent’s                                         problems
+ RCT (n=100)   behavioural
+               problems
+ Duppong       Families who      Boys Town In-   Treatment as       Internalising &   Parenting stress   Family             Not reported
+ Hurley et     called a family   Home Family     usual (TAU);       externalising                        functioning
+ al., 2020     helpline for      Services        included support   problems                             Parenting skills
+               assistance        program (BT-    related to their
+ USA           with              IHFS)           emotional or
+               parenting or                      behavioural
+ RCT (n=300)   child                             health needs
+               behaviour
+               issues
+ Ghaderi et    Families with     Family Check    iComet             Externalising/b   Not reported       Family             CYP prosocial
+ al., 2018     a child with      Up (FCU)                           ehavioural                           functioning        behaviour
+               conduct                                              problems
+ Sweden        problems                                             Internalising
+                                                                    problems
+ RCT (n=231)                                                        Internalising &
+                                                                    externalising
+                                                                    problems
+
+
+
+
+                                                                    45
+Author           Population      Intervention     Comparator          Outcomes
+Country
+Study                                                                 Child and YP      Parent         Parenting          Other
+design                                                                behaviour         outcomes       skills
+(sample
+size)
+Irvine et al.,   Adolescents     Parenting        No intervention     Externalising/b   Not reported   Parenting skills   Parent other
+2015             with at least   Toolkit                              ehavioural                                          (intentions, self-
+                 four problem    (behavioural                         problems                                            efficacy)
+USA              behaviours      parenting
+                 (e.g., poor     training)
+RCT (n=307)      grades,
+                 trouble at
+                 school, drug
+                 use,
+                 associating
+                 with
+                 troublesome
+                 peers)
+Jalling et       Adolescents     Comet 12–        Waiting list (six   Internalising &   Not reported   Not reported       CYP
+al., 2016        at risk of      18/ParentSteps   months)             externalising                                       delinquency
+                 consolidating                                        problems                                            CYP substance
+Sweden           antisocial                                           Externalising/b                                     use
+                 behaviour                                            ehavioural
+RCT (n=271)                                                           problems
+
+
+
+
+                                                                      46
+Author         Population      Intervention       Comparator          Outcomes
+Country
+Study                                                                 Child and YP      Parent         Parenting          Other
+design                                                                behaviour         outcomes       skills
+(sample
+size)
+Milburn et     Newly           STRIVE             Treatment as        Not reported      Not reported   Not reported       CYP
+al., 2012      homeless        (Support to        usual (TAU);                                                            delinquency
+               youth who       Reunite, Involve   received standard                                                       CYP sexual
+USA            had been        and Value Each     care from the                                                           behaviours
+               away from       Other) cognitive   agencies that                                                           CYP substance
+RCT (n=151)    home for at     behavioural        referred them or                                                        use
+               least two       intervention       were given
+               nights in the                      appropriate
+               past six                           referrals
+               months, but
+               not been away
+               for more than
+               six months,
+               and had the
+               potential to
+               return home
+Multisite      High-risk       GREAT Families     No intervention     Externalising/b   Not reported   Family             CYP other
+Violence       sixth graders   Programme                              ehavioural                       functioning        (exposure to
+Prevention     targeted due    (MVPP selective                        problems                         Parenting skills   violence,
+Project        to elevated     intervention)                                                                              victimisation,
+(MVPP),        aggression                                                                                                 social cognitive
+2013           and social                                                                                                 characteristics,
+MVPP, 2014a;   influence                                                                                                  self-efficacy)
+MVPP 2014b;
+Matjasko et
+al., 2013
+
+USA
+
+RCT (n=37
+schools)
+
+
+                                                                      47
+Author           Population       Intervention      Comparator         Outcomes
+Country
+Study                                                                  Child and YP      Parent            Parenting          Other
+design                                                                 behaviour         outcomes          skills
+(sample
+size)
+Salari et al.,   Parents of       Standard Teen     Waiting list       Externalising/b   Parental mental   Family             CYP prosocial
+2014             teenagers        Triple P (STTP)                      ehavioural        health            functioning        behaviour
+                 with concerns                                         problems                            Parenting skills   CYP other (SDQ
+Australia        about their                                           Internalising                                          impact)
+                 behaviour and                                         problems
+NRSI (n=62)      scored in the                                         Internalising &
+                 borderline or                                         externalising
+                 clinical range                                        problems
+                 on the SDQ
+Smith et al.,    Families         Family Check      Treatment as       Externalising/b   Not reported      Parenting skills   Not reported
+2015             seeking          Up (FCU)          usual (TAU);       ehavioural
+                 services from                      typical services   problems
+USA              community                          provided in
+                 mental health                      Community
+RCT (n=82)       agencies for a                     Mental Health
+                 wide range of                      agencies
+                 behavioural
+                 and
+                 emotional
+                 issues
+
+
+
+
+                                                                       48
+Author         Population       Intervention      Comparator           Outcomes
+Country
+Study                                                                  Child and YP   Parent            Parenting          Other
+design                                                                 behaviour      outcomes          skills
+(sample
+size)
+Child welfare involvement
+Akin et al.,   Biological       Parent            Treatment as         Not reported   Parental mental   Family             Reunification
+2018           families of      Management        usual (TAU);                        health            functioning        rates (two+
+Akin &         children         Training Oregon   services as usual                   Parent            Parenting skills   years)
+McDonald,      newly            (PMTO)            in the foster care                  substance use
+2018           entering or                        agencies (case
+               re-entering                        management)
+USA            foster care,
+               and identified
+RCT (n=918)    as having
+               emotional
+               and/or
+               behavioural
+               problems
+
+
+
+
+                                                                       49
+Outcomes
+
+Outcomes measured
+
+The included studies reported a range of outcome measurement tools which are reported in Table
+7.
+
+Table 7. Summary of outcome measures across effectiveness studies (RQ1–RQ3)
+
+ Outcome                      Measured by
+
+ Parenting skills
+                              •   Parent-child CTS (Kolko et al., 2018; Swenson et al., 2010)
+                              •   Weekly report of abuse indicators (Kolko et al., 2018)
+                              •   Brief child abuse potential (Kolko et al., 2018)
+ Maltreatment (including
+ harsh parenting)             •   Official CWS records (Kolko et al., 2018; Swenson et al., 2010)
+ 4 studies                    •   APQ Corporal punishment (Fonagy et al., 2018; Fonagy et al.,
+                                  2020a)
+                              •   Inept discipline assessed by two indicators: PDI harsh discipline and
+                                  other punishments (Asscher et al., 2013)
+                              •   APQ Positive parenting score (Fonagy et al., 2018; Fonagy et al.,
+                                  2020a; Kolko et al., 2018; Duppong Hurley et al., 2020)
+                              •   Positive discipline assessed by four indicators: PDI consistency and
+                                  inductive discipline, parenting practices questionnaire, behavioural
+                                  control and parental monitoring from an unnamed scale (Asscher et
+                                  al., 2013)
+                              •   CII observed positive parenting behaviour (Asscher et al., 2013)
+                              •   Hot topics’ measure observed positive parenting (Humayun et al.,
+ Positive parenting               2017)
+ 9 studies                    •   IFIRS Positive parenting (Compas et al., 2011)
+                              •   ESI Positive parenting (praise, support) based on the parenting style
+                                  inventory (Löchner et al., 2021)
+                              •   PPS Parental monitoring (Matjasko et al., 2013)
+                              •   FIT Effective parenting (Akin et al., 2018)
+                              •   Effective and positive parenting assessed by three indicators:
+                                  positive behaviour support, positive proactive parenting and
+                                  negative parenting behaviours from parenting self-report
+                                  questionnaires (unnamed) (Smith et al., 2015)
+                              •   APQ Inconsistent discipline (Fonagy et al., 2018; Fonagy et al.,
+                                  2020a; Duppong Hurley et al., 2020)
+                              •   Inept discipline assessed by PDI harsh discipline and PDI other
+                                  punishments (Asscher et al., 2013)
+                              •   CII observed inept discipline (Asscher et al., 2013)
+                              •   APQ Poor parental monitoring (Humayun et al., 2017; Duppong
+ Negative parenting
+                                  Hurley et al., 2020)
+ 5 studies
+                              •   IFIRS Negative parenting (Compas et al., 2011)
+                              •   ESI Negative parenting (criticism, restraint, inconsistency) (Löchner
+                                  et al., 2021)
+                              •   FIT Ineffective discipline (Akin et al., 2018)
+                              •   PSA Parenting/discipline style from the (PSA) (Irvine et al., 2015;
+                                  Salari et al., 2014)
+ Family functioning           •   SCORE Family adjustment (Hartnett et al., 2016; Cassells et al.,
+ 19 studies                       2015)
+
+
+
+                                               50
+Outcome                     Measured by
+
+                            •   SCORE Problem severity (Hartnett et al., 2016)
+                            •   FACES-IV Family functioning (Fonagy et al., 2018)
+                            •   Quality of parent-adolescent relationships assessed by four
+                                indicators: NPQ Responsiveness, PSI (Acceptance of the child), NRI
+                                Conflict and antagonism, and PACS Problems in communication
+                                (Asscher et al., 2013)
+                            •   CII observed Quality of parent-adolescent relationships (Asscher et
+                                al., 2013)
+                            •   IPPA Parent attachment (Maya et al., 2018)
+                            •   Family functioning based on a composite scale; PPQ Positive
+                                parenting, discipline effectiveness, avoidance of discipline and
+                                monitoring and FES Cohesion and conflict (Robbins et al., 2011)
+                            •   FES Family conflict (Schaub et al., 2014)
+                            •   FES Family cohesion (Schaub et al., 2014)
+                            •   FAD Family functioning (Kolko et al., 2018; Duppong Hurley et al.,
+                                2020)
+                            •   B-CAP Family conflict (Kolko et al., 2018)
+                            •   FAD General functioning scale (Gan et al., 2021; Giannakopoulos et
+                                al., 2021)
+                            •   PLOC Perceived Parental Control of Child Behaviour (Wirehag
+                                Nordh et al., 2023)
+                            •   ACRS Family warmth and conflicts (Ghaderi et al., 2018)
+Parent outcomes
+                            •   PSI Parental competence (Asscher et al., 2013)
+Parenting stress
+                            •   PSI – Short form (Fongaro et al., 2023)
+3 studies
+                            •   CGSQ (Duppong Hurley et al., 2020)
+                            •   BDI (Compas et al., 2010; Giannakopoulos et al., 2021; Solantaus et
+                                al., 2010)
+                            •   Spielberger State Anxiety Inventory (Giannakopoulos et al., 2021)
+Parental mental health      •   BSI Global Severity Index (Swenson et al., 2010)
+7 studies                   •   BSI Positive Symptom Total Scale (Swenson et al., 2010)
+                            •   Hospital Anxiety and Depression (Fongaro et al., 2023)
+                            •   Depression, Anxiety and Stress Scale (Salari et al., 2014)
+                            •   North Carolina Family Assessment Scale (Akin et al., 2018)
+
+                            •   Addiction Severity Index-Lite (Horigian et al., 2015a)
+Parental substance abuse
+                            •   Structured interview – Form-90 (Slesnick & Zhang, 2016)
+3 studies
+                            •   North Carolina Family Assessment Scale (Akin et al., 2018)
+
+Child and young person behaviours
+                            •   Achenbach System of Empirically Based Assessment (ASEBA) CBCL
+                                (Asscher et al., 2013; Fongaro et al., 2023; Hogue et al., 2015; Olseth
+                                et al., 2024; Schaub et al., 2014; Slesnick et al., 2013; Swenson et al.,
+                                2010; Compas et al., 2011; Löchner et al., 2021; Jalling et al., 2016)
+Child or young person
+                            •   ASEBA YSR (Pérez-García et al., 2020; Asscher et al., 2013; Hogue
+externalising/behavioural
+                                et al., 2015; Schaub et al., 2014; Slesnick et al., 2013; Compas et al.,
+problems
+                                2011; Löchner et al., 2021; Jalling et al., 2016)
+22 studies
+                            •   ASEBA Adult Self Report (Horigian et al., 2015b)
+                            •   ASEBA ABCL (Fonagy et al., 2018; Fonagy et al., 2020a)
+                            •   SDQ (Fonagy et al., 2018; Fonagy et al., 2020a; Barone et al., 2021;
+                                Salari et al., 2014; Smith et al., 2015; Ghaderi et al., 2018)
+
+
+
+
+                                               51
+ Outcome                                  Measured by
+
+                                          •    Adolescent Parent Account of Child Symptoms (Humayun et al.,
+                                               2017)
+                                          •    Vanderbilt ADHD Parent Diagnostic Rating Scale (Kolko et al.,
+                                               2018)
+                                          •    Eyberg Child Behaviour Inventory (Irvine et al., 2015)
+                                          •    Other: Anti-social behaviour (unnamed) (Maya et al., 2020; MVPP,
+                                               2013)
+                                          •    ASEBA CBCL (Fongaro et al., 2023; Hogue et al., 2015; Olseth et al.,
+                                               2024; Schaub et al., 2014; Slesnick et al., 2013; Swenson et al., 2010;
+                                               Compas et al., 2011; Löchner et al., 2021)
+ Child or young person                    •    ASEBA YSR (Pérez-García et al., 2020; Hogue et al., 2015; Schaub et
+ internalising problems                        al., 2014; Slesnick et al., 2013; Compas et al., 2011; Löchner et al.,
+ 13 studies                                    2021)
+                                          •    ASEBA ABCL (Fonagy et al., 2018; Fonagy et al., 2020a)
+                                          •    SDQ (Fongaro et al., 2023; Barone et al., 2021; Salari et al., 2014;
+                                               Ghaderi et al., 2018)
+                                          •    ASEBA CBCL (Fongaro et al., 2023; Swenson et al., 2010; Jalling et
+                                               al., 2016)
+                                          •    ASEBA YSR (Jalling et al., 2016)
+ Child or young person                    •    ASEBA ABCL (Fonagy et al., 2018; Fonagy et al., 2020a)
+ internalising/externalising              •    SDQ (Hartnett et al., 2016; Cassells et al., 2015; Fongaro et al.,
+ problems                                      2023; Giannakopoulos et al., 2021; Wirehag Nordh et al., 2023;
+ 12 studies                                    Solantaus et al., 2010; Salari et al., 2014; Ghaderi et al., 2018;
+                                               Duppong Hurley et al., 2020)
+                                          •    Ohio Scale (Lee et al., 2013)
+                                          •    Youth Outcome Questionnaire (Gan et al., 2021)
+ Other outcomes
+                                          •    Subsequent out-of-home placement following release from
+                                               placement (Darnell & Schuler, 2015)
+ Child welfare                            •    Out-of-homes placement (Fonagy et al., 2018)
+ 2 studies                                •    Reunification, legal discharge from foster care to a parent (Akin &
+                                               McDonald, 2018)
+                                          •    Days saved in foster care (Akin & McDonald, 2018)
+ABCL – Adult Behavioural Checklist; ACRS – Adult-Child Relationship Scale; APQ – Alabama Parenting Questionnaire; ASEBA –
+Achenbach System of Empirically Based Assessment; B-CAP – Brief Child Abuse Potential; BDI – Beck Depression Inventory; BSI –
+Brief Symptom Inventory; CBCL – Child Behaviour Checklist; CGSQ – Caregiver Strain Questionnaire; CII – Coder Impressions
+Inventory; CTS – Conflict Tactics Scale; CWS – Child Welfare Services; ESI – Erziehungsstil-Inventar; FACES-IV – Family Adaptability
+and Cohesion Evaluation Scale IV; FAD – Family Assessment Device; FES – Family Environment Scale; FIT – Family Interaction Task;
+IFIRS – Iowa Family Interaction Rating Scales; IPPA – Inventory of Parent and Peer Attachment; NPQ – Nijmegen Parenting
+Questionnaire; NRI – Network of the Relationship Inventory; PACS – Parent-adolescent Communication Scale; PDI – Parenting
+Dimensions Inventory; PLOC – Parental Locus of Control questionnaire; PPS – Parenting Practices Scale; PSA – Parenting Scale,
+Adolescent version; PSI – Parenting Stress Index; SCORE – Systemic Clinical Outcomes and Routine Evaluation; SDQ – Strengths and
+Difficulties Questionnaire; YSR – Youth Self Report.
+
+
+Follow-up periods
+
+Across the 35 trials, assessment schedules most commonly included follow-up at 6 months (n=16
+trials) and 12 months (n=12 trials). Grouped by length of follow-up, 30 trials reported short-term
+follow-up (post-test up to 6 months post-intervention), 13 trials reported medium-term follow-up
+(>6 months up to 12 months) and 9 trials reported long-term follow-up (more than 12 months).
+
+
+
+
+                                                                52
+Review of implementation (RQ4)
+For the review of implementation, 59 studies of 15 interventions described barriers and enablers to
+successful intervention. This included 25 qualitative studies, 14 quantitative studies, 13 mixed
+methods studies and 7 intervention description and theory papers. Study characteristics are
+described in Table 8.
+
+Based on the GRADE CERQual assessment, we had high confidence in three of the implementation
+factors identified: a strong therapeutic alliance between the facilitator and parent or carer to
+increase engagement, the impact of provider organisation readiness and culture on successful
+implementation and fidelity and

@@ -1,0 +1,551 @@
+Priority pathogen families research and
+development (R&D) tool
+
+A reference tool to help guide England-
+based funders of research and
+development
+Priority pathogen families research and development tool
+
+
+
+
+Content
+Background .................................................................................................................................. 3
+About the tool ............................................................................................................................... 3
+How this tool was created ............................................................................................................ 4
+How this tool compares with other efforts to prioritise pathogens ................................................ 6
+Next steps .................................................................................................................................... 7
+The priority pathogen family R&D tool.......................................................................................... 8
+   1. Priority viral families .............................................................................................................. 8
+   2. Priority bacterial families ..................................................................................................... 12
+About the UK Health Security Agency ....................................................................................... 14
+
+
+
+
+                                                                       2
+Priority pathogen families research and development tool
+
+
+
+
+Background
+The availability of medical countermeasures (accurate and scalable diagnostics, and safe and
+effective therapeutics and vaccines or DTVs) for infectious diseases with pandemic and
+epidemic potential has always been of vital global health importance. Recent experiences (for
+example with COVID-19 and mpox) have demonstrated the need for active DTV research and
+development pipelines across a range of pathogens.
+
+Within the UK, the national Biological Security Strategy published in 2023 provides a vision,
+mission and plan to protect the country from significant biological risks. It contains a number of
+commitments to detect, prevent and respond to such threats, including the discovery and
+development of therapeutics and vaccines within 100 days.
+
+As the government agency responsible for securing and protecting the public’s health, the UK
+Health Security Agency (UKHSA) was asked to support the delivery of this Biological Security
+Strategy by developing a list of ‘priority pathogens’. In response, UKHSA has developed this
+priority pathogen family research and development reference tool.
+
+Note: This tool has been developed through the collective knowledge and opinions of subject
+matter experts within UKHSA, and may not reflect the views of wider UK government or
+devolved administrations. It does not constitute a commitment from the UK government or
+others to fund research and development into DTVs for the pathogen families included, or to
+fund production or purchase of DTVs that arise from such research.
+
+
+About the tool
+The purpose of this tool is to describe important pathogen families where investment into DTV
+research and development is most needed in the interests of biosecurity. We think this tool will
+be of most interest to academic institutions and England-based funders of health research.
+
+Importantly, the tool aims to support all aspects of the UK Biological Security Strategy and is
+therefore not just focused on preparedness for pandemics. The pathogen families include global
+threats that have the potential to impact the UK through importation, as well as established
+endemic pathogens.
+
+For illustration within the tool, one or two notable pathogens have been described for each
+family. Some of these pathogens have been suggested elsewhere in the scientific literature as
+so-called ‘prototype pathogens’ or their use advocated as pathfinders for the development of
+DTVs that may be used for an entire pathogen family. UKHSA has not done its own assessment
+of the use of these pathogens for this purpose.
+
+
+
+
+                                                       3
+Priority pathogen families research and development tool
+
+
+
+It is important to note that:
+
+1. The tool is not a detailed threat assessment. How the tool has been developed is
+   described below.
+2. The focus is on viral and bacterial families. Fungi were not explicitly considered in this
+   iteration.
+3. The list of families included in this tool is not exhaustive and they are not ranked. It is
+   recognised that threats to heath could arise from other pathogen families. It should be
+   noted that work is needed in other families outside those listed, and the tool is intended to
+   guide future research and development activity to strengthen biosecurity, rather than be
+   prescriptive.
+4. Priorities and risks will change, based on changes in epidemiology and progress towards
+   developing diagnostics and countermeasures. The tool must be used with other
+   information as appropriate, and represents a snapshot at one point in time.
+
+
+How this tool was created
+This tool has primarily been developed through the collective knowledge and opinions of subject
+matter experts within UKHSA. In addition, the content of the tool was developed through:
+
+• consideration of parallel lists and prioritisation attempts from global partners
+• an accumulation of expert epidemiological and clinical insights from within the agency
+• application of published evidence from various sources
+
+The pathogen families were agreed for inclusion through pragmatic consensus of UKHSA
+experts. That consensus was reached broadly through consideration of a pathogen family’s
+pandemic and epidemic potential (as demonstrated by existing pathogens within those families),
+burden of disease, and existing DVT pipelines. For each family, one or two notable pathogens
+were then agreed for inclusion, to act as the focus of additional reference information as
+described in tables A and B below.
+
+Note: The consensus views of UKHSA expressed in the tool, and other content included such
+as DTV pipelines, are accurate to the best of UKHSA’s knowledge at time of drafting, but are
+subject to change.
+
+
+
+
+                                                       4
+Priority pathogen families research and development tool
+
+
+
+Table A. Information within the priority pathogen families research and development tool:
+Categories for viral families
+
+Category                  Description
+Overall family            High, Medium or Low
+pandemic potential        Based on subject matter experts within UKHSA who have considered
+                          severity of disease, routes of transmission and previous pandemics
+                          amongst known pathogens in this family. Importantly, these ratings do
+                          not represent a detailed threat assessment of this pathogen family. The
+                          ratings are intended as a guide only, and should not be used in isolation
+                          for decision making. The rating is intended to apply to the family as a
+                          whole, and may not apply to individual pathogens within that family.
+Overall family            High, Medium or Low
+epidemic potential        Based on subject matter experts within UKHSA who have considered
+                          severity of disease, routes of transmission and previous epidemics
+                          amongst known pathogens in this family. Importantly, these ratings do
+                          not represent a detailed threat assessment of this pathogen family. The
+                          ratings are intended as a guide only, and should not be used in isolation
+                          for decision making. The rating is intended to apply to the family as a
+                          whole, and may not apply to individual pathogens within that family.
+
+Table B. Information within the priority pathogen families research and development tool:
+Categories for notable pathogens
+
+Category                  Description
+Domestic                  Not official statistics: to be used as a guide only
+transmission              Nil: no transmission within England
+                          Low: rare or occasional transmission or detection within the community
+                          Moderate: frequent transmission or detection within the community,
+                          and/or especially within high risk groups
+                          High: very common transmission or detection in the community
+Climate sensitive         Yes: evidence exists that distribution and/or transmission of this
+risk                      pathogen has been affected by climate change
+                          Likely: no clear evidence exists but given the very limited evidence
+                          available, or the transmission dynamics of this pathogen, it is likely that
+                          climate change has or will impact the spread of this pathogen globally
+                          Unknown: no current evidence exists
+                          Guided by experts from UKHSA’s Centre for Climate and Health
+                          Security based on a rapid review of the evidence as of July 2024.
+
+
+
+
+                                                       5
+Priority pathogen families research and development tool
+
+
+
+Category                  Description
+Antimicrobial             Critical, High, Medium, or No major concern as defined by WHO’s
+resistance (AMR)          Bacterial Priority Pathogen assessment of antimicrobial resistance.
+concern                   Guided by experts from UKHSA’s AMR and Healthcare-Associated
+                          Infection division.
+HCID                      As per the UKHSA definition of high consequence infectious disease.
+Vaccine availability Guided by experts in UKHSA’s Vaccine Development and Evaluation
+                     Centre, based on best understanding as of December 2024. Other
+                     products may exist, and no efficacy or clinical suitability is implied.
+Diagnostics               Guided by experts in UKHSA’s Diagnostics Accelerator, primarily based
+availability              on a market search conducted between May and August 2024 and
+                          verification with UKHSA experts, and focused on diagnostics specific
+                          to the notable pathogens listed. Other products may exist, and no
+                          fitness for purpose is implied.
+Therapeutics              As suggested in the IPPS 100 Days Mission Scorecard (January 2025),
+availability              or based on the best understanding of UKHSA experts. Other products
+                          may exist, and no efficacy or clinical suitability is implied.
+
+
+How this tool compares with other efforts to
+prioritise pathogens
+There have been significant efforts, especially since the COVID-19 pandemic, by a number of
+organisations to ‘prioritise pathogens’ for various different reasons. To give 3 important
+examples:
+
+1. In June 2024, the WHO R&D Blueprint published its approach to pathogen prioritisation,
+   within its framework for epidemic and pandemic preparedness. Over 200 experts
+   contributed to the work, which suggests prioritisation of 28 viral families and a small group
+   of bacteria. As with the UKHSA tool, the framework advocates for a focus on families, and
+   UKHSA is working with WHO in its global efforts.
+2. The UK Vaccines Network is a standing group of academics, industry representatives and
+   funding bodies which is tasked with advising DHSC how to use committed Official
+   Development Assistance (ODA) funding for vaccine development. The basis of the UKVN
+   pathogen prioritisation activities reflect the distinct focus on low- and middle- income
+   settings.
+3. The Coalition for Epidemic Preparedness Innovations (CEPI) is a global partnership of
+   public, private and philanthropic organisations. It exists to support rapid creation of
+   vaccines against emerging threats and maintains its own short list of priority pathogens,
+   which influences the portfolio of work it invests in.
+
+
+                                                       6
+Priority pathogen families research and development tool
+
+
+
+UKHSA has considered the parallel initiatives of other organisations when developing this tool;
+the UKHSA tool does not supersede these other lists, but was created for a different purpose.
+Where the UKHSA tool differs, is the inclusion of some pathogen families which are already
+established in England (endemic diseases), making this approach particularly relevant for
+funders of DTV research and development based in this country.
+
+
+Next steps
+This tool has been created to support further implementation of the UK Biological Security
+Strategy. The tool may be of use to industry organisations, academic institutions, funders of
+research and development into DTVs, and other parts of the UK government to guide where
+funding is prioritised.
+
+UKHSA will use the proposed priority pathogen families to guide its own work, including through
+its Vaccine Development and Evaluation Centre and Diagnostics Accelerator.
+
+The content of this tool is subject to change and is accurate to the best of UKHSA’s knowledge
+as of January 2025, or as stated in Tables A and B above. UKHSA will consider annual updates
+to this tool.
+
+
+
+
+                                                       7
+Priority pathogen families research and development tool
+
+
+
+
+The priority pathogen family R&D tool
+Note: The consensus views of UKHSA expressed in the tool, and other content included such as diagnostic, therapeutic and vaccine (DTV) pipelines, are accurate to the best of UKHSA’s knowledge at time of
+drafting, but are subject to change. This tool has been developed through the collective knowledge and opinions of subject matter experts within UKHSA, and may not reflect the views of wider UK government
+or devolved administrations. It does not constitute a commitment from the UK government or others to fund research and development into DTVs for the pathogen families included, or to fund production or
+purchase of DTVs that arise from such research.
+
+Category definitions and important caveats are as described in Tables A and B, above. Human-to-human transmission is categorised as Respiratory, Contact (with bodily fluids, including sexual and blood-
+borne), Food or water, or Vector borne.
+
+For diagnostics availability, this relates to tests specific for the notable pathogen listed. P = PCR, S = serology, L = LFD, HT = high throughput, LT = low throughput, LDT = laboratory developed test, RUO =
+research use only, ADT = academic developed test, Ag = antigen, Ag RUO = antigen research use only, Ab = antibody, Ab RUO = antibody research use only, POC = point of care.
+
+
+1. Priority viral families
+Viral family              Overall        Overall   Notable            Disease       Human-to-    Zoonosis    Climate-      HCID    Domestic Geographical        Vaccine      Diagnostics          Therapeutics
+                          pandemic       epidemic pathogen                          human                    sensitive             burden   spread              availability availability         availability
+                          potential      potential                                  transmission             risk
+Adenoviridae              Medium         High          Human          Adenovirus    Food or water N          Unknown       N       High        Worldwide        Y           LABORATORY            Nil specific
+                                                       adenovirus     infection     Respiratory                                                                 Limited use P: HT, LT, LDT        Supportive
+                                                       (B, C, E, F)                 Contact                                                                     only        S: RUO                only
+                                                                                                                                                                            NEAR PATIENT
+                                                                                                                                                                            P: POC; L: Ag
+Arenaviridae              Low            Medium        Lassa virus    Lassa fever   Contact       Y          Likely        Y       Nil.        Endemic in       N              LABORATORY         Nil specific
+                                                                                                                                   Rare        sub-Saharan      Candidates     P: LT, LDT         Supportive
+                                                                                                                                   imported    Africa           in (phase 1    S: LDT, RUO        only
+                                                                                                                                   cases                        + 2) trials    NEAR PATIENT       Candidates in
+                                                                                                                                                                               L: Ag RUO          phase 2 trials
+
+Calciviridae              Medium         High          Norovirus      Norovirus     Food or water N          Y             N       High        Worldwide        N              LABORATORY         Nil specific
+                                                                      infection                                                                                 Candidate      P: HT, LT, LDT     Supportive
+                                                                                                                                                                in (phase 3)   S: ADT             only
+                                                                                                                                                                trial          NEAR PATIENT
+                                                                                                                                                                               P: POC; L: Ag
+Coronaviridae             High           High          MERS-CoV       MERS          Respiratory   Y          Likely        Y       Nil.        Middle East,     N              LABORATORY         Nil specific
+                                                                                    (uncommon;                                     Rare        notably Saudi    Several        P: LT, LDT         Supportive
+                                                                                    typically                                      imported    Arabia.          candidates     S: RUO             only
+                                                                                    zoonotic)                                      cases                        in (phase 1)                      Candidates in
+                                                                                                                                                                               NEAR PATIENT
+                                                                                                                                                                trials                            phase 2 trials
+                                                                                                                                                                               P: POC
+
+
+                                                                                                        8
+Priority pathogen families research and development tool
+
+
+
+Viral family              Overall        Overall   Notable           Disease       Human-to-    Zoonosis   Climate-    HCID   Domestic Geographical          Vaccine      Diagnostics         Therapeutics
+                          pandemic       epidemic pathogen                         human                   sensitive          burden   spread                availability availability        availability
+                          potential      potential                                 transmission            risk
+Filoviridae               Low            High          Ebola virus   Ebola virus   Contact     Y           Unknown     Y      Nil         Outbreaks in       Y              LABORATORY        Y
+                                                       (EBOV)        disease                                                              sub-Saharan        Ervebo and     P: HT, LT, LDT    WHO-
+                                                                                                                                          Africa.            Zabdeno/M      S: RUO            recommended
+                                                                                                                                                             vabea          NEAR PATIENT      mAbs
+                                                                                                                                                                            L: Ag
+                                                       Sudan virus   Sudan virus   Contact     Y           Unknown     Y      Nil         Outbreaks in       N              LABORATORY        Nil specific
+                                                       (SUDV)        disease                                                              sub-Saharan        Candidates     P: LDT, RUO       Supportive
+                                                                                                                                          Africa.            in clinical    S: RUO            only
+                                                                                                                                                             trials         NEAR PATIENT      Candidates in
+                                                                                                                                                                            None              trials
+
+                                                       Marburg       Marburg virus Contact     Y           Likely      Y      Nil         Outbreaks in       N              LABORATORY        Nil specific
+                                                       virus         disease                                                              sub-Saharan        Candidates     P: LT, LDT        Supportive
+                                                                                                                                          Africa.            in clinical    S: RUO            only
+                                                                                                                                                             trials         NEAR PATIENT      Candidate in
+                                                                                                                                                                            L: Ag RUO         phase 1 trials
+
+Flaviviridae              Low            High          Dengue virus Dengue         VBD         N           Y           N      Nil         Common             Y              LABORATORY        Nil specific
+                                                                                                                              Multiple    globally.          Qdenga         P: LT, LDT        Supportive
+                                                                                                                              imported    Increasing in      licenced in    S: LT, LDT, RUO   only
+                                                                                                                              cases       Europe.            UK                               Candidates in
+                                                                                                                                                                            NEAR PATIENT
+                                                                                                                              each year                                     P: POC; L: Ag,    phase 2 trials
+                                                                                                                                                                            Ab
+                                                       Zika virus    Zika          VBD         Y           Y           N      Nil         Americas,          N              LABORATORY        Nil specific
+                                                                                   Contact                                    Sporadic    Pacific islands,   Candidates     P: LT, LDT        Supportive
+                                                                                                                              imported    Africa, and        in (phase 2)   S: HT, LT, LDT,   only
+                                                                                                                              cases       Asia               trials         RUO               Candidate in
+                                                                                                                                                                            NEAR PATIENT      phase 1 trial
+                                                                                                                                                                            P: POC; L: Ag,
+                                                                                                                                                                            Ab
+                                                       Hepatitis C   Hepatitis C   Contact     N           Unknown     N      Moderate    Worldwide          N              LABORATORY        Y
+                                                       virus                                                                                                                P: HT, LT, LDT    Direct acting
+                                                                                                                                                                            S: HT, LT, LDT,   antivirals +/-
+                                                                                                                                                                            RUO               interferon
+                                                                                                                                                                            NEAR PATIENT
+                                                                                                                                                                            P: POC; L:Ag
+                                                                                                                                                                            RUO, Ab
+
+
+                                                                                                      9
+Priority pathogen families research and development tool
+
+
+
+Viral family              Overall        Overall   Notable           Disease       Human-to-    Zoonosis    Climate-    HCID    Domestic Geographical       Vaccine      Diagnostics         Therapeutics
+                          pandemic       epidemic pathogen                         human                    sensitive           burden   spread             availability availability        availability
+                          potential      potential                                 transmission             risk
+Hantaviridae              Low            Low           Hantaan       Haemorrhagic Respiratory      Y        Y           Y       Nil        Asia and         Y              LABORATORY        Nil specific
+                                                       virus         fever with   (rare; typically                                         Northern and     Limited        P: LT, LDT,       Supportive
+                                                                     renal        zoonotic)                                                Western          approvals,     RUO               only
+                                                                     syndrome                                                              Europe           new            S: LT, LDT,       Candidate in
+                                                                     (HFRS)                                                                                 candidates     RUO               phase 1 trial
+                                                                                                                                                            in trials      NEAR PATIENT
+                                                                                                                                                                           L: Ab RUO
+Nairoviridae              Low            Medium        CCHF virus    Crimean-     VBD             Y         Y           Y       Nil        Endemic in all   N              LABORATORY        Nil specific
+                                                                     Congo        Contact                                       Rare       of Africa, the   Candidates     P: LT, LDT        Supportive
+                                                                     Haemorrhagic                                               imported   Middle East      in (phase 1)   S: LDT, RUO       only
+                                                                     fever                                                      cases      and in Asia      trials                           Candidate in
+                                                                                                                                                                           NEAR PATIENT
+                                                                                                                                                                           None              phase 2 trial
+
+Orthomyxoviridae High                    High          Non-          Flu           Respiratory    Y         Likely      Avian   Low         Worldwide       Y              LABORATORY        Y
+                                                       seasonal                                                                 Significan                  Partial        P: LT, LDT        Antivirals
+                                                       influenza                                                                t potential                 coverage       S: LDT, RUO
+                                                                                                                                for                         only           NEAR PATIENT
+                                                                                                                                increase                                   L: Ag
+Paramyxoviridae           High           High          Nipah virus   Nipah virus   Contact        Y         Likely      Y       Nil        Asia (incl       N              LABORATORY        Nil specific
+                                                                     infection                                                             Malaysia,        Candidates     P: LT, LDT, RUO   Supportive
+                                                                                                                                           Bangladesh,      in clinical    S: ADT            only
+                                                                                                                                           India)           trials                           Candidates in
+                                                                                                                                                                           NEAR PATIENT
+                                                                                                                                                                           P: POC            phase 1 trials
+
+Peribunyaviridae          Low            Medium        Oropouche     Oropouche     VBD            Y         Unknown     N       Nil        Caribbean and    N              LABORATORY        Nil specific
+                                                       virus         fever                                                                 Latin America                   P: LDT, RUO       Supportive
+                                                                                                                                                                           S: ADT            only
+                                                                                                                                                                           NEAR PATIENT
+                                                                                                                                                                           None
+
+
+
+
+                                                                                                       10
+Priority pathogen families research and development tool
+
+
+
+Viral family              Overall        Overall   Notable           Disease         Human-to-    Zoonosis   Climate-    HCID   Domestic Geographical        Vaccine      Diagnostics         Therapeutics
+                          pandemic       epidemic pathogen                           human                   sensitive          burden   spread              availability availability        availability
+                          potential      potential                                   transmission            risk
+Phenuiviridae             Low            Medium        Rift Valley   Rift Valley     VBD           Y         Y           N      Nil         Mostly occurs    N              LABORATORY        Nil specific
+                                                       fever virus   fever           Contact                                                in Africa        Candidate      P: LT, LDT        Supportive
+                                                                                                                                                             in (phase 2)   S: LDT, RUO       only
+                                                                                                                                                             trial          NEAR PATIENT
+                                                                                                                                                                            None
+                                                       SFTS virus    Severe fever    VBD           N         Unknown     Y      Nil         Sporadic cases N                LABORATORY        Nil specific
+                                                                     with thrombo-   Contact                                                in Asia                         P: LDT, RUO       Supportive
+                                                                     cytopenia                                                                                              S: ADT            only
+                                                                     virus                                                                                                                    Candidates in
+                                                                                                                                                                            NEAR PATIENT
+                                                                     syndrome                                                                                                                 trials
+                                                                                                                                                                            None
+Picornaviridae            High           High          Enterovirus   Acute flaccid   Food and      N         Unknown     N      Low         Worldwide        N              LABORATORY        Nil specific
+                                                       D68, A71      myelitis        water                                                                   Candidate      P: LT, LDT        Supportive
+                                                                                     Respiratory                                                             in (phase 1)   S: RUO            only
+                                                                                                                                                             trial          NEAR PATIENT      Candidates
+                                                                                                                                                                            P: POC; L: Ag     need further
+                                                                                                                                                                                              study
+Pneumoviridae             Medium         High          Human      hMPV               Respiratory   N         Likely      N      High        Worldwide        N              LABORATORY        Nil specific
+                                                       metapneumo infection          Contact                                                                 Candidate      P: HT, LT, LDT    Supportive
+                                                       -virus                                                                                                in (phase 1)   NEAR PATIENT      only
+                                                                                                                                                             trial          P: POC; L: Ag
+Poxviridae                Medium         High          Monkeypox       Mpox          Contact       Y         Unknown     N      Nil         Central Africa   Y              LABORATORY        Antivirals with
+                                                       virus (clade I)                                                          Sporadic    with sporadic    Additional     P: LT, LDT, ADT   unclear
+                                                                                                                                imported    cases            candidates     NEAR PATIENT      efficacy
+                                                                                                                                cases       elsewhere        in trials                        Candidates in
+                                                                                                                                                                            None
+                                                                                                                                                                                              phase 2 trials
+Togaviridae               Low            Medium        Chikungunya Chikungunya       VBD           N         Y           N      Nil         Outbreaks in     Y              LABORATORY        Nil specific
+                                                       virus                                                                    Multiple    Africa, Asia     Valneva        P: LT, LDT        Supportive
+                                                                                                                                imported    and the          vaccine        S: LT, LDT,       only
+                                                                                                                                cases       Americas                        RUO               Candidate in
+                                                                                                                                each year                                   NEAR PATIENT      phase 3 trial
+                                                                                                                                                                            P: POC; L: Ab
+
+
+
+
+                                                                                                       11
+Priority pathogen families research and development tool
+
+
+
+
+2. Priority bacterial families
+Bacterial family              Notable                 Disease             Human-to-       Zoonosis Climate-    AMR        HCID   Domestic Geographical    Vaccine      Diagnostics       Therapeutics
+                              pathogen                                    human                    sensitive   concern           burden   spread          availability availability      availability
+                                                                          transmission             risk
+Bacillaceae                   Bacillus                Anthrax             Contact         Y        Y           No major   N      Nil      Worldwide       Y             LAB              Y
+                              anthracis                                   Respiratory                          concern                                                  P: LDT, RUO
+                                                                                                                                                                        S: RUO
+                                                                                                                                                                        NEAR PT
+                                                                                                                                                                        P: POC RUO
+                                                                                                                                                                        L: Ag RUO
+Coxiellaceae                  Coxiella burnetii       Q-fever             VBD             Y        Unknown     No major   N      Low      Worldwide       Y             LAB              Y
+                                                                                                               concern                    (exception of   QVax, only    P: LT, LDT
+                                                                                                                                          New Zealand)    licensed in   S: LT, LDT,
+                                                                                                                                                          Australia     RUO
+                                                                                                                                                                        NEAR PT
+                                                                                                                                                                        None
+Enterobacteriaceae            Klebsiella              Pneumonia,          Contact         N        Unknown     Critical   N      Medium   Worldwide       N             LAB              Y
+                              pneumoniae              Bloodstream and                                                                                                   P: HT, LT, LDT
+                                                      wound infections                                                                                                  S: RUO
+                                                                                                                                                                        NEAR PT
+                                                                                                                                                                        P: POC
+                              Escherichia coli        Gastro-intestinal   Food or water   Y        Y           Critical   N      High     Worldwide       N             LAB              Y
+                              (ETEC, STEC,            disease,                                                                                                          P: HT, LT, LDT
+                              EPEC)                   HUS                                                                                                               S: LDT, RUO
+                                                                                                                                                                        NEAR PT
+                                                                                                                                                                        P: POC; L: Ag
+                              Escherichia coli        Cystitis,           Food or water   Y        Y           Critical   N      High     Worldwide       N             LAB              Y
+                              (UPEC)                  Pyelonephritis      Contact                                                                                       P: ADT
+                                                                                                                                                                        NEAR PT
+                                                                                                                                                                        None
+                              Yersinia pestis         Plague              VBD             Y        Unknown     No major   Y      Nil      USA, South      N          LAB                 Y
+                                                                          Respiratory                          concern                    America, Africa Candidates P: LDT, RUO
+                                                                                                                                          and Asia        in trials  S: RUO
+                                                                                                                                                                     NEAR PT
+                                                                                                                                                                     None
+
+
+
+
+                                                                                                          12
+Priority pathogen families research and development tool
+
+
+
+Bacterial family              Notable                 Disease             Human-to-       Zoonosis Climate-           AMR        HCID   Domestic Geographical   Vaccine      Diagnostics       Therapeutics
+                              pathogen                                    human                    sensitive          concern           burden   spread         availability availability      availability
+                                                                          transmission             risk
+Francisellacae                Francisella             Tularaemia          VBD             Y             Unknown       No major   N      Nil      Northern       N            LAB               Y
+                              tularensis                                  Food or water                               concern                    hemisphere     Unlicensed   P: LT, LDT, RUO
+                                                                                                                                                                LVS          S: LT
+                                                                                                                                                                vaccine      NEAR PT
+                                                                                                                                                                             P: POC
+                                                                                                                                                                             L: Ab
+Moraxellaceae                 Acinetobacter           Pneumonia,          Contact         N             Likely        Critical   N      Low      Worldwide      N            LAB               Y
+                              baumannii               Bloodstream                                                                                                            P: HT, LT, LDT
+                                                      infections,                                                                                                            S: RUO
+                                                      UTI                                                                                                                    NEAR PT
+                                                                                                                                                                             P: POC
+Neisseriaceae                 Neisseria               Gonorrhoea          Contact         N             Unknown       High       N      High     Worldwide      N            LAB               Y
+                              gonorrhoeae                                                                                                                       Candidate    P: HT, LT, LDT
+                                                                                                                                                                in trials    NEAR PT
+                                                                                                                                                                             P: POC
+                                                                                                                                                                             L: Ag
+Staphylococcaceae             Staphylococcus          Cellulitis,         Contact         N             Unknown       High       N      High     Worldwide      N            LAB               Y
+                              aureus                  Endocarditis,                                                                                                          P: HT, LT, LDT
+                                                      Pneumonia                                                                                                              S: RUO
+                                                                                                                                                                             NEAR PT
+                                                                                                                                                                             P: POC
+Streptococcaceae              Group A Strep           Pharyngitis,        Respiratory     N             Likely        Medium     N      High     Worldwide      N          LAB                 Y
+                                                      Impetigo,           Contact                                                                               Candidates P: HT, LT, LDT
+                                                      Scarlet fever,                                                                                            in trials  S: LDT, RUO
+                                                      Septicaemia                                                                                                          NEAR PT.
+                                                                                                                                                                           P: POC; L: Ag
+                              Group B Strep           Chorioamnionitis,   Contact         N             Unknown       Medium     N      Medium   Worldwide      N          LAB                 Y
+                                                      Pneumonia,          Intra-partum    (typically)                                                           Candidates P: HT, LT
+                                                      Meningitis,                                                                                               in trials  S: LDT, RUO
+                                                      Septicaemia                                                                                                          NEAR PT.
+                                                                                                                                                                           P: POC; L: Ag
+                              Streptococcus           Pneumonia,          Respiratory     N             Unknown       Medium     N      High     Worldwide      Y            LAB               Y
+                              pneumoniae              Meningitis                                                                                                Not all      P: LT, LDT
+                                                                                                                                                                serotypes    S: LDT, RUO
+                                                                                                                                                                             NEAR PT
+                                                                                                                                                                             P: POC; L: Ag
+
+                                                                                                                 13
+Priority pathogen families research and development tool
+
+
+
+
+About the UK Health Security Agency
+UK Health Security Agency (UKHSA) prevents, prepares for and responds to infectious
+diseases, and environmental hazards, to keep all our communities safe, save lives and protect
+livelihoods. We provide scientific and operational leadership, working with local, national and
+international partners to protect the public's health and build the nation's health security
+capability.
+
+UKHSA is an executive agency, sponsored by the Department of Health and Social Care.
+
+
+
+
+© Crown copyright 2025
+
+
+Published: March 2025
+Publishing reference: GOV-18351
+
+
+
+
+You may re-use this information (excluding logos) free of charge in any format or medium,
+under the terms of the Open Government Licence v3.0. To view this licence, visit OGL. Where
+we have identified any third party copyright information you will need to obtain permission from
+the copyright holders concerned.
+
+
+
+
+                                                       14
+

@@ -1,0 +1,1957 @@
+                        Women’s Health Strategy for England
+
+
+
+
+Women’s Health Strategy
+for England
+Published August 2022
+
+CP 736
+
+
+
+
+                                                          i
+Women’s Health Strategy
+for England
+Presented to Parliament
+by the Secretary of State for Health and Social Care
+by Command of Her Majesty
+
+
+August 2022
+
+
+Please note this is an updated version of the Women’s
+Health Strategy for England. The previous version was laid
+in July 2022 and withdrawn August 2022.
+
+
+
+
+CP 736
+© Crown copyright 2022
+This publication is licensed under the terms of the Open Government Licence v3.0 except
+where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-
+government-licence/version/3.
+Where we have identified any third party copyright information you will need to obtain
+permission from the copyright holders concerned.
+This publication is available at www.gov.uk/official-documents.
+Any enquiries regarding this publication should be sent to us at the Department of Health
+and Social Care, 39 Victoria Street, Westminster, London, SW1H 0EU
+ISBN 978-1-5286-3665-0
+E02760367 08/22
+Printed on paper containing 40% recycled fibre content minimum
+Printed in the UK by HH Associates Ltd. on behalf of the Controller of Her Majesty’s
+Stationery Office
+                                                    Women’s Health Strategy for England
+
+
+
+
+Contents
+
+Ministerial foreword                                                                 2
+Women’s Health Ambassador foreword                                                   4
+1.    Introduction                                                                   6
+2.    Women’s health across the life course                                         13
+3.    Women’s voices                                                                15
+4.    Information and awareness                                                     20
+5.    Access to services                                                            24
+6.    Disparities in health outcomes between women                                  30
+7.    Health in the workplace                                                       36
+8.    Education and training for health and care professionals                      41
+9.    Research and evidence                                                         48
+10. Data and digital                                                                54
+Priority areas                                                                      59
+11.   Menstrual health and gynaecological conditions                                60
+12. Fertility, pregnancy, pregnancy loss and postnatal support                      67
+13. Menopause                                                                       79
+14. Mental health and wellbeing                                                     85
+15.   Cancers                                                                       92
+16. Health impacts of violence against women and girls                             100
+17.   Healthy ageing and long term conditions                                      106
+18. Implementation and monitoring progress                                         113
+Glossary                                                                           116
+
+
+
+
+                                                                                      1
+Women’s Health Strategy for England
+
+
+
+
+Ministerial foreword
+
+This country’s health and care system belongs to us all, and it must serve us all. However,
+sadly, 51% of the population faces obstacles when it comes to getting the care they need.
+Although women in the UK on average live longer than men, women spend a significantly
+greater proportion of their lives in ill health and disability when compared with men.
+Not enough focus is placed on women-specific issues like miscarriage or menopause,
+and women are under-represented when it comes to important clinical trials. This has
+meant that not enough is known about conditions that only affect women, or about how
+conditions that affect both men and women impact them in different ways.
+We also know that there are disparities in women’s health across the country. Smoking
+in pregnancy is one example of this. While progress has been made in reducing rates
+of smoking in pregnancy to 9.6% of deliveries, the headline figure masks significant
+geographical differences, with prevalence ranging from 1.8% in Kensington to 21.4%
+in Blackpool.
+There are also far too many cases where women’s voices have not been listened to;
+indeed the responses to our call for evidence found 84% of respondents felt that this
+was the case. One of the most tragic moments in both of our roles was hearing the
+heartbreaking stories in the Ockenden Review which highlighted shocking failings in
+maternity care. Here, as in so many cases, women were not listened to; one mother said
+she felt like a ‘lone voice in the wind’.
+This is the government’s first Women’s Health Strategy for England and shows how
+we will right these wrongs. It sets out how we will improve the way in which the health
+and care system listens to women’s voices, and boost health outcomes for women and
+girls. It takes a life course approach, focused on understanding the changing health and
+care needs of women and girls across their lives, from adolescents and young adults to
+later life.
+We published the call for evidence last year, and we are so grateful to everyone who
+made their voice heard. It’s brilliant that we have received almost 100,000 responses from
+women across the country, and over 400 written submissions from organisations and
+experts in health and care.
+We have used these responses to shape this document, to make sure it reflects the
+voices of women across the country. This is a 10-year strategy, that sets out a range of
+commitments to improve the health of women everywhere, including a plan to transform
+women’s health content on the NHS website, a definition of trauma-informed practice for
+the health sector and plans to increase female participation in vital research.
+
+
+
+
+2
+                                                       Women’s Health Strategy for England
+
+
+
+It also includes the appointment of Professor Dame Lesley Regan as a Women’s Health
+Ambassador for England, who will shortly be joined by a deputy Women’s Health
+Ambassador. They will both help us to keep up this momentum and better reach women
+and girls across the country.
+If we get this right, and put this landmark strategy in place, then we can lay the
+foundations for change and end the injustices that have persisted for too long.
+
+Rt Hon Steve Barclay MP, Secretary of State for Health and Social Care
+Maria Caulfield MP, Minister of State for Health
+
+
+
+
+                                                                                         3
+Women’s Health Strategy for England
+
+
+
+
+Women’s Health
+Ambassador foreword
+
+I am honoured to be taking up the position as the first Women’s Health Ambassador for
+England. Having spent my career working with and caring for women, I see this newly
+created role as a unique opportunity to ‘get it right’ for women and girls.
+In the 2014 chief medical officer’s annual report - The health of the 51%: women1 -
+we identified the widening disparities for girls and women during their adolescent,
+reproductive and post-reproductive years. The issues raised then remain relevant today,
+and in some cases health disparities have widened and been further exaggerated by
+the pandemic. The Better for Women report published in 2019 by the Royal College of
+Obstetricians and Gynaecologists highlighted the need to adopt a life course approach,
+emphasising the importance of preventative health interventions, instead of focussing on
+the treatment of established disease.2
+This first Women’s Health Strategy for England is the next step on the journey to reset
+the dial on women’s health. The call for evidence, which informs the ambitions of the
+strategy, reiterates what I hear repeatedly from women - that our healthcare systems
+are failing them because NHS services are not designed to meet women’s day to day
+needs. All too often it forces women to navigate their way around multiple different health
+professionals and facilities trying to access basic services to maintain their health and
+wellbeing. The irony is that their care can easily be provided more conveniently and at
+significantly lower cost during a single visit to a women’s health hub or centre, if we adopt
+a ‘one-stop-shop’ model.
+My initial priorities will be to tackle health issues that affect most women for long periods
+of their lives, which if left untreated can limit a woman’s ability to attend school, go to
+work, or undertake their caring responsibilities. Most women will menstruate for nearly 40
+years, and most women require reliable contraception (which is also a highly cost-effective
+intervention) for most of this time to prevent unplanned pregnancies. Contraception is
+frequently used as a first-line treatment for menstrual problems, but many women meet
+barriers in accessing the method of their choice due to siloed commissioning.
+
+
+
+
+1
+    DHSC, chief medical officer annual report 2014: women’s health, published December 2015
+2
+    RCOG, Better for women, 2019, published December 2019
+
+
+
+4
+                                                      Women’s Health Strategy for England
+
+
+
+Miscarriage is a common complication of pregnancy and yet it remains a taboo subject,
+rarely discussed due to embarrassment, distress, and even shame. Almost all women
+will experience menopause, and menopause symptoms can severely impact a woman’s
+quality of life. Although women usually live longer than men, they spend considerably
+more time in poor health. We must ensure that our goal is to prioritise quality and
+longevity of life.
+I am looking forward to developing a plan for the short-, medium-, and long-term actions
+we will need to take to improve women’s health across the life course. Most importantly I
+view this strategy as the beginning, which we can amend and add to our priorities as we
+gain more experience of implementing the changes needed.
+To achieve sustainable change and improvement, it is important to recognise that better
+health for women extends beyond our health and social care system. Every sector in
+society has a role to play and I hope we will persuade many others to collaborate with us
+and contribute to achieving this goal.
+I look forward to working with women, girls, charities, health services, policy makers, the
+government, and the many other partners needed to implement this strategy effectively.
+When we get it right for women, everyone in our society benefits.
+
+Professor Dame Lesley Regan DBE MD DSc FRCOG
+
+
+
+
+                                                                                              5
+     1                      Introduction
+
+Why do we need a Women’s Health Strategy?
+While women in the UK on average live longer than men, women spend a significantly
+greater proportion of their lives in ill health and disability when compared with men.3 And
+while women make up 51% of the population, historically the health and care system has
+been designed by men, for men.
+This ‘male as default’ approach has been seen in research and clinical trials, education and
+training for healthcare professionals, and the design of healthcare policies and services.
+This has led to gaps in our data and evidence base which mean that that not enough is
+known about conditions that only affect women, for example menopause or endometriosis.
+It has meant that not enough is known about how conditions that affect both men and
+women impact them in different ways, for example cardiovascular disease, dementia, or
+mental health conditions. It has also resulted in inefficiencies in how services are delivered,
+for example we know that many women have to move from service to service to have their
+reproductive health needs met, and women can struggle to access basic services such as
+contraception.
+The impact of failing to put women at the heart of health services has been clear to see
+through the number of recent high profile independent reports and inquiries. This has
+included the report of the Independent Medicines and Medical Devices Safety Review
+(IMMDS Review) which considered how the health system in England responds to reports
+from patients about side effects from treatments,4 the report of the independent inquiry
+into the issues raised by convicted breast surgeon Ian Paterson,5 and recently, the final
+report of the Ockenden Review, which was an independent review of maternity services at
+the Shrewsbury and Telford Hospital NHS Trust.6
+As these independent reports have shown, too often it is women whom the healthcare
+system fails to keep safe and fails to listen to.
+
+
+
+
+3
+    ONS, Health state life expectancies: UK: 2018 to 2020, published March 2022
+4
+    DHSC, Independent Medicines and Medical Devices Safety Review report, published July 2020
+5
+    DHSC, Report of the Independent Inquiry into the issues raised by Paterson, published February 2020
+6
+    DHSC, Final report of the Ockenden review, published March 2022
+
+
+
+6
+                                                            Women’s Health Strategy for England
+
+
+
+These high-profile incidents were the focus of much national attention and conversation
+and have rightly triggered extensive work to improve things for the women and families
+affected. However, we have heard very clearly that women and girls across the country do
+not feel well served by the healthcare system as it is.
+On 8 March 2021, the government launched a 14-week call for evidence7 to inform the
+development of this strategy. The call for evidence had 3 parts:
+
+Q    a ‘Women’s Health – Let’s talk about it’ public survey, which was open to all individuals
+     aged 16 and over in England
+Q    an open invitation for individuals and organisations with expertise in women’s health to
+     submit written evidence
+Q    a focus group study with women across England, undertaken by the University of York
+     in collaboration with the King’s Fund
+
+We received 110,123 responses, of which 97,307 were from individuals who told us
+that they lived in England and wanted to share their own experiences, the experiences
+of a female family member, friend or partner, or their reflections as a health or care
+professional. We also received 436 written responses from organisations and individuals
+with expertise in women’s health.
+Through the call for evidence we heard about women’s experiences at every stage of their
+interactions with the healthcare system, from initial discussion of symptoms to further
+appointments, discussion of treatment options, and follow up care. Women said they were
+often not listened to or told that heavy and painful periods are ‘normal’ or that the woman
+will ‘grow out of them’, and many women told us about waiting years before receiving a
+diagnosis for conditions such as endometriosis. Women also told us about their struggles
+to access high quality information on women’s health issues, such as advice on accessing
+the right form of contraception for them. We also heard about the impacts that women’s
+health issues such as heavy menstrual bleeding, fertility treatment or menopause can have
+on women’s participation in the workplace and ability to go about their daily life.
+The findings from the call for evidence are summarised throughout this strategy and the
+full findings from the public survey and written submissions can be found in full in the
+call for evidence consultation response.8 The findings of the focus group study can be
+found on the University of York PREPARE website.9 We are extremely grateful to all the
+individuals and organisations who responded to our call for evidence which provides a
+strong mandate for change and is reflected in this strategy.
+
+
+
+
+7
+    DHSC, Women’s Health Strategy: call for evidence, published March 2021, updated April 2022
+8
+    DHSC, Women’s Health Strategy: call for evidence, published March 2021, updated April 2022
+9
+    University of York, Women’s priorities for women’s health: a focus group study,
+    published December 2021
+
+
+
+                                                                                                 7
+Women’s Health Strategy for England
+
+
+
+The 6-point plan
+We have a clear ambition that, within the next 10 years, our Women’s Health Strategy for
+England will have boosted health outcomes for all women and girls, and radically improved
+the way in which the health and care system engages and listens to all women and girls.
+We will achieve this by taking a life course approach, focusing on women’s health policy
+and services throughout their lives, embedding hybrid and wrap around services as best
+practice, boosting the representation of women’s voices and experiences in policy making
+and at all levels of the health and care system. We will bring together everyone across the
+healthcare system to act as the catalyst for the long-term change we all want to see.
+The strategy builds on Our Vision for the Women’s Health Strategy for England, which
+was published in December 2021 and set out our ambitions for improving the health and
+wellbeing of women and girls in England based on the life course approach, and resetting
+how the health and care system listens to women.10
+
+
+
+          Recent achievements
+      Addressing all of this is a significant challenge, but we are not at a standing start.
+      The government has been taking action to begin to address the issues and disparities
+      women face, including:
+         setting out our approach to reducing waiting times and improving patient
+          experience across all specialty areas, including gynaecology and urogynaecology
+          through the Delivery Plan for Tackling the COVID-19 Backlog of Care, published
+          in February 2022, which sets out our approach to driving efficiency and innovation
+          within the system11
+         establishing a Maternity Disparities Taskforce to tackle disparities in outcomes
+          and experiences of care for women and babies by improving access to
+          pre‑conception and maternity care for women from ethnic minorities and those
+          living in the most deprived areas
+         investing £127 million to increase and support the maternity NHS workforce and
+          to increase neonatal care capacity over the next year. This is on top of £95 million
+          investment into recruitment of an additional 1,200 midwives and 100 consultant
+          obstetricians
+
+
+
+
+10
+     DHSC, Our Vision for the Women’s Health Strategy for England, published December 2021
+11
+     NHSE, Delivery plan for tackling the COVID-19 backlog of elective care, published February 2022 and
+     updated May 2022
+
+
+
+8
+                                                          Women’s Health Strategy for England
+
+
+         establishing the UK Menopause Taskforce to drive forward the work on improving
+          healthcare support for women, raise levels of awareness in the population and
+          among healthcare professionals, encourage workplace support and consider
+          where further research is needed to address gaps in the evidence base
+         reducing the cost of, and improving access to, hormone replacement therapy
+          (HRT) by identifying ways to support the HRT supply chain and addressing
+          shortages some women face on a limited number of products, and by reducing
+          the cost of HRT though a new bespoke HRT pre-payment certificate which we will
+          introduce by April 2023
+         banning virginity testing and hymenoplasty in the UK through the Health and
+          Care Act 2022.12 Virginity testing and hymenoplasty are forms of violence against
+          women and girls and such practices will not be tolerated in the UK
+         enhancing women’s reproductive wellbeing in the workplace through the Health
+          and Wellbeing Fund 2022 to 2025. The fund supports voluntary, community
+          and social enterprise organisations to expand and develop projects to support
+          women experiencing reproductive health issues such as the pregnancy loss or
+          menopause to remain in or return to the workplace13
+         banning the availability of ‘Botox’ and cosmetic fillers to under 18s for cosmetic
+          purposes and banning adverts for cosmetic surgery that target under-18s
+         investing £302 million in family hubs and the start for life programme, including
+          the creation of a network of family hubs in 75 upper-tier local authorities across
+          England, bespoke parent-infant relationship and perinatal mental health support,
+          and the establishment of breastfeeding support services
+         providing protections to the millions of people who experience domestic abuse
+          through the Domestic Abuse Act 202114
+         abolishing the tampon tax, removing VAT from women’s sanitary products, and
+          rolling out of free sanitary products in schools, colleges and hospitals
+         introducing the Online Safety Bill, to make the UK the safest place in the world
+          to be online. The bill will restrict exposure to legal but harmful content, such as
+          exposure to self-harm, harassment and eating disorders content
+
+
+
+
+12
+     HM Government, Health and Care Act 2022
+13
+     DHSC, VCSE Health and Wellbeing Fund 2022 to 2025: women’s reproductive wellbeing in the
+     workplace, published May 2022
+14
+     HM Government, Domestic Abuse Act 2021
+
+
+
+                                                                                                9
+Women’s Health Strategy for England
+
+
+
+ This strategy sets out how we will go further, with our six-point long-term plan for
+ transformational change:
+
+ 1.   Ensuring women’s voices are heard – tackling taboos and stigmas, ensuring women
+      are listened to by healthcare professionals, and increasing representation of women at
+      all levels of the health and care system.
+ 2.   Improving access to services – ensuring women can access services that meet their
+      reproductive health needs across their lives, and prioritising services for women’s
+      conditions such as endometriosis. Ensuring conditions that affect both men and
+      women, such as autism or dementia, consider women’s needs by default and being
+      clear on how conditions affect men and women differently.
+ 3.   Addressing disparities in outcomes amongst women – ensuring that a woman’s age,
+      ethnicity, sexuality, disability, or where she is from does not impact upon her ability to
+      access services, or the treatment they receive.
+ 4.   Better information and education – enabling women and wider society to easily
+      equip themselves with accurate information about women’s health, and healthcare
+      professionals to have the initial and ongoing training they need to treat their patients
+      knowledgably and empathetically.
+ 5.   Greater understanding of how women’s health affects their experience in the
+      workplace – normalising conversations on taboo topics such as periods and the
+      menopause to ensure women can remain productive and be supported in the
+      workplace, and highlighting the many examples of good practice by employers.
+ 6.   Supporting more research, improving the evidence base and spearheading the drive
+      for better data – addressing the lack of research into women’s health conditions,
+      improving the representation of women of all demographics in research, and plugging
+      the data gap and ensuring existing data is broken down by sex.
+
+ The strategy goes on to set out our approach to priority areas related to specific conditions
+ or areas of health where the call for evidence highlighted particular issues or opportunities:
+
+ Q    menstrual health and gynaecological conditions
+ Q    fertility, pregnancy, pregnancy loss and post-natal support
+ Q    menopause
+ Q    mental health and wellbeing
+ Q    cancers
+ Q    the health impacts of violence against women and girls
+ Q    healthy ageing and long-term conditions
+
+
+
+
+10
+                                                             Women’s Health Strategy for England
+
+
+
+The 10-year timeframe of this strategy recognises that achieving our ambitions requires
+long-term cultural and system changes. There are a number of areas where we can be
+clear that what change needs to and will happen, and in others more work will need to be
+done to develop solutions, which will be delivered in the longer term.
+
+
+
+          Our top commitments
+      There are a number of immediate steps that we are taking to improve the experience
+      and outcomes for women. These are:
+         appointing the government’s first ever Women’s Health Ambassador for England,
+          Professor Dame Lesley Regan, to champion women’s voices and take forward
+          a programme of work to support delivery of the Women’s Health Strategy,
+          eradicating deep seated biases and driving forward the system-level changes
+          needed to close the gender health gap
+         working with the NHS to create a clinical women’s health lead in NHS England
+          to provide support to the Women’s Health Ambassador, and to work with the
+          Department of Health and Social Care in developing longer-term plans for
+          women’s health
+         encouraging the expansion of women’s health hubs around the country and
+          other models of ‘one-stop clinics’, bringing essential women’s services together
+          to support women to maintain good health and create efficiencies for the NHS.
+          We will establish a women’s health accreditation mechanism to recognise
+          commissioners and providers who offer services in these ways and promote best
+          practice across the country
+         investing in research on women’s health issues. Through the National Institute
+          for Health and Care Research (NIHR) we are commissioning a new Policy
+          Research Unit dedicated to reproductive health, subject to receiving high-quality
+          applications. This will undertake research to inform government policy in areas
+          such as menstrual health, gynaecological conditions, and menopause15
+         improving the quality of health and health service data collected within NHS
+          services, as well as processes to link data collected across the NHS, the
+          Department of Health and Social Care, and NHS England
+         the General Medical Council (GMC) will be introducing the Medical Licensing
+          Assessment for the majority of incoming doctors including all medical students
+          graduating from academic year 2024/2025 and onwards. Within this assessment,
+          there are a number of topics relating to women’s health. This will encourage a
+          better understanding of women’s health among doctors as they start their careers
+          in the UK.
+
+
+15
+     NIHR, Policy Research Programme - Invitation to Tender National Institute for Health and Care
+     Research (NIHR) Policy Research Units, published July 2022
+
+
+
+                                                                                                     11
+Women’s Health Strategy for England
+
+
+        improving care for women who experience pregnancy and baby loss, including
+         by introducing a pregnancy loss certificate in England as recommended by the
+         interim update of the independent Pregnancy Loss Review. This voluntary scheme
+         will enable parents who have experienced a loss before 24 weeks of pregnancy to
+         record and receive a certificate to provide recognition of their loss
+        transforming the NHS website into a world-class, first port of call for women’s
+         health information, by updating existing content and adding new pages – such
+         as for adenomyosis - where needed, and bringing together third party new and
+         existing content to create a trusted, comprehensive guide to women’s health
+
+
+
+ Implementing the strategy
+ Throughout this strategy, we point to actions that government will take. But we are
+ clear that the government alone cannot meet our ambitions and embed the change set
+ out in this strategy. We therefore also set out steps that we will take alongside other
+ organisations including NHS England, the NIHR, the National Institute for Health and
+ Care Excellence (NICE) and Health Education England, and the important role of other
+ external organisations, such as the medical royal colleges, employers, industry, and the
+ voluntary sector.
+ We will also continue our engagement directly with women, including through community
+ groups and charities. We saw a huge level of support during the call for evidence
+ and development of the vision and the strategy. The same level of collaboration and
+ partnership will be just as important for realising our ambitions. The Women’s Health
+ Ambassador and her deputy will be key to driving this engagement with professional
+ bodies and the wider public.
+ A delivery plan will be developed to track implementation of the strategy and the final
+ chapter sets out our plans for implementing the actions set out in this strategy and for
+ monitoring implementation.
+
+
+
+
+12
+      2                     Women’s health across
+                            the life course
+
+The Women’s Health Strategy is informed by the life course approach. Unlike a disease-
+orientated approach, which focuses on interventions for a single condition often at a
+single life stage, a life course approach focuses on understanding the changing health
+and care needs of women and girls across their lives. It aims to identify the critical stages,
+transitions, and settings where there are opportunities to promote good health, to prevent
+negative health outcomes, or to restore health and wellbeing.
+This approach has already been adopted by the World Health Organization16 and the Royal
+College of Obstetricians and Gynaecologists in their report Better for Women.17
+Our ambition is for women’s health policy and services to be based on the life course
+approach, and for care to be wrapped around the needs of individual women and girls,
+rather than based around one specific issue or condition.
+
+
+
+
+16
+     WHO, The life-course approach: from theory to practice, published June 2021
+17
+     RCOG, Better for women, 2019, published December 2019
+
+
+
+                                                                                             13
+Women’s Health Strategy for England
+
+
+
+Women’s health across the life course
+
+
+
+     Adolescents and young adults                Middle years                         Later years
+              Puberty-24                            25-50                                51+
+                                       Women’s health needs
+        HPV vaccination
+                             Menstrual health
+                                       Gynaecological conditions
+                                             Contraception
+                                                                Cervical screening
+                                                            Gynaecological cancers
+                                      Sexual health and wellbeing
+                Pregnancy, fertility, pregnancy loss,
+               abortion care, and postnatal support
+                                                                Pelvic floor health
+                                         Early menopause and                  Perimenopause and
+                                            perimenopause                         menopause
+                                                                             Breast cancer screening
+
+                                        General health needs
+                    Healthy behaviours, e.g. healthy weight, exercise, smoking
+                                                Mental health
+                                         Long-term conditions
+                           Health impacts of violence against women and girls
+                                                                                Osteoporosis and
+                                                                                  bone health
+                                                                            Dementia and Alzheimers
+
+                             Thematic priorities across the life course
+
+                                           Women’s voices
+                               Healthcare policies and access to services
+                                      Information and education
+                                        Health in the workplace
+                                     Research, evidence and data
+
+
+
+14
+      3                       Women’s voices
+
+What we’ve heard
+      In the call for evidence public survey, 84% of respondents said that there had been
+      instances in which they had not been listened to by healthcare professionals. We heard
+      about women’s experiences at every stage of the journey, from initial discussion of
+      symptoms to further appointments, discussion of treatment options, and follow up care.
+      We heard concerns from women about not being listened to in instances where pain is
+      the main symptom, for example, being told that heavy and painful periods are ‘normal’
+      or that the woman will ‘grow out of them’. While this was not limited to women’s health
+      issues, a significant volume of responses focused on gynaecological symptoms.18 The
+      survey and written submissions also highlighted that pregnant women and new mothers
+      often reported negative interactions with healthcare professionals, and do not feel their
+      needs are always listened to, particularly in specific situations such as during childbirth.
+      This reinforces what we have heard through other independent reports and inquiries,
+      including the report of the IMMDS Review,19 the report of the Paterson Inquiry,20 and
+      more recently the final report of the Ockenden Review.21
+      In the call for evidence, we heard the importance of listening to a more diverse range
+      of women in all aspects of our work including the development and implementation
+      of healthcare policies and services. Some written submissions called for more
+      accountability and leadership for women’s health at a national and system level,
+      for example dedicated women’s health leads. We also heard calls for more diverse
+      leadership and representation of women and other under-represented groups at all
+      levels of the health and care system, for example in leadership positions and on boards,
+      and involvement of women in the development of curricula and training, and in research
+      pathways.
+
+
+
+
+18
+     Many of the questions in the survey were negatively phrased (for example, ‘have you had any experiences
+     of not being listened to?’) because we wanted to test the assumption that women have not felt listened
+     to, and to build our understanding of where improvements can be made. While the evidence in this
+     section does focus on negative interactions, this should not be interpreted as a criticism of all health
+     and care professionals or representative of every experience, as the survey did not ask about positive
+     experiences. Additionally, although our survey had a large sample size, some women may have been
+     more inclined to respond if they had personal negative experiences they wanted to share.
+19
+     DHSC, Independent Medicines and Medical Devices Safety Review report, published July 2020
+20
+     DHSC, Report of the Independent Inquiry into the issues raised by Paterson, published
+     February 2020
+21
+     DHSC, Final report of the Ockenden review, published March 2022
+
+
+
+                                                                                                           15
+Women’s Health Strategy for England
+
+
+
+ Our 10-year ambitions
+ Our ambitions are:
+
+        women and girls feel listened to and have their concerns taken seriously at every
+        stage of their journey, from initial discussion of symptoms to further appointments,
+        discussion of treatment options, and follow up care. There is an end to taboos
+        and stigmas which reinforce beliefs among women, health and care professionals
+        and wider society that health problems or painful symptoms - in particular ‘hidden
+        pain’ which could be a symptom of gynaecological conditions - are normal and
+        something to be endured
+
+        women and girls report better experiences of procedures and are well-informed
+        about the care they can expect, for example conversations on pain relief before
+        a hysteroscopy procedure or intrauterine device (IUD) fitting, or being offered a
+        chaperone for intimate examinations. Disparities in experiences of services and
+        procedures are reduced, especially for women from under-served and seldom-
+        heard groups
+
+        personalised care and shared decision making are embedded in all areas of
+        women’s health, for example in management of long-term gynaecological
+        conditions and gynaecological procedures, learning from best practice in
+        maternity care
+
+        there is more research into women’s experiences of health and care. We have
+        a better understanding of why and how women do not feel listened to and
+        healthcare professional’s perspectives on listening. As a result, we have a better
+        understanding of the most effective solutions
+
+        there is increased leadership, accountability and representation of women
+        and women’s health expertise in all forums where decisions are made in the
+        health and care system. This includes at national level, system and local level.
+        There is also enhanced representation of women and women’s health expertise
+        in the commissioning of research, design of curricula for healthcare professionals,
+        policy making, and in the commissioning and delivery of services
+
+
+
+
+16
+                                                              Women’s Health Strategy for England
+
+
+
+Actions we are taking
+
+Listening to, and working with, women and girls to implement
+the strategy
+We have appointed Professor Dame Lesley Regan as the Women’s Health Ambassador
+for England. The ambassador will lead a programme of work to support delivery of the
+Women’s Health Strategy. They will focus on raising the profile of women’s health,
+increasing awareness of taboo topics, and bringing in a range of voices to implement
+the strategy. We will also appoint a deputy Women’s Health Ambassador, who will work
+collaboratively with the ambassador to help increase awareness and build relationships
+with community groups and women and girls across the country.
+We are working with the ambassador to develop plans for working with women, girls and
+stakeholders to implement the strategy. A core part of the ambassador’s role is to bring
+in a diverse range of voices including those of individual women, and voluntary sector
+organisations. This will includes reaching groups that were less well-represented in the call
+for evidence.
+
+Representation of women and women’s health expertise
+NHS England will have a women’s health lead. They will provide support to the Women’s
+Health Ambassador, and work with the Department of Health and Social Care in
+developing longer-term plans for women’s health.
+We also recommend that Integrated Care Systems (ICSs) take into account the ambitions
+and actions set out in this strategy when developing their local plans.
+We are also working with NHS England and our other arm’s-length bodies (ALBs) to
+increase the representation of women from a wide range of backgrounds at senior
+including board level across the health and care system, including within the Department
+of Health and Social Care as well.
+
+Shared decision making, consent, and personalised care
+We will support implementation of evidence-based best practice that improves women’s
+experience and outcomes, including shared decision making and personalised care.
+Shared decision making supports people to make informed decisions in relation to their
+health and care.22 Patient decision aids and conversation aids have also been found to
+improve people’s experience of informed decision making.23
+
+
+
+
+22
+     NHSE Shared decision making
+23
+     Stacey D and others, Decision aids for people facing health treatment or screening decisions,
+     Cochrane Database of Systematic Reviews, published April 2017
+
+
+
+                                                                                                     17
+Women’s Health Strategy for England
+
+
+
+ Maternity care is leading the way in implementing informed decision making in women’s
+ health, including through digital tools. NHS Digital is developing a series of tools, called
+ iDecide, to better support informed decision making in labour.24 The NHS England
+ Maternity Transformation Programme is prioritising embedding informed decision making
+ for all women during pregnancy and childbirth.25 The final report of the Ockenden Review
+ also outlines the importance of personalised maternity care.
+ Within menopause care, the NHS England Menopause Pathway Improvement Programme
+ is developing decision support tools to help women understand their symptoms better and
+ to inform discussions with healthcare professionals.
+ We will work with NHS England to embed shared decision making more widely in women’s
+ health, for example in relation to gynaecological conditions such as endometriosis,
+ and gynaecological procedures. We will also consider how to improve how women
+ and healthcare professionals’ access to accredited shared decision making resources
+ produced by organisations such as NICE, NHS England and royal colleges.
+ We are also committed to increasing the proportion of women with long term conditions
+ accessing personalised care. Personalised care provides opportunities for improving
+ women’s experiences, as personalised care means people have choice and control
+ over the way their care is planned and delivered.26 We have recently set out our
+ ambition for 4 million people to benefit from personalised care by March 2024, including
+ pregnant women.
+ We will also work with the ambassador and other key organisations to consider what more
+ we can do to improve women and girls’ experiences of services, building on work already
+ underway across the system.
+ We are also pleased that the Royal College of Obstetricians and Gynaecologists guidelines
+ on outpatient hysteroscopy are being updated, and that the Royal College of Obstetricians
+ and Gynaecologists is producing a good practice paper on pain relief and informed
+ decision making for outpatient hysteroscopy procedures, which will be published shortly.
+ In addition, the Royal College of Obstetricians and Gynaecologists has been
+ commissioned by the Getting it Right First Time (GIRFT) programme to develop consent
+ guidance for 9 gynaecological procedures as part of the High Volume Low Complexity
+ Programme, which is supporting elective recovery and the development of standardised
+ patient pathways across regions.27 These are:
+ 1.    Outpatient hysteroscopy
+ 2.    Outpatient operative hysteroscopy
+ 3.    Operative hysteroscopy under general or regional anaesthesia
+
+
+
+ 24
+      NHSE Choice and personalised care in maternity services
+ 25
+      NHSE Maternity Transformation Programme
+ 26
+      NHSE Personalised care
+ 27
+      GIRFT High Volume Low Complexity (HVLC) programme
+
+
+
+18
+                                                             Women’s Health Strategy for England
+
+
+
+4.    Diagnostic laparoscopy.
+5.    Laparoscopic sterilisation.
+6.    Total laparoscopic hysterectomy.
+7.    Vaginal hysterectomy and repair.
+8.    Endometrial ablation under general anaesthetic.
+9.    Outpatient endometrial ablation.
+We are pleased that the Faculty of Sexual and Reproductive Healthcare (FSRH) has
+published an updated statement on pain associated with IUD insertion,28 and has
+consulted on an updated standard on obtaining consent in sexual and reproductive
+healthcare services.29
+We will set out our plans for sexual and reproductive health later this year. This will include
+a focus on increasing access and choice for all women who want contraception, including
+long-acting reversible contraception (LARC), and for improving women’s experiences
+including during fitting and removal of an IUD or intrauterine system (IUS).
+
+Research and evidence
+In the call for evidence, we heard about women’s experiences of not feeling listened
+to. However, it was not always clear why this occurs, or what the best solutions are for
+improving women’s experiences. There is a particular gap in understanding healthcare
+professional’s perspectives on this, as less than 2% of respondents to the public survey
+were from health and care professionals. We are furthering our understanding of patient
+and healthcare professional perspectives by commissioning research in this area through
+the NIHR, including:
+
+Q primary research into healthcare professionals’ perspectives of listening to women
+  in primary care, with a focus on menstrual and gynaecological symptoms, to better
+  understand the issues and inform new policies and actions. This follows an initial
+  evidence review that identified very few studies relevant to this topic30
+Q a qualitative study on experiences of urogynaecology services. This study is examining
+  interactions with clinicians and services covering a range of conditions, including pelvic
+  organ prolapse and incontinence. Findings will be reported in early 202331
+
+In addition, an important part of the ambassador’s role will be engaging with healthcare
+professionals to better understand their perspectives.
+
+
+28
+     FSRH, Pain associated with insertion of intrauterine contraception, published June 2021
+29
+     FSRH, Public Consultation: Updated Service Standard on Obtaining Valid Consent in Sexual and
+     Reproductive Healthcare Services 2021, published December 2021
+30
+     Briscoe S and others, Primary care clinicians’ perspectives on interacting with patients with
+     gynaecological conditions or symptoms suggestive of gynaecological conditions, published June 2022
+31
+     NIHR, Funding and Awards: A qualitative study of people’s experiences of urogynaecology health
+     services in the UK, start date March 2021
+
+
+                                                                                                     19
+       4                       Information
+                               and awareness
+
+ What we’ve heard
+       Through the call for evidence, we heard of the importance of high-quality information
+       provision, from school education through to support for adults. Overall, family or
+       friends was the main source of health information (74%), followed by Google (71%),
+       other online search engines and blogs (69%), GPs or healthcare professionals (59%)
+       and the NHS (54%). Respondents to the public survey placed importance on making
+       sure that the relationships, sex, and health education (RSHE) curriculum in schools
+       is taught to both girls and boys, so that boys are also educated on female health
+       conditions and sexual and reproductive health. Respondents who were teachers
+       reflected they were not always adequately equipped to teach certain topics effectively
+       and would like to see modern teaching tools including webinars.
+       We also heard calls for more trusted and easier to understand information regarding
+       a range of women’s health issues such as fertility,32 the menopause, gynaecological
+       conditions, and cancers. Organisations raised the issue of barriers to accessing
+       information which are greater for some groups of women and girls due to biases.
+       We heard that information should be made available in a range of formats that are
+       accessible, such as blogs or social media. Organisations also noted the importance of
+       providing alternative ways for women who may face digital exclusion to access up-
+       to-date information on conditions and treatment options. Organisations also raised
+       the importance of public information campaigns, in partnership with community
+       and voluntary organisations, to provide high-quality and up-to-date information on
+       women’s health conditions.
+
+
+
+
+ 32
+      We recognise that fertility problems affect both men and women. Responses to the call for evidence
+      focused on women’s experiences of infertility and fertility treatment.
+
+
+
+20
+                                                             Women’s Health Strategy for England
+
+
+
+Our 10-year ambitions
+Our ambitions are:
+
+          girls and boys receive high-quality, evidence-based education on women’s health
+          from an early age. Everyone’s awareness of women’s health is increased, and
+          women’s health issues such as menstrual health, contraception and menopause
+          are no longer taboo subjects anywhere in society. Society is better able to support
+          women across their lives, including at home, in schools, and in workplaces
+
+          women and girls are empowered through access to education and information
+          to maintain their health and wellbeing, and make informed decisions about their
+          healthcare throughout their lives. This means they are aware of health issues they
+          may face throughout their lives, how to seek help, and what steps they can take to
+          best manage their symptoms or condition. When women and girls do seek help for
+          a specific health or care need, they are well-informed about the support and care
+          they can expect from the health and care system
+
+          information is accessible to all women and girls, in particular under-served
+          populations or those who need materials in alternative and non-digital formats. This
+          means that information is tailored to the different needs of different women, for
+          example, ensuring that older women and women experiencing homelessness are
+          not excluded from information or services that are only provided in a digital form
+
+
+Actions we are taking
+
+Education in schools, colleges and universities
+The government’s introduction in 2020 of compulsory RSHE in all schools was an
+important milestone in increasing knowledge of female health conditions among both
+girls and boys.33 Pupils are now taught about several areas of women’s health, including
+menstruation, contraception, fertility, pregnancy, and the menopause. When teaching
+RSHE, schools should seek to avoid segregating lessons, as educating both girls and boys
+on women’s health will help to improve the population’s awareness and reduce stigma and
+taboos surrounding these topics.
+The Department for Education are monitoring RSHE implementation and findings
+from their research will be published in early 2024. The evaluation will look at how
+schools have implemented the curriculum, while understanding barriers to implementation.
+This will inform any further support offers. Alongside this, we will work with the Department
+for Education to understand women’s health topics that teachers feel less confident in
+teaching, and work to improve provision of high-quality teaching resources.
+
+
+
+
+33
+     Department for Education, Statutory guidance. Relationships and sex education (RSE) and health
+     education, published June 2019
+
+
+
+                                                                                                      21
+Women’s Health Strategy for England
+
+
+
+ The Department for Education is making sure the RSHE curricula continues to evolve
+ and reflects emerging priorities. For example, following the government banning virginity
+ testing and hymenoplasty in the UK through the Health and Care Act 2022,34 the teacher
+ training modules will be updated and the Department for Education will work with
+ stakeholders to produce other support materials for teachers, for example interactive
+ training and webinars.
+ The Department for Education is also working with stakeholders to produce additional
+ non-statutory guidance covering specific topics mentioned by the Ofsted review into
+ sexual abuse in schools and colleges,35 including non-consensual making and sharing
+ of images.
+ It is also important that high-quality information on women’s health is provided throughout
+ further and higher education. We will work with stakeholders to consider how information
+ provision in secondary schools, colleges and universities can be improved.
+
+ NHS website
+ In the call for evidence, we heard that the NHS website is a trusted source of health
+ information, with 54% of respondents citing NHS, including 111 and NHS website, as
+ a source for health information. We want the NHS website to be the first port of call for
+ women and girls seeking health information, advice and signposting to reliable sources.
+ We will work with NHS Digital, who operate the NHS website, on an ambitious programme
+ to transform women’s health content on the NHS website. As a first step, we will improve
+ existing pages on women’s health conditions to ensure they contain the most up to date
+ evidence and advice.
+ As part of this work, we will improve signposting to other reliable sources of information
+ and support including charities’ websites and health apps. NHS Digital will also improve
+ the search function and navigation of women’s health content on the NHS website to make
+ it easier for women and girls to find relevant information.
+ We will also add additional pages on the NHS website to include women’s health issues
+ and conditions that are not there currently, for example adenomyosis, a condition where
+ the inner lining of the uterus grows into the muscle wall of the uterus and results in painful
+ and heavy menstrual bleeding.
+ We will work with NHS Digital to better understand the best way to ensure that women
+ and girls get the information they need about their health from the NHS website, including
+ considering whether to establish a central women’s health area as suggested in the call
+ for evidence.
+
+
+
+
+ 34
+      HM Government, Health and Care Act 2022
+ 35
+      Ofsted, Review of sexual abuse in schools and colleges, published June 2021
+
+
+
+22
+                                                            Women’s Health Strategy for England
+
+
+
+Language matters, and concern has been raised about removing language around
+biological sex and women, for example referring to ‘pregnant people’. Such an approach
+has the potential for unintended adverse health consequences. The government has been
+clear that we must not countenance the erasure of women from our public discourse
+or our legislation.36 We will work with NHS bodies to ensure that women are properly
+represented in communications and guidance, and that there is appropriate use of sex-
+specific language to communicate matters that relate to women’s and men’s individual
+health issues and their different biological needs.
+
+Providing health information through a range of channels
+and formats
+In the call for evidence public survey, we heard that popular sources of information also
+include online blogs and search engines (69% of respondents), and social media (39% of
+respondents), particularly for younger respondents to the survey.
+In partnership with YouTube, NHS Digital is developing credible, clinically safe health
+information that will appear as a top search result for UK audiences. This will include
+priority topics that came out of the call for evidence, including information on less well-
+known gynaecological conditions.
+We will work with the Women’s Health Ambassador to raise awareness of women’s health
+symptoms and conditions, and tackle taboos that prevent women accessing care. We
+will partner with key stakeholders, including the voluntary sector and industry, to provide
+accurate health information and destigmatise women’s health conditions. For example,
+digital health technologies have an important role in supporting women’s access to high-
+quality health information, and can support women with tracking symptoms, providing
+advice on self-care and when to seek support from healthcare professionals, and
+ultimately improving health outcomes for women.
+This work will also include a focus on reaching under-served populations, including older
+women and those who are digitally excluded. We will ensure information is provided in
+non-digital formats across a range of women’s health conditions. We will explore how we
+can capitalise on points of interaction that women have with the healthcare system and
+wider public services, to provide high-quality health information, for example NHS health
+checks, postnatal checks with GPs and health visitors, and through family hubs.
+We also know that health and care professionals are an important source of health
+information, cited by 59% of survey respondents. Chapter 8 sets out our plans to
+support health and care professionals to provide up-to-date information and advice on
+women’s health.
+
+
+
+
+36
+     UK Parliament, Review of legislative drafting, statement UIN HCWS47, statement made May 2022
+
+
+
+                                                                                                    23
+     5                   Access to services
+
+ What we’ve heard
+     In the call for evidence, we heard the importance of women and girls being able
+     to access services that meet all their reproductive health needs from adolescence
+     through to menopause, from the routine (for example, choosing the right
+     contraception for them) to the more specific (for example, specialist endometriosis
+     care). We heard that it can be difficult for women to access the women’s health
+     services they need in ways that are convenient to them.
+     We heard that fragmented commissioning and delivery of sexual and reproductive
+     health services negatively impacts women’s access to services, in particular access
+     to contraception. Some written responses highlighted barriers to women accessing
+     contraception for non-contraceptive purposes, for example LARC to treat heavy
+     menstrual bleeding. Many survey responses and written submissions called for more
+     joined-up and holistic provision through one-stop women’s health clinics or women’s
+     health hubs. We also heard concerns about geographical variation in access to some
+     services, for example menopause clinics and NHS-funded fertility treatment. Some
+     responses called for work to ensure national guidelines are fully and consistently
+     implemented. We heard concerns that the coronavirus (COVID-19) pandemic made
+     it more difficult to access some services such as cervical screening or LARC. We
+     also heard of some positive changes, for example the offer of virtual or telephone
+     appointments alongside face-to-face appointments.
+
+
+
+
+24
+                                                            Women’s Health Strategy for England
+
+
+
+Our 10-year ambitions
+Our ambitions are:
+
+          women and girls can access services that meet their needs across the entire
+          span of their life course - from adolescence through the middle and reproductive
+          years to menopause and the post reproductive era, including for general health
+          conditions and disabilities
+
+          there is a system-wide approach to women’s reproductive health based on
+          reproductive wellbeing and supporting individual choice.37 This means national and
+          local policies and services are centred on women and girl’s needs, and reflect the
+          life course approach, rather than being organised around a specific health issue or
+          the needs of commissioners
+
+          women and girls have more of their health needs met at one time and in one
+          place, through the development of local pathways that bring together and improve
+          access to services, for example, into women’s health hubs. There are clear
+          pathways between primary, community and secondary care settings, delivered
+          for example through the expansion of community diagnostic centres and surgical
+          hubs, and women and girls can access secondary care and specialist services
+          for conditions such as endometriosis when needed. Achieving this ambition will
+          require partnership working across all policy, commissioning, and delivery partners
+
+
+Actions we are taking
+
+Improving access to women’s health services and tackling
+inefficiencies
+Driving innovation and collaborative delivery of women’s health services will be a key way
+of improving access and experience for women, tackling inefficiencies in the system, and
+addressing the elective backlog.
+We have been encouraged to see how women’s health hubs and similar models of ‘one-
+stop clinics’ are being created around the country, including in Liverpool, Manchester,
+Sheffield, Hampshire, and Hackney. These models provide integrated women’s health
+services at primary and community care level, where services are centred on women’s
+needs, and reflect the life course approach, rather than being organised by individual
+condition or issue.
+
+
+
+
+37
+     As set out in the Reproductive Health Consensus Statement, PHE, Reproductive health: what women
+     say, published June 2018
+
+
+
+                                                                                                       25
+Women’s Health Strategy for England
+
+
+
+ For example, hub models can provide management of contraception and heavy bleeding
+ in one visit, integrate cervical screening with other aspects of women’s health care, or
+ manage menopause at the same time as contraception provision for women over 40.
+ A key aim of hub models is to improve women’s access to the full range of contraceptive
+ methods, and in particular LARC. We welcome this focus as a way of improving access
+ for women and improving efficiency in the system. Contraception is a public health
+ intervention with a highly compelling economic case. Public Health England (PHE) has
+ previously developed a tool that estimates for every £1 invested in publicly funded
+ contraception, the public sector will get a £9 return on investment (ROI).38
+
+
+
+
+      Women’s Health Hubs in action – Liverpool
+      Local authority and NHS commissioners have worked together to combine budgets
+      and jointly set up a network of women’s health hubs across the city. An initial pilot
+      took place in one primary care network (PCN) in the north of the city, which allowed
+      for testing of different approaches to service provision. This has been followed by a
+      city-wide rollout, with there now being a network of women’s health hubs across the
+      city’s 9 PCNs.
+      The hubs are hosted in GP practices and offer a range of NHS and local authority
+      commissioned services, including LARC fitting and removal, cervical screening,
+      psychosexual services, and treatment for menopause and heavy menstrual bleeding.
+      A ‘hub and spoke’ model allows for women to access both within their own network,
+      and to venture outside of it. ‘Hubs’ identified in each of the PCNs are commissioned
+      to deliver the bulk of LARC provision and condition management. ‘Spoke’ practices
+      still offer basic advice and support, and refer women into the hubs and can book their
+      LARC appointments. A strategic training group led by Liverpool Women’s Hospital and
+      Axess Sexual Health has helped to deliver training in LARC fitting for nurses and GPs
+      working in the hubs.
+      The introduction of a women’s health hub model has led to an improvement in access
+      to services, with a growth in the total number of appointments available and an
+      increase in LARC prescribing rates. Liverpool saw a rapid recovery in LARC prescribing
+      and latest data suggests it has a GP LARC rate that is higher than any it has previously
+      recorded, including pre pandemic.
+      Liverpool City Council have published a case study of the work in Liverpool to share
+      insight and lessons learnt with other commissioners and providers.39
+
+
+
+
+ 38
+      PHE, Contraceptive services: estimating the return on investment, published August 2018
+ 39
+      PCWHF The Women’s Health Hub Toolkit: an example of success from Liverpool
+
+
+
+26
+                                                          Women’s Health Strategy for England
+
+
+
+We are supportive of the expansion of women’s health hubs and ‘one-stop clinics’ and
+strongly encourage local commissioners and providers to consider adopting these models
+of care, ensuring that existing resources are being used efficiently to deliver high quality
+care to women.
+We also encourage local commissioners and providers to refer to best practice materials,
+for example the Primary Care Women’s Health Forum’s women’s health hub toolkit to
+support local commissioners and providers.40
+To support the expansion of these new models, we have commissioned the NIHR‑funded
+Birmingham, RAND Europe and Cambridge Rapid Evaluation Centre to carry out
+scoping work for an evaluation of existing women’s health hubs.41 This is expected to
+conclude in early 2023.We will work to integrate these learnings into future national policy
+development and to share best practice with local systems to support the development
+and implementation of new local models across the country.
+We will also establish a women’s health accreditation mechanism to recognise
+commissioners and providers who offer services in these ways and promote best practice
+across the country.
+Greater collaboration between local authorities and the NHS and co-commissioning of
+women’s reproductive health and sexual health services will be important to delivering
+integrated provision at a local level, particularly regarding contraception where
+responsibility is shared by local authorities and the NHS. The provisions in the Health and
+Care Act 2022 support greater collaboration between commissioners.42
+We will also set out our plans for sexual and reproductive health later this year. This will
+include a focus on encouraging collaboration and improving access to services and
+treatment, including increasing access and choice for all women who want contraception.
+We will also commission a new reproductive health experiences survey every 2 years
+beginning this year. This will gather data on women’s experiences across all areas of
+reproductive health. This will include areas such as menstrual health, contraception,
+pregnancy planning, and menopause. This follows a pilot survey which was commissioned
+by Public Health England in 2021. We will also make the survey tool available to local
+systems and will encourage use of the new survey locally to better understand their
+population’s health needs and experiences, and to inform local commissioning of services.
+
+
+
+
+40
+     PCWHF The Women’s Health Hub Toolkit
+41
+     NIHR, Funding and Awards: Women’s Health Hubs, start date March 2022
+42
+     HM Government, Health and Care Act 2022
+
+
+
+                                                                                              27
+Women’s Health Strategy for England
+
+
+
+ Improving access to NHS services
+ We are investing record amounts in improving access to NHS services, which will benefit
+ everyone, including women.
+ We have invested at least £1.5 billion, announced in 2020, to create an additional 50
+ million general practice appointments by 2024. We are doing this by increasing and
+ diversifying the workforce, enabling a wider range of staff to deliver more capacity and
+ new services. This includes recruiting 26,000 more primary care professionals to deliver
+ appointments, support GPs, and deliver new and enhanced services. These roles will also
+ support the creation of multi-disciplinary teams in general practice, delivering better care
+ for those with long-term and complex conditions. We also made an additional £520 million
+ available during the pandemic to improve access and expand general practice capacity
+ during the pandemic.
+ Within community pharmacy, the progesterone-only contraceptive pill has been available
+ to women to purchase over the counter in pharmacies since 2021 and access to wider oral
+ contraception through pharmacies is currently being piloted.43
+ Women are waiting longer than ever for their care, and gynaecology waiting lists grew
+ significantly during the pandemic. We are committed to reducing waiting times and
+ improving patient experience across all specialty areas, including gynaecology and
+ urogynaecology.
+ The Delivery Plan for Tackling the COVID-19 backlog of Care, published in February 2022,
+ sets out plans to reduce waiting times and improve patient experience for patients across
+ all specialty areas, including gynaecology and urogynaecology.44 This includes plans to:
+
+ Q communicate better with patients about treatment options and establish a network for
+   people waiting a long time, including through the My Planned Care patient platform45
+ Q roll out up to 160 community diagnostic centres across the country to help clear
+   backlogs of people waiting for clinical tests, many for gynaecological pathways, for
+   example ultrasound scanning, blood tests, and hysteroscopy to investigate heavy
+   menstrual bleeding or post-menopausal bleeding
+ Q roll out surgical hubs across the country. We are increasing activity through dedicated
+   and protected surgical hubs, which conduct planned procedures only. These might
+   exist within a hospital as a distinct unit or ringfenced theatre or they might have been
+   established on a separate site. Surgical hubs are focusing on providing high volume
+   low complexity surgery, as recommended by the Royal College of Surgeons of England
+
+
+
+
+ 43
+      NHSE NHS Community Pharmacy Contraception Management Service Pilot: Access to Ongoing
+      Management of Oral Contraception (Tier 1)
+ 44
+      NHSE, Delivery plan for tackling the COVID-19 backlog of elective care, published February 2022 and
+      updated May 2022
+ 45
+      NHS My Planned Care
+
+
+
+28
+                                                         Women’s Health Strategy for England
+
+
+
+NHS England is also implementing the national rollout of the Getting it Right First Time
+(GIRFT) High Volume Low Complexity Programme.46 Gynaecology is one of 6 specialties
+being prioritised through this programme, which supports the establishment of surgical
+hubs for high-volume procedures and the development of standardised patient pathways.
+The GIRFT programme will work with the Royal College of Obstetricians and
+Gynaecologists and others to consider how surgical hubs can work in gynaecology as
+a specialty.
+
+
+
+
+46
+     GIRFT High Volume Low Complexity (HVLC) programme
+
+
+
+                                                                                          29
+     6                    Disparities in health
+                          outcomes between women
+
+ What we’ve heard
+     In the call for evidence, we heard that women’s experiences of health and services
+     varied by characteristics such as age, ethnicity, gender identity, and disability status.
+     In the public survey, we heard that women with an existing health condition or
+     disability were also less likely to feel comfortable talking to healthcare professionals
+     about some topics, for example contraception and pregnancy (where 77% felt
+     comfortable vs 82% of respondents who did not have an existing health condition or
+     disability).
+     In the written submissions, we also heard that some groups of women face additional
+     barriers regarding access to, and experience of, services, and that there are disparities
+     in health outcomes. For example, organisations also told us that disabled women
+     often find themselves unable to access some in-person services. We also heard that
+     women in particular groups or settings, such as women experiencing homelessness,
+     refugees, asylum seekers and women in prisons, face additional barriers to accessing
+     healthcare, and have poorer health outcomes compared with women in general. We
+     heard about disparities in health outcomes between different demographic groups. For
+     example, organisations told us that lesbian and bisexual women can face stigmatisation
+     when accessing healthcare, for example experiencing discrimination in sexual health
+     clinics and having poorer experiences with fertility services than heterosexual women.
+     Additionally, although maternal deaths are very rare, there are disparities in this area,
+     with black and Asian women being more likely to die during pregnancy, childbirth and
+     the year following childbirth than white women. We also heard that there are disparities
+     in access to services and health outcomes that stem from economic and geographical
+     disparities, for example, differences in life expectancy across socio-economic groups.
+
+
+
+
+30
+                                                           Women’s Health Strategy for England
+
+
+
+Our 10-year ambitions
+Our ambitions are:
+
+          disparities in access to services, experiences of services and outcomes are
+          tackled. Women with additional risk factors or who face additional barriers have
+          equitable access to services. All women can access health and care services
+          that are free from stigma and discrimination, and their experiences of the
+          healthcare system are supportive, positive, and sensitive to additional needs they
+          may have
+
+          all women, across all demographic groups, have access to high quality health
+          information, know their health care options and where to seek support. Women are
+          not excluded from information or services that are only provided in a digital form
+
+          there is a renewed focus on tackling disparities at a whole society level in all health
+          programmes, for example through implementation of the health mission in the
+          white paper, Levelling Up the United Kingdom47
+
+          health and care professionals feel supported and able to handle the complexity of
+          needs that people in inclusion health groups often face, and are enabled to provide
+          the best health and care possible
+
+          through more research and engagement, we have a better understanding of
+          health disparities between different groups of women. In developing solutions,
+          policymakers, commissioners and providers of healthcare services work together
+          to identify opportunities to include diverse women’s voices in policy development
+          and service design, and make sure they are heard
+
+
+Actions we are taking
+
+Tackling health disparities
+We know that health disparities are felt experienced by different groups of women, for
+example, maternity services for black and Asian women, and fertility access for lesbian,
+gay and bisexual women. We are tackling these disparities, including through the Maternity
+Disparities Taskforce, with a focus on women living in the most deprived areas and ethnic
+minority women.
+Women in the most vulnerable and under-served groups may not have engaged, or have
+been able to engage, with the call for evidence. For example, information about sexual
+orientation was not collected in our public survey, so we are limited in the conclusions we
+can draw about the experiences of lesbian, gay and bisexual women from that analysis.
+We also know for many vulnerable women, such as those experiencing homelessness or
+
+
+
+47
+     DLUHC, Levelling Up the United Kingdom, published February 2022
+
+
+
+                                                                                               31
+Women’s Health Strategy for England
+
+
+
+ seeking asylum in the UK, digital exclusion is a real challenge and therefore participation
+ in online surveys is unlikely. We recognise the need to do more to ensure that women at
+ risk of social exclusion are represented and have their voices heard. This engagement and
+ representation are crucial to understanding the health and care needs of women and girls
+ in under-represented groups, which in turn is critical to improving the system to better
+ meet their needs.
+ We will work with the Women’s Health Ambassador and deputy Women’s Health
+ Ambassador to address the gaps in the insight gathered through the call for evidence.
+ We are committed to ensuring that under-represented groups and groups that experience
+ health disparities are listened to in the implementation of this strategy.
+ The Office for Health Improvement and Disparities (OHID) was established in October 2021
+ with a focus on improving the nation’s health and supporting the public to live more of life
+ in good health and tackling health disparities that exist across the country. OHID’s aim is
+ to address health disparities at each life stage, including socio-economic and geographic
+ disparities and will as well as the disparities experienced by inclusion health groups, such
+ as people sleeping rough and asylum seekers.
+ NHS England is mobilising Core20PLUS5, an approach that defines the target population
+ and clinical areas for focused action on healthcare disparities across the NHS, including
+ continuity of maternity care.48 The Core20PLUS5 name refers to the most deprived 20%
+ of the population of England (the Core20), and other population groups identified by
+ local population health data, such as ethnic minority groups and inclusion health groups
+ (the PLUS groups), among whom women may experience particular challenges with
+ access to, or significantly worse outcomes of, care. The NHS has also set out actions
+ and plans to address health disparities within local maternity systems in guidance for
+ maternity systems.49
+ The sections below set out actions we are taking in relation to particular groups of women
+ who face additional barriers. We will work with the Women’s Health Ambassador to
+ explore other groups of women to focus on who are not mentioned below, such as women
+ with disabilities.
+
+ Women in inclusion health populations
+ ‘Inclusion health’ is a catch-all term used to describe people who are socially
+ excluded. This term can include a number of groups; for example, people experiencing
+ homelessness, people in contact with the criminal justice system, vulnerable migrants
+ and asylum seekers, and Gypsy, Roma and Traveller communities. People in inclusion
+ health groups typically experience multiple risk factors for poor health, stigma and
+ discrimination, and are poorly represented in data. These factors result in barriers to
+ accessing healthcare, differences in experience of the health and care system and
+ extremely poor health outcomes, often considerably worse than those of the general
+
+
+
+ 48
+      NHSE Core20PLUS5 – An approach to reducing health inequalities
+ 49
+      NHSE, Equity and equality: Guidance for local maternity systems, published September 2021
+
+
+
+32
+                                                            Women’s Health Strategy for England
+
+
+
+population. These can include much lower life expectancies and higher instances of mental
+health and substance misuse issues. Women in inclusion health groups often experience
+severely poor health outcomes. For example, women sleeping rough, on average, die
+almost 40 years earlier50 than women in the general population, and Gypsy, Roma and
+Traveller women are 20 times more likely than the wider population to have experienced
+the death of a child.51 It is vital that we address these stark disparities and improve health
+outcomes for women in these groups.
+The government is addressing disparities in healthcare experiences and outcomes for
+women in inclusion health groups. For example, the National Women’s Health and Social
+Care Review Group, a partnership between NHS England and Her Majesty’s Prison and
+Probation Service, was convened in January 2021 to undertake an 18-month review that
+will aim to improve the health and wellbeing of women in prison. The review seeks to
+reduce disparities, improve outcomes for women in prison and upon their release and
+ensure equity of access to the full range of high-quality health and social care services for
+women in prison. The review is being informed by women who are experts by experience
+at every stage, to ensure their views are heard and feed directly into recommendations for
+change. The outcomes of the review, including recommendations for implementation will
+be reported in summer 2022.
+We will continue to work across government, with NHS England and the voluntary sector
+to raise awareness of the health and care needs of women and girls at risk of social
+exclusion. For example, we have published the women’s health migrant health guide,52 a
+free-to-use online resource to support practitioners in caring for patients from overseas,
+and cross government work is ongoing to ensure the health and care needs of women
+seeking asylum are met. Further work could include best practice guidance to health
+and care services, such as GPs and pharmacies, to support socially excluded women,
+including women experiencing homelessness and rough sleeping.
+
+Women who are serving, or have served in the armed forces
+In the call for evidence, 1% of respondents selected veteran’s health as a topic for
+inclusion in the strategy. The government is committed to making the UK the best place
+in the world to be a veteran. Within this context, it is important to ensure that the needs
+of female veterans are considered by default. The government recognises that female
+members of the armed forces community, those that currently serve or those that have
+served, can face a unique set of challenges accessing healthcare that are separate from
+their male counterparts.
+
+
+
+
+50
+     ONS, Deaths of homeless people in England and Wales: 2019 registrations,
+     published December 2020
+51
+     Woman and Equalities Committee, Tackling inequalities faced by Gypsy Roma and Traveller
+     communities, published March 2019
+52
+     OHID, Women’s health: migrant health guide, published July 2014 and updated September 2021
+
+
+
+                                                                                                  33
+Women’s Health Strategy for England
+
+
+
+ In partnership with the Office for Veterans’ Affairs and the Ministry of Defence, NHS
+ England has established a multi-agency health improvement group for women who are
+ serving and those that have served. An ambitious work programme is in place to ensure
+ that women receive targeted and appropriate healthcare throughout their serving life and
+ as veterans, based on the health needs of these women, the unique experiences they have
+ had, and the potential physical and mental combat related injuries they may have incurred.
+ In addition, the Veterans’ Health Innovation Fund 2022 to 2023 will be considering
+ initiatives that help identify and/or provide solutions to disparities in female veterans’
+ health and health care.53
+ NHS England have also commissioned a review of the national and international research
+ and literature in relation to the musculoskeletal (MSK) problems to understand the physical
+ impact of serving on women including the prevalence and impact of MSK problems with a
+ focus on the associated health outcomes during and after service.
+ Mental health is just as important as physical health and NHS England has introduced
+ several services to meet the needs of veterans and their families. This includes Op
+ COURAGE: The Veterans Mental Health and Wellbeing Service for veterans.54 As part of the
+ care and support available through this service, Op COURAGE works with several charities
+ and local organisations to provide help with wider health and wellbeing needs, such as for
+ drug and alcohol addiction. From April 2023, NHS England will be re-launching an integrated
+ Op COURAGE service which brings together the currently three separate veteran mental
+ health services into a single service.
+
+ Autistic women and girls
+ Autism and neurodiversity were chosen by 10% of respondents to the survey, to be included
+ in the Women’s Health Strategy. It is important that we address the under-identification of
+ autism in women and girls, as well as the additional health and care disparities they may
+ face throughout their lives. The NICE guideline on autistic spectrum disorder in under 19s
+ recommends that, when considering the possibility of autism, healthcare professionals
+ should be aware that autism may be under-recognised in girls leading to under diagnosis.55
+ In addition, as set out in the National Autism Strategy, in 2021 to 2022 we invested an
+ additional £13 million funding to test and improve different diagnostic pathways, which
+ included looking at pathways that could work for women and girls as part of the wider
+ work on improving diagnostic pathways.56 We are building on this with a further investment
+ of £2.5 million to test and implement the most effective autism diagnosis pathways for
+ children and young people in 2022 to 2023.
+
+
+
+
+ 53
+      DASA and Cabinet Office, Veterans’ Health Innovation Fund, published July 2022
+ 54
+      NHSE, Mental health support for veterans, service leavers and reservists, published August 2021
+ 55
+      NICE, Autism spectrum disorder in under 19s: recognition, referral and diagnosis, published
+      September 2011 and updated December 2017
+ 56
+      DHSC and DfE, National strategy for autistic children, young people and adults: 2021 to 2026,
+      published July 2021
+
+
+
+34
+                                                      Women’s Health Strategy for England
+
+
+
+We have also invested £1.4 million to trial and develop the Oliver McGowan mandatory
+training in learning disability and autism, to ensure health and social care staff have the
+requisite skills and knowledge to provide safe, compassionate, informed care. The training
+is intended to ensure that all health and social care staff have the skills and knowledge to
+provide safe, compassionate, and informed care. It is also an important way in which we
+can address significant and persistent disparities in health and care outcomes for women
+with a learning disability and autistic women.
+
+
+
+
+                                                                                           35
+     7                   Health in the workplace
+
+ What we’ve heard
+     In the call for evidence public survey, just over 1 in 3 respondents felt comfortable
+     talking about health issues with their workplace (35%), and around 1 in 2 said their
+     current or previous workplace had been supportive with regards to health issues
+     (53%). Respondents to the public survey called for flexible working arrangements and
+     inclusive working environments which allow women to discuss health issues openly
+     and improve managers’ and employers’ understanding of symptoms. Access to
+     good occupational health services, mental health support, line manager training and
+     workplace adjustments were perceived to be ways to create a working environment
+     which is conducive to managing a health condition or maintaining good health at
+     work, in addition to tackling stigmas and taboos around menstruation, menopause
+     and gynaecological conditions so that women feel able to speak up and access
+     support.
+     In the written submissions, organisations recommended employers introduce or
+     improve their workplace provisions and policies to better support women in different
+     situations. This included helping women to manage the impact of symptoms of
+     menstrual health problems, conditions such as endometriosis or menopause in the
+     workplace, and supporting women and partners undergoing, fertility treatment or who
+     have experienced a pregnancy loss. We also heard that the majority of unpaid carers
+     are women and of the impact that unpaid caring roles can have on health and wellbeing.
+     These can include women who miss out on opportunities to progress in their career,
+     or experience burnout and mental health issues as a result, or find it more difficult to
+     attend appointments for their own health needs.
+
+
+
+
+36
+                                                      Women’s Health Strategy for England
+
+
+
+Our 10-year ambitions
+Our ambitions are:
+
+       health conditions and disabilities are no longer a barrier to women’s participation
+       or a positive experience in the workplace. Women feel able to speak openly about
+       their health and to be confident that they will be supported by their employer and
+       workplace colleagues, with an end to taboos. This includes for less well-known,
+       invisible or undiagnosed conditions where pain may be the primary symptom, for
+       example heavy menstrual bleeding or endometriosis
+
+       women experiencing women’s health issues such as period problems,
+       endometriosis, fertility treatment, miscarriage, menopause feel well supported
+       in their workplaces. Women also feel supported for general health conditions
+       and disabilities that may impact women in the workplace such as cardiovascular
+       disease, musculoskeletal conditions or mental health problems
+
+       through information and awareness workplace colleagues feel better equipped to
+       support their female colleagues
+
+       employers feel well-equipped to support their female employees. Employers are
+       encouraged to implement national policy and best practice, for example a culture
+       of flexible working, and to offer evidence-based workplace support, for example
+       high-quality occupational health services to support those managing long-term
+       conditions, and workplace policies for issues such as menopause. There is greater
+       recognition that there is no ‘one-size-fits-all’ approach to supporting health
+       in the workplace, and that needs will vary by different workplace settings and
+       relationships
+
+       the Civil Service, NHS and social care lead the way in tackling taboos and
+       supporting women’s health in the workplace. Within health, both NHS and social
+       care workforces are predominantly female, and it is vital that we can recruit, retain
+       and support our workforces to reach their full potential
+
+       employers and colleagues are better informed on the potential impact of caring
+       responsibilities on participation in the workplace and other aspects of carers’ lives.
+       Unpaid carers - who are predominantly female - feel better supported to manage
+       work, caring responsibilities, and other aspects of their lives
+
+
+
+
+                                                                                           37
+Women’s Health Strategy for England
+
+
+
+ Actions we are taking
+
+ Support for women’s health issues in the workplace
+ The theme of the Health and Wellbeing Fund 2022 to 2025 is women’s reproductive
+ wellbeing in the workplace.57 The Health and Wellbeing Fund is run jointly by the
+ Department of Health and Social Care and NHS England, and provides an opportunity
+ to collaborate with voluntary, community and social enterprises (VCSE) who are often
+ the experts on particular issues and communities. The fund launched in May 2022 and
+ is inviting applications from VCSE organisations for projects that can provide a holistic
+ support offer to assist women experiencing reproductive health issues for example
+ menstrual health and gynaecological conditions, fertility problems, pregnancy loss or
+ menopause, to remain in or return to the workplace. The projects funded will help to build
+ the evidence base and spread best practice.
+ The Civil Service provides a range of support in the form of workplace adjustments for
+ long term health conditions and disabilities including for those conditions specifically
+ experienced by women. The Civil Service recently became one of the largest employers to
+ sign the Wellbeing of Women menopause workplace pledge. This follows the launch of the
+ Civil Service menopause workplace policy in December 2021 to better support staff and
+ ensure we can retain talent.
+ NHS England has also recently signed the menopause workplace pledge. NHS England is
+ also supporting the NHS workforce through delivery of the 7 areas of the Our NHS People
+ Promise.58 These themes have come directly from those who work in the NHS and offer
+ significant benefits for women working in the NHS.
+ The Women’s Health Ambassador will also work across government to further raise
+ awareness and tackle taboos surrounding women’s health issues in the workplace.
+ This will include working with employers to encourage implement evidence-based
+ workplace policies and other appropriate support, for example for women experiencing
+ menstrual health problems, and for women and partners undergoing fertility treatment or
+ who have experienced pregnancy loss.
+ Chapters 11 to 17 set out further actions we are taking in relation to specific health issues
+ and conditions, particularly on workplace support for the menopause.
+
+
+
+
+ 57
+      DHSC, VCSE Health and Wellbeing Fund 2022 to 2025: women’s reproductive wellbeing in the
+      workplace, published May 2022
+ 58
+      NHSE Our NHS People Promise
+
+
+
+38
+                                                           Women’s Health Strategy for England
+
+
+
+Support for all health conditions and disabilities
+We are improving support for disabled people and people with health conditions in the
+workplace, which will also benefit women with physical and mental health conditions.
+This includes investing £1.3 billion to expand or extend employment support for disabled
+people and people with health conditions to enable them to enter and stay in work,
+including measures to reduce ill-health related job loss as set out in the government’s
+response to the health is everyone’s business consultation.59
+Many women experience health conditions which impact their participation in the
+workplace. Some health conditions are more prevalent in women such as MSK
+conditions, and women may come up against more taboos than men when discussing
+their health at work.
+Access to quality occupational health services can play an important role to support
+women to thrive in work. The response to the health is everyone’s business consultation
+sets out our plans for increasing access to employer-provided occupational health for the
+small-to-medium sized enterprises and self-employed organisations, to support innovation
+and build capacity in the occupational health market and around the guidance needed on
+how employers can best support people to remain in work.
+Flexible working is another key component of the government’s work which will benefit
+women experiencing health conditions or with caring responsibilities. The government
+recently consulted on ways to make flexible working the default and will respond to the
+consultation in due course.
+The government will launch a new call for evidence looking at the sorts of ‘informal’
+flexibility people may need to help them live their lives in the best way they can – both at
+work and at home. This will help establish how important this sort of flexibility can be for
+women and others in managing health conditions at work.
+
+Support for unpaid carers
+Overall, women are more likely to take on caring roles than men. Carers UK estimates that
+of the 6.5 million unpaid carers in the UK, 58%, or 3.34 million, are women.60
+Through engagement undertaken as part of the People at the Heart of Care white paper,
+we have heard that unpaid carers value services and support provided for them and the
+people for whom they care, such as respite and breaks but that these are not always
+easy to access.61 We have committed to investing up to £25 million to work with the
+sector to kick start a change in the services provided to support unpaid carers – looking
+at interventions that support unpaid carers, which could include respite and breaks, peer
+group and wellbeing support, and new ways to combine these to maximise their impact.
+
+
+
+59
+     DWP and DHSC, Government response: Health is everyone’s business, published July 2021 and
+     updated October 2021
+60
+     Carers UK Facts & figures
+61
+     DHSC, People at the Heart of Care: adult social care reform, published December 2021
+
+
+
+                                                                                                 39
+ It is also important that carers are supported to provide care as they would wish, and to
+ do so in a way that supports their own health and wellbeing and other life chances. The
+ government response to the consultation on carer’s leave62 was published in September
+ 2021. This set out that carer’s leave will be a ‘day 1’ right, available to all employees who
+ are providing care for a dependant with a long-term care need. Eligible employees will
+ be entitled to one week of unpaid leave per year, which will be available to take flexibly in
+ individual or half days.
+ The Economic and Social Research Council (ESRC) is part of UK Research and Innovation
+ (UKRI) and in collaboration with other European funders have commissioned research to
+ understand inequities in employment, social participation and health between carers and
+ non-carers, including sex-based differences.63
+
+
+
+
+ 62
+      BEIS, Carer’s leave consultation, published March 2020 and updated October 2021
+ 63
+      UKRI Inequalities in informal caregiving over the adult life course in Europe
+
+
+
+40
+ 8                   Education and training
+                     for health and care
+                     professionals
+
+What we’ve heard
+ Through the call for evidence, we heard the need for healthcare professionals to
+ receive better education and training on women’s health conditions, and to be better
+ supported to deliver the best health and care possible.
+ Some respondents to the survey called for better education on women’s health
+ conditions and treatment options, in particular the causes of infertility and
+ miscarriage, the menopause and HRT. As the main access point into health services
+ for many, there was a particular emphasis on education for GPs. Some responses
+ called for compulsory training for GPs on women’s health, to help create a supportive
+ and informed environment in which women would feel comfortable coming forward to
+ discuss issues. Some respondents to the survey also suggested training to improve
+ how healthcare professionals listen to, communicate with and treat women.
+ Written submissions also highlighted the importance of providing education,
+ training and guidance to health professionals, with a number of specific suggestions
+ being made. For example some organisations called for better education and
+ guidance for healthcare professionals, including pharmacists, on providing women
+ with unbiased information on the different types of contraceptives (including
+ emergency contraception) available. Organisations also called for more education
+ and training for healthcare professionals on identifying and treating gynaecological
+ conditions, causes of infertility, breastfeeding support, pregnancy and neonatal risks
+ such as group B strep infection, and menopause care.
+
+
+
+
+                                                                                          41
+ Women’s Health Strategy for England
+
+
+
+ Our 10-year ambitions
+ Our ambitions are:
+
+        all healthcare professionals are well informed about the importance of women’s
+        health and are enabled to provide or direct women towards the best care possible,
+        including information on how to stay well, self-care, and advice on treatment
+        options throughout the life course
+
+        undergraduate curricula for all healthcare professionals include teaching and
+        assessment on women’s health. Curricula for specialist training - for example
+        general practice, physiotherapists, or emergency medicine training - include
+        teaching and assessment on women’s health where relevant. This reflects that
+        teams in both primary and secondary are becoming increasingly multi-disciplinary
+        and with a broader skills mix
+
+        there are improvements in lifelong learning opportunities for all healthcare
+        professionals to enhance their knowledge and skills in women’s health. Continuing
+        professional development activities take different forms across different healthcare
+        professions, and we would like Health Education England, professional bodies and
+        other providers to review their resources to identify where content on women’s
+        health could be added, strengthened, or distributed more effectively. Healthcare
+        professionals are supported to undertake additional training and continuous
+        professional development
+
+        NICE guidelines for women’s health issues are developed where they do not
+        currently exist and existing guidelines are updated rapidly in response to new
+        evidence, and guidelines are implemented into practice. Guidelines are presented
+        in an interactive format to support healthcare professionals to provide high-quality,
+        cost-effective care
+
+        curricula, further education and training, and NICE guidelines reflect the diversity of
+        society, for example by reflecting sex- or ethnicity-based differences in symptoms
+        or response to treatment for general health condition or disabilities. Where there
+        are clear gaps in the evidence base in these areas, we want to see work to fill
+        these gaps and ensure the findings are effectively communicated to frontline
+        healthcare professionals
+
+
+
+
+42
+                                                       Women’s Health Strategy for England
+
+
+
+Actions we are taking
+
+Improving education and training on women’s health
+The Women’s Health Ambassador will work with regulators, professional group leaders,
+royal colleges and other stakeholders to improve healthcare professional education and
+training on women’s health. We will encourage more world-leading best practice, building
+on good progress already underway. This will have an initial focus on women’s health
+topics such as gynaecological conditions and menopause.
+
+Undergraduate and postgraduate education
+Undergraduate medical curricula for people training to be doctors are set by individual
+medical schools, with the General Medical Council’s (GMC) Outcomes for Graduates
+ensuring that all doctors have the requisite set of skills required to progress into specialty
+training. The GMC will be introducing the Medical Licensing Assessment for the majority of
+incoming doctors including all medical students graduating from academic year 2024/2025
+and onwards.64 Within this assessment, there are a number of topics relating to women’s
+health. This will encourage a better understanding of women’s health among doctors as
+they start their careers in the UK.
+Similarly, higher education institutions develop the curricula content that enables their
+nursing, midwifery, and allied health professional students to meet the regulators’ outcome
+standards. They cover the skills and approaches a health care practitioner must develop
+in order to ensure accurate and timely diagnoses and treatment plans for their patients.
+For example, pre-registration nurses will participate in specific sessions on women’s
+health, the standards for midwives include a domain which covers universal care for all
+women and new-born infants. Many other professions also have women’s health content
+in their curricula or assessment, for example curricula for diagnostic radiographers and
+sonographers include content on gynaecology and breast imaging and where relevant
+obstetric screening and diagnosis. Therapeutic radiography curricula include treatment for
+breast and gynaecological cancers.
+Community pharmacists and their teams are uniquely placed to provide support and
+expert advice on medicines as well as wider health advice and support to women at all
+stages of their lives. We are looking at ways to enable community pharmacies to offer a
+wider range of services, for example the progesterone-only contraceptive pill has been
+available to women to purchase over the counter in pharmacies since 2021, and access to
+wider oral contraception through pharmacies is currently being piloted,65 increasing choice
+for women in the ways in which they can access contraception.
+
+
+
+
+64
+     GMC Medical Licensing Assessment
+65
+     NHSE NHS Community Pharmacy Contraception Management Service Pilot: Access to Ongoing
+     Management of Oral Contraception (Tier 1)
+
+
+
+                                                                                             43
+ Women’s Health Strategy for England
+
+
+
+ The pharmacy regulator, the General Pharmaceutical Council (GPhC), has highlighted
+ issues relating to women’s health, for example the key role pharmacy professionals play in
+ safely dispensing sodium valproate, an anti-epileptic medication, given that children born
+ to women who take valproate during pregnancy are at significant risk of birth defects and
+ persistent developmental disorders. In addition, community pharmacists are now able to
+ offer women additional support with their epilepsy medication through the New Medicine
+ Service to provide specific advice when they start a new medicine which will include
+ responding to their concerns about their wider health needs.66
+ Women’s health is also embedded into the Royal College of General Practitioners (RCGP)
+ curriculum for trainee GPs, including gynaecology, sexual health and breast health. The
+ curriculum also covers the health care needs of women across all diseases seen in primary
+ care as it is important women are treated holistically. This ensures that all future GPs
+ receive education on women’s health.
+ The COVID-19 pandemic highlighted the need for generalist skills among healthcare
+ professionals. Enhanced ‘generalism’ for doctors in foundation and specialty training is
+ a wraparound professional development offer designed by Health Education England
+ to enhance current specialty training which takes place across the first 5 years of
+ postgraduate medical training.67 This will help doctors identify where a patient is
+ experiencing multiple health issues and may need the care of more than one specialist.
+ This work will contribute to women’s health where there are health disparities affecting
+ women, or where they have complex multiple long-term conditions.
+
+ Further training and lifelong learning
+ Improvements to curricula and assessment will ensure that the next generation of
+ healthcare professionals are better educated in women’s health. However, it is also vital
+ that currently practicing health and care professionals are supported to continuously
+ learn and update their knowledge in women’s health. Between 2020 to 2021 and 2022 to
+ 2023, we are investing an additional £210 million funding in learning and development for
+ frontline NHS staff. This investment provides a £1,000 personal development budget for
+ every nurse, midwife, and allied health professional working in the NHS to support their
+ continuing professional development such as upskilling within current roles, training in new
+ specialties, or undertaking leadership courses.
+ Within adult social care, our social care reform package outlined in People at the Heart of
+ Care includes £500 million investment from between 2022 to 2023 and 2024 to 2025 for
+ the social care workforce to have the right training and qualifications, and

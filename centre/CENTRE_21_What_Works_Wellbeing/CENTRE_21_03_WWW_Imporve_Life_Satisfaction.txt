@@ -1,0 +1,1943 @@
+What works to improve life satisfaction in intervention
+and observational research: a technical report of two
+systematic rapid reviews
+Commissioned by the What Works Centre for Wellbeing
+
+Report prepared by Dr Jo Blodgett, Katie Tiley, Dr Evelyn Kim, Dr Frances Harkness
+
+April 2024
+Acknowledgements: This review was funded by the Department for Transport, Department
+for Media, Culture and Sport and Cabinet Office. We would like to thank the review team at
+Kohlrabi for assistance with screening and extraction and all those from What Works Centre
+for Wellbeing, the advisory group and the quality assurance group who gave valuable advice
+and recommendations during the review process. This includes Richard Crellin, Nancy Hey,
+Joanne Smithson, Ingrid Abreu Scherer, Sara MacLennan, Margaux Spriet, Eleanor Rees,
+Mark Fabian, Esteban Ortiz-Ospina, Jon Franklin, Margherita Musella, Andrew Rzepa, Dan
+Corry, Kelsey O’ Connor, Jessica Mahoney, Andrew Oswald, Matt Harris, Chris Barrington-
+Leigh, Paul Montgomery, and Ruth Garside.
+
+Conflicts: The review authors have no conflicts of interest to report.
+
+
+
+
+                                                                                        2
+Executive Summary
+
+This technical report, conducted by Kohlrabi and commissioned by the What Works Centre
+for Wellbeing, presents findings from two distinct yet complementary rapid reviews. The first
+rapid review focuses on interventions aimed at improving life satisfaction, while the second
+review examines observational evidence regarding the long-term determinants of life
+satisfaction. This report supports policymakers and commissioners by enhancing their
+understanding of the determinants of life satisfaction and identifying additional studies with
+effect sizes that can be translated for use in policy. The two rapid reviews were conducted
+in parallel, with complementary inclusion/exclusion criteria, search strategies, extraction
+and synthesis, and critical appraisal. Where possible, best practices for conducting
+systematic reviews from the Cochrane Collaboration were followed.
+
+Inclusion Criteria
+
+Review 1: Intervention aimed at improving life satisfaction in the general population; must
+include control group comparator; intervention delivered in high-income OECD country;
+study design includes randomised control trials or quasi-experimental studies; published
+between Jan 2011 and Oct 2023; English language; measures life satisfaction with a
+validated outcome measure.
+
+Review 2: Observational cohort study examining longitudinal associations between factor
+of interest and life satisfaction; study based in the United Kingdom; non-modifiable factors
+such as age, sex, personality were not eligible; published between Jan 2011 and Oct 2023;
+English language; measures life satisfaction with a validated outcome measure.
+
+Key Findings
+
+In the intervention review, a total of 189 studies with 234 intervention arms delivered in
+high-income OECD countries met criteria for inclusion. In the observational review, a total
+of 49 studies using data from 1 or more of eight UK-based longitudinal cohort studies were
+included. In each review, six main themes were identified, most of which had several
+subthemes.
+
+Intervention review
+    • The six themes (18 subthemes total) identified were: Emotion-based activities
+       (intrapersonal and interpersonal, n=154); Didactic emotional development (n=30);
+       Health promotion (n=31); Social media (n=4); Music (n=3); and Multi-component
+       interventions (n=12).
+    • Meta-analyses were possible in six themes and examined overall standardised
+       mean differences (SMD), indicating the difference in change in life satisfaction from
+       pre to post intervention between the intervention group and control group.
+    • In the intrapersonal (e.g. related to self) emotion-based activities theme:
+
+
+                                                                                              3
+           o Meta-analyses revealed small significant effects of mindfulness (SMD:
+               0.28 (95% Confidence Interval: 0.13, 0.42), gratitude (0.19 (0.11, 0.27) and
+               therapy (0.33 (0.12, 0.53) interventions on life satisfaction and a non-
+               significant effect of meditation interventions on life satisfaction (SMD: 0.33
+               (-0.10, 0.76)).
+           o Narrative synthesis found no evidence that visualisation or reflection-
+               based exercise improved life satisfaction.
+           o Narrative synthesis indicated there was mixed evidence on the effectiveness
+               of positivity-based interventions and the remaining interventions classified
+               as ‘other’ (i.e., some interventions were effective and others were not) and
+               no summary conclusions could be drawn.
+   •   In the interpersonal (e.g. relating to others) emotion-based activities theme, there
+       was mixed evidence on the effectiveness of prosocial interventions, with no
+       evidence that social interventions improved life satisfaction.
+   •   In the didactic emotional development theme:
+           o Meta-analyses revealed a moderate effect of emotional skills
+               development training on life satisfaction (SMD 0.50 (0.12, 0.88).
+           o There was mixed evidence on the effectiveness of emotional regulation and
+               resilience-based interventions.
+   •   In the health promotion subtheme, there was a small to moderate effect of
+       exercise (SMD: 0.33 (0.04, 0.62)) on life satisfaction and mixed evidence of the
+       effectiveness of health promotion education interventions.
+   •   There was insufficient evidence across both the social media and music themes
+       (each contained ≤4 interventions).
+   •   There was mixed evidence on the effectiveness of multicomponent interventions.
+
+Observational review
+  • The six themes (10 subthemes) identified were: Economic and financial situations
+      (n=12); Education and employment (n=14); Social capital (n=13); Health and
+      wellness (n=11); Environment (n=5); and Arts and culture (n=5). Note some studies
+      included factors that appear across multiple themes.
+  • Among economic and financial factors, income changes were found to be the most
+      positive determinant of higher life satisfaction, although the strength of this
+      association was moderated by age, education, and gender.
+  • Among employment factors, unemployment was found to have consistent and
+      long-lasting negative associations with low life satisfaction.
+  • Among education factors, it was found that obtaining educational qualifications
+      had a strong positive effect on life satisfaction, although the strength of this
+      association was moderated and varied by generation, gender, and age.
+  • Participation in neighbourhood communities and in political and non-political
+      associations showed weak evidence of longitudinal association with life
+      satisfaction.
+
+
+                                                                                            4
+   •   All social support factors related to close relationships and support networks,
+       including cohabitation, marriage, childbirth, informal caregiving, and network
+       formation, were positively associated with life satisfaction.
+   •   Among health factors, declining physical health and disability acquisition were
+       identified as strong determinants of low life satisfaction.
+   •   A strong positive association was found between engagement and participation
+       in arts and culture activities (e.g., music, arts, and culture classes; visiting
+       galleries and museums) and life satisfaction.
+   •   The evidence regarding environmental factors was mixed due to an insufficient
+       number of studies exploring each factor.
+
+Discussion and Implications
+
+The two rapid reviews offer complementary and comprehensive insight into factors
+associated with life satisfaction. The intervention review primarily identified intrapersonal
+emotional activities, which were generally associated with improvements in life
+satisfaction although effect sizes were small. The observational review identified broader
+determinants of life satisfaction including socioeconomic circumstances, social capital
+and health factors. Together, the reviews identify key targets for improving life satisfaction
+as well as areas for further research. Addressing overall socioeconomic and health factors
+at a population-level could complement individual-centric interventions aimed specifically
+at improving life satisfaction.
+
+
+
+
+                                                                                             5
+Table of Contents
+1.   Introduction ............................................................................................................... 7
+2.   Methods..................................................................................................................... 8
+   2.1 Overview ............................................................................................................................8
+   2.2 Rapid reviews .....................................................................................................................9
+   2.3 Eligibility criteria .................................................................................................................9
+   2.4 Search strategy ................................................................................................................. 11
+   2.5 Study selection ................................................................................................................. 12
+   2.6 Data extraction and critical appraisal ................................................................................ 14
+   2.7 Synthesis .......................................................................................................................... 16
+3. Results: Intervention review .......................................................................................19
+   3.1 Search results................................................................................................................... 19
+   3.2 Overview of included records ............................................................................................ 21
+   3.3 Theme 1 Emotional activities ............................................................................................. 27
+   3.3.2 Interpersonal emotional activities .................................................................................. 38
+   3.4 Theme 2 Didactic emotional development ......................................................................... 41
+   3.5 Theme 3 Health promotion ................................................................................................ 44
+   3.6 Theme 4 Social media (n=4)............................................................................................... 47
+   3.7 Theme 5 Music (n=3) ......................................................................................................... 48
+   3.8 Theme 6 Multi-component interventions (n=12) ................................................................. 48
+   3.9 Critical appraisal .............................................................................................................. 50
+4. Results: Observational review .......................................................................................52
+   4.1 Search results................................................................................................................... 52
+   4.2 Overview of included records ............................................................................................ 52
+   4.3 Theme 1: Economic and financial situations ...................................................................... 59
+   4.4 Theme 2 Education and Employment (n=14) ...................................................................... 64
+   4.5 Theme 3 Social Capital (n=13) ........................................................................................... 71
+   4.6 Theme 4 Health and health behaviours (n=11) ................................................................... 77
+   4.7 Theme 5 Environment (n=4) ............................................................................................... 82
+   4.8 Theme 6 Arts and culture engagement (n=5) ...................................................................... 85
+   4.9 Critical appraisal .............................................................................................................. 87
+5. Discussion ...................................................................................................................88
+   5.1 Main findings .................................................................................................................... 88
+   5.2 Insights from the two reviews ............................................................................................ 90
+   5.3 Consideration for future research ...................................................................................... 92
+   5.4 Strengths and limitations .................................................................................................. 95
+   5.5 Conclusions ..................................................................................................................... 97
+List of Appendices.................................................................................................................... 101
+
+
+
+
+                                                                                                                                            6
+  1. Introduction
+Life satisfaction, a fundamental component of subjective wellbeing, is increasingly
+recognised as a crucial indicator of overall quality of life and societal welfare (OECD, 2019).
+Defined as “a person’s cognitive and affective evaluations of his or her life” (Diener et al.,
+2002), life satisfaction encompasses a holistic view that reflects one's perceptions,
+opinions, and evaluations of their circumstances. Within the United Kingdom, life
+satisfaction has garnered particular attention, with the Office for National Statistics (ONS)
+incorporating it into the Measuring National W ell-being Programme, reflecting a broader
+societal shift towards prioritising holistic measures of wellbeing beyond traditional
+economic or health indicators (Tinkler & Hicks, 2011).
+
+The existing literature on life satisfaction primarily revolves around understanding the
+drivers of life satisfaction, developing valid and comprehensive measures of life
+satisfaction, investigating how one’s life satisfaction shapes their future outcomes, and
+exploring interventions to improve life satisfaction. Yet, despite its significance, gaps persist
+in understanding both the effectiveness of existing interventions and policies which may
+have positive influences on life satisfaction or the wider determinants. To address these
+gaps, this technical report presents findings from two distinct but complementary
+systematic rapid reviews: one focusing on interventions aimed at improving life satisfaction
+across the life course, and the other examining observational evidence regarding the long-
+term determinants of life satisfaction.
+
+
+In the first review, the effectiveness of interventions in improving life satisfaction is
+assessed. Through a systematic search of available evidence in high-income OECD
+countries, this review seeks to identify what works to improve life satisfaction at the
+individual-level. Consequently, it identifies promising individual-level approaches that can
+improve life satisfaction and, importantly, highlights key gaps in current understanding.
+
+The second review explores the observational evidence, utilising large UK-based cohort
+study data to examine associations between diverse factors of interest and subsequent life
+
+                                                                                               7
+satisfaction. Here, the review aims to identify individual, societal and structural
+determinants that policymakers can leverage to enhance the overall wellbeing and life
+satisfaction of the general UK population.
+
+
+Together, these reviews offer a comprehensive understanding of the current landscape of
+life satisfaction research, highlighting areas of strength, gaps in knowledge, and avenues for
+future exploration. By synthesising existing literature, these reviews aim to provide valuable
+insights for policymakers, researchers, and practitioners alike. Specifically, the review
+questions are:
+       I. What is the effectiveness of interventions aimed at improving life satisfaction
+       across the life-course?
+
+       II. What are the long-term determinants of life satisfaction?
+
+
+2. Methods
+2.1 Overview
+
+The reviews presented in this report were conducted separately; tailored to their respective
+research question and study designs, each review had different search strategies, eligibility
+criteria, data extraction templates, and approaches to synthesis. Despite these differences,
+efforts were made to maintain consistent methodologies, definitions, and contexts where
+possible. Therefore, the overall methodology of both reviews is described below, with
+differences between reviews highlighted where appropriate. Conversely, the results
+sections will focus on review 1 (section 3) and review 2 (section 4) sequentially, due to
+different review questions and resulting evidence.
+
+
+Both reviews adhered to the Preferred Reporting Items for Systematic Reviews and Meta-
+Analyses (PRISMA) guidelines (Moher et al., 2009); see Appendix A for PRISMA checklists.
+Study protocols were registered with PROSPERO (Review 1: CRD42023475384; Review 2:
+CRD42023475394). This registration ensures clarity and accountability in the review
+process, aligning, where possible, with best practices in conduct of systematic reviews.
+Below, the methodology of both review processes are described; this includes defining a
+
+                                                                                            8
+rapid review (2.2), eligibility criteria (2.3), search strategy (2.4), study selection (2.5), data
+extraction and critical appraisal (2.6), and synthesis (2.7).
+
+
+2.2 Rapid reviews
+
+In evidence-based practice, systematic reviews are placed at the peak of the hierarchy of
+evidence pyramid, providing the most rigorous evidence due to the strength and precision
+of findings (Hoffman et al., 2013). However, systematic reviews require substantial
+resources – time, cost, and capacity – which has led to increasing use of rapid review
+methodology as an alternative approach (Garritty et al., 2021). Rapid reviews are defined as
+“literature reviews that use methods to accelerate or streamline traditional systematic
+review processes to meet the needs and timelines of the end-users (e.g. government
+policymakers, health care institutions, health professionals, and patient associations)”.
+There are a wide range of systematic processes and methodologies to publish rapid reviews,
+with no single gold standard guidelines (Hartling et al., 2017; Gannann et al., 2010; Tricco et
+al., 2015). The sections below outline the systematic processes conducted in these two
+rapid reviews, which are more consistent with approaches utilised in a rigorous systematic
+review than other rapid reviews (as compared by Khangura et al., 2012). These rigorous
+processes include a priori registration of protocols, comprehensive terminology for search
+strategies, use of five academic databases, grey literature search, critical appraisal of all
+included articles using established QA tools, and use of meta-analyses. Any modifications
+to the systematic review process for these rapid reviews are described in each section
+below.
+
+
+2.3 Eligibility criteria
+Studies from peer-reviewed journals and grey literature sources were eligible for inclusion if
+they met the PICO (Population, Intervention, Control, and Outcome) criteria described
+below in Table 1. Both reviews shared several common eligibility criteria including:
+population (i.e. general population, no age restrictions, no clinical groups (e.g. excluding
+study samples selected on the basis of clinical diagnoses such as asthma, bipolar disorder,
+etc.), outcome (i.e. measurement of life satisfaction using a standardised or validated
+
+                                                                                                9
+scale), language (English only), and publication date (between January 1st, 2011 and date of
+search: October 2023). Differences were related to study design, intervention/exposure,
+and geographical scope. The intervention review was restricted to randomised controlled
+trials and quasi-experimental studies, which necessitated the inclusion of interventions that
+aimed to improve life satisfaction (e.g. defined as a stated primary aim of intervention or one
+of three or fewer secondary aims; Blodgett et al. [under review]), measurement of life
+satisfaction pre and post intervention, and a control group. The observational review was
+restricted to observational study designs where the life satisfaction outcome was measured
+at a subsequent temporal point to the baseline modifiable exposure of interest. To manage
+scope of both reviews and ensure findings were applicable to policy priorities within the UK,
+the intervention review was restricted to countries from high-income OECD countries only,
+whereas the observational review was restricted to UK-based samples only. Across both
+reviews, interventions or factors specifically related to Covid-19 contexts (e.g. interventions
+during lockdowns, factors not applicable to non-Covid-19 contexts) were excluded; a list of
+these records is available on the What Works Centre for Wellbeing website.
+
+ Table 1. Inclusion criteria for the intervention and observational reviews, outlining key
+ similarities and differences
+ Criteria           Intervention review                            Observational review
+ Population         General population (no age restrictions)
+ Intervention       Intervention aimed to improve life
+ /exposure          satisfaction                                   Modifiable factor
+                    Must include a control group (i.e., ‘no
+ Control/           intervention’) and a historical time-
+ comparator         based comparator (pre-post assessment
+                    of life satisfaction)                          Not applicable
+                      Life satisfaction measured with a valid quantitative measure (e.g. Satisfaction
+ Outcome
+                             with Life Scale, ONS wellbeing scale, other single-item question)
+                    Randomised controlled trials or quasi-
+ Study Design
+                    experimental studies                           Observational studies
+ Language                                                 English
+ Timeframe                                      January 1st, 2011 to present
+ Geographical
+ Scope              High-income OECD countries                     United Kingdom
+                     Must provide sufficient detail to appraise the quality of the included study (e.g.
+ Other Criteria
+                               conference abstracts and presentation slides were excluded)
+
+
+                                                                                                      10
+2.4 Search strategy
+
+In October 2023, eligible studies for both reviews were identified by searching five academic
+databases and seven grey literature searches (restricted to 2011 to present). Academic
+databases included: OVID MEDLINE, OVID PsycINFO, Web of Science (Social Sciences
+Citation Index collection), Social Policy & Practice, and British Education Index. Grey
+literature sources included: Google Scholar, Google Advanced Search, Social Science
+Research Network, King’s Fund Library, the Health Foundation, Mental Health Foundation
+and Gov.uk.
+
+
+Separate search terms were used for each review, although both utilised key words as well
+as MeSH terms/mapped subject headings and had two distinct arms combined with the
+Boolean operator ‘AND’; the first arm covered "life satisfaction" and the second arm covered
+study type. For both reviews, ‘life adj2 satisfaction’ was the sole term used for the first arm,
+while the second component consisted of study-specific terms combined with the Boolean
+operator ‘OR’. In review 1, terms related to the study design included evaluation,
+intervention program and randomised control trial. In review 2, terms related to study design
+were identified (Li et al., 2019) and included epidemiology, cohort, follow-up, longitudinal,
+prospective and panel study. Slight modifications were made by database to make use of
+subject or mapped terms (e.g., MeSH; Medical Subject Headings in Medline). Box 1 provides
+an example of each search strategy within a single database.
+
+
+
+
+                                                                                             11
+ Box 1. Examples of search strategies conducted for Review 1 in Ovid PsychINFO and Review 2 in
+ Ovid Medline
+
+ Review 1                                                  Review 2
+ 1. life adj2 satisfaction                                 1. life adj2 satisfaction
+
+ 2. evaluation*                                            2. Epidemiologic Studies/ [MeSH term]      OR
+ 3. intervention*                                          3. exp Cohort Studies/ [MeSH term]         OR
+ 4. “randomi$ed control”*                                  4. epidemiologic adj (study or studies)   OR
+ 5. Evaluation Study as Topic                              5. cohort adj (study or studies)          OR
+ 6. Randomized Controlled Trials as Topic                  6. cohort analy$                          OR
+ 7. 2 OR 3 OR 4 OR 5 OR 6                                  7. follow up adj (study or studies)       OR
+                                                           8. longitudinal                           OR
+ 8. 1 AND 7                                                9. prospective$                           OR
+ 9. limit 8 to yr=“2011-Current”                           10. observ$ adj3 (study or studies)       OR
+                                                           11. panel adj3 (study or studies)
+ Key:
+ adj: adjacent to adj2 = <2 words between them             12. 2 OR 3 OR 4 OR 5 OR 6 OR 7 OR 8 OR 9 OR 10 OR 11
+      (e.g. life satisfaction, satisfaction with life)
+ * truncation: replaces 1+ letters, always placed at end   13. 1 AND 12
+      (e.g. observe, observation, observational, etc.)
+ $ wildcard: replaces 1 letter
+      (e.g., randomized, randomised)
+
+
+
+
+2.5 Study selection
+
+Screening for eligible studies followed parallel processes for each review. First, results from
+the five academic databases were combined, deduplicated, and managed using Endnote
+v20, a reference software, and Rayyan, a web-based systematic review tool (Ouzzani et al.,
+2016). Next, the review team piloted the title-abstract screening phase by independently
+reviewing 50 title-abstracts against the inclusion and exclusion criteria and discussing any
+differences in decisions made. Subsequently, two reviewers independently (i.e., blinded to
+the other’s decision) screened 20% of all title-abstracts of records; any conflicts were
+resolved through discussion with a third reviewer to reach a final consensus decision.
+Following this, a single member of the review team screened the remaining 80% of records
+(I.e. non-independent).
+
+
+The same approach was employed for the second stage of screening, which involved
+assessing the full text of studies that had passed the title-abstract stage; the full review team
+
+
+                                                                                                           12
+piloted 15 full-text records, two reviewers independently screened 20% of the full-text
+articles and all conflicts were resolved through discussion with a third reviewer. Although a
+single reviewer then screened the remaining 80% of full-text articles, an additional step
+involved a second reviewer confirming all full text decisions to ensure that no evidence was
+missed or inadvertently included. During full-text screening, exclusion decisions were
+recorded following a hierarchical list of reasons.
+
+For the intervention review, exclusion reasons were recorded hierarchically as follows:
+   i.   Non-English language;
+  ii.   Inappropriate record type (e.g. conference article, media article) or wrong study
+        design;
+ iii.   Did not measure life satisfaction with a validated or standardised measure;
+  iv.   No control group;
+   v.   Life satisfaction not measured pre- and post-intervention;
+  vi.   Intervention delivered in a non-high-income OECD country;
+ vii.   Clinical sample;
+viii.   Covid-19-related (e.g. intervention only relevant to Covid-19 context such as
+        lockdown);
+ ix.    Intervention did not directly aim to improve life satisfaction.
+
+For the observational review, exclusion reasons were recorded hierarchically as follows:
+   i.   Non-English language;
+  ii.   Inappropriate record type (e.g. conference article, media article) or wrong study
+        design;
+ iii.   Did not measure life satisfaction with a validated or standardised measure;
+  iv.   No longitudinal study design;
+   v.   Not conducted in a high-income OECD country;
+  vi.   Clinical sample;
+ vii.   Life satisfaction not assessed as an outcome;
+viii.   Covid-19-related;
+  ix.   Not conducted in the United Kingdom;
+   x.   Non-modifiable factor. (e.g., sex, age, personality, views of the world)
+
+The above steps for title-abstract and full-text stages were repeated for the grey literature
+search.
+
+
+
+                                                                                            13
+2.6 Data extraction and critical appraisal
+
+For both reviews, a single reviewer independently extracted data from all included studies,
+while a second reviewer conducted a quality assurance check by confirming the extracted
+data against the original record for a minimum of 20% of included studies. Any
+discrepancies were resolved by a third reviewer. The following data were extracted for the
+intervention review:
+    ● publication year;
+    ● evidence type (e.g. academic paper, report, etc.);
+    ● characteristics of study sample (description including specific sex, ethnicity or
+      health characteristics, age mean ± standard deviation (SD), and range, country
+      where intervention was delivered);
+    ● study design (randomisation, method of allocation);
+    ● intervention details (description including frequency, length and context of
+      intervention and duration of follow-up, preliminary mapping of intervention theme);
+    ● life satisfaction data (scale used, and the sample size, mean±SD pre- and post-
+      intervention for intervention and control groups);
+    ● details on whether economic evaluation or subgroup analyses were conducted
+      (both outside of scope of this review);
+    ● critical appraisal checklist.
+
+The following data were extracted for review 2 on observational studies:
+    ● publication year;
+    ● evidence type (e.g. academic paper, report, etc.);
+    ● characteristics of study sample (description, age mean±SD and range, country
+        and, if applicable, the name of panel or cohort study);
+    ● details on factor of interest (level of determinant [macro, meso, micro], description
+        of ascertainment, preliminary mapping of factor theme);
+    ● life satisfaction data (scale used, mean±SD at final follow-up, summary of core
+        findings);
+    ● details on whether subgroup analyses were conducted;
+    ● critical appraisal checklist.
+
+Three different critical appraisal checklists, each developed by the Joanna Briggs Institute
+(JBI) were utilised across the two reviews. In review 1 (intervention review), the JBI
+Randomised Control Trial (RCT) Critical Appraisal Checklist (Varker et al., 2023) and or the
+
+
+                                                                                         14
+JBI Quasi-experimental Critical Appraisal Checklist (Joanna Briggs Institute, 2020) were
+used depending on the study design. The RCT checklist assesses thirteen elements across
+five themes:
+       1. selection (whether true randomisation was used, allocation to treatment groups
+          was blind, and treatment groups were similar at baseline);
+       2. administration (whether participants were blind to treatment assignment, those
+          delivering the intervention were blind to treatment assignment, and groups
+          received similar treatment other than the intervention);
+       3. assessment (whether outcome assessors were blind to treatment assignment,
+          outcome measures were similar between treatment groups, and reliable
+          outcome measures were used);
+       4. retention (whether follow-up was complete);
+       5. statistics (whether participants were analysed in the groups they were assigned,
+          appropriate statistical analysis was used, and the trial design was appropriate).
+
+The Quasi-experimental checklist assesses nine elements:
+      1. whether there was clear cause and effect;
+      2. similar participants between treatment groups;
+      3. similar treatment between groups other than the intervention;
+      4. a control group;
+      5. pre and post intervention measures;
+      6. complete follow-up or attrition adequately described;
+      7. similar outcome measures between treatment groups;
+      8. reliable outcome measures;
+      9. appropriate statistical analysis.
+
+In review 2, the JBI Checklist for Cohort Studies was utilised to assess the quality of included
+studies (Joanna Briggs Institute, 2017). This checklist evaluates 11 specific dimensions of
+study quality including:
+       1. Similar populations
+       2. Similar measurement of exposure
+       3. Exposure measured in valid and robust way;
+       4. Identification of confounding factors;
+       5. Strategies applied to deal with confounding factors;
+       6. Participants ‘free’ of outcome at baseline;
+       7. Outcome measured in valid and robust way;
+       8. Sufficient follow-up time;
+
+                                                                                             15
+       9. Complete follow-up;
+       10. Incomplete follow-up addressed;
+       11. Appropriate statistical analyses.
+
+Checklist scores for each element are binary; 1 indicates ‘yes’ (i.e. meeting the criteria) and
+0 constitutes ‘no’ or ‘not applicable’, such that scores could range from 0-13, 0-9, or 0-11,
+respectively. Any conflicts were resolved by a third reviewer.
+
+2.7 Synthesis
+
+Initial narrative synthesis of all included studies was used to describe key characteristics of
+the included evidence (e.g. age range, country, scale used, etc.). Across each review,
+inductive coding was used to identify key themes and subthemes that were used to organize
+results synthesis. Both reviews conducted synthesis examined each individual theme or
+subtheme. Rather than at study level, synthesis was conducted at the intervention or factor
+unit level, as multiple intervention arms or factors were sometimes explored in a single
+study. Synthesis approaches differed substantially between the two reviews and are
+therefore described independently below.
+
+
+2.7.1 Intervention review synthesis
+
+The most commonly reported data were pre- and post-intervention life satisfaction scores
+of both those receiving the intervention and a control/comparison group. Therefore, we
+conducted random-effects meta-analyses using Hedge’s g (Higgins et al., 2019), which
+provides the standardised mean differences (SMD) of pre-post changes between the
+intervention and control groups. This is also referred to as the ‘difference in differences’
+approach. Use of SMDs allows data to be included regardless of the type of life satisfaction
+scale used. Hedge’s g is similar to Cohen’s d, additionally including an adjustment factor to
+account for small sample sizes; 0.20, 0.50 and 0.80 correspond to small, medium, and large
+effect sizes, respectively (Brydges, 2019). A 95% Confidence Interval (CI) is calculated
+alongside each SMD; if a 95% confidence contains 0, this signifies a non-significant result.
+Analyses were conducted using the meta and metaphor Packages in R (Balduzzi et al., 2019;
+Viechtbauer, 2010). Where data was unavailable, we utilised the Cochrane Collaboration
+
+                                                                                            16
+recommended approach for dealing with missing data in meta-analyses (e.g., SD
+imputation, medians, ranges, interquartile ranges, etc.) (Higgins et al., 2019; Weir et al.,
+2018). Some studies measured life satisfaction at multiple time-points post intervention; to
+maximise comparability and manage review scope, the first available measure (nearly
+entirely immediately post-intervention) was extracted for synthesis.
+
+
+Heterogeneity refers to any kind of diversity or variability between the studies included in the
+review. Differences in study sample (e.g. age, recruitment), intervention (e.g. type, duration,
+setting) or outcome (i.e. scale used) are examples of clinical heterogeneity; in such a broad
+review, heterogeneity between interventions is expected. Conversely, differences in study
+design (i.e. RCT or quasi-experimental) or various sources of bias are known as
+methodological heterogeneity. Finally, statistical heterogeneity refers to differences in
+effect sizes (e.g. SMD, 95% CI) that are greater than one would expect due to random chance
+alone. Statistical heterogeneity is nearly entirely explained by clinical or methodological
+heterogeneity; one intervention may work better due to the target sample, specific
+intervention components or unintended bias. Where meta-analyses are conducted,
+statistical heterogeneity can be measured with the I2 statistic. Thresholds for the I2 statistics
+can be arbitrary, although I2 above 75% is generally indicative of considerable heterogeneity
+(Higgins et al., 2019).
+
+
+Based on intervention description and content, preliminary coding of each intervention by
+theme and sub-theme was conducted by three members of the review team. Here,
+interventions were themed according to the primary component of the intervention. Where
+there were multiple components to an intervention, interventions were themed under multi-
+component interventions. Subthemes and themes were then modified and restructured
+based on expert input. Specifically, this consisted of a workshop with three members of the
+Kohlrabi review team and five members of What Works Centre for Wellbeing, with varying
+expertise in wellbeing policy, research and practice. Themes and subthemes were then
+presented for input at an expert advisory group meeting, with iterative modifications to
+themes made throughout the process.
+
+                                                                                              17
+Frequently, two intervention arms were presented against a single control group. Here,
+standard Cochrane Collaboration guidance was also followed to avoid any errors due to
+unaddressed correlation between interventions from multiple comparisons (e.g. avoiding
+double counting control groups) (Higgins et al., 2019). First, where intervention arms were
+similar and fell under a single theme, intervention arm estimates were combined to create
+a single effect size (e.g. the same intervention performed at different frequencies each
+week). Where intervention arms differed substantially across subtheme, the ‘shared’
+control group was split into two equal groups with means and SDs remaining the same (e.g.
+control group of 80 becomes two control groups of 40); this approach partially overcomes
+issues with double counting.
+
+
+Due to substantial within-theme heterogeneity, meta-analyses were only conducted for
+themes which had comparability in intervention descriptions between studies and a
+sufficient number of studies (minimum 4; Brydges, 2019). Decisions on comparability were
+made through discussion with experts, per mapping decisions above. Where meta-analyses
+were not conducted for a given subtheme, individual SMD scores were calculated for each
+intervention which presented pre- and post-intervention scores for both intervention and
+control groups, enabling consistency in quantitative synthesis. Finally, description of
+primary findings (favouring intervention, favouring control, or null) were provided for studies
+which did not provide sufficient data to derive SMDs.
+
+2.7.2 Observational review synthesis
+
+Due to the substantial heterogeneity in the design, reporting, and statistical approaches of
+studies included in the observational review, no meta-analysis was possible. The primary
+baseline factor(s) of interested associated with life satisfaction were coded by two members
+of the review team. Subthemes and themes were then modified and restructured based on
+an expert panel discussion. Here, a narrative synthesis was used to describe ascertainment
+of baseline factors (‘exposures’), study samples, mean life satisfaction scores at outcome,
+and key relationships between baseline factor and life satisfaction. Investigation of
+moderating or mediating pathways of association were considered out of scope of this
+
+                                                                                            18
+review, although many studies presented complex findings embedding consideration of
+such factors in primary analysis. Where interpretable, example effect sizes are provided
+within each theme.
+
+
+3. Results: Intervention review
+3.1 Search results
+After deduplication of records found in the databases search, 7818 records underwent
+initial title-abstract screening, with 499 moving forward to full-text screening and 187
+meeting the inclusion criteria. In the grey literature search, 1712 records were identified,
+with 20 moving forward to full-text screening and 2 additional studies meeting inclusion
+criteria. Therefore, a total of 189 records were included in the intervention review; two
+records included two separate studies with the aim of conducting secondary comparative
+analysis, thus we were able to extract the comparator studies separately (Carrillo et al.,
+2021; Sanders et al., 2019), whilst two pairs of records described data from the same
+intervention, i.e., contained duplicate samples (O’Connell et al., 2017; O’ Connell et al.,
+2018; Armenta et al., 2017; Armenta et al., 2022). Hierarchical exclusion reasons for all
+records that underwent full-text screening in the database or grey literature search are
+provided in Figure 1. A list of included studies is included in Appendix B.
+
+
+
+
+                                                                                         19
+PRISMA 2020 flow diagram for new systematic reviews which included searches of databases, registers and other sources
+
+                                          Identification of studies via databases                                         Identification of studies via grey literature sources
+
+
+
+
+    Identification
+                      Records identified from Ovid                                                          Records identified from electronic
+                      Medline, PsychInfo, SSCI, BEI,                                                        database searches and
+                      SPPP after de-duplication                                                             website/targeted domains
+                      (n=7818)                                                                              (n =1712)
+
+
+
+
+                     Title abstracts screened                        Records excluded (n =7319)             Title abstracts screened                        Records excluded (n=1692)
+                     (n =7818)                                                                              (n =1712)
+
+
+
+
+                                                                     Records excluded (n=312):
+                                                                        1. Non-English (n =15)
+
+
+    Screening
+                                                                        2. Inappropriate record
+                      Full-text records screened                           type/wrong study design                                                          Records excluded (n=18):
+                      (n =499)                                             (n=39)                           Full-text records screened                         0. Captured in academic
+                                                                        3. No validated/standardised        (n =20)                                                 search (n=12)
+                                                                           measure of LS (n=52)                                                                iii. No validated/standardised
+                                                                        4. No comparator group (n=47)                                                               measure of LS (n=1)
+                                                                        5. No pre and post assessment                                                          v. No comparator group
+                                                                           of LS (n=4)                                                                              (n=2)
+                      Full-text records included                        6. Set in non-HI OECD country        Full-text records included                        vii. Set in non-HI OECD
+                      (n =187)                                             (n=23)                            (n =2)                                                 country (n=1)
+                                                                        7. Clinical sample (n=46)                                                              viii. Clinical sample (n=1)
+                                                                        8. Covid-related (n=12)                                                                x. Intervention does not
+                                                                        9. Intervention does not directly                                                           directly aim to improve LS
+                                                                           aim to improve LS (n=74)                                                                 (n=1)
+                     Records included in review (n = 189)
+
+     Included
+                     Studies included (n=189)1, 2
+
+                     Intervention arms included (n=234)2
+
+1
+  Two records contained two studies (Carillo et al., 2021; Sanders et al., 2019) and two pairs of records described data from the same intervention (i.e., used a duplicate
+sample; O’Connell et al., 2017; O’Connell et al., 2018)
+2
+  Thirty-three records had multiple intervention arms, giving a total of 234 arms included in synthesis.
+
+Figure 1. PRISMA diagram outlining records identified in search, screened, and included in final review
+
+
+
+
+                                                                                                                                                                                                 20
+3.2 Overview of included records
+3.2.1 Characteristics of included studies
+
+Table 2 provides a summary of the characteristics of all studies included in the intervention
+review. The majority of the 189 included records were peer-reviewed publications (n=162;
+85.7%), although postgraduate theses were also common (n= 25; 13.2%). Interventions
+were delivered across 6 continents and 27 countries, with most studies coming from Europe
+(n=87; 46%) or North America (n=73; 38.6%). In order of prevalence, countries included:
+USA, Spain, UK, Australia, Germany, Portugal, Israel, Netherlands, Norway, Sweden, South
+Korea, France, Finland, Italy, Canada, Greece, Chile, Poland, Ireland, Austria, Hungary,
+Japan, Denmark, Czech Republic, Belgium, and Switzerland. Of note, there were 15 studies
+from the United Kingdom. A total of 47 studies did not report the age range of their sample;
+of those which did, the majority encompassed the full adult lifespan (n=74; 52.1%), while
+one fifth of the studies focused on children under 18 (n=30; 21.1%), and another fifth
+targeted individuals aged 50+ (n=29; 20.4%). A total of 31 of studies did not report mean age
+of their sample; of those which did, the average mean age of all included participants in the
+review was 36.3 (SD: 20.4).
+
+Despite all studies containing a control group, less than two thirds used randomisation to
+assign participants to the intervention or control condition (52.4% individual, 11.6% cluster
+randomisation). The remaining studies utilised a wait-list control group (n=44, 23.3%) or
+conducted no randomisation, consistent with the inclusion criteria allowing both RCTs and
+quasi-experimental studies. The most common scale used was the Satisfaction With Life
+Scale (SWLS) – a five-item scale designed to measure global cognitive judgments of one’s
+life satisfaction – (Diener et al., 1985), which was used by 60% (n=113) of included studies.
+The Student’s Life Satisfaction Scale (SLSS) and its extension the Multidimensional
+Student’s Life Satisfaction Scale (MSLSS) were commonly used in children and secondary
+school-aged students (n=19, 10.1%; and n=3, 1.6%; respectively). Modified and validated
+measures of life satisfaction (n=40, 21.2%) included validated language translations of
+standard scales (e.g., from English into French, Spanish, Portuguese, German, Italian,
+Polish, and Hebrew), adapted versions of standard scales (e.g., the Brief Multidimensional
+
+                                                                                          21
+Students’ Life Satisfaction Scale, a shortened adaptation of the MSLSS), as well as
+specialised scales. Examples of the latter include the Temporal Life Satisfaction Scale
+which assesses life satisfaction in past, present, and future, and measures designed for
+older people including the Life Satisfaction Index A and the Life Satisfaction Index for the
+Third Age – Short Form which have dimensions around zest for life, fortitude, and
+congruence between desired and achieved goals.
+Table 2. Characteristics of studies included in the intervention review (n=189)
+
+CHARACTERISTIC                                                    N (%)
+ Evidence type
+    Peer-reviewed publication                                   162 (85.7)
+    Thesis                                                      25 (13.2)
+    Evaluation report                                            2 (1.1)
+ Country
+    Europe                                                       87 (46.0)
+    North America                                                73 (38.6)
+    Australia & New Zealand                                       12 (6.3)
+    Africa                                                        9 (4.8)
+    Asia                                                          4 (2.1)
+    South America                                                 2 (1.1)
+    Cross-continentala                                            2 (1.1)
+ Age group (n=142 studies; 47 did not report age range)
+    Under 18yo                                                   30 (21.1)
+    19 – 49yo                                                     9 (6.3)
+    Over 50yo                                                    29 (20.4)
+    Life spanb                                                   74 (52.1)
+ Randomisation
+    Individual randomisation                                     99 (52.4)
+    Wait-list control group                                      44 (23.3)
+    No randomisation                                             24 (12.7)
+    Cluster randomisation                                        22 (11.6)
+ Life Satisfaction measure (n=189 studies)
+    Satisfaction With Life Scale (SWLS)                         113 (59.8)
+    Modified and validated measure                              40 (21.2)
+    Student’s Life Satisfaction Scale                           19 (10.1)
+    Other                                                        6 (3.2)
+    ONS single-item measure                                      4 (2.1)
+    Ad-hoc single-item measure                                   4 (2.1)
+    Multidimensional Student’s Life Satisfaction Scale           3 (1.6)
+
+                                                                                         22
+a
+ The sample of two records includes participants from different continents: UK and USA (Champion et al.,
+2018), and USA and South Korea (Shin et al., 2020).
+b
+  Age ranges which do not fit the other categories, ranging across the life span between 17-90 years old.
+
+Single-item measures were used infrequently, with just four studies using the ONS single-
+item measure and four using a bespoke single-item measure. Finally, six life satisfaction
+scales within the ‘Other’ category were used in a single study each. These included: Wood’s
+Life Satisfaction Index (a 13-item scale developed specially for older people; Wood et al.,
+1969), Cantril’s Ladder of Life Satisfaction (Cantril, 1965), Life Satisfaction Assessment
+LiSat-11 (Fugl-Meter, 2002), Fragebogen zur Lebenszufriedenheit or “Life Satisfaction
+Questionnaire” (a German life satisfaction measure with ten sub-scales; Fahrenberg et al.,
+2000), Bowling’s Life Satisfaction Index for older adults (Bowling, 2005; Neugarten, 1961),
+and an unnamed 4-item scale combining aspects of happiness, interest in life, feelings of
+loneliness and ease of living (Koivumaa-Honkanen et al., 2000; Kovumaa-Honkaenen et al.,
+2008). Of note, only a single record included an economic evaluation (Whooten et al., 2018).
+
+3.2.2 Mapping and overview of intervention themes
+
+Synthesis was primarily conducted at the intervention level, with 33 studies providing data
+on multiple intervention arms; here, 23 studies included two intervention arms, 8 studies
+included three arms and 2 studies included four arms. Therefore, the total number of
+intervention arms included across 189 studies was 234. Brief descriptions of intervention
+delivery are described in Table 3. Half of the interventions were delivered solely in individual
+formats (n=121; 51.7%), a third in group (n=86; 36.8%) and the remainder involved aspects
+of both individual and group activities. There was a broad range of delivery locations,
+although home (n=42; 18.4%, i.e., completed in the participants own time, most likely at
+home), online (n=40; 17.5%), and school (n=39; 17.1%) were the most common. The
+baseline sample sizes for the intervention arms ranged from 3 to 1813 participants, with a
+sample size between 21 and 50 most common (n=95; 44.4%); sample sizes are visualised in
+Figure 2.
+
+Table 3. Summary characteristics of intervention delivery format, location, and sample size
+(n=234)
+
+                                                                                                            23
+CHARACTERISTIC                                                                            N (%)
+Intervention delivery format
+  Individual                                                                           122 (52.1)
+  Group                                                                                85 (36.3)
+  Individual and group                                                                 27 (11.5)
+Intervention delivery locationa
+  Home                                                                                  42 (18.4)
+  Online                                                                                40 (17.5)
+  School                                                                                39 (17.1)
+  University                                                                            27 (11.8)
+  Otherb                                                                                 25 (11)
+  Health centre                                                                          19 (8.3)
+  Community centre                                                                       15 (6.6)
+  Nursing home                                                                           10 (4.4)
+  Multiple locations                                                                     7 (3.1)
+  Outdoors                                                                               4 (1.8)
+Number of participants in intervention arm at baselinec
+  1-20                                                                                  21 (9.8)
+  21-50                                                                                 95 (44.4)
+  51-100                                                                                55 (25.7)
+  101-200                                                                               25 (11.7)
+  201-500                                                                               11 (5.1)
+  501-1000                                                                               4 (1.9)
+  1000+                                                                                  3 (1.4)
+a
+  Six interventions did not report delivery location
+b
+  ‘Other’ delivery locations include intervention-specific spaces such as meditation retreat, workplace, ski
+centre, local yoga studio and local theatre
+c
+  Twenty interventions did not report number of participants at baseline
+
+
+
+
+                                                                                                               24
+a
+    Due to a heavy left skew, seven studies are not included in the plot (n=537, 579, 634, 678, 1539, 1812, 1813)
+Figure 2. Frequency of intervention group baseline sample sizes.
+
+Thematic mapping of the 234 interventions identified six primary themes:
+              I.   Emotion-based activities (n=154; 65.8%);
+             II.   Didactic emotional development (n=30; 12.8%);
+            III.   Health promotion (n=31; 13.1%);
+            IV.    Social media (n=4);
+             V.    Music (n=3);
+            VI.    Multi-component interventions (n=12; 5.1%).
+
+The largest theme was Emotion-based activities which contained eight subthemes related
+to intrapersonal aspects and two subthemes related to interpersonal aspects. Figure 3
+provides an overview of all 18 subthemes contained within each of the six primary themes,
+with definitions provided in Table 4. Complete details on each study and intervention are
+available in the study look-up table in Appendix C. Study quality (assessed via JBI
+checklists) are explored further in section 3.9. However, study quality was broadly very high,
+and unless otherwise stated in the theme-by-theme synthesis below, studies can be
+assumed to be of high quality (e.g. scored ≥10/13 on RCT checklist or ≥8/9 on quasi-
+experimental checklist).
+
+                                                                                                              25
+      I. EMOTION-BASED ACTIVITIES                II. DIDACTIC EMOTIONAL DEVELOPMENT
+
+  Intrapersonal                                                 Resilience (n=13)
+
+   Mindfulness (n=40)   Visualisation (n=9)             Emotional skill development (n=10)
+
+    Gratitude (n=36)      Positivity (n=7)                   Emotional regulation (n=7)
+
+
+    Therapy (n=14)       Reflection (n=7)
+                                                            III. HEALTH PROMOTION
+   Meditation (n=8)       Other (n=14)               Exercise (n=22)           Education (n=9)
+
+
+  Interpersonal                                 IV. SOCIAL MEDIA (n=4)          V. MUSIC     (n=3)
+
+     Prosocial (n=14)      Social (n=5)
+                                                VI. MULTI-COMPONENT INTERVENTIONS (n=12)
+
+
+Figure 3. Mapping overview of key themes and subthemes included in the intervention review
+
+Table 4. Summary characteristics of (sub)theme and theme descriptions.
+ Theme                     Theme description
+ 1. Emotion-based          Involve interventions focused on delivering activities that engage
+ activities                participants in emotional development.1
+    Intrapersonal          Involve topics that take place within or primarily concern
+                           participants’ own mind and the self.
+       Mindfulness         Mindfulness is a cognitive skill which broadly involves sustaining
+                           attention on the conscious self and the present moment.
+                           Interventions in this subtheme focus on learning and practicing
+                           mindfulness activities.
+       Gratitude           Involves showing appreciation and thankfulness; these
+                           interventions primarily involve gratitude-focused activities, such as
+                           reflection, writing, and expressing gratitude to others.
+       Therapy             Comprise programmes or educational material that follow
+                           recognised psychological therapeutic practices, e.g., Cognitive
+                           Behavioural Therapy.
+       Visualisation       Characterised by making a strong mental image of things or
+                           events; interventions in this subtheme include visualisations of the
+                           self in the past, present, and future.
+       Meditation          Meditation involves the practice of focusing the mind on a
+                           particular object, thought, or activity. While meditation is a core
+                           element to mindfulness training, interventions in this subtheme only
+                           focus on the practice of meditation (rather than combining or
+                           prioritising other mindfulness activities).
+       Positivity          Comprise activities that foster a more positive or optimistic
+                           outlook on events and personal relationships.
+
+
+
+                                                                                                     26
+        Reflection              Involves the process of serious thought or consideration, and
+                                interventions in this subtheme consistently directed participants to
+                                reflect upon their own life experiences.
+        Other                   Includes interventions categorised as intrapersonal emotion-based
+                                activities (i.e., focus on the mind and the self) but that do not fit into
+                                the other subthemes.
+      Interpersonal             Interventions that relate to relationships and communication
+                                between people.
+        Prosocial               Prosocial relates to voluntary behaviour intended to benefit
+                                others; interventions in this subtheme include topics like kindness,
+                                volunteering, and forgiveness.
+        Social                  Interventions in this subtheme have the primary focus on
+                                promoting the benefits of social interactions.
+    2. Didactic emotional       Didactic emotional development involves instructional
+    development                 interventions on the nature of emotions, how and why they occur,
+                                and developing ways to effectively manage feelings.*
+      Resilience                Interventions that teach participants the ability to withstand or
+                                quickly recover from difficulties, e.g., by using personal strengths.
+      Emotional skill           Interventions that teach participants the ability to maintain or
+    development                 improve emotional wellbeing and emotional intelligence.
+      Emotional regulation      Interventions that teach participants how to effectively manage
+                                feelings.
+    3. Health promotion         Interventions that promote a healthy lifestyle, including exercise,
+                                diet, sleep, etc.
+      Exercise                  Includes physical activity that improves health and fitness, such as
+                                yoga, walking, dance, skiing, and strength training.
+      Education                 Educational programmes focused on maintaining or improving
+                                health – primarily physical health.
+    4. Social media             Involve changes to social media use, typically reduction or
+                                abstinence.
+    5. Music                    Involve participants engaging with some form of music, such as
+                                singing or playing instruments.
+    6. Multi-component          Involve multi-faceted wellbeing programmes. Interventions in this
+    interventions               theme have no primary component, i.e., several components are
+                                equally represented, therefore, these interventions cannot be
+                                sorted into a single theme.
+1
+ The distinction between themes 1 (emotion-based activities) and 2 (didactic emotional development) is that
+1 primarily involves activities and 2 primarily involves instructional teaching.
+
+
+3.3 Theme 1 Emotional activities
+3.3.1. Intrapersonal emotional activities
+
+Eight subthemes were included under the intra-personal emotional activities theme. Meta-
+analyses were possible for four of these themes: mindfulness, gratitude, therapy, and
+meditation. The remaining four subthemes were: visualisation, positivity, reflection, and
+
+
+                                                                                                        27
+‘other’ (activities that did not fit under any of the seven core subthemes). All eight
+subthemes are described in turn below.
+
+3.3.1.1 Mindfulness (n=40)
+
+The most common intervention type was mindfulness (n=40). Interventions in this
+subtheme ranged from 1-to-12-weeks in duration and many contained a learning element
+related to mindfulness activities (e.g., 2.5hr classroom sessions or educational reading
+material) combined with time to practice mindfulness exercises in the sessions or
+individually at home (ranging from 5- to 60-mins/day). Two-thirds of these mindfulness
+interventions involved some group component and the majority of studies were delivered
+across the life span, with six interventions delivered specifically to young people and only
+two specifically to older adults. Of the 40 interventions, 37 were eligible for inclusion in the
+meta-analysis because they reported pre- and post-intervention life satisfaction scores for
+both the intervention and control groups (total n=3184). Four studies had two intervention
+arms against a single control group, and therefore were combined in meta-analyses; each
+of these involved modifications to the intervention delivery including online or in-person
+(Chiodelli, 2022), additional video conferences (Ahmad et al., 2020), formality of
+mindfulness practice (Hindman, 2014) or length of intervention (2 days vs 6 weeks; Jones &
+Drummond, 2022). There was a small positive effect of mindfulness interventions on life
+satisfaction (SMD: 0.28 (0.13, 0.42); see Figure 4).
+
+
+
+
+                                                                                             28
+Figure 4. Forest plot demonstrating standardised mean difference in pre-post intervention life satisfaction
+scores between control and intervention arms for mindfulness interventions (total n=3184)
+
+Statistical heterogeneity was moderately high (I2: 76%). Of the interventions with moderate
+to large effect sizes (e.g., SMD: 0.5-0.8), all had small sample sizes (n<75) with wide
+confidence intervals. Generally, the mindfulness interventions with the largest effect sizes
+were recurrent (e.g. 6+ weeks), structured sessions that included group-workshops or
+individual didactic programmes followed by individual at-home practice. The three studies
+not included in the meta-analysis all reported null results (see Table 5). However, it was
+notable that two of these contained large sample sizes (both >3500); these were both based
+in Germany and comprised eight mindfulness modules on topics such as acceptance,
+compassion, and communication (Lyssenko et al., 2015; 2019).
+
+
+
+
+                                                                                                              29
+ Table 5. Summary of findings from studies not included in mindfulness meta-analysis (n=3)
+ Study                  Findings                 Sample size        Sample size
+                                                (intervention)        (control)
+ Charest 2015           No change                     115               113
+ Lyssenko et al 2015    No change                    1813               2519
+ Lyssenko et al 2019    No change                    1812               1812
+
+Hoover et al. (2022) delivered an identical series of five interactive lectures and meditation
+exercises for physician assistant students via virtual and in-person delivery. With separate
+control groups for each arm, delivery mode could be directly compared; there was a
+moderate effect of in-person delivery (SMD: 0.46 (95%CI: 0.15, 0.76)) on life satisfaction,
+whilst the virtual delivery intervention had no effect (SMD: -0.21 (-0.51, 0.09)). As noted in
+the methods section, if a 95% CI contains 0, this signifies that the difference between groups
+is not significant. Similar findings were observed in a study by Chiodelli et al. (2022), who
+compared 8-week interventions of either six 2hr sessions delivered in-person (moderate
+effect size in additional split analysis, where the control group was split between
+intervention arms) and four 2hr sessions delivered online (null effect in additional split
+analysis).
+
+Several results also significantly favoured the control arm, indicating participants in the
+control group demonstrated greater improvements in life satisfaction than those in the
+intended intervention group (Burckhardt et al., 2015; McCarthy et al., 2018). Authors
+hypothesised these unexpected differences could be due to 1) existing conflict in the
+intervention group - based at a senior’s centre – and a more cohesive control group
+(McCarthy et al., 2018); and 2) resentment from students of having to follow the school-
+delivered program multiple times per week (Burckhardt et al., 2015). Finally, three studies
+were of low quality (JBI RCT score ≤9), typically because they failed to meet the criteria
+around blinding and adequately reporting follow-up, with one study achieving a score of 9
+(Jones and Drummond, 2022) and two only achieving a score 8 (Hindman et al., 2014;
+Dvorakova et al., 2017).
+
+
+
+
+                                                                                             30
+3.3.1.2 Gratitude (n=36)
+
+The second largest subtheme was gratitude-based interventions. These interventions were
+typically short 5- to 10-minute reflection or more commonly writing activities, repeated
+multiple times a week over a 1-to-12-week period; a third (n=12) were delivered to
+participants of ages across the lifespan. While these interventions are primarily individual-
+based, Antoine et al. (2020) describe an intervention in which couples’ express reciprocal
+gratitude about their shared life and one another. Of the 36 interventions, 24 were eligible
+for inclusion in the meta-analysis (total n=2307). There was a small positive effect of
+gratitude interventions on life satisfaction (SMD: 0.19 (0.11, 0.27); see Figure 5). Several
+studies had multiple intervention arms against a single control group and therefore were
+combined in the synthesis; this included differences in frequency (daily vs weekly; Ahmed,
+2016), ways of practicing gratitude (app, journal, ‘hand-over-heart’; Tolcher et al., 2022) and
+gratitude topics (any vs external interactions; O’Connell et al., 2017). Statistical
+heterogeneity was very low (I2: 4%), reflecting similar effect sizes and confidence intervals
+between studies.
+
+
+
+
+Figure 5. Forest plot demonstrating standardised mean difference in pre-post intervention life
+satisfaction scores between control and intervention arms for gratitude interventions (total n=2307)
+
+
+
+
+                                                                                                  31
+The largest effect size in the gratitude theme – the ‘Zurich Strengths Program’ - had a
+moderate effect size (SMD: 0.52 (0.10, 0.95)) and consisted of five sessions of gratitude-
+related writing and other activities linked to curiosity, humour, and hope in adults (Proyer et
+al., 2013). Although Atad & Russo-Netzer (2021) had the largest sample size of interventions
+included in the meta-analysis and had a significant effect size, study quality was low (JBI
+RCT score of 9/13) as they failed to meet the criteria around blinding and selection (i.e.,
+intervention and control groups being sufficiently similar at baseline).
+
+When individual intervention arms were compared within a single study, there were no
+differences in effect estimates for gratitude topics (O’Connell et al., 2017) or ways of
+practice (Tolcher et al., 2022). However, participants in the intervention arm that practiced
+gratitude daily for 1-month appeared to have greater improvements in life satisfaction (SMD:
+0.70 (95%CI: -0.08,1.48)) relative to the control group compared to those who practiced
+gratitude weekly over a 1-month period (-0.01 (-0.79, 0.78); Ahmed, 2016); sample sizes
+were small (n=20 in daily, n=25 in weekly intervention arm, n=18 in control group). A
+summary of findings of the 11 interventions not included in the meta-analysis is provided in
+Table 6.
+ Table 6. Summary of findings from studies not included in gratitude meta-analysis (n=11)
+ Study                          Findings                        Sample size     Sample size
+                                                               (intervention)     (control)
+ Ragan 2012                     No change                            251        Not reported
+ Tricaro 2012                   No change                            59               73
+ Booker 2015                    No change                       Not reported    Not reported
+ Harlan 2016                    Favours intervention                 68               67
+ Renshaw et al 2017             No change                       Not reported    Not reported
+ Smith & Bryant 2018            Favours intervention                 95               79
+ Berger 2019                    No change                            28               30
+ Sanders et al 2019 (study 1) Favours intervention                   276        Not reported
+ Sanders et al 2019 (study 2) Favours intervention                   579        Not reported
+ Armenta et al 2022             No change                       Not reported    Not reported
+ Benjamin & Holliman 2022       No change                             3               2
+ Smoktunowicz 2023              No change                            162             121
+
+
+
+
+                                                                                               32
+3.3.1.3 Therapy (n=14)
+
+The interventions included in the therapy subtheme (n=14) consisted of diverse
+interventions delivered at the individual (n=6) or group (n=5) level, with several involving both
+individual and group components (n=3). These interventions comprise: Acceptance and
+Commitment Therapy (ACT; n=5), Cognitive Behavioural Therapy (CBT; n=4), Existential
+Behavioural Therapy (EBT; n=3), counselling (n=1), and Family Group Conferences (n=1)
+which involves an extended family network coming together with a trained facilitator to
+discuss concerns for an at-risk young person. Of the 14 interventions in this theme, 8
+interventions were included in the meta-analysis (total n=1361). Overall, there was a small
+to moderate positive effect of therapy interventions on life satisfaction (SMD: 0.33 (0.12,
+0.53)). Statistical heterogeneity was low (I2=46%). The largest effect size was observed in
+secondary school students engaging in an intensive 4-week program (3 x 60min/week) of
+group-based ACT (Macias et al., 2022). One study in this subtheme was low quality (Kogler,
+2015), only achieving a JBI RCT score of 8, and did not report sufficient data to be included
+in meta-analysis and did not report any change in life satisfaction between intervention and
+control groups. A summary of findings of the six interventions not included in the meta-
+analysis is provided in Table 7.
+
+
+
+
+Figure 6. Forest plot demonstrating standardised mean difference in pre-post intervention life
+satisfaction scores between control and intervention arms for therapy interventions (total n=1361)
+
+
+
+
+                                                                                                     33
+    Table 7. Summary of findings from studies not included in therapy meta-analysis (n=6)
+    Study                 Findings                                 Sample size     Sample size
+                                                                  (intervention)     (control)
+    Parks & Szano 2013 No change                                        20              91
+    Kogler 2015           No change                                Not reported    Not reported
+    Milot 2019            Favours intervention                          152            152
+    Taussig et al 2019    No change                                     233            192
+    Kühnel et al 2020     No change                                     75              82
+    Hämäläinen et al      No change                                     161             82
+2
+    Control group split across sub-themes (original n=18)
+
+
+3.3.1.4 Meditation (n=8)
+
+While meditation is often regarded as a mindfulness practice, the meditation subtheme
+(n=8) makes the distinction between general mindfulness activities and these interventions
+which only involve meditation or focus on specific types of meditation practice. For
+example, Kaplan et al. (2022) investigated 8 weeks of guided weekly meditation sessions
+with two marginally different intervention arms: meditation focused on training compassion
+and meditation focused on training attention. Interventions were delivered to diverse target
+samples including high school and university students, healthy adults, and military recruits.
+
+Six interventions consisted of weekly sessions held over an 8-to-10-week period, with one
+intervention delivered over a three-week period and one consisting of a four-week Vipassana
+meditation retreat (8-9 hours of meditation per day). The shorter three-week intervention
+demonstrated the largest effect size (SMD: 1.05 (0.60, 1.49)); it included 10-min meditation
+sessions after a university class once a week and daily at-home practices (Shinde et al.,
+2021). Seven interventions (one study had two arms combined) provided sufficient data for
+inclusion in meta-analysis (total n=473) with a null overall effect on life satisfaction (SMD:
+0.33 (-0.10, 0.76); see Figure 7). The study not included in meta-analysis reported null
+findings (Rothchild et al., 2017). Statistical heterogeneity was moderate to high (I2: 63%).
+
+
+
+
+                                                                                                  34
+Figure 7. Forest plot demonstrating standardised mean difference in pre-post intervention life
+satisfaction scores between control and intervention arms for meditation interventions (total n=473)
+
+3.3.1.5 Visualisation (n=9)
+
+Interventions within the ‘Visualisation’ subtheme (n=9) used either written or imagined
+visualisation of participant’s best self. These interventions were short and grounded in
+consistency, typically lasting under 20 minutes, and performed daily (Boehm et al., 2011;
+Manthey et al., 2016; Carrillo et al., 2021) or, in one case, a 10-minute writing task weekly for
+six weeks (Peters et al., 2013). Most of the evidence comes from two studies in university
+students and adults which used identical three-arm interventions asking individuals to
+follow a writing prompt and then visualise the best version of themselves in past, present,
+and future scenarios (Carrillo et al., 2021). All nine visualisation interventions had no
+impact on life satisfaction (see Table 8).
+    Table 8. Summary of findings from visualisation sub-theme (n=9)
+    Study                           Findings1              Sample size               Sample size
+                                                          (intervention)              (control)
+    Peters et al 2013               0.48 (-0.17, 1.13)          28                       28
+    Carrillo et al 2021 (3 arms)2   0.30 (-0.13, 0.73)          84                       28
+    Manthey et al 2016              0.24 (-0.05, 0.52)          135                     149
+    Boehm et al 2011                0.08 (-0.31, 0.48)          74                       74
+    Carrillo et al 2021 (3 arms)2   -0.38 (-0.83, 0.07)         82                       25
+1
+  SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided
+2
+  Two studies were included within the same paper; one in university students and one in adults
+3.3.1.6 Positivity (n=7)
+
+The ‘positivity’ subtheme (n=7) contains interventions which focus on fostering positivity
+and an optimistic outlook towards life events and personal relationships. Intervention
+modes were diverse, and mainly consisted of individual activities such as daily photo diaries
+
+                                                                                                                35
+(McKee et al., 2020), watching video “pep” talks (Brindal et al., 2023), listing daily things
+which bring happiness (Miller & Duncan, 2015), writing exercises around reframing stressors
+positively (Hyun 2023), or happiness-themed book study sessions (Parks & Szano, 2013).
+Two interventions consisted of older adults engaging in weekly group-based sessions such
+as a happiness-themed book study club (Greenawalt, 2018) and rewriting a fairy tale
+narrative (Cesetti et al., 2017). Evidence was mixed; three of seven studies reported greater
+improvement in life satisfaction in the intervention group, three found non-significant
+differences and one favoured the control group (see Table 9). In an intervention using a
+positive psychology-based self-help book, the control group demonstrated initial
+improvements post-intervention, although after six months, there was a clear positive effect
+on the intervention group (Parks & Szano, 2013).
+
+The largest effect size was observed in the intervention in which a group of older adults
+communally engaged in rewriting a fairy tale so that the narrative focuses on overcoming
+fearful situations (Cesetti, 2017). There were also moderate positive effects of individual
+writing exercises around reframing stressors through the lens of positivity for military
+academy cadets (Hyun 2023). Finally, McKee (2020) reported intervention group
+participants had significantly higher life satisfaction at the end of the intervention (pre and
+post scores not reported), however, this study was low quality achieving a JBI RCT score of
+9 due to lack of blinding and meeting the selection criteria.
+    Table 9. Summary of findings from positivity sub-theme (n=7)
+    Study                   Findings1                 Sample size              Sample size
+                                                      (intervention)          (control)
+    Cesetti et al 2017      0.91 (0.11, 1.70)*        20                      10
+    Hyun et al 2023         0.43 (0.04, 0.82)*        51                      52
+    Brindal et al 2023      0.31 (-0.05, 0.66)        81                      85
+    Greenawalt 2018         0.12 (-0.45, 0.70)        34                      18
+    Miller & Duncan 2015 0.00 (-0.79, 0.80)           17                      19
+    Parks & Szano 2013      -0.83 (-1.65, -0.01)      20                      92
+    McKee et al 2020        Favours intervention Not reported                 Not reported
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+2
+   Control group split across sub-themes (original n=18)
+
+
+
+
+                                                                                                                 36
+3.3.1.7 Reflection (n=7)
+
+The ‘reflection’ subtheme (n=7) had substantial heterogeneity between interventions,
+however, each consistently directed participants to reflect upon their own life
+experiences. Interventions included individual interviews with older people about their life
+stories (Ligon et al., 2012), weekly group sessions learning about creative writing techniques
+and sharing written life stories (Chippendale, 2011), and “Life Playback Theatre” which
+focused on groups sharing and communally re-enacting participants life stories (Keisari et
+al., 2022). There was no evidence that reflection-based interventions improved life
+satisfaction (see Table 10).
+    Table 10. Summary of findings from reflection sub-theme (n=7)
+    Study                     Findings1           Sample size                   Sample size
+                                                  (intervention)               (control)
+    Layous et al 2022         0.48 (-0.17, 1.13) 80                            80
+    Nichols et al 20222       0.30 (-0.13, 0.73) 44                            23
+    Keisari et al 2022        0.24 (-0.05, 0.52) 40                            38
+    Chippendale, 2011         0.08 (-0.31, 0.48) 23                            22
+    Ligon et al 2012          -0.38 (-0.83, 0.07) 30                           30
+    Booker 2015               No change           Not reported                 Not reported
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+2
+  Two arms combined (Reflection alone, Reflection + Intentional change to increase meaningfulness in life)
+
+
+3.3.1.8 Other (n=14)
+
+The ‘Other’ subgroup (n=14) included heterogeneous interventions that could not be
+categorised under any of the subthemes yet are still considered to be intrapersonal
+emotion-based activities. For example, several interventions focused on finding or
+exemplifying personal values (van Agteren et al., 2021; Oliver & MacLeod ,2018; Bojanowska
+et al., 2022) and building self-compassion (Anderson et al., 2020; Smeets et al., 2014).
+Others included a goal setting careers intervention for adolescents in foster care (Silva et
+al., 2017), Christian groups focusing on humility (Cuthbert et al., 2018), and an intervention
+which prompts participants to do something outside of their comfort zone (Russo-Netzer &
+Cohen 2022). Most results trended towards the intervention group improving life
+satisfaction compared to control, with two interventions showing statistically significant
+
+
+                                                                                                                 37
+improvements (Table 11). A 5-week school-based intervention programme focused on
+hope-based goal setting (Marques, 2011) reported a large improvement in life satisfaction
+from baseline to post-intervention measures compared to the control group. Additionally, a
+continuous 7-day intervention involved 15-minute daily activities focused on identifying
+personal values (van Agteren, 2021) reported a moderate improvement in life satisfaction
+from baseline to post-intervention measures compared to the control group. Due to the lack
+of clear intervention type in the ‘other’ intrapersonal emotional activities subtheme, no
+summary conclusions can be made.
+    Table 11. Summary of findings from ‘other’ intrapersonal emotional activities sub-theme (n=14)
+    Study                    Type                   Findings1           Sample size      Sample size
+                                                                        (intervention) (control)
+    Marques et al 2011       Hope-based goal        0.74 (0.22, 1.25)* 31               31
+                             setting
+    van Agteren et al 2021 Personal values          0.51 (0.15, 0.87)* 47               86
+    Bojanowska et al 2022    Personal values        0.31 (-0.04, 0.65) 80               107
+    Anderson 2020 (2 arms) Self-compassion          0.28 (-0.21, 0.77) 51               24
+    Smeets et al 2014        Self-compassion        0.23 (-0.31, 0.78) 27               25
+    Cuthbert et al 2018      Humility               0.18 (-0.29, 0.65) 41               30
+    Prestin 2012 (3 arms)    Inspiring media        0.16 (-0.17, 0.49) 188              60
+    Phillips 2015            Personal integrity     0.12 (-0.19, 0.42) 161              552
+    Silva et al 2017         Personal values        -0.17 (-1.11, 0.77) 16              6
+                             and goal setting
+    Russo-Netzer & Cohen     Try something out      No change3          73              71
+    2022                     of comfort zone
+    Oliver & MacLeod 2018 Personal values           No change           90              73
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+2
+   Control group split across sub-themes (original n=111)
+3
+  No overall change; however, those with low baseline satisfaction in the intervention group significantly
+improved life satisfaction over two weeks compared to the control group, however, this was not seen in
+participants with high baseline life satisfaction scores.
+
+3.3.2 Interpersonal emotional activities
+In contrast to above, interpersonal emotional activities refer to activities involving actions
+towards others rather than working on the self. Below, prosocial-based interventions (n=14)
+and social-based interventions (n=5) are described.
+
+
+
+
+                                                                                                                 38
+3.3.2.1 Prosocial (n=14)
+
+Interventions within the prosocial subtheme (n=14) typically involve practicing acts of
+kindness or generosity towards others and engaging in prosocial behaviour (i.e., social
+behaviour with the intent to benefit others). These interventions are typically short, for
+example, performing unlimited amounts of acts of kindness over the course of three days
+(Ko et al., 2021) or in some cases once weekly for a month (Fritz et al., 2021; Fritz et al.,
+2023); the longest intervention duration involved performing two generous acts weekly for
+five weeks (Wang et al., 2014). One study included intervention arms involving performing
+kind acts to oneself or performing kind acts to others and reading associated material about
+the benefits of performing these acts (Shin et al., 2019). Most studies had multiple
+intervention arms, which generally included slight modifications to the intervention delivery
+mode rather than distinct intervention designs; after combining arms, eight primary
+interventions were explored. There was mixed evidence across the prosocial subtheme,
+with three studies demonstrating greater improvements in baseline to post-intervention life
+satisfaction compared to the control group, four reporting no difference, and one reporting
+a reduction in life satisfaction for the intervention group from baseline to post-intervention
+measures compared to the control group (see Table 12).
+    Table 12. Summary of findings from prosocial sub-theme (n=14)
+    Study                              Findings1              Sample size                    Sample size
+                                                              (intervention)                (control)
+    Vassilopoulos et al 2018           0.86 (0.23, 1.50)*     21                            21
+    Jongenelis et al 2022              0.39 (0.10, 0.69)*     73                            112
+    Shin et al 2019 (US; 2 arms)       0.29 (0.03, 0.55)*     199                           81
+    Shin et al 2019 (S. Korea; 2 arms) -0.26 (-0.01,-0.51)*   179                           94
+    Ko et al 2021 (3 arms)             Favours intervention Not reported                    Not reported
+    Fritz et al 2021 (2 arms)          No change              Not reported                  Not reported
+    Fritz et al 2023 (2 arms) 2
+                                       No change              Not reported                  Not reported
+    Wang et al 2014                    No change              Not reported                  Not reported
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of association
+is provided.
+2
+   Four arms in total; 2 in social subtheme
+
+The intervention with the largest effect size was a primary school-based intervention, in
+which children engaged in six 2-hour group sessions learning about and practicing
+
+
+                                                                                                               39
+forgiveness (Vassilopoulos 2018). A six-month formal volunteering programme where
+individuals could choose any type of activity involving a 1-hour minimum weekly
+commitment also demonstrated larger improvements in life satisfaction in the intervention
+group (Jongenelis et al., 2022).
+
+Two identical interventions delivered across two countries found that performing acts of
+kindness significantly improved life satisfaction for university students in the USA while the
+same intervention significantly reduced life satisfaction for students in South Korea; the
+authors discuss differences in cultural values as a potential driver for these findings (Shin et
+al., 2019). Finally, a three-day intervention among undergraduate students observed that all
+intervention arms (perform acts of kindness, recall acts of kindness, or a combination of
+both) improved life satisfaction compared to the control group, however, associations were
+strongest for the combined groups (Ko et al., 2021). All four of the effective interventions
+were delivered to children or university students, whereas studies which reported null effect
+of the intervention were primarily in adults (Fritz et al., 2021, Fritz et al., 2023).
+
+3.3.2.2 Social (n=5)
+
+Only five interventions, across four studies, examined social activities, with high
+heterogeneity between interventions (see Table 13). No intervention reported an
+improvement in life satisfaction from baseline to post-intervention measures compared to
+the control group. Two interventions were delivered to university students, including pet
+therapy (Binfet & Passmore, 2016) and a group-based intervention (‘Groups4Health’)
+examining the importance of social groups for health (Haslam et al 2016). The ‘Groups-4-
+Retirement’ intervention involved a single self-directed online session which emphasised
+the benefits of social groups for individuals transitioning into retirement (La Rue et al., 2023).
+The final two interventions came from the same study and explored brief social acts towards
+others designed to promote social acceptance (Fritz et al., 2023). There was no evidence to
+suggest an effect of social-based interventions on life satisfaction.
+
+
+
+
+                                                                                               40
+    Table 13. Summary of findings from social sub-theme (n=5)
+    Study                       Findings1            Sample size               Sample size
+                                                     (intervention)           (control)
+    La Rue et al 2023           0.24 (-0.16, 0.64)   49                       49
+    Binfet & Passmore 2016      0.33 (-0.27, 0.92)   22                       22
+    Haslam et al 2016           No change            26                       25
+    Fritz et al 2023 (2 arms)2  No change            Not reported             Not reported
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction is provided.
+2
+   Four arms in total; 2 in prosocial subtheme
+
+3.4 Theme 2 Didactic emotional development
+
+Didactic emotional development interventions involve structured learning and education,
+typically led by a teacher but in some cases self-guided, around three core subthemes:
+resilience (n=13), emotional skill development (n=10; meta-analysis possible) and
+emotional regulation (n=7).
+
+3.4.1 Resilience (n=13)
+
+The interventions focused on building resilience (n=13) were overwhelmingly aimed at
+secondary school-aged adolescents and typically longer programmes (intervention length
+ranged from 1 week to 9 months). However, a few studies differed, for example, one
+intervention involved cultivating personal strengths and sharing them with a significant other
+(MacDougall 2017) and another involved a full-day ‘post-traumatic growth’ workshop
+focused on helping bereaved adults move through the process of grief (Roepke et al
+2018). Overall, there was mixed evidence for resilience interventions, with four of the
+thirteen interventions observing a significant improvement in life satisfaction in the
+intervention groups compared to the control group (see Table 14). Some of the largest effect
+sizes were reported from three secondary school programmes focused on life skills (Gomes
+& Marques, 2023), positive personal development (Freire et al., 2018), and character
+building (Proctor et al., 2011). Furthermore, two school-based interventions had particularly
+large samples sizes (Challen et al., 2011; Tak et al., 2014; n=2993 and 1341, respectively)
+but reported no change in life satisfaction between intervention and control groups. Finally,
+distribution of educational material in hotel employees designed to build resilience by
+
+                                                                                                               41
+improving intrinsic motivation resulted in significant improvements in life satisfaction
+compared to those that did not receive it (Morgan, 2016).
+
+    Table 14. Summary of findings from the resilience sub-theme (n=13)
+    Study                          Findings1                 Sample size                     Sample size
+                                                             (intervention)                 (control)
+    Freire et al 2018              0.58 (0.12, 1.04)*        74                             25
+    Gomes & Marques 2023           0.53 (0.10, 0.97)*        41                             43
+    Proctor et al 2011             0.24 (0.00, 0.47)*        218                            101
+    Cuomo 2020                     0.12 (-0.24, 0.48)        68                             51
+    Meyers & van Woerkom 2017 0.03 (-0.31, 0.38)             67                             63
+    MacDougall 2017 (2 arms)       -0.01 (-0.43, 0.45)       61                             29
+    Quinlan et al 2014             -0.11 (-0.42, 0.20)       136                            56
+    Morgan 2016                    Favours intervention      26                             26
+    Tak et al 2014                 No change                 634                            707
+    Richards et al 2016            No change                 52                             30
+    Roepke et al 2018              No change                 56                             56
+    Challen et al 2011             No change                 1539                           1454
+*
+ intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+  SMD provided where sufficient data are reported by study. If not, brief description of direction of association
+is provided.
+
+
+3.4.2 Emotional skill development (n=10)
+
+A total of ten interventions were included in this subtheme, most of which involved school-
+based programmes focused on emotional development, intelligence, and wellbeing
+(Schoeps et al 2018, Suldo et al 2013, Shoshani & Steinmetz, 2013, Boniwell et al., 2016,
+Rickard et al 2023, Roth et al., 2017, Shoshani & Slone, 2017), however, similar programmes
+were studied in university students (Shoeps et al 2019), hospital employees (Veloso-Besio
+et al 2015) and older adults (Delhom et al 2020). All ten interventions provided sufficient
+data for inclusion in meta-analysis, with a moderate positive effect on life satisfaction
+(SMD 0.50 (0.12, 0.88); see Figure 8).
+The largest effect size was observed for a series of 12 two-hour emotional development
+workshops for hospital employees which covered topics such as leadership, personal
+strengths, positive social skills, and optimism (Veloso-Besio et al., 2015). A moderate effect
+size was observed in a 10-week group-based programme where older adults aimed to
+improve their emotional intelligence (Delhom et al., 2020). Shoshani and Steinmetz (2013)
+reported a small to moderate effect size for a 30-week intervention in primary-school aged
+
+                                                                                                              42
+children and had a large sample size (n=1038). All five interventions with significant effect
+sizes were delivered in a group setting, although school-based interventions demonstrated
+mixed results. Statistical heterogeneity was high (I2= 86%), as evidenced by varying effect
+sizes.
+
+
+
+
+Figure 8. Forest plot demonstrating standardised mean difference in pre-post intervention life
+satisfaction scores between control and intervention arms for emotional skill development
+interventions (total n=2191)
+
+ 3.4.3 Emotional regulation (n=7)
+
+Seven interventions were included in the emotional regulation subtheme. As with emotional
+skill development, most interventions were longer programmes (4-to-16-weeks) delivered
+through workshops which sustain group interactions (Caballero-Garcia & Ruiz, 2021,
+Leblanc et al., 2017; Leblanc et al., 2020., Meyer DeMott et al., 2017; Weytens et al.,
+2014). There was mixed evidence on the benefits of such interventions, with two of seven
+interventions reporting the intervention improved life satisfaction compared to the control
+group (see Table 15). The largest effect size in this subtheme and across the entire
+intervention review was reported for a 6-week ‘intensive training programme’ for 21
+university students which involved 5.5hrs of lectures, group discussions, and activities each
+weekday accompanied by a nightly journal entry (Mrazek et al., 2021). Topics which were
+grounded in the self-regulation literature included growth mindsets, motivation, attention
+control, and primarily emotional regulation. The other intervention with a significant effect
+size involved four weekly 2hr semi-structured workshops on developing emotional
+
+
+                                                                                                 43
+regulation skills in adults (Leblanc et al., 2020). Interventions which demonstrated null
+effects were more likely to be delivered at a lower intensity, such as shorter duration,
+frequency, and involving less group work.
+    Table 15. Summary of findings from emotional regulation sub-theme (n=7)
+    Study                           Findings1           Sample size       Sample size
+                                                        (intervention)   (control)
+    Mrazek et al 2021               1.45 (0.75, 2.14)*  21               20
+    Leblanc et al 2020              0.82 (0.42, 1.22)*  51               53
+    Weytens et al 2014              0.41 (-0.09, 0.91)  28               35
+    Leblanc et al 2017              0.12 (-0.33, 0.58)  38               37
+    Meyer DeMott et al 2017         0.06 (-0.29, 0.41)  70               73
+    Caballero-Garcia & Ruiz 2021 -0.14 (-0.36, 0.09) 162                 138
+    Seppälä et al 2020              No change           21               152
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+2
+   Control group split across three sub-themes (original n=47)
+
+
+3.5 Theme 3 Health promotion
+
+Health-based interventions were clustered under two subthemes: exercise (n= 22; meta-
+analysis possible) and health promotion education (n=9).
+
+
+3.5.1 Exercise (n=22)
+
+The majority of interventions in the exercise subtheme were structured exercise-based
+programmes taking place over a longer period of time (most commonly 6+ weeks) with
+multiple sessions per week. Intervention frequency and duration ranged from 15-to-90-min
+sessions, 1-7x/week, and up to 6-months in total duration. Half of these interventions were
+group-based, with activities ranging from 15-min walks and gentle Hatha yoga to creative
+dancing and Nordic skiing. In this subtheme, 16 of 22 interventions were included in the
+meta-analysis, of which three were modifications of the same intervention (i.e. strength,
+functional or endurance training) and thus combined for synthesis. Overall, there was a
+small to moderate positive effect of exercise interventions on life satisfaction (SMD:
+0.33 (0.04, 0.62); see Figure 9). Although statistical heterogeneity was high (I2=74%) and
+interventions differed by exercise type, there was sufficient homogeneity in the aim and
+delivery components of these interventions. There was a general trend where group-based
+
+                                                                                                                 44
+exercise interventions appeared to have larger effect sizes than interventions delivered at
+the individual level.
+
+
+
+
+Figure 9. Forest plot demonstrating standardised mean difference in pre-post intervention life
+satisfaction scores between control and intervention arms for exercise interventions (total n=1800)
+
+Exercise interventions were nearly entirely delivered in adults, with half specifically
+delivered for older adults, while a single broad 12-week physical activity programme was
+school-based (Whooten et al., 2018). Compared to control, life satisfaction improved in
+children who participated 3x week with no effect in those participating 2x week. Additionally,
+this was the sole intervention to report an economic evaluation alongside the main
+intervention outcomes. The largest effect size was observed in older adults engaging in 2x
+weekly 50-min balance, gait, and strength sessions with a cognitive component (Sok et al.,
+2021).
+
+One intervention in this subtheme examined the impact of a ‘negative’ intervention by
+instructing active young adults to do no exercise for a week and to keep step count under
+5000 steps (Edwards & Loprinzi, 2017). This intervention was very detrimental for life
+satisfaction, with an SMD of -9.33 (-11.61, -7.06), after one week of low activity. Crucially,
+participants returned to normal life satisfaction levels after resuming their normal activities
+one week later. Table 16 provides an overview of the six studies not included in meta-
+analysis.
+
+
+                                                                                                      45
+    Table 16. Summary of findings from studies not included in exercise meta-analysis (n=6)
+    Study                      Findings                          Sample size      Sample size
+                                                                (intervention)      (control)
+    Finkenzeller et al 2011    No change                         Not reported     Not reported
+    Edwards & Loprinzi 2017 Favours control1                          26                13
+    Whooten et al 2018         No change                              425              282
+    Seppälä et al 2020         No change                              29                47
+    Hui et al 2022             Favours intervention                   366              365
+1
+ Sedentary behaviour intervention. After returning to normal physical behaviour life satisfaction in the
+intervention group also returned to pre-intervention levels; study excluded from meta-analysis due to
+negative intervention design.
+
+3.5.2 Health promotion education (n=9)
+
+Health promotion educational interventions (n=9) tended to be more long-term and
+intensive interventions, which often included individual and group training for one- to nine-
+months. Five of nine interventions report a significant improvement in life satisfaction in the
+intervention group compared to the control, suggesting an overall positive effect, however,
+we conclude there is mixed evidence for health promotion education (see Table 17). The
+greatest improvements in life satisfaction included an adult interdisciplinary lifestyle 10-
+week education programme, which engaged participants in challenges to improve facets of
+health such as exercise, diet, and rest (Przybylko et al., 2021), interventions for older adults
+providing training on traditional medicine techniques such as Qigong or acupuncture (Sok
+et al., 2022), and a mix of individual and group sessions of occupational therapy and lifestyle
+education (Johansson & Björklund, 2015).
+    Table 17. Summary of findings from the health promotion sub-theme (n=9)
+    Study                           Findings1                Sample size                     Sample size
+                                                             (intervention)                 (control)
+    Przybylko et al 2021            1.23 (0.99, 1.47)*       159                            162
+    Johansson & Björklund 2015      0.81 (0.16, 1.46)*       22                             18
+    Sok et al 2022                  0.77 (0.29, 1.24)*       37                             37
+    O'Neill 2022                    0.25 (0.08, 0.43)*       242                            256
+    Buedo-Guirado et al 2020        0.23 (-0.10, 0.57)       73                             68
+    Roos et al 2016                 0.00 (-0.44, 0.44)       43                             37
+    Pirchio et al 2021              0.00 (-0.20, 0.20)       154                            253
+    Lewis et al 2013                Favours intervention     Not reported                   Not reported
+    Arola et al 2020                No change                Not reported                   Not reported
+*
+ intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+  SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+
+
+                                                                                                                46
+Although pre- and post-intervention measures of life satisfaction were not reported in two
+studies (Lewis et al., 2013; Arola et al., 2023), both reported a beneficial impact of their
+intervention on life satisfaction. This included non-significant results from a ‘Seniors
+Meeting’ intervention providing information on ageing, sedentarism, and social activities
+delivered to older migrants to Sweden (Arola et al., 2023) and significant results from a
+school-based intervention which involved 70-140 20min lectures on health promotion and
+social-emotional learning (Lewis et al., 2013). There was evidence in this subtheme that
+interventions for older adults have significant effect sizes.
+
+3.6 Theme 4 Social media (n=4)
+
+Four interventions examined the impact of reducing social media use, with two coming from
+similar arms within the same study (see Table 18). The largest effect size was observed
+where heavy Instagram participants abstained from using the application for one week
+(Fioravanti et al., 2020). Improvements in life satisfaction were also reported in two
+intervention arms that mandated reduction or abstinence in smart phone use (Brailovskaia
+et al., 2022). Finally, the least intense intervention, reducing Facebook use by 20 minutes
+per day, did not improve life satisfaction compared to the control group (Brailovskaia et al.,
+2020). While there is some evidence that social media interventions may have potential to
+improve life satisfaction, overall, there was insufficient evidence to provide any reliable
+conclusions as this subtheme contains four interventions. Additionally, the research in this
+theme is narrow in scope; for example, these interventions only involve abstinence or
+reduction of social media use rather than different types of social media use, such as using
+image-based vs long-form social media.
+    Table 18. Summary of findings from social media sub-theme (n=4)
+    Study                              Findings1            Sample size                  Sample size
+                                                            (intervention)              (control)
+    Fioravanti et al 2020              0.84 (0.38, 1.30)*   40                          40
+    Brailovskaia et al 2022 (2 arms)   0.19 (0.01, 0.36)*   389                         193
+    Brailovskaia et al 2020            -0.05 (-0.28, 0.18)  140                         146
+*
+    intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+     SMD provided where sufficient data are reported by study.
+
+
+
+
+                                                                                                                47
+3.7 Theme 5 Music (n=3)
+
+All three music-related interventions were delivered to older adults, two in a nursing home
+and one at a local theatre (see Table 19). A large effect size was observed for a high-intensity
+6-week series of group music sessions (2x group and 2x individual sessions per week),
+facilitating singing, clapping, or trying instruments among older adults from a residential
+centre (Castillejos & Godoy-Izquierdo, 2021). There was also a moderate effect size of a 16-
+week group (2x per week for 2 hours) singing intervention, delivered in a nursing home, which
+culminated in a public performance (Galinha et al., 2021). Interestingly, when the singing
+intervention was repeated in a local theatre and targeted towards retired adults, there was
+no effect on life satisfaction (Galinha et al., 2023). While there appears to be promising life
+satisfaction benefits for group interventions delivered in nursing homes, overall, there was
+insufficient evidence in this subtheme.
+    Table 19. Summary of findings from emotional regulation sub-theme (n=3)
+    Study                                 Findings1           Sample size                    Sample size
+                                                              (intervention)                (control)
+    Castillejos & Godoy-Izquierdo 2021    0.86 (0.27, 1.44)* 25                             25
+    Galinha et al 2021                    0.37 (0.04, 0.70)* 89                             60
+    Galinha et al 2023                    No change           89                            48
+*
+ intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+  SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+
+
+3.8 Theme 6 Multi-component interventions (n=12)
+
+Finally, there were 12 interventions which did not fit under a single theme above due to their
+multi-component design. Most frequently, these were multi-faceted wellbeing
+programmes; for example, some studies combined yoga, meditation, and gratitude (Frost,
+2019, Koncz et al., 2023), meditation and blocking blue light from technology before sleep
+(Ludwigs et al., 2019), CBT training, goal setting, and mindfulness activities (Marrero et al.,
+2016), and gratitude journaling, acts of kindness, and visualisation (Hearon, 2017). There
+was mixed evidence within this subtheme; similar to the ‘other intrapersonal emotional
+activities’ subtheme, nuanced interpretation is required due to the substantial diversity in
+intervention design and delivery.
+
+
+                                                                                                                48
+Four of twelve interventions are described further below, as these each reported significant
+improvement in life satisfaction from baseline to post-intervention compared to the control
+group (see Table 20). The three interventions that demonstrated the largest effect sizes were
+grounded in psychology, although delivered to diverse target groups. For example, a large
+effect size was reported from a group wellbeing programme for older adults living in a
+seniors residence intervention (Chamorro-Garrido et al., 2021). This 11-week programme
+involved group-based sessions led by a psychologist, focusing on topics such as
+autobiographical memory, forgiveness, gratitude, and sense of humour.
+
+Two other group-based interventions with significant moderate effect sizes were a
+combined 10 hours of positive psychology training with exercise delivered to teachers over
+a six-week period (Rahm & Heise, 2019), and a 12-week programme combining elements of
+CBT with training in happiness, setting life goals, mindfulness, and gratitude (Marrero et al.,
+2016). Furthermore, Bird et al. (2014) reported that life satisfaction improved in children
+attending a school-based 'Leadership and Young Professionals' programme at a high
+poverty school in the USA, which focused on goal setting, wellbeing, problem-solving,
+employability, and gratitude but did not include sufficient data to determine an effect size.
+Finally, Haga et al. (2021) had the largest sample size in this subtheme (n=1322), but did not
+report a significant effect size. Overall, these studies suggest that complex, multi-
+component interventions targeted at specific samples may be effective in improving
+life satisfaction, however the specific components that make it successful require further
+exploration.
+
+ Table 20. Summary of findings from multi-component sub-theme (n=12)
+ Study                               Findings1             Sample size         Sample size
+                                                           (intervention)     (control)
+ Chamorro-Garrido et al 2021         0.92 (0.44, 1.41)*    36                 36
+ Rahm & Heise 2019                   0.54 (0.12, 0.97)*    42                 47
+ Marrero et al 2016                  0.53 (0.05, 1.11)*    25                 23
+ Koncz et al 2023                    0.49 (-0.01, 0.99)    42                 26
+ Ludwigs et al 2019                  0.14 (-0.14, 0.42)    96                 106
+ Frost 2019                          0.08 (-0.29, 0.45)    56                 55
+ Dambrun and Dubuy 2014              0.02 (-0.85, 0.88)    12                 9
+ Haga et al 2021                     0.00 (-0.14, 0.14)    678                644
+
+                                                                                             49
+    Flinchbaugh et al 2012 (2 arms)          -0.11 (-0.72, 0.49)           51                   222
+    Hearon 2017                              0.21 (-0.56, 0.14)            61                   67
+    Bird 2014                                Favours intervention          Not reported         Not reported
+*
+  intervention group demonstrated significantly larger improvement in life satisfaction compared to control
+1
+   SMD provided where sufficient data are reported by study. If not, brief description of direction of statistically
+significant associations are provided.
+2
+   Control group split across three arms (two included here; original n=33)
+
+
+3.9       Critical appraisal
+
+The quality of both RCT and quasi-experimental studies included in the review was high,
+likely due to the review’s stringent inclusion criteria. The RCT checklist was completed for
+166 papers, with scores ranging from 7 to 13 (see Figure 10). Almost half of the papers
+scored 11 and eight papers fulfilled all criteria (i.e. scored 13 of 13).
+
+
+
+
+Figure 10. Quality appraisal scores for RCT studies (n=166)
+
+Several criteria were required to be met for inclusion in the review; this included ensuring
+outcome measures were similar between treatment groups, and that reliable outcome
+measures were used. Additionally, all papers met the criterion that treatment groups were
+treated identically other than the intervention delivery. All but one paper fulfilled the three
+statistics criteria; this included whether participants were analysed in the groups they were
+assigned, appropriate statistical analysis was used, and the trial design was appropriate.
+Most studies (n=149) successfully met all three criteria in the selection section; this
+
+                                                                                                                 50
+included whether true randomisation was used, allocation to treatment groups was blind,
+and treatment groups were similar at baseline.
+
+The primary area where studies did not meet checklist criteria was blinding, which is logical
+given that the nature of the included interventions. Specifically, most studies (n=149) failed
+to meet the criterion that those delivering the intervention were blind, and approximately
+two-thirds of studies (n=120) failed to meet the criteria that participants were blind to
+treatment assignment. A total of 57 studies failed to meet criteria that assessors were blind
+to treatment assignment. A total of 11 studies failed the retention criteria; this was most
+commonly because there was loss to follow-up throughout the intervention and it was not
+adequately described.
+
+The remaining 22 papers were quasi-experimental studies. Out of a potential score of nine,
+13 studies scored eight and nine papers fulfilled all criteria. Five of the nine criteria on the
+appraisal check-list were once again required for inclusion in the review: control group, pre-
+post measures available, pre-post data measured in the same way, reliable outcome
+measurement, and clear cause and effect. Three other criteria were met by all 22 studies;
+this included similar participants in control and intervention groups, similar treatment aside
+from intervention and appropriate statistical analysis used. However, 13 studies failed to
+meet the final criterion point on whether follow up was complete and, if not, whether it was
+adequately described. In cases where this criterion was not met, description of incomplete
+follow-up was most commonly omitted, although several papers mentioned it as a limitation
+that dropout analysis was beyond the scope of the work (e.g., Lyssenko et al., 2015;
+Lyssenko et al., 2019).
+
+
+
+
+                                                                                             51
+4. Results: Observational review
+4.1 Search results
+After de-duplication of records identified in the five database searches, 5128 records
+underwent the initial title-abstract screening, with 1074 moving forward to full-text
+screening and 46 studies meeting the inclusion criteria. In the grey literature search, a total
+of 584 records were identified, with 22 moving forward to full-text screening and three
+additional studies meeting inclusion criteria. Therefore, a total of 49 studies were included
+in the observational review; one record including two same-authored papers employing
+identical data from the same sample (Dolan & Lordan, 2019; Dolan & Lordan, 2013).
+Hierarchical exclusion reasons for all records that underwent full-text screening in the
+database or grey literature search are provided in Figure 11. Over 500 non-UK studies met
+initial criteria but, to manage the scope of the review, were excluded from the review.
+International literature is therefore an area for further exploration. A list of included studies
+is included in Appendix D.
+
+4.2 Overview of included records
+4.2.1 Characteristics of included studies
+
+Summary characteristics of the included studies are provided in Table 21. Out of the total
+49 records included for analysis in the observational review, the majority were peer-
+reviewed publications (n=45; 91.8%), with the remainder being two research reports and two
+discussion papers. More than half of studies (n=26; 53.1%) did not report the specific age
+range of their sample at baseline. Of those that provided details about the age range (n=23),
+sixteen studies (69.6%) encompassed the full adult lifespan, with participants ranging from
+a minimum age of 15 to a maximum age of 104, while the remainder focused on a birth
+cohort (i.e. those born within a single week of one another) (n=7; 30.4%).
+
+
+
+
+                                                                                              52
+PRISMA 2020 flow diagram for new systematic reviews which included searches of databases, registers and other sources
+
+                                        Identification of studies via databases                                     Identification of studies via grey literature sources
+
+
+
+
+   Identification
+                    Records identified from Ovid                                                      Records identified from electronic
+                    Medline, PsychInfo, SSCI, BEI,                                                    database searches and
+                    SPPP after de-duplication                                                         website/targeted domains
+                    (n=5128)                                                                          (n =584)
+
+
+
+
+                    Title abstracts screened                       Records excluded (n = 4054)        Title abstracts screened                        Records excluded (n=562)
+                    (n =5128)                                                                         (n =584)
+
+
+
+
+                                                                   Records excluded (n=1028):
+                                                                      1. Non-English (n =17)
+
+
+   Screening
+                                                                      2. Inappropriate record type                                                    Records excluded (n=19):
+                    Full-text records screened                            (n=5)                                                                            Captured in academic search
+                    (n =1074)                                         3. No validated/standardised    Full-text records screened                            (n=6)
+                                                                          measure of LS (n=185)       (n =22)                                          1. Inappropriate record type
+                                                                      4. Not longitudinal (n=90)                                                           (n=1)
+                                                                      5. Set in non-HI OECD country                                                    2. No validated/ standardised
+                                                                          (n=33)                                                                           measure of LS (n=4)
+                                                                      6. Clinical sample (n=6)                                                         3. Not longitudinal (n=1)
+                    Full-text records included                        7. Life satisfaction not an      Full-text records included                      1. Life satisfaction not assessed
+                    (n =46)                                               outcome (n=56)               (n =3)                                              as outcome (n=1)
+                                                                      8. Covid-19 context (n=73)                                                       2. Non-UK (n=6)
+                                                                      9. Non-UK (n=542)
+                                                                      10. Non-modifiable factor
+                                                                          explored (n=21)
+
+
+    Included        Records included in review (n =49)
+
+
+
+
+Figure 11. PRISMA diagram outlining records identified in search, screened and included in final observational review
+
+
+
+
+                                                                                                                                                                                           53
+All studies utilised data derived from one or more of eight established longitudinal cohort
+and panel studies that specifically target populations in England, Great Britain, or the United
+Kingdom. The most frequently used panel and cohort study was Understanding Society (The
+UK Household Longitudinal Study), employed by 18 studies (36.7%). It was followed by the
+British Household Panel Survey (BHPS) (n=16, 32.7%) and the English Longitudinal Study of
+Ageing (ELSA) (n=10, 20.4%). Seven studies (14.3%) utilised data from multiple cohort or
+panel studies. Further detail on each of these eight studies is provided in Table 22.
+Therefore, approximately half of these records investigated sample populations across the
+entirety of the United Kingdom (n=25; 51.0%), nine studies (18.4%) on the population in
+Great Britain, and 15 studies (30.6%) focused solely on the population in England.
+
+Sample sizes were large, ranging from 372 (Bartram, 2018) to 352,016 (Braakmann, 2021).
+The majority of studies had over 10,000 participants (n=28; 57.1%), with only 3 (6.1%) having
+fewer than 1,000. Follow-up time ranged from 1 (Powdthavee et al., 2019) to 50 (birth cohort
+born in 1958; Frijters et al., 2014) years, with 5 (10%) studies having over 20 years of follow-
+up between initial measurement of factor and final life satisfaction outcome measure. Three
+quarters of the included studies used a single-item measure of life satisfaction; this
+included

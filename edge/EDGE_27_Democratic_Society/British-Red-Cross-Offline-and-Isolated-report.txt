@@ -1,0 +1,1839 @@
+      Offline
+      and isolated
+      The impact of digital exclusion on access to
+      healthcare for people seeking asylum in England
+
+
+
+
+#OfflineAndIsolated
+@RedCrossPolicy
+                                               The power
+                                               of kindness
+ii   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Acknowledgements
+     Special thanks to the people who made this research possible
+     – and enriched it with their expertise and insight:
+
+     - The five peer researchers who co-produced this work – Sushma
+       Bulleeraz, Diana Flor, Sohaib Hafeez, Ahmed Herzi and Walter N.
+
+     - The 30 participants, who shared their thoughts and experiences.
+
+     - The project team at the Democratic Society – Anna Colom,
+       Amélie Pollet, Alex Murray, Emonie Ayiwe, Lucy J Parry,
+       Paola Pierri and Max Stearns.
+
+     - The British Red Cross project group – Lois Davies, Tamara Manuel,
+       Jenny Reed, Tom Cottam, Olivia Field and Christina Marriott.
+
+     - British Red Cross colleagues who offered advice and input –
+       Lilah Davidson, Rosie Wallbank, Claire Porter, Jon Featonby, Cate
+       Sheppard, Cathy Troupp, Stephen Gowenlock and Gary Morgan.
+
+     - Rosie Smith, Fatima Wurie and Inês Campos-Matos in the Office
+       for Health Improvement and Disparities – for guidance throughout
+       this project and for reviewing drafts.
+
+     - Hanan Kasmi (Equality, Diversity and Inclusion and Mental Wellbeing
+       Consultant) for delivering a training session to peer researchers.
+
+     - The VOICES Network, Lewisham Refugee and Migrant Network
+       (LRMN), the Sanctuary Café Eastbourne, Health Access for
+       Refugees (HARP) in South Yorkshire, The Open University
+       Sanctuary Working Group and the British Red Cross Hackney
+       Resource Destitution Centre – for supporting the recruitment of
+       the peer researchers and participants.
+
+     - The individuals working within external organisations who supported
+       us on this work – Yusuf Ciftci (Doctors of the World UK), Dania Hanif
+       (Association of Mental Health Providers) and Emma Stone (Good
+       Things Foundation).
+
+
+
+
+     Published April 2023
+
+     Any part of this publication may be cited, translated into other
+     languages or adapted to meet the local needs without prior permission
+     of the British Red Cross, provided that the source is clearly stated.
+
+     Design and layout: www.graphics.coop
+
+     For media requests, please contact press@redcross.org.uk
+
+     For more information on the policy recommendations and research,
+     please contact advocacy@redcross.org.uk
+1   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Contents
+
+     Glossary                                                                                                                  2
+     Acronyms                                                                                                                  3
+     Foreword                                                                                                                  4
+     Executive summary                                                                                                         5
+
+
+    1. Introduction                                                                                                          10
+    1.1 Background and policy context                                                                                         11
+    1.2 Aims and methods                                                                                                      14
+
+
+
+    2. Findings                                                                                                              15
+    2.1 Digital access and uses                                                                                               16
+    2.2 Digital access to healthcare: barriers and enablers, benefits and risks                                               21
+    2.3 The impact of digital access on mental health                                                                         26
+    2.4 Improving digital and healthcare access: suggestions from participants                                                28
+
+
+
+    3. Conclusion and recommendations                                                                                        33
+    3.1 Conclusion                                                                                                            33
+    3.2 Recommendations                                                                                                       34
+
+
+
+     Appendix: Methodology                                                                                                   36
+
+
+     References                                                                                                              39
+2   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Glossary
+    - Asylum support: a form of support provided by                    - Healthcare: refers to the diagnosis and treatment
+      the Home Office to people seeking asylum who                       of mental and physical illness, disease and injury.
+      are facing destitution and homelessness. Asylum                    In England, this is provided by the National Health
+      support includes accommodation and/or weekly                       Service (NHS) or by private providers.8
+      financial support on a payment card. As of October
+      2022, the amount is £40.85 per week for most                     - National Asylum Support Service (NASS): the
+      people. This amount is much lower for those                        previous name of the section of the Home Office
+      living in full-board accommodation such as hotels:                 that provided housing and allowance for people
+      currently £8.24 per week. The amount is slightly                   seeking asylum who would have otherwise been
+      higher for some people, such as those who are                      destitute.9 10 11 The UK Visas and Immigration
+      pregnant or have very young dependent children                     (UKVI), situated within the Home Office, now
+      (three years old or younger).1 2                                   handles this responsibility.
+
+    - Application Registration Card (ARC): a card                      - NHS: the National Health Service, a publicly funded
+      issued by the Home Office to people who claim                      healthcare system in England. It provides medical
+      asylum. It contains information about the holder’s                 and healthcare services that can be accessed for
+      identity, including their age, nationality, and                    free by most people living in the United Kingdom.
+      immigration status as an asylum applicant.                       - Online healthcare: care accessed with the use
+    - ASPEN card: a chip-and-pin payment card                            of digital tools. Individuals can use NHS online
+      provided by the Home Office to people seeking                      services to book and cancel appointments with
+      asylum, used to provide weekly asylum support                      doctors, order repeat prescriptions or view sections
+      payments. The card can be used to get cash from                    of their health records, among other services.12
+      cash machines but not for online shopping.                       - Participants: the people seeking asylum in
+    - Co-design: a process of power-sharing in which                     England whom peer researchers interviewed for
+      community members or people with relevant lived                    this project.
+      experience collaborate on the design of solutions,               - Peer researchers: people with lived experience
+      decision making and/or research.3
+                                                                         of seeking asylum in the UK who worked on this
+    - Co-production: working with people with relevant                   research project to co-design research tools, and
+      lived experience to produce a specific collective                  conduct and analyse interviews.
+      outcome. Power sharing, collaboration and                        - Person seeking asylum: a person who has left
+      interdependency are centralised in this approach.
+                                                                         their country of origin to seek protection in another
+      People with lived experience are supported to
+                                                                         country; often described as an ‘asylum seeker’. A
+      work together with mutual responsibilities and
+                                                                         person seeking asylum is someone who has not
+      expectations.4 Successful co-production builds on
+                                                                         been legally recognised as a refugee and is waiting
+      people’s existing capabilities and ensures they can
+                                                                         to receive a decision on their asylum claim.
+      participate in ways that recognise their value.
+                                                                       - Trauma-informed research: an approach to
+    - Digital exclusion: the inability to use and benefit
+                                                                         doing research that is grounded in and directed by
+      from the internet and digital technologies in
+                                                                         an understanding of how trauma exposure affects a
+      everyday life due to insufficient access to devices,
+                                                                         person’s neurological, biological, psychological and
+      connectivity, skills, confidence or motivation.5 It
+                                                                         social states. It anticipates the existence of trauma,
+      also includes inaccessibility in how devices, online
+                                                                         and designs and approaches the research to avoid
+      platforms and services are designed – often not
+                                                                         re-traumatising the researcher or participant.
+      meeting all users’ needs.6
+                                                                       - UK Visas and Immigration (UKVI): the current
+    - Digital inequalities: inequalities in access to
+                                                                         area of the Home Office that processes and
+      opportunities, knowledge and services between
+                                                                         assesses asylum claims. Its responsibility is to
+      those who have, and do not have, access to
+                                                                         decide who has the right to visit and stay in the UK.
+      information and technology.7
+                                                                         Part of UKVI (the Resettlement, Asylum Support
+    - Gender-based violence: violence directed against                   and Integration directorate) is responsible for
+      a person because of that person’s gender, or                       providing accommodation and support to people
+      violence that affects persons of a particular gender               seeking asylum.13 14
+      disproportionately. It can include sexual violence
+      and exploitation, forced marriage, child marriage,
+      female genital mutilation, honour-based abuse
+      and intimate partner violence. It can be physical,
+      psychological, sexual, emotional or material.
+3   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Acronyms
+    A&E           Accident and Emergency
+
+    ARC           Application Registration Card
+
+    Demsoc Democratic Society
+
+    ESOL          English for Speakers of Other Languages
+
+    GP            General Practitioner
+
+    HARP          Health Access for Refugees Programme
+
+    ICS           Integrated Care System
+
+    ID            Identification card
+
+    LRMN          Lewisham Refugee and Migrant Network
+
+    NASS          National Asylum Support Service
+
+    NHS           National Health Service
+
+    UKVI          UK Visas and Immigration
+
+    VCS           Voluntary and community sector
+4   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Foreword
+    Technology is now an integral part of our lives. It plays a central role in our
+    communities and public services. It enables us to solve problems. It makes many
+    tasks simpler. It can be a catalyst for social inclusion, helping us stay connected,
+    even to people far away. Technology is best when it brings people together. But
+    many people are unable to access these benefits and find themselves digitally
+    excluded. Digital exclusion is inseparable from broader disparities in society, more
+    likely to be experienced by those already facing other disadvantages, such as
+    people seeking asylum.
+
+    As a person who had to flee from his country at age 11, I faced many difficulties
+    adjusting to life in the UK. Luckily, given my age, I was not impacted by digital
+    exclusion and the digital skills I learnt helped me to integrate. However, people
+    around me suffered from the impacts of digital exclusion, including my parents
+    and other people I know seeking asylum. Many of these people are dependent
+    on family members or community support to access healthcare. This has made
+    them feel like a burden, as they are not able to access essential services without
+    help. Martin Luther King’s words resonate here, “whatever affects one directly,
+    affects all indirectly”.
+
+    As I became aware of this, I realised that more needs to be done to support
+    people seeking asylum to be digitally connected and included. I applied for the
+    peer researcher role to work on this project, as I believe lack of digital skills and
+    access can have a huge negative impact on a person’s life. I wanted to make a
+    difference. As a peer researcher, I interviewed people seeking asylum from many
+    different backgrounds. I noticed similar themes among the people I interviewed
+    to those I knew in my community. Those without digital access, skills, and
+    confidence reported the negative impact this had on their mental health and
+    self-esteem. One person I spoke with described their experience of the Covid-19
+    lockdown without the internet as a “prison”. It was startling to hear this.
+
+    Many people I interviewed felt stuck in limbo, with nowhere to seek help from.
+    Simple things, like access to a GP, became a struggle as they often could not
+    afford technology and internet access, and did not have the digital skills needed
+    to navigate these tools. People were instructed to use online healthcare apps
+    but they were not able to for these reasons. It saddened me, sitting through the
+    interviews and hearing people not being able to contact their GP to attain basic
+    care, and not being able to communicate with their family and loved ones.
+
+    There is a moment when you have to choose whether to be silent or stand up. I
+    prefer the latter. The internet is an amazing, connecting system but we must take
+    accountability to ensure everyone has an equal opportunity to access its benefits.
+
+    Sohaib Hafeez, Peer Researcher
+5   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Executive summary
+
+    Background
+    The Covid-19 pandemic has accelerated the
+    digitalisation of healthcare in England. While digital
+                                                                           “I had
+                                                                               I hated it; I felt so isolated.
+                                                                                  no internet; it felt like
+    healthcare and platforms have made healthcare                          I was in prison. My mental
+    more accessible for some, these services are out                       health was impacted. I
+    of reach for digitally excluded people.                                suffered a lot. I don’t want to
+    People experience digital exclusion when they
+    cannot use and benefit from the internet or digital
+                                                                           think about that time again.
+                                                                           Eritrea, 46-55
+                                                                                                                              ”
+    devices in their everyday life. Digital exclusion can
+    occur for various reasons, such as the affordability
+    of the internet and devices, low literacy, low                     The British Red Cross identified a lack of evidence
+    digital skills and confidence, and inaccessibility                 about how digital exclusion may impact access
+    of digital services. Digital exclusion is more likely              to and experience of healthcare for people
+    to affect some sections of the population than                     seeking asylum in England. Between March and
+    others – such as people whose first language is                    November 2022, we partnered with Democratic
+    not English, older people, those on a low income                   Society (Demsoc) to conduct a qualitative research
+    and people with disabilities.15 16 For example, in                 study to explore the issue. Demsoc collaborated
+    2018, 1 per cent of 25 to 34-year-olds in the UK                   with five peer researchers with lived experience of
+    had never used the internet or had not used it in                  seeking asylum, who conducted interviews with
+    the last three months, compared with 25 per cent                   30 people currently seeking asylum in England.
+    of 65 to 74-year-olds.17
+                                                                       The research has returned essential insights about
+    People seeking asylum are particularly at risk of                  the intersecting obstacles that people seeking
+    digital and healthcare exclusion, as many face                     asylum face when accessing healthcare digitally.
+    multiple and intersecting barriers to digital access,              These obstacles compound existing barriers to
+    such as language barriers and low income.18 19                     accessing healthcare, and impact the experience
+                                                                       of healthcare received. In some cases, unable
+                                                                       to access or navigate digital healthcare services,
+                                                                       participants avoided seeking help altogether or
+                                                                       saw A&E as their only option. This inability to
+                                                                       access primary care in a timely way undoubtedly
+                                                                       places additional pressure on already stretched
+                                                                       emergency care services. Participants also
+                                                                       spoke about the impact of digital exclusion on
+                                                                       their mental health and wellbeing, often causing
+                                                                       isolation and loneliness.
+
+                                                                       This report explores the impacts of digital
+                                                                       exclusion on both wellbeing and access to
+                                                                       healthcare for people seeking asylum in England,
+                                                                       and sets out solutions for how to address this.
+6   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+              Key findings
+
+        Digital access and uses
+        - Accessing the internet and digital devices such as smartphones was very important to the
+          people seeking asylum interviewed. It allowed them to connect with family and friends, access
+          information and education, book medical appointments, navigate a new area, attend support
+          groups, and find entertainment.
+
+        - Access to the internet often depended on the type of accommodation that participants stayed
+          in. The availability of free and reliable internet was inconsistent across Home Office providers’
+          accommodation. Even where internet was available and free, privacy was sometimes an issue
+          if access was only in communal areas.
+
+        - Many participants could not afford data, broadband or devices such as laptops or up-to-date
+          phones. Many relied on help from charities or support workers to use their phones.
+
+        - Other obstacles experienced by participants included literacy, language barriers, lack of digital
+          literacy and confidence, as well as one instance of gender-based violence.
+
+
+
+        Digital access to healthcare – barriers and enablers, benefits and risks
+        - Participants emphasised that digital access was essential for accessing health information
+          and healthcare.
+
+        - Digital exclusion meant that many relied on booking appointments in-person or looked for
+          alternatives like going directly to pharmacies, delaying seeking help, or only using A&E services.
+
+        - Some participants found that their devices were not sufficiently up-to-date to download or
+          handle the NHS app. Others could not register for the app because they did not have a valid
+          identity document besides their Application Registration Card (ARC), which the NHS app did
+          not accept.
+
+        - Some participants feared using online healthcare due to concerns over a lack of data privacy
+          and security. This apprehension tended to relate to fears of being monitored by the Home
+          Office. In one case, it related to an experience of gender-based violence.
+
+        - Online and phone appointments were sometimes viewed as impersonal, making language
+          barriers and communication more difficult than face-to-face meetings.
+
+
+
+        The impact of digital exclusion on mental health and wellbeing
+        - Digital exclusion made people feel isolated. Not being able to meaningfully connect with family
+          or friends harmed participants’ wellbeing and mental health, which in some cases had already
+          suffered because of Covid-19 lockdowns.
+
+        - A few participants with existing mental health problems explained how internet access had
+          enabled them to continue receiving treatment and accessing prescriptions on time during the
+          Covid-19 pandemic.
+7   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+          Participants’ suggestions to improve
+          digital and healthcare access
+          In the interviews, peer researchers asked the participants for suggestions on improving
+          digital and healthcare access for people seeking asylum. Their responses included:
+
+          - Provide free Wi-Fi in accommodation and credit for mobile data and devices.
+            This would help enable access to medical video calls and applications like the NHS app.
+
+          - Provide digital literacy training. Some suggested setting up training centres or sessions
+            where people seeking asylum can access support to navigate the online environment.
+
+          - Improve the accessibility of online healthcare. This could involve simplifying registration
+            and online booking processes, and offering different language options and voice assistant
+            systems.
+
+          - Improve access to healthcare in general, including in-person access.
+            These suggestions included providing health assessments soon after arrival
+            in the UK and free transportation to appointments.
+
+          - Listen to people seeking asylum. Suggestions included offering opportunities to give
+            feedback on healthcare or the support they receive as part of the asylum-seeking process.
+8   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    Recommendations
+
+
+    1.        People seeking asylum should have access to free and reliable internet
+              and be able to obtain up-to-date digital devices such as smartphones.
+              To achieve this:
+
+              - The Home Office should include fast and free internet provision in the
+                requirements for asylum accommodation – alongside other essentials
+                such as electricity and water.
+
+              - The Home Office should ensure that private spaces are provided for people
+                to access the internet in all shared asylum support accommodation.
+
+              - The Home Office should revise Annex D of the assessment methodology used
+                to determine asylum support rates. Communication is an essential need; rates
+                should be revised to accurately reflect the cost of purchasing a suitable mobile
+                phone and paying for data. People with lived experience of the asylum system
+                should play a key role in ensuring this methodology is accurate.
+
+              - Integrated Care Systems (ICSs) should consider ways to reduce the cost of
+                phone charges to access GP services for people seeking asylum, such as
+                reverse charging or freephone numbers.
+
+
+
+    2.        People seeking asylum should be offered and be able to access in-person
+              digital literacy training. To achieve this:
+
+              - The Home Office should be responsible for identifying the digital literacy needs
+                of people seeking asylum and signposting them to appropriate sources of
+                training and support.
+
+              - The Home Office should include digital literacy in basic skills training that asylum
+                accommodation providers should be contractually obliged to provide.
+
+              - Providers of digital literacy training should consider the specific needs of people
+                seeking asylum – including issues with trust or language barriers – and be
+                mindful of intersectional obstacles, like those related to gender-based violence
+                or age, when designing and delivering training.
+
+
+
+    3.        People seeking asylum should be able to access and navigate online health
+              services easily. To achieve this, NHS England should work with partners to:
+
+              - Review the accessibility of digital healthcare platforms to ensure they meet the
+                specific needs of people claiming asylum, working directly with individuals with
+                lived experience.
+
+              - Ensure online services like the NHS app can be accessed without a photo ID
+                or that registrations accept the ARC number.
+
+              - Simplify registration and appointment processes on online healthcare platforms
+                – removing, where possible, long questionnaires, long text and multiple-step
+                processes, which can be overwhelming and be a deterrent to accessing
+                healthcare.
+
+              - Explore and promote options for online services to include multiple languages,
+                a built-in translation option and voice assistance, for people who are illiterate or
+                who cannot read in English.
+9   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+    4.        People seeking asylum should be involved in developing policies and
+              service provisions relating to the health services they will need to access.
+              To achieve this:
+
+              - NHS England should collaborate with people seeking asylum when designing
+                digital healthcare platforms, to ensure they are accessible and meet their needs.
+
+              - The Home Office should consult with people with lived experience of the asylum
+                process when setting asylum support rates, to ensure healthcare access needs
+                are actively considered.
+
+              - The Home Office and asylum accommodation providers should create safe
+                spaces for people in the asylum system to provide feedback on barriers they
+                face accessing healthcare.
+
+
+
+    5.        People seeking asylum should be supported and empowered to access
+              healthcare in a way that suits their needs. To achieve this:
+
+              - GP practices and ICS commissioners should ensure that people seeking asylum
+                have a choice about how they would like to access healthcare appointments,
+                such as face-to-face, by telephone or via video call.
+
+              - GP practices should adhere to NHS guidance and ensure staff working in their
+                services are well informed about the rights and entitlements of people seeking
+                asylum. This includes the right to access free healthcare and to register with
+                a GP practice without the need to show proof of identity, proof of address,
+                an NHS number or a visa.
+
+              - Accommodation providers and Migrant Help should proactively provide updated,
+                tailored, translated information to people seeking asylum about their healthcare
+                entitlements and how to access healthcare, including digital platforms.
+
+              - NHS England, DHSC and the Home Office should investigate the impact of data
+                sharing between hospitals and the Home Office, for the purposes of immigration
+                enforcement, on access to healthcare for people seeking asylum.
+10     Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     1. Introduction
+       In recent years, digital or virtual services have played an increasing role in healthcare,
+       allowing patients to access services – such as general practitioner (GP) consultations
+       – without leaving their homes. There is a risk that the increased use of digital
+       channels may leave some people without access. Some voluntary and community
+       sector (VCS) organisations that support people seeking asylum have expressed
+       concern that digital exclusion may prevent individuals from accessing healthcare.20 21
+       The British Red Cross identified a gap in research on the impact of digital exclusion
+       on access to, and experience of, healthcare for people seeking asylum.
+
+       To fill this gap, from March to November 2022, the British Red Cross partnered with
+       the Democratic Society (Demsoc) to research how digital exclusion impacts access
+       to healthcare for people seeking asylum in England. The research was co-produced
+       with five peer researchers, each with lived experience of seeking asylum in England.
+11   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     1.1 Background and policy context
+
+     The digitalisation of healthcare since Covid-19
+     The use of digital platforms for healthcare provision              use of digital platforms has also highlighted digital
+     has increased significantly since the Covid-19                     inequalities in the UK.25 Unequal internet access
+     pandemic.22 Since 2020, an increasing number of                    and use were well documented before 2020, but
+     healthcare services, such as GP appointments,                      the pandemic made this more apparent.26 As the
+     have been offered online. Remote appointments                      digitalisation of healthcare increases, there is a risk
+     have since become commonplace in primary care.                     that people will be left without access.27
+     In many places, patients can schedule an online
+     consultation with a GP and request test results or                 Multiple factors can contribute towards digital
+     fitness-to-work notes online via the NHS website                   exclusion. Financial barriers – such as the inability
+     or the NHS app.23 By June 2022, about a quarter                    to afford devices such as laptops or to pay for a
+     of GP practices in England had integrated the                      reliable internet connection – are significant. Low
+     eConsult online platformi within the NHS app,                      levels of education, and a lack of digital skills,
+     enabling patients to access remote consultations.24                confidence and motivation, can also contribute.28
+                                                                        Research suggests that people experiencing
+     Digital platforms have allowed some to access                      financial hardship and social exclusion are
+     care more efficiently and have helped reduce                       more likely to be digitally excluded.29
+     Covid-19 transmission. However, the increased
+
+
+
+
+     i
+         eConsult is an online platform, used by some GPs in the NHS, that supports patients with bookings or consultations.
+12   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Digital exclusion among people seeking asylum
+
+
+     People experience digital exclusion when they                        quoted prices for purchasing a mobile phone and
+     cannot use or benefit from the internet or digital                   phone credit are for contracts that typically require
+     devices in their everyday life.30 People seeking                     a bank account, which people seeking asylum
+     asylum are disproportionately affected by various                    systems do not routinely have.36
+     factors that can cause and exacerbate digital
+     exclusion. Many wait a long time for a decision on                   The Refugee Council has observed that many
+     their asylum claim, with a third waiting between                     people seeking asylum have their phones
+     one and three years.ii Most are not entitled to                      confiscated at the border, resulting in prolonged
+     work whilst their claim is considered and live on                    periods of digital exclusion.37 In 2020, there was
+     very small amounts of money.31 People seeking                        a documented case in which several migrants
+     asylum are not entitled to welfare benefits such                     who arrived at the English border had their mobile
+     as Universal Credit, Income Support or Child                         phones confiscated by the Home Office. The
+     Benefit.32 33 If facing destitution or homelessness,                 phones were retained for several months and
+     they can claim accommodation and financial                           personal data was extracted.38 As a result, the
+     support (asylum support) from the Home Office,                       individuals concerned only had access to a phone
+     amounting to under £6 a day for a single adult.iii                   when distributed by a charity or when the welfare
+     Many find this support insufficient to cover mobile                  manager visited their accommodation.39 The Royal
+     data or reliable and up-to-date digital devices.34                   Courts of Justice declared that the confiscation
+                                                                          and retainment of mobile phones did not have a
+     In 2020, the Home Office published a report on                       lawful basis and did not respect the rights and
+     the allowances paid to people seeking asylum,                        freedoms of the migrants.40
+     which included details of the methodology
+     used to calculate allowances. The report states                      Home Office accommodation providers are not
+     that communication is not considered an                              obliged to supply internet access. Often, people
+     essential need but “may be necessary in limited                      seeking asylum cannot access affordable and
+     circumstances to enable other needs to be met”.35                    reliable internet in their accommodation or may
+     The report includes research into the costs of                       be limited when using it for medical purposes
+     buying a mobile phone. However, the suggested                        because it is only available in communal spaces.
+     models are not smartphones, so cannot be used                        Reliance on public spaces such as libraries can
+     to access the internet. Moreover, many of the                        be problematic because of distance, language
+                                                                          barriers and a lack of privacy.41 42
+
+
+
+
+     ii
+           Data from the Refugee Council shows that as of June 2022 9,551 people had been waiting between three and five years for
+           a decision. Source: Refugee Council (2022, November 14). ‘New figures reveal scale of asylum backlog crisis’. Retrieved from:
+           refugeecouncil.org.uk/wp-content/uploads/2021/07/Living-in-Limbo-A-decade-of-delays-in-the-UK-Asylum-system-
+           July-2021.pdf
+     iii
+           Those experiencing destitution receive a weekly allowance of £40.85 per person while those living in full-board accommodation
+           receive a weekly allowance of £8.24 per person. This cashless allowance is received through a debit card (ASPEN card) that
+           individuals can use to buy items they need. There is a methodology that reviews the amount of allowance given by identifying
+           the essential living needs that are not covered in other ways and assessing the average amount of money an average person
+           seeking needs to meet each need. For example, a 2020 review associated £3.56 for communications and £26.89 for food
+           and non-alcoholic drinks needs. Source: Home Office. ‘Report on review of weekly allowances paid to asylum seekers and
+           failed asylum seekers: 2021’. Retrieved from: gov.uk/government/publications/report-on-review-of-cash-allowance-paid-to-
+           asylum-seekers/report-on-review-of-weekly-allowances-paid-to-asylum-seekers-and-failed-asylum-seekers-2021
+13   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Additional barriers to healthcare access for people seeking asylum
+
+
+     People seeking asylum face numerous obstacles                      An increased number of people seeking asylum
+     to accessing healthcare in addition to digital                     have been placed in hotels or other ‘contingency
+     exclusion. The NHS Charges to Overseas                             accommodation’ since the start of the Covid-19
+     Visitors Regulations 2015 outline the healthcare                   pandemic. Doctors of the World UK saw how a
+     entitlements for people who are not ‘ordinarily                    rise in people seeking asylum being placed in hotel
+     resident’ in the UK.43 Everyone in England is                      accommodation led to a rise in the number of
+     entitled to free primary care services, irrespective               people seeking asylum using their services to get
+     of their immigration status. However, some people                  help accessing NHS services.52
+     not ordinarily resident in the UK are charged
+     for secondary care. People seeking asylum are                      Some obstacles to accessing healthcare relate
+     exempt from charges and can access healthcare                      to limited knowledge and understanding of the
+     for free. Despite this, many people seeking                        NHS system among people seeking asylum. This
+     asylum face barriers to accessing primary care.                    includes confusion about what healthcare they are
+     Proof of identity or address is not required for GP                entitled to, fear of information and data sharing,53
+     registration.44 However, in 2018, Doctors of the                   and uncertainty about their right to request an
+     World UK found that almost one-fifth of patients                   interpreter.54 Some research has argued that the
+     who they supported to register for a GP were                       Home Office often does not adequately inform
+     wrongly refused, often because they did not have                   people seeking asylum about their rights to
+     these documents.45 This demonstrates a lack of                     healthcare.55 Individuals often rely on the support
+     awareness among some healthcare staff about the                    and information provided by charities or volunteers.
+     entitlements of people seeking asylum.46 Doctors                   Research suggests that many people seeking
+     of the World’s ‘Safe Surgeries’ initiative provides                asylum distrust government institutions.56 This
+     training and resources for GP practices to improve                 can exacerbate difficulties accessing healthcare
+     healthcare access for all.47                                       because of concerns that doing so will negatively
+                                                                        affect the decision on their asylum claim.57
+     Asylum accommodation is commonly located
+     in the suburbs. This can mean it is often too                      Since April 2016, the NHS has been required
+     expensive for people seeking asylum to travel to                   to share data with the Home Office if debt from
+     medical appointments.48 The Home Office set                        hospital charges has been unpaid for over
+     standards requiring the accommodation provider to                  two months. This debt may affect immigration
+     support people with an “obvious and urgent” need                   applications.58 Despite being exempt from
+     for healthcare or a “pre-existing health condition”                charges, research has found that fears of hospital-
+     to access healthcare.49 However, previous British                  to-Home Office data sharing have deterred some
+     Red Cross research found that this requirement is                  people with an ongoing asylum application from
+     often not met, and there is little assurance on these              accessing timely care.59
+     standards by the Home Office.50                                    Many people seeking asylum face language
+     The Home Office provides housing to people                         barriers when accessing services. Research
+     seeking asylum who would otherwise be destitute.                   from Healthwatch indicates that many people
+     When someone is waiting for their need for asylum                  with limited English abilities face unmet language
+     support to be considered, they are placed in ‘initial              support needs when attempting to access
+     accommodation’. Once longer-term support has                       healthcare services, leading to access barriers.60
+     been granted, the person is usually moved to                       These include a lack of translated information and
+     ‘dispersal accommodation’, which is often in a                     difficulties accessing interpreters. Research has
+     different part of the country.                                     highlighted varied experiences of using technology
+                                                                        to support language needs in healthcare. Online
+     When people are moved to longer-term asylum                        translation applications such as Google Translate
+     accommodation in a new location, they will                         can help bridge communication gaps, but these
+     need to re-register for a GP. Research by                          translations are not always reliable, posing a risk
+     Medact, Migrants Organise and New Economics                        of misunderstanding.61 Because the translations
+     Foundation found that people seeking                               on online applications cannot be quality-assured,
+     asylum often do not get assistance from their                      NHS England advises against their use.62
+     accommodation provider to register with a GP.51
+14   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     1.2 Aims and methods
+
+
+           This qualitative research aims to improve understanding of the experiences of digital exclusion
+           among people seeking asylum, and how these experiences may impact access to, and
+           experience of, healthcare. The research highlights potential areas for improvement in light of
+           the findings. The research adopted a participatory approach and was produced in partnership
+           with five peer researchers with lived experience of the asylum system.
+
+           Peer research is research that is shaped and conducted by people with lived experiences
+           similar to those of research participants. This shared experience can help equalise power
+           relations and create a safe environment for participants to share their experiences openly
+           and honestly. As a result, the insights are often more nuanced and in-depth.
+
+           Peer researchers helped co-design the research tools, including interview materials, ethics
+           procedures and safeguarding protocols. This helped ensure they were relevant and sensitive
+           to the experiences of participants. Peer researchers also recruited participants for interviews
+           using their networks; organised and conducted the interviews; wrote detailed notes from these
+           interviews; and supported the data analysis. Researchers at the Democratic Society drafted
+           the recommendations with support from peer researchers. The British Red Cross further
+           developed these recommendations with help from colleagues working in external organisations
+           with relevant expertise. All peer researchers were paid for their time.
+
+           The fieldwork consisted of 30 semi-structured interviews with people currently seeking asylum
+           across England. Each interview lasted around an hour and was conducted in person.
+
+           Further details of the methodology are detailed in the Appendix.
+15     Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     2. Findings
+16   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     2.1 Digital access and uses
+
+
+           Key findings
+           - People seeking asylum in England arrive with different experiences of digital use in their
+             home countries. As such, they experience digital exclusion differently after arrival.
+
+           - While some participants did not regularly use technology or the internet in their home
+             countries, accessing the internet became important for all participants once in England.
+
+           - The quality of internet access often depended on the type of accommodation that participants
+             stayed in. Internet access in Home Office accommodation, such as hotels, was inconsistent.
+
+           - Affordability was a common barrier to digital access. Almost all participants could not afford
+             data, broadband or devices such as laptops or phones that would support downloading apps,
+             like the NHS app, or making video calls.
+
+           - It was common for participants to rely on help from charities or support workers to use their
+             phones because they did not own a working device or could not afford data and minutes.
+             Some participants only had access to the internet in public spaces, such as libraries, which
+             were sometimes too far away for them to reliably access.
+
+           - Not having a bank account or a widely accepted ID was also a barrier to acquiring mobile data
+             or broadband contracts.
+
+           - Experience of gender-based violence, illiteracy, and a lack of digital literacy created additional
+             digital access barriers for some participants.
+17   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Digital access and use before arrival in England
+
+
+     Participants’ experiences of digital access and use                device, a few participants were too young to use
+     before arrival shaped their experiences of digital                 the internet before they left their home country,
+     access in England. Some used the internet daily                    and for a few participants, it was not affordable.
+     in their home country and owned smartphones                        However, on arrival in England, online access
+     and computers. Many were accustomed to using                       became essential for them to connect with
+     the internet for work, education, social media,                    friends or family.
+     and maintaining contact with friends and family.
+                                                                        “I did not use the internet in my country
+     Despite this, many struggled to get online upon
+                                                                         but when I came to the UK, I started using
+     arrival in England; the following section explores
+                                                                         the internet more to connect with my
+     the reasons for this.                                               family back home. However, as this is all
+     “I owned smartphones, a desktop and                                 new to me, I struggle to get used to it.”
+      a laptop. Nothing since I came to the                               Eritrea, 46-55
+      UK. I don’t have money. I have a broken
+                                                                        These findings demonstrate how on arrival in
+      smartphone.”
+                                                                        England, people seeking asylum have differing
+      Tanzania, 36-45
+                                                                        experiences of digital exclusion. For some, being
+     Other participants did not have internet access                    unable to access the internet or afford mobile data
+     before they arrived in England. The reasons for                    is an abrupt change. For others, going online is a
+     this varied. One participant had lived in a very                   new experience that requires them to develop new
+     remote area with no internet coverage and no                       skills and confidence.
+
+
+
+     Uses for the internet in England
+     Participants described many reasons why                            could help them understand or become familiar
+     accessing the internet was important for them                      with aspects important to living in England or
+     on arrival in England. These included connecting                   related to the process of claiming asylum,
+     with family and friends back home, watching                        as this participant described:
+     videos for education or entertainment, catching
+                                                                        “Without internet at home, my situation
+     up with the news, navigating and using maps, and
+                                                                         would have been much more difficult and
+     looking for information on services available to
+                                                                         I would have suffered … The internet has
+     them. Participants also used the internet to access                 made my life better by allowing me to
+     healthcare, which is discussed in section 2.2.                      read new things. I can also send emails
+                                                                         to my caseworker whenever I need them
+     Being in touch with loved ones was essential to
+                                                                         and call my friends through the internet.”
+     many participants. Some purchased data every
+                                                                          Jamaica, 56+
+     week to talk with family via WhatsApp. Many
+     participants used the internet for educational                     Participants described how having access to
+     purposes. A few were studying, learning English                    information can help reduce the stress of the
+     and other skills. Using the internet was also                      uncertainties that come with seeking asylum
+     crucial for participants to access information that                and living in a new environment.
+18   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Barriers to digital access in England
+
+
+     Financial barriers                                                 Many participants described how quickly data
+                                                                        gets used when making video calls or watching
+     Affordability was a significant obstacle to digital
+                                                                        videos, limiting their ability to communicate
+     access. Several participants reported being unable
+                                                                        with people important to them. One participant
+     to buy data or broadband due to the insufficiency
+                                                                        described being restricted to audio rather than
+     of their asylum support allowance.
+                                                                        video calls with family due to the cost of data.
+     “No, I have been in NASS [Home Office]                             Another described having to limit the number
+      accommodation for all this time which                             of messages they sent:
+      means I don’t have internet unless I top
+      up. With the allowance I receive, I can’t                         “I pay £10 a month which gets me some
+      afford it.”                                                        data. I use it for WhatsApp to text my
+      Pakistan, 46-55
+                                                                         family back home, but I have limited
+                                                                         money and access to the internet,
+     “No, I don’t use the internet. I don’t have                         so it is harder for me to use it a lot.”
+      a smartphone or a laptop. So, I don’t use                           Eritrea, 46-55
+      it. Well, I can’t afford to buy it too, so it is
+      out of the question.”                                             “The cost can prevent access to internet
+      India, 46-55
+                                                                         especially when I am not at home, and
+                                                                         mobile data packages are not cheap
+     The unaffordability of data and devices forced                      but sometimes I have no choice. I buy
+     many to rely on libraries and other public spaces                   a package only if there is an emergency
+     for digital access. Even those with smartphones                     like a long day hospital appointment or
+                                                                         when going to a new place, I need to
+     had to rely on public Wi-Fi because they could not
+                                                                         use my map.”
+     afford to buy data. Some participants explained
+                                                                          The Democratic Republic of the Congo, 26-35
+     their inability to travel to places with free internet
+     and computer access because they could not                         Some participants borrowed friends’ or support
+     afford transport. For example, one participant said                workers’ phones to make phone calls to their family
+     they had to use two buses and pay two fares to                     or book health appointments because they could
+     reach the library. Another participant shared that                 not afford their own or theirs did not work well.
+     they walked 3.5 miles to the library to get internet
+     access as they could not afford the bus fare.                      “I have never used internet myself I only
+                                                                         use it when I am with my friend, I use her
+     Financial barriers also made it common for                          phone to call my family back home but
+     participants not to own a device or own old or                      that’s it. I don’t use it as I can’t afford it.”
+     second-hand phones that were slow and could not                      India, 46-55
+     handle apps or video calls with family back home.
+                                                                        However, having to borrow a device impacted
+     “I struggle to use it [the internet] as I don’t                    privacy, preventing participants from comfortably
+      have a laptop. I have a smartphone which                          using the phone for sensitive or confidential
+      is cracked, and it is really slow. It takes                       matters. Moreover, it affected their autonomy to
+      me 10 minutes to just open Google … It’s                          decide when to call or schedule follow-up calls.
+      really slow and it impacts how I can use
+      the internet on it.”                                              These experiences highlight that while some
+      Tanzania, 36-45                                                   participants owned devices, that was not
+                                                                        always sufficient to enable digital access. Most
+                                                                        participants found the asylum support payment
+                                                                        insufficient to buy a device or phone credit. Many
+                                                                        participants could not afford to buy a device
+                                                                        or upgrade their current devices to handle the
+                                                                        software needed to run essential applications.
+19   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Internet availability in accommodation Issues accessing contracts
+     The type of accommodation in which participants                          Lack of a bank account can limit access to
+     lived often significantly impacted the availability,                     broadband or data contracts.63 To open a bank
+     reliability and accessibility of the internet                            account, individuals typically need proof of identity
+     connection they accessed. The findings of this                           and address, things which many people seeking
+     research suggest that there is little consistency in                     asylum do not have.iv In addition, many do not
+     the availability and quality of internet connection                      have relevant documentation typically required
+     across accommodation by Home Office providers.                           for proof of address, such as a council tax bill
+                                                                              or a tenancy agreement.64 65
+     While some participants living in Home Office
+     accommodation described having good Wi-Fi                                One participant explained how they had been
+     access, many said the connection was unreliable:                         unable to sign a broadband contract due to not
+                                                                              having a bank account. They were unable to
+     “Yes, sometimes Wi-Fi problems in hotels                                 set up a direct debit using their ASPEN card –
+      can last for up to two to three days. Then                              a debit payment card provided and monitored
+      I have to spend some time at the city                                   by the Home Office.66 The minimum amount one
+      centre library for free Wi-Fi.”                                         can expect to pay for broadband is around £18 a
+          Pakistan, 26-35                                                     month for a 12-month contract. Broadband deals
+                                                                              often run between 12 and 24 months. Short-
+     One participant described their experience of
+                                                                              term broadband contracts are typically more
+     online and digital access while staying in prison
+                                                                              expensive.67
+     and a detention centre:
+
+     “I did not know I could claim asylum, so I
+      was arrested for about a year, after that,
+      I claimed asylum in prison and I was
+      transferred to a detention centre … I did not
+      have access to a phone in prison, but once
+      in the detention centre I was given a very
+      basic phone with no access to the internet.”
+          Zimbabwe, 56+
+
+     Several participants found internet access was
+     much better in charity accommodation compared
+     with accomodation provided by the Home Office.
+
+     “I moved to a charity accommodation
+      where the internet was unlimited,
+      so yes, the last three years I had
+      plenty of internet at home.”
+          Iraq, 18-25
+
+     The accommodation type also determined the
+     availability of private spaces where people could
+     use the internet.
+
+     “With limited funds, it has not always
+      been easy to go online. Communal living
+      environment makes it difficult to have
+      that private space to go online.”
+          The Gambia, 46-55
+
+     A lack of private spaces to access the internet
+     prevented some participants from using it for
+     sensitive or personal reasons.
+
+     iv
+          People who make a claim for asylum in the UK receive an application registration card (ARC). Guidance by the Home
+          Office states that “it contains information about the holder’s identity or claimed identity although it is not evidence of identity”
+          (gov.uk/government/publications/application-registration-card-arc/application-registration-card-arc). While some banks
+          may accept the ARC card, most do not according to a guide by the Refugee Council (media.refugeecouncil.org.uk/wp-
+          content/uploads/2020/11/05142710/Banking-Guide-for-Refugees-English.pdf).
+20   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Additional and intersecting barriers                               One participant mentioned that they struggled to
+     to online access                                                   access online healthcare information and relied
+                                                                        on their children to help them access the internet.
+     Participants discussed several other drivers                       Another participant described helping their
+     of digital exclusion. These included illiteracy,                   older friends to make appointments and order
+     digital illiteracy, language barriers, and coercive                prescriptions online.
+     control from a partner. For many, these issues
+     compounded one another.                                            Not having language options other than English
+                                                                        also made it difficult for some participants to go
+     For example, one young woman described                             online. Many sought support from acquaintances
+     multiple obstacles to digital access in her home                   or family members to access the internet and used
+     country and in England. She came from a rural                      it only in a limited way – to access WhatsApp, for
+     area with no internet access and could not read or                 example.
+     write, meaning she could not navigate the internet.
+     After arriving in England, her husband would not                   Some participants reported receiving additional
+     allow her to have her own device and controlled                    help from charities to get online during the
+     who she communicated with. Now separated from                      pandemic. For example, one participant explained
+     her husband, she is learning to navigate digital                   that when the Covid-19 pandemic started, they
+     tools and services but struggles due to low literacy               had received assistance from a member of a
+     and confidence.                                                    support group to top up her phone with data
+                                                                        to connect to the group sessions.
+     “One time somebody from the group
+      told me I could do it and showed me.                              “The charity house did not have internet
+      I pretended I was learning to not look                             before the pandemic. They installed it
+      stupid, but I really did not know what                             when Covid-19 started to help us be in
+      she was doing.”                                                    contact with friends because we could
+      Ivory Coast, 18-25                                                 not leave the house.”
+                                                                          Zimbabwe, 56+
+     This case highlights the need to consider how
+     digital training and support are designed and                      The people seeking asylum who participated in
+     offered. Training and support should be person-                    this research faced numerous barriers to digital
+     centred and sensitive to the individual’s needs and                access. Digital exclusion often occurred due
+     circumstances to be effective. Several participants                to poor access to reliable internet and digital
+     had difficulties with digital literacy. In addition to             devices. It also occurred due to accessibility
+     access to the internet and a device, people with                   issues, highlighting a need for online services to be
+     low digital literacy need training and support                     simple to use and available in various languages.
+     to feel digitally confident. Difficulties navigating               These barriers meant that participants became
+     the online environment tended to impact older                      dependent on others for digital access.
+     participants in particular.
+                                                                        The following section explores the impact of digital
+     “I never used any technology at all                                exclusion on participants’ access to healthcare in
+      since I do not understand how it works.                           more detail.
+      I assume only younger students can use
+      it, as they are still in school learning
+      these things. I do not have a smartphone
+      or any technological devices. I use a
+      regular phone when making calls.”
+      Bangladesh, 46-55
+21   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+     2.2 Digital access to healthcare:
+     barriers and enablers, benefits and risks
+
+
+           Key findings
+           - Participants who could access the internet often used it to access healthcare and
+             information.
+
+           - Limited access to phones and the internet made it difficult for many participants to access
+             healthcare information and services.
+
+           - Participants often did not have enough phone credit to wait in a long call queue to book an
+             appointment over the phone. Several participants mentioned seeking alternatives, like going
+             directly to a pharmacy or A&E or delaying seeking help.
+
+           - Online health platforms like the NHS app were inaccessible for some. Some reported that
+             their ARC number was not an accepted form of identification, which prevented them from
+             making an account. Website interfaces and apps were referred to as impersonal and difficult
+             to navigate, compounded in some cases by low digital literacy and language barriers.
+
+           - Concerns about data privacy and security meant that some participants were reluctant
+             to use online platforms or used them with apprehension.
+
+           - Charities or staff working in the accommodation where participants lived often facilitated
+             access to healthcare. Some participants got help registering with a GP, booking
+             appointments and seeking healthcare advice.
+
+           - Some participants were unaware they could access healthcare online and had not seen
+             information on the topic.
+22   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Barriers to accessing online healthcare
+
+
+     Participants reported using the internet to access                 “I struggle to download the NHS app
+     healthcare and information in various ways. These                   and get it verified as they need an ID.
+     included navigating to pharmacies and healthcare                    I only have the ARC which they are
+     services, looking up symptoms, finding healthcare                   not accepting.”
+     information in their first language, and looking                     Russia, 36-45
+
+     for exercise tips. However, participants faced                     “I use my phone to book appointments
+     numerous intersecting barriers that inhibited                       and I did use an online appointment during
+     their ability to use online healthcare meaningfully.                lockdown. But do not want to use it again,
+                                                                         too much headache.”
+     Participants experienced multiple barriers when                      Iraq, 36-45
+     using online platforms for booking and attending
+     appointments. Many had struggled to access                         Some participants felt that the apps were
+     these services despite having access to the                        complicated to navigate, which deterred them from
+     internet. Many did not have a sufficiently up-to-                  future use. Almost all those who tried to download
+     date device or sufficient memory to download                       and use the NHS app had not received guidance
+     and run healthcare apps. Other barriers included                   on how to do so. Some were unsuccessful in
+     navigating complex registration systems and                        booking an appointment on the app.
+     online interfaces, seemingly impersonal online
+                                                                        “Yes, the NHS app with eConsuIt was not
+     services, language barriers and a lack of trust in
+                                                                         so good because it took a long time to
+     online services. Lack of awareness of the services
+                                                                         set up. I couldn’t book the appointment
+     available and ways to access them was also an                       through the app via my phone.”
+     obstacle to healthcare for some. These issues                        Nigeria, 36-45
+     will be discussed in more detail in this section.
+                                                                        These insights demonstrate how healthcare apps
+     Accessing healthcare apps                                          are not accessible to some people seeking asylum.
+     and platforms                                                      Registration processes – such as registering
+     Participants had experienced various obstacles                     for the NHS app or booking an appointment
+     to accessing digital healthcare like the NHS app                   via eConsult – are not always sensitive to the
+     or the online platform eConsult. Some participants                 circumstances of people seeking asylum. For
+     had phones which could not support the NHS app                     example, the ARC is often the only identification
+     because of the operating system or the memory                      a person seeking asylum has.
+     space. For example:
+
+     “I don’t have an NHS app because my
+      phone does not have enough space.”
+         Chad, 26-35
+
+     Several participants shared issues with registration
+     for online healthcare platforms. Reasons for
+     this included their ARC numberv not being an
+     accepted form of identification, finding the process
+     too complex, and feeling the number of questions
+     asked is excessive.
+
+
+
+
+     v
+         Guidance by the Home Office states that “it is not mandatory for an asylum seeker to present ARC to register with
+         NHS services” but participants reported being asked for an ID to register to the app and the ARC not being accepted.
+         gov.uk/government/publications/application-registration-card-arc/application-registration-card-arc
+23   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Difficulties in communicating                                      Lack of trust in online services
+     health issues remotely                                             Some participants felt they were less able to trust
+     Many participants found online healthcare                          the advice they were given online. This quote below
+     confusing and impersonal and reported                              shows the importance of trust and confidentiality for
+     struggling to communicate their needs effectively.                 participants when discussing their health:
+     Many expressed a preference for face-to-face
+                                                                        “Online things tend to make me sceptical,
+     appointments.
+                                                                         and I believe that confidentiality and trust
+     “[The online appointment] It was helpful                            issues arise because I don’t know who I
+      but still not the same, as if we are robots                        am speaking to. Most of the time you end
+      with no feelings at all.”                                          up dealing with untrained receptionists
+      Nigeria, 18-25                                                     who always ask to call back when they
+                                                                         list all your personal issues, which should
+     “If it’s not one-to-one [an in-person                               be kept between you and the doctor or
+      appointment] then it is very difficult to                          nurse. I might try an online thing if there
+      understand the doctor … and it is very                             is an option for me to chat with health
+      difficult to understand the use of                                 professionals.”
+      sending photos to GP.”                                              Zimbabwe, 36-45
+      Pakistan, 26-35
+                                                                        For some, this scepticism was compounded by
+     Some were comfortable using the internet but                       an existing lack of trust in accessing healthcare
+     preferred an in-person appointment for matters                     as a person seeking asylum. For example, one
+     related to healthcare because they found the                       participant said they were worried they would
+     face-to-face interaction more comforting and                       be disbelieved if they asked for help for their
+     less intimidating, as the quote below illustrates.                 health. Another participant believed they would be
+                                                                        deprioritised or not taken seriously in a healthcare
+     “I am confident [using the internet] but
+                                                                        setting due to their status.
+      sometimes I want to describe the way
+      I’m feeling over the phone but saying                             “I think doctors know that I’m an asylum
+      ‘oh this is my symptoms’, ‘oh this is how                          seeker and I can’t complain, that’s why
+      I’m feeling’ … it feels like a challenge.                          they don’t respond or there is never an
+      But if you have a face-to-face opportunity                         available appointment.”
+      appointment, I will feel comfortable to                             Ivory Coast, 18-25
+      talk and feel relaxed.”
+      Nigeria, 18-25                                                    As highlighted above, this distrust and scepticism
+                                                                        could impact not only access to healthcare but
+     Another participant explained how face-to-face                     the desire and ability to meaningfully engage with
+     care was critical for them when seeking support                    services by giving feedback. This lack of trust
+     for their mental health, enabling them to feel                     sometimes arose due to negative experiences of
+     comfortable and safe.                                              accessing healthcare. For example, not feeling
+                                                                        listened to.
+24   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Benefits of online treatment                                       Limited understanding of how
+     Although many could not access online treatment                    to access healthcare
+     or preferred in-person care, two participants                      The difficulties participants’ faced accessing online
+     expressed confidence in using online healthcare                    healthcare were often embedded in the challenges
+     and found it helpful. One recounted how online                     they experienced in understanding how to access
+     appointments had enabled them to continue                          the public health system in general. This includes
+     receiving care during the Covid-19 pandemic.                       limited understanding of how the health system
+     However, this participant still preferred in-person                works and also their rights and entitlements to care.
+     treatment over online treatment because they
+     found it more comfortable to discuss mental                        Until participating in this research, one participant
+     health. The other participant found that having                    was unaware that accessing healthcare
+     online appointments reduced the anxiety from                       information and services online was possible.
+     interacting with others, which made healthcare                     This suggests a need to improve the availability
+     more accessible to them.                                           and accessibility of information on what services
+                                                                        people can access and the different ways to
+     “Makes it so much easier for me, I am                              access them.
+      not very good interacting with people so
+      doing everything online does not trigger                          “I did not use internet before, but I might
+      my anxiety.”                                                       start now to see if is easier to access
+      Iraq, 18-25                                                        healthcare.”
+                                                                          Zimbabwe, 56+
+     These findings suggest that it is essential for
+     individuals to be offered a choice of how to                       Many said that it took them some time to
+     access healthcare. While convenient for some,                      understand how the NHS worked, and they
+     communicating health-related problems or                           did not know where to seek healthcare when
+     concerns online was challenging for others, with                   they first arrived in England. One participant
+     multiple barriers such as language barriers and                    had delayed seeking healthcare for their back
+     trust preventing some from doing this effectively.                 problem because they thought they would be
+     Several participants said it was particularly                      charged. They also mentioned that they worried
+     important to offer face-to-face appointments                       about taking advantage of the NHS.
+     when discussing mental health.
+                                                                        “It took me a lot of time to understand how
+                                                                         the NHS works and, even then, I feel bad
+                                                                         about taking advantage of it so, I only
+                                                                         asked for inhaler and did not mention
+                                                                         my back problems.”
+                                                                          Ethiopia, 36-45
+
+                                                                        Once this participant moved to charity
+                                                                        accommodation, they sought help for their
+                                                                        back issues because they had worsened.
+                                                                        Other participants echoed similar experiences.
+                                                                        These experiences suggest that many people
+                                                                        seeking asylum rely on charities to access basic
+                                                                        information on rights and entitlements and support
+                                                                        navigating healthcare.
+25   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Seeking alternatives to online healthcare
+
+
+     Booking appointments by phone                                      One participant had missed multiple GP
+                                                                        appointments due to not being able to afford
+     Most participants said they preferred calling to
+                                                                        transport costs. Another had walked for an hour to
+     book GP appointments because of the obstacles
+                                                                        attend a health appointment. These insights show
+     to accessing and using the internet described
+                                                                        that, while many participants prefer in-person
+     above (see ‘Barriers to digital access in
+                                                                        appointments, this is not always viable for them
+     England’). Many talked about waking up
+                                                                        due to financial barriers. Participants identified
+     early and waiting in the phone queue to get an
+                                                                        insufficient asylum support payments to meet their
+     appointment. While this experience is not unique
+                                                                        basic needs as the root cause of many obstacles
+     to people seeking asylum, the cost of long phone
+                                                                        to accessing healthcare.
+     calls was unaffordable for many participants.
+
+     “Yes, my phone contract only allows                                The ‘human touch’ of in-person care
+      500 mins so when I am calling and my                              Participants described many positive experiences
+      minutes are going down, I am wasting                              of receiving healthcare in England. While these
+      money. There is a 40-minutes queue                                were typically in-person experiences, these
+      every day. I am stressed; all my money                            accounts can nevertheless help to improve
+      goes on internet or calling people.”
+                                                                        the design of online spaces.
+      Eritrea, 46-55
+                                                                        A common theme in people’s descriptions of
+     Some participants, such as the participant below,
+                                                                        positive healthcare experiences was feeling
+     mentioned seeking alternatives to primary care
+                                                                        listened to, respected and welcomed. Some
+     due to being unable to reach the GP via phone.
+                                                                        participants felt satisfied with the support they
+     “I only do appointment if it’s really                              received because they felt comfortable expressing
+      important because the GP phone                                    themselves and were treated with dignity. Many
+      is always busy, mostly I try to use                               participants suggested that positive healthcare
+      traditional medicine or [medicine]                                experiences resulted in improved physical and
+      from the pharmacy.”                                               mental health. A few participants said that they
+      Ivory Coast, 18-25                                                had gained confidence and self esteem as a result.
+     Some mentioned going to the pharmacy or going                      “lt came at a time when appointments
+     straight to A&E as they could not afford to call the                were so difficult, especially during the
+     GP. Others delayed seeking healthcare or avoided                    pandemic. Personally, it got worse, and
+     it altogether. The implication is that some might                   l had to be taken to A&E on several
+     seek treatment only at an acute stage, increasing                   occasions. I was treated well, felt listened
+     the risk of complications or adding avoidable                       to and cared for. The healthcare l have
+     pressure to already stretched and more costly                       received has really improved my condition
+     emergency care services.                                            in spite of the delays.”
+                                                                          Nigeria, 46-55
+     Attending in-person appointments                                   “Yes, I was treated well with respect
+     Many participants struggled to afford the cost of                   to my family by treating us with dignity
+     transport to attend in-person health appointments.                  and privacy.”
+                                                                          Nigeria, 36-45
+     “When you are like me and cannot avoid
+      the transport fees, it is a nightmare for                         These accounts illustrate the importance of
+      you. I have to look for ways to get some                          respect and dignity for many participants when
+      money, such as asking random people                               assessing the quality of healthcare. They contrast
+      in the street for help to buy credit or to                        with some of the views discussed earlier, whereby
+      pay for bus fares in order to reach the                           participants did not trust the care they received
+      doctor for treatment. Having access to                            online and felt unable to communicate effectively.
+      healthcare in the UK is not always easy,
+                                                                        The findings resonate with existing research, which
+      especially when you are seeking asylum.”
+                                                                        highlights how being treated with empathy and
+      Zimbabwe, 36-45
+                                                                        compassion is particularly important for people
+                                                                        seeking asylum.68
+26   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     2.3 The impact of digital access on mental health
+
+     Frequently, people seeking asylum live far away from their friends and family, often in a different
+     part of the world. This puts them at an increased risk of isolation. Digital access can relieve this
+     isolation by allowing people to remotely maintain their connection with loved ones. However,
+     for many participants, barriers to digital access led them to experience loneliness and isolation,
+     which had knock-on effects on their health.
+
+
+     “I would love to speak to my family and                            One participant drew direct links between their
+      friends in Russia, but due to me having                           inability to afford the internet and their mental
+      limited rights, I feel isolated. It impacts                       health in the context of the Covid-19 pandemic.
+      my health and wellbeing.”
+      Russia, 36-45                                                     “[I was] mentally ‘messed up’. Isolated …
+                                                                         I only topped up £5 which only got me
+     Many participants mentioned that speaking to                        some minutes and text. If I had access
+     family was vital for their wellbeing and helped                     to continuous internet my health would
+     with the isolation they experienced after arriving                  have been better. I could not afford the
+     in England. It was common for participants who                      internet as well. Having this would have
+     had experienced digital exclusion to describe the                   helped. I was at home staring at the wall
+     impact that this had had on their mental health                     as there was nothing I could do.”
+                                                                          Tanzania, 36-45
+     and wellbeing. For example, one participant
+     described feeling sad and lonely if the hotel Wi-Fi                Another participant did not have a phone and
+     was not working. Another participant shared this                   expressed going through a similar experience
+     experience:                                                        during national lockdowns.
+     “I can’t speak to my family. I can’t watch                         “I was alone in my house doing nothing.
+      anything online. I feel like a robot that                          I was going crazy; it was like hell.”
+      can’t use anything or do anything.                                  India, 46-55
+      I feel like I am in prison sometimes.”
+      Pakistan, 46-55                                                   When asked whether difficulties accessing the
+                                                                        internet impacted their health in any way, the
+     For many, the Covid-19 pandemic exacerbated
+                                                                        same person referred to the impact of feeling
+     feelings of isolation and loneliness caused by
+                                                                        disconnected from family.
+     digital exclusion. Some participants shared that
+     they had experienced depression during this time.                  “I miss my family; I wish I could call them
+     For most of them, internet access was crucial in                    any time but I am unable to as I don’t
+     alleviating isolation.                                              have a phone.”
+                                                                          India, 46-55
+     “Yes [I used the internet during lockdown],
+      but only to get in touch with family back                         These participants experienced digital exclusion
+      home on WhatsApp. Without the internet                            for a range of reasons: lack of access to the
+      I would have lost my mind, it was a                               internet in their accommodation, unaffordability
+      difficult time for me and my family.”                             of data and credit, and lack of access to a mobile
+      The Democratic Republic of the Congo, 26-35                       phone. All described the impact this had on their
+                                                                        mental health and wellbeing. Although they were
+     During lockdown, those without regular and
+                                                                        already experiencing the negative effects of digital
+     reliable internet access described its significant
+                                                                        exclusion before the Covid-19 pandemic, many
+     impact on their mental health.
+                                                                        participants expressed that the national lockdown
+     “I hated it, I felt so isolated. I had no                          worsened these.
+      internet; it felt like I was in prison.
+      My mental health was impacted.
+      I suffered a lot. I don’t want to
+      think about that time again.”
+      Eritrea, 46-55
+27   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     People seeking asylum are already at high                          “Yes, I just had moved to the charity
+     risk of stress and poor mental health. This is                      house, so I was able to navigate the
+     often a consequence of their past experiences                       internet unlimited. It was a very difficult
+     compounded by the uncertainties they face while                     time because I was very worried about
+     waiting for a decision on their asylum claim.                       my family back home and, at the same
+                                                                         time, I had to make sure to have my
+     “As someone who has been waiting                                    prescription on time as isolation would
+      for the Home Office’s decision, it only                            trigger my bipolar disorder and make the
+      added more stress to my situation, as                              symptoms worse and that would cause
+      I felt burdened in terms of my physical                            problems with my housemates.”
+      and mental health. Since I had Wi-Fi at                             Iraq, 18-25
+      home, I was watching documentaries
+      and watching funny videos.”                                       These insights show that digital exclusion not only
+      Nigeria, 46-55                                                    limits healthcare access, as discussed in previous
+                                                                        sections, but also increases isolation, which
+     This person refers to the importance of internet                   several participants connected to a worsening in
+     access to alleviate this stress by keeping                         their mental health. The participants’ experiences
+     distracted. Several participants mentioned living                  also show how digital exclusion can limit access to
+     with depression, anxiety, bipolar disorder and                     mental healthcare whenit is most needed and that
+     post-traumatic stress disorder. Participants                       digital access can support mental health.
+     described online access as essential, describing
+     how it enabled them to continue receiving
+     treatment and medication, and connect with
+     support and entertainment.
+28   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+     2.4 Improving digital and healthcare access:
+     suggestions from participants
+
+
+           Key findings
+           Participants provided many suggestions for reducing the impact of digital exclusion on access
+           to and experiences of healthcare for people seeking asylum in England. These included:
+
+           - Ensure all people seeking asylum can access fast, reliable internet and up-to-date devices.
+
+           - Improve the provision of digital literacy training for people seeking asylum.
+
+           - Make online healthcare platforms more inclusive and easier to use. Ideas included simplifying
+             registration and online booking processes, offering several language options and adding a
+             voice assistant system for people who cannot read or write in English.
+
+           - Ensure that people seeking asylum can choose how they access healthcare. This involves
+             offering both online and in-person options and ensuring they are accessible.
+
+           - People seeking asylum need more opportunities to be heard. Opportunities for them to
+             give feedback on their healthcare experiences would enable services to be developed with
+             consideration for their needs and circumstances. People seeking asylum should be treated
+             with respect and their knowledge and experiences valued.
+
+
+
+
+     Access to the internet and devices
+     Almost all participants expressed that the weekly                  “I will give everyone a phone so they can
+     asylum support allowance was insufficient for                       contact their families as they must miss
+     them to afford a suitable phone, mobile data or                     them too like I miss my family.”
+     broadband. To mitigate a lack of access resulting                    India, 46-55
+     from unaffordability, a recurrent suggestion made                  “Oh my God! Give everyone a smartphone.
+     by participants was to ensure that people seeking                   It is necessary. How are we in 2022 and
+     asylum have access to free and reliable internet                    people don’t have phones? Of course,
+     and up-to-date devices. These insights suggest                      I would give everyone a phone.”
+     that access to the internet is a priority for many                   Pakistan, 46-55
+     people seeking asylum, as this quote illustrates:
+                                                                        One participant suggested that a dedicated tablet
+     “Most people don’t have access to Wi-Fi
+                                                                        in asylum accommodation would help improve
+      and it is the first thing they have to get
+                                                                        access to digital healthcare:
+      access to.”
+      The Democratic Republic of the Congo, 26-35                       “If they want people to use an NHS app
+     Participants specified a range of practical ways                    they should provide an NHS tablet to the
+                                                                         hotel desk where everyone can book
+     to improve access to the internet among people
+                                                                         appointments and repeat prescriptions.”
+     seeking asylum.
+                                                                          Chad, 26-35
+     “I would give free Wi-Fi to all of them.
+      It is a must, first keeping in touch with                         Participants’ suggestions demonstrate how
+      family and for translation as not everyone                        essential digital access is for people seeking
+      speaks English.”                                                  asylum. Moreover, the suggestions highlight
+      The Democratic Republic of the Congo, 26-35                       that asylum support payments are insufficient
+                                                                        to cover up-to-date devices and phone credit.
+     In addition to free and reliable internet access,
+     participants also suggested improving access
+     to devices.
+29   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Digital training and education
+
+
+     Another suggestion frequently made by                              Participants who suggested digital training
+     participants was to improve the provision of                       often highlighted the importance of digital skills
+     digital literacy training for people seeking asylum.               for navigating the asylum process and seeking
+                                                                        healthcare. Many also stressed the benefits for
+     “Work with charities to educate people
+                                                                        personal development, wellbeing, confidence
+      on how to use technology so they are
+                                                                        and integration into life in England.
+      not isolated.”
+      Eritrea, 46-55                                                    “As such, I believe that the proposal would
+                                                                         benefit asylum seekers, both short and
+     One participant recommended that tailored
+                                                                         long-term, and would positively impact
+     training should be provided, based on an initial                    their lives.”
+     assessment that would seek to understand each                        Zimbabwe, 36-45
+     person’s digital needs better.
+                                                                        “I would provide them with training on how
+     “The majority of asylum seekers struggle                            to use the app and have training sessions
+      with digital and need more assistance                              for people on how to use it. So they don’t
+      in this area. Therefore, I would conduct                           feel isolated and left out from the world.”
+      a baseline survey and find out their                                Eritrea, 46-55
+      significant concerns when it comes to
+      digital use and online access. … Based on                         “By helping them at the beginning, they
+      those findings, I would have given training                        will become a part of the host community,
+      and development based on their levels                              both as individuals and as a collective.”
+      and backgrounds. Education is the only                              Nigeria, 46-55
+      option that gives them hope and will help
+      them understand how the digital world                             Many participants suggested that training
+      works and how its usage is essential.”                            would both mitigate the consequences of digital
+      Nigeria, 36-45                                                    exclusion and help them build the skills and
+                                                                        networks to live in a new place.69
+30   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Accessibility of services
+
+
+     Many proposed solutions reflected the digital                      “I will allow them to access healthcare
+     exclusion participants faced, and focused on                        without asking them for documents and
+     making in-person healthcare more accessible.                        give them special treatment. I think this
+     These solutions highlight the importance of having                  is extremely important, and it is a basic
+     multiple healthcare options, which consider the                     human right.”
+                                                                          Jamaica, 56+
+     financial, language and digital barriers that people
+     seeking asylum face.                                               Another participant also expressed that they
+                                                                        would simplify the process of getting prescriptions.
+     Simplified processes
+     Some participants felt that online registration                    “I would make prescription requests more
+                                                                         easy, without all the complicated forms.
+     processes should be simplified. Suggested
+                                                                         Repeat prescriptions should not have
+     solutions typically focused on reducing the
+                                                                         to be so difficult for asylum seekers or
+     number of documents needed to access online                         anyone else.”
+     healthcare, and improving the process for booking                    Ethiopia, 36-45
+     appointments. Other suggestions by participants
+     included making access to healthcare easier by                     Language options
+     providing options to book health appointments
+                                                                        Some participants suggested that providing voice
+     without using phone credit or the internet, and
+                                                                        assistants and alternative language options to
+     providing a free number for those who cannot
+                                                                        those who cannot read or do not understand
+     afford to call.
+                                                                        English would help make digital healthcare more
+     “Change the ways of booking                                        inclusive and accessible. Several participants
+      appointments. Make it easy to book                                suggested translating healthcare material into
+      appointments over the counter because                             several languages.
+      of phone credits or language barrier.”
+      Pakistan, 26-35                                                   “I would invent a voice assistant program
+                                                                         like Siri to find services or appointments
+     “Alternatively, I would ensure that they                            without having to read.”
+      have access to healthcare at any                                    Ivory Coast, 18-25
+      time they need it, without having to
+      provide documentation. Regarding the                              “The NHS application should be in different
+      appointment and the associated costs,                              languages, like Farsi, Arabic, all types of
+      such as calls and internet access, I                               Arabic dialects, Urdu and Spanish.”
+      would have removed those barriers and                               Iraq, 36-45
+      substituted [them for] offline applications
+      that don’t require internet access. Finally,
+      I would have created a special number or
+      emergency number dedicated exclusively
+      to asylum seekers to call for free at any
+      time without using credit or top-ups.”
+      Zimbabwe, 36-45
+31   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Interpreters                                                       “People who live [too] far to access
+                                                                         groups, GP appointments, or other
+     One suggestion was to improve the availability                      appointments. Give them free access
+     and quality of interpreters in all healthcare                       to public transport so that people do
+     appointments – online, via telephone and face-to-                   not walk for miles and miles to access
+     face. Another participant suggested that having a                   any services, that is inhumane.”
+     dedicated department or team within a hospital to                    Pakistan, 26-35
+     support people without confident English language
+     skills to navigate the services would be valuable.                 Information
+     While NHS England guidance recommends that                         One participant recommended providing people
+     “interpretation and translation should be provided                 seeking asylum with information on how to access
+     free at the point of delivery, be of a high quality,               healthcare during the asylum process. This reflects
+     accessible and responsive to a patient’s linguistic                the findings in section 2.2, where participants
+     needs”70, the research findings suggest a gap                      described their limited understanding of how
+     between this policy and participants’ experiences.                 to access healthcare when they first arrived in
+                                                                        England.
+     English language classes
+                                                                        “I advocate policies that would help
+     Several participants highlighted the importance of
+                                                                         [people seeking asylum] at the level of the
+     improving English language skills. They suggested
+                                                                         government and also provide information
+     that improved English skills would lead to improved                 on how to register [with] GPs.”
+     digital confidence, enabling people to navigate                      Nigeria, 46-55
+     digital healthcare better. An increased provision
+     of English for Speakers of Other Languages                         VCS support
+     (ESOL) training was one practical suggestion
+                                                                        One participant expressed that the VCS
+     given. People seeking asylum are often eligible for
+                                                                        organisations working directly with people seeking
+     ESOL training once they have been a resident in
+                                                                        asylum are underfunded. They suggested that this
+     the UK for at least six months. But if a person’s
+                                                                        needed to be improved for people to receive the
+     documentation has a ‘no study condition’ listed,
+                                                                        best support for their digital needs. This suggestion
+     they must apply for this restriction to be lifted
+                                                                        resonates with the findings that charities were often
+     before they can enrol in studies.71
+                                                                        central in providing internet access and access
+     Transport                                                          to devices, and helping people to book health
+                                                                        appointments or request prescriptions online.
+     Participants also made suggestions to improve
+     access to in-person healthcare by providing free
+     transport to get to appointments. While this is not
+     directly related to improving digital access, it relates
+     to the importance of offering different options
+     for access, both in-person and digitally. This is
+     especially important considering the challenges
+     of digital exclusion highlighted by this research.
+32   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Opportunities for being listened to
+
+
+     Solutions for improvements also included treating                    “Try to understand the people seeking
+     people seeking asylum with dignity and respect.                       asylum they had a difficult life/past.
+     This is consistent with insights in section 2.2 ‘the                  Give them a voice as well as time to
+     human touch of in-person care’, which describes                       learn about the system instead of
+     how valuable it was to participants to feel listened                  imposing rules and regulations. Do
+                                                                           not expect them to learn in one day.”
+     to and the positive impact this had on their
+                                                                            Pakistan, 26-35
+     healthcare experiences. A few participants felt that
+     healthcare staff should be sensitive to the trauma
+     people seeking asylum may have experienced.
+                                                                          “We are not in the UK for pleasure.
+     Participants did not share specific suggestions on                    We had bad experiences and a bad
+     how to ensure empathy translates into services.                       past. Everyone [of us] are victims of
+     However, insights discussed in the previous                           something that we [need] help [for].”
+                                                                            Nigeria, 18-25
+     chapter showed that some participants found it
+     difficult to communicate clearly online or over the
+     phone and found digital healthcare impersonal.
+     Actively seeking lived experiences of care and
+     creating opportunities for feedback in the design
+     and monitoring of digital healthcare may help
+     to improve people’s experiences and mitigate
+     access barriers.72 73 74
+33     Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     3. Conclusion and
+        recommendations
+       3.1 Conclusion
+       The findings of this peer research study indicate that people seeking asylum in England are
+       at risk of being digitally excluded. Digital exclusion can create – and exacerbate – barriers
+       to healthcare access, preventing some people seeking asylum from booking appointments,
+       ordering prescriptions or navigating their way to appointments. Digital exclusion can also
+       restrict people’s ability to communicate with family and friends, potentially resulting in social
+       isolation and declining physical and mental health.
+
+       Participants highlighted numerous obstacles that prevented them from meaningfully
+       accessing the internet. These included limited access to reliable internet and up-to-date
+       devices; poor digital skills; illiteracy; and language barriers. Accessibility and inclusivity of
+       online services also emerged as a barrier to digital inclusion, as did fears related to data
+       privacy. Many participants found online appointments impersonal and spoke about the
+       importance of feeling safe and being listened to when receiving care.
+
+       This research took an approach which recognised the value of expertise through lived
+       experience. Collaborating with five peer researchers on this project led to a sensitive
+       research design and rich, nuanced data. The research would not have been possible
+       without them. Numerous people from the public and voluntary sectors with relevant
+       expertise were involved in co-producing policy recommendations using the findings
+       and the suggestions shared by participants. These are detailed below.
+34   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     3.2 Recommendations
+
+
+     1.        People seeking asylum should have access to free and reliable internet
+               and be able to obtain up-to-date digital devices such as smartphones.
+               To achieve this:
+
+               - The Home Office should include fast and free internet provision in the
+                 requirements for asylum accommodation – alongside other essentials
+                 such as electricity and water.
+
+               - The Home Office should ensure that private spaces are provided for people
+                 to access the internet in all shared asylum support accommodation.
+
+               - The Home Office should revise Annex D of the assessment methodology used
+                 to determine asylum support rates. Communication is an essential need; rates
+                 should be revised to accurately reflect the cost of purchasing a suitable mobile
+                 phone and paying for data. People with lived experience of the asylum system
+                 should play a key role in ensuring this methodology is accurate.
+
+               - ICSs should consider ways to reduce the cost of phone charges to access
+                 GP services for people seeking asylum, such as reverse charging or freephone
+                 numbers.
+
+
+
+     2.        People seeking asylum should be offered and be able to access in-person
+               digital literacy training. To achieve this:
+
+               - The Home Office should be responsible for identifying the digital literacy needs of
+                 people seeking asylum and signposting them to appropriate sources of training
+                 and support.
+
+               - The Home Office should include digital literacy in basic skills training that asylum
+                 accommodation providers should be contractually obliged to provide.
+
+               - Providers of digital literacy training should consider the specific needs of people
+                 seeking asylum, including issues with trust or language barriers and be mindful
+                 of intersectional obstacles, like those related to gender-based violence or age,
+                 when designing and delivering training.
+
+
+
+     3.        People seeking asylum should easily be able to access and navigate online
+               health services. To achieve this, NHS England should work with partners to:
+
+               - Review the accessibility of digital healthcare platforms to ensure they meet the
+                 specific needs of people claiming asylum, working directly with individuals with
+                 lived experience to do this.
+
+               - Ensure that online services, like the NHS app, can be accessed without
+                 a photo ID or that registrations accept the ARC number.
+
+               - Simplify registration and appointment processes within online healthcare
+                 platforms, removing, where possible long questionnaires, long text and multiple-
+                 step processes, which can be overwhelming for people seeking asylum and be
+                 a deterrent to accessing healthcare.
+
+               - Explore and promote options for online services to include multiple languages,
+                 a built-in translation option and voice assistance for people who are illiterate
+                 or who cannot read in English.
+35   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     4.        People seeking asylum should be involved in developing policies and service
+               provisions relating to the health services they will access. To achieve this:
+
+               - NHS England should collaborate with people seeking asylum when designing
+                 digital healthcare platforms to ensure they are accessible and meet their needs.
+
+               - The Home Office should consult with people with lived experience of the asylum
+                 process when setting asylum support rates to ensure healthcare access needs
+                 are actively considered.
+
+               - The Home Office and asylum accommodation providers should create safe
+                 spaces for people in the asylum system to provide feedback on barriers they
+                 face accessing healthcare.
+
+
+
+     5.        People seeking asylum should be supported and empowered to access
+               healthcare in a way that suits their needs. To achieve this:
+
+               - GP practices and ICS commissioners should ensure that people seeking asylum
+                 have a choice about how they would like to access healthcare appointments,
+                 such as face-to-face, by telephone or via video call.
+
+               - GP practices should adhere to NHS guidance and ensure that staff working in
+                 their services are well informed about the rights and entitlements of people seeking
+                 asylum. This includes the right to access free healthcare and to register with
+                 a GP practice without the need to show proof of identity, proof of address,
+                 an NHS number or a visa.
+
+               - Accommodation providers and Migrant Help should proactively provide updated,
+                 tailored, translated information to people seeking asylum about their healthcare
+                 entitlements and how to access healthcare, including digital platforms.
+
+               - NHS England, DHSC and Home Office should investigate the impact of data
+                 sharing between hospitals and the Home Office for the purposes of immigration
+                 enforcement on access to healthcare for people seeking asylum.
+36   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Appendix: Methodology
+
+     Recruitment and participation
+     Recruitment of the peer researchers                                   The 30 participants came from a total of 18
+                                                                           different countries, seven of which were part
+     Several organisations that support people seeking
+                                                                           of the 15 top countries of origin of people
+     asylum and refugees in the UK assisted in the
+                                                                           seeking asylum in 2021.75 The countries of origin
+     recruitment of peer researchers for this project.
+                                                                           represented by more than one participant were
+     These included the Lewisham Refugee and
+                                                                           Nigeria, Pakistan, Zimbabwe and Iraq. Just
+     Migrant Network (LRMN), the VOICES Network,vi
+                                                                           over half of the participants had English as their
+     the Sanctuary Café Eastbourne, Health Access
+                                                                           first language. A total of 14 different languages
+     for Refugees (HARP) in South Yorkshire, and The
+                                                                           were represented among the participants’ first
+     Open University Sanctuary Working Group. Each
+                                                                           languages. Most interviews were conducted in
+     organisation shared a poster advertising the peer
+                                                                           English or in the language the participant and
+     researcher role with their members and networks,
+                                                                           peer researcher shared. Four interviews were
+     and helped to identify candidates. A total of 16
+                                                                           conducted with the help of an interpreter as the
+     candidates expressed their interest in being peer
+                                                                           number of languages represented in the sample
+     researchers.
+                                                                           of participants was wider than the number of
+     Five peer researchers were selected according                         languages the peer researchers spoke.
+     to demographic criteria to ensure a diverse team
+                                                                           More than half of the participants interviewed were
+     based in different parts of England that could
+                                                                           living in Yorkshire, which in 2021 was the most
+     access and interview people seeking asylum
+                                                                           common dispersal location for people seeking
+     from various countries, languages, genders and
+                                                                           asylum in England.76 Six participants lived in the
+     ages. All peer researchers had lived experience of
+                                                                           Midlands region and six lived in London.
+     seeking asylum in England. The peer researchers
+     had refugee status so that they could be paid fairly                  Participants were staying in various
+     for their work.vii                                                    accommodation types at the time of the interview.
+                                                                           These included dispersal and contingency
+     Recruitment of the participants                                       accommodation, such as hotels run by providers
+     Each peer researcher recruited six participants                       contracted by the Home Office; accommodation
+     through their networks. The VOICES Network                            provided by charities; and staying with family
+     and the British Red Cross Hackney Destitution                         or friends. Some of the participants interviewed
+     Resource Centreviii aided some peer researchers                       were destitute and homeless. Careful attention
+     with this. In total, peer researchers interviewed 30                  was paid to ensuring diversity in accommodation
+     people currently seeking asylum in England about                      types represented in the sample, to improve
+     their digital access and access to healthcare.                        understanding of the impact this had on digital
+                                                                           access.
+     Participants were all over 18 years old and were
+     waiting for a decision on their asylum claim when
+     the fieldwork took place. Nine participants were
+     between 18 and 35 years old, 19 were between
+     36 and 55, and two were over 55. A total of 17
+     participants identified as men and 13 as women.
+
+
+
+
+     vi
+            The VOICES Network is a nationwide programme supported by the British Red Cross which provides people with refugee and
+            asylum-seeking backgrounds with a platform to share the challenges they face and raise those issues with decision-makers.
+     vii
+            People currently seeking asylum legally cannot work so could not be paid. Therefore, it was decided that peer researchers
+            in this project needed to already hold refugee status so that they could be paid for their work.
+     viii
+            Hackney Destitution Resource Centre is a service for refugees and people seeking asylum in London provided by
+            the British Red Cross.
+37   Offline and isolated: The impact of digital exclusion on access to healthcare for people seeking asylum in England British Red Cross
+
+
+
+
+     Data collection and analysis
+     Semi-structured interviews were used for this                      literature on healthcare and digital exclusion for
+     research, as they allowed for common themes to                     people seeking asylum to identify key thematic
+     be identified, while retaining flexibility during the              areas to explore. These themes related to
+     interview. This flexibility allowed peer researchers               awareness of healthcare needs, healthcare-
+     and interviewees to establish a comfortable                        seeking behaviours and healthcare provision.
+     discussion flow, encouraging in-depth exploration                  Following this, the research process consisted
+     of experiences. To inform the design of the                        of three key phases: training and co-design,
+     interview guide, Demsoc reviewed relevant                          data collection and analysis.
+
+
+
+           STAGE 1: Training and co-design workshop with peer researchers (June 2022)
+
+           The research team at Demsoc facilitated an in-person workshop over one and a half days,
+           attended

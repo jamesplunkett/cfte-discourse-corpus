@@ -1,0 +1,2271 @@
+Clean Power 2030
+Action Plan:
+A new era of
+clean electricity
+
+
+
+
+December 2024
+© Crown copyright 2024
+This publication is licensed under the terms of the Open Government
+Licence v3.0 except where otherwise stated. To view this licence, visit
+nationalarchives.gov.uk/doc/open-government-licence/version/3 or write to
+the Information Policy Team, The National Archives, Kew, London TW9 4DU,
+or email: psi@nationalarchives.gsi.gov.uk. Where we have identified
+any third-party copyright information you will need to obtain permission
+from the copyright holders concerned. This publication is available from:
+www.gov.uk/desnz
+If you need a version of this document in a more accessible format, please
+email alt.formats@energysecurity.gov.uk. Please tell us what format you
+need. It will help us if you say what assistive technology you use.
+Any enquiries regarding this publication should be sent to us at
+CleanPower2030@energysecurity.gov.uk
+Clean Power 2030 Action Plan
+
+
+
+
+Table of Contents
+Summary10
+Why Clean Power by 2030?                                                         17
+         Protecting energy consumers for good                                    21
+         Ensuring energy security                                               23
+Our pathway to 2030                                                             25
+   Defining the Clean Power target                                              25
+   What a Clean Power system will look like                                     28
+   Delivering Clean Power 2030                                                  35
+   The role of a clean power system in reaching net zero by 2050                38
+         Integrating clean power and the natural environment                     41
+         Supporting businesses and promoting growth                             43
+         How Clean Power 2030 will transform our energy system                  45
+         What Clean Power means for local places                                47
+Removing roadblocks: lowering barriers to investment, development and deployment 49
+Planning and consenting                                                         50
+Electricity Networks and connections                                            62
+         Great British Energy                                                   70
+Renewable and nuclear project delivery                                           71
+Reforming our electricity markets                                               85
+Short‑duration flexibility                                                      93
+Long‑duration flexibility                                                      108
+Supply chains and workforce                                                     119
+Taking us to 2030: Our approach to delivery                                    130
+   Leveraging the UK’s industrial expertise                                     131
+
+
+
+                                                                                 3
+                                                                 Clean Power 2030 Action Plan
+
+
+
+
+    Tracking and supporting delivery of the system as a whole                             131
+    Taking a data driven approach                                                        132
+    An industry forum for system-level supply chain and workforce planning               132
+    The key role of the Devolved Governments                                             134
+    Role of power sector actors                                                          135
+
+
+
+
+4
+Clean Power 2030 Action Plan
+
+
+
+
+List of Abbreviations
+
+
+
+
+AGR          Advanced Gas-cooled Reactor
+BECCS        Bioenergy with Carbon Capture and Storage
+CB           Carbon Budget
+CCUS         Carbon Capture Usage and Storage
+CfD          Contracts for Difference
+CHP          Combined Heat and Power
+CM           Capacity Market
+DESNZ        Department for Energy Security and Net Zero
+DPA          Dispatchable Power Agreement
+DSR          Demand Side Response
+DNOs         Distribution Network Operators
+EEP          Energy and Emissions projections
+H2P          Hydrogen to Power
+H2PBM        Hydrogen to Power Business Model
+gCO2e/kWh    Grams of carbon dioxide equivalent per kilowatt-hour of electricity
+GBE          Great British Energy
+GDP          Gross Domestic Product
+GW           Gigawatt
+LAES         Liquid Air Energy Storage
+LDES         Long‑duration Electricity Storage
+MHHS         Market-wide Half Hourly Settlement
+MoD          Ministry of Defence
+MW           Megawatt
+NESO         National Energy System Operator
+NSIP         Nationally Significant Infrastructure Projects
+NSTA         North Sea Transition Authority
+OBR          Office for Budget Responsibility
+Ofgem        Office of Gas and Electricity Markets
+REMA         Review of Electricity Market Arrangements
+SSEP         Strategic Spatial Energy Plan
+TNUoS        Transmission Network Use of System
+
+
+
+                                                                                   5
+                                                                 Clean Power 2030 Action Plan
+
+
+
+
+                                                  Foreword from
+                                                  the Secretary of
+                                                  State
+
+
+
+
+    We will usher in a new era of clean electricity for our country, with our
+    plan to deliver the most ambitious reforms to our energy system in
+    generations.
+
+
+
+Since Russia’s invasion of Ukraine, Britain has   The age of clean electricity is about
+experienced a devastating cost of living crisis   harnessing the power of Britain’s natural
+caused by our exposure to volatile fossil fuel    resources so we can protect working people
+markets. Every family and business in the         from the ravages of global energy markets.
+country has paid the price and we remain          This plan will provide the foundation for the
+exposed to future energy shocks. In an            UK to build an energy system that can bring
+increasingly unstable world, our dependence       down bills for households and businesses for
+on fossil fuels leaves us deeply vulnerable as    good. And it is also about creating the sort
+a country – and that is true no matter where      of country that we know people want to see
+they come from.                                   - reindustrialising our heartlands with good
+                                                  jobs and tackling the climate crisis.
+But there is a solution: by sprinting to
+clean, homegrown energy, we can take              This plan sets out how the government
+back control from the dictators and the           will work with the clean power sector,
+petrostates. That is why the Prime Minister       including industry, trade unions, investors,
+has put delivering clean power by 2030            policy makers and others to achieve our
+at the heart of one of his five missions and      clean power goal. 2030 is just six years
+Plan for Change.                                  away, and we are under no illusions
+
+
+
+
+6
+Clean Power 2030 Action Plan
+
+
+
+
+about the scale of the task ahead, but          Ultimately, we need to move fast and build
+mission-driven government is about acting       things to deliver the once-in-a-generation
+with urgency and determination to rise to the   upgrade of our energy infrastructure Britain
+challenges we face.                             needs. In our first five months, we’ve already
+                                                lifted the onshore wind ban, established
+That is why, in my first week in office, I      Great British Energy, consented almost
+appointed Chris Stark as Head of Clean          2 GW of solar, delivered a record-breaking
+Power 2030 in my department, leading            renewables auction, and kickstarted our
+a new mission control to drive progress         carbon capture and hydrogen industries.
+towards our target. As a first step we          This is the speed at which we will
+commissioned the National Energy System         continue to work.
+Operator (NESO) to provide independent,
+expert advice on delivering clean power by      As the Prime Minister has made clear, clean
+2030. Their advice, published earlier this      power is an urgent priority for our country.
+year, showed that we can achieve our goal,      The clean power sprint is the national
+protecting consumers and delivering a more      security, economic security, and climate
+secure energy system.                           justice fight of our time - and this plan gives
+                                                us the tools we need to win this fight for the
+This plan builds on that advice, setting out    British people.
+the government’s view of the pathway to
+2030 and the steps needed to get there.         Foreword by the Rt Hon Ed Miliband MP
+                                                Secretary of State for Energy
+                                                Security and Net Zero
+
+
+
+
+                                                                                                  7
+                                                                Clean Power 2030 Action Plan
+
+
+
+
+                                                 Foreword from
+                                                 the Head of
+                                                 Clean Power
+                                                 2030
+
+
+
+    Cleaning up our power system has long been understood as central
+    to decarbonising the whole economy. With a clean electricity supply,
+    the electrification of heat, transport and industry open up as routes
+    to net zero. But the wider benefits of clean power have also become
+    clearer. In Britain, we have pioneered policies to grow renewable
+    industries, attract investment and deploy clean energy technologies at
+    a scale that was once thought impossible. There is now a route to more
+    stable energy bills for households and businesses, as they increasingly
+    go electric. We have also experienced the harsh repercussions of
+    Britain’s over-reliance on fossil fuels, which left us badly exposed
+    to the cost of globally traded oil and gas in the wake of recent
+    global insecurity.
+
+
+
+Achieving clean power is now a broader           greater urgency. Britain has some of the
+goal, key to a growing economy, our national     world’s greatest clean energy resources, but
+security and improving our standards of          we have planning and consenting processes
+living. We should be in a hurry to achieve it.   that are far too slow to build the infrastructure
+                                                 needed to exploit them. That must change.
+This year, Britain closed its final coal-fired
+power station, completing a successful           NESO’s recent analysis shows the pipeline
+transition from the most polluting energy        of projects needed for clean power by 2030.
+source. Clean power by 2030 is our next          Their pragmatic advice is that security of
+milestone, but it requires us to act with much   power supply can be provided if we maintain
+
+8
+Clean Power 2030 Action Plan
+
+
+
+
+Britain’s fleet of gas power stations but        For the first time, we will have eyes on a
+reduce their use to no more than 5% of total     programme of clean power investment
+generation. That clarifies the task: build the   estimated to be around £40 billion per year
+grid that Britain needs, overturning decades     for the next 6 years. That visibility allows a
+of delay; install clean sources of power at      more active focus on removing the barriers
+a pace never previously achieved; identify       to its achievement, supporting greater
+the energy mix needed for the 2030 power         coordination of supply chains, with more
+system and reorder the connection queue          UK-based production, and ensuring there are
+to achieve it; develop a flexible system         trained workers to meet the requirements
+that can accommodate and store Britain’s         across the country. This is the real prize,
+renewable resources; deliver these benefits      ensuring we are ready to meet the growth
+to consumers, people, households, and            in electricity demand that we expect over
+businesses as swiftly as possible.               the 2030s and 40s.
+
+This requires a mission-focus – industry and     Britain’s clean power mission is now underway.
+government working in partnership at pace.
+The steps in this Action Plan will reform        Foreword by Chris Stark
+planning and consenting processes, contract      Head of Clean Power 2030
+new renewable power generation at the
+scale required, encourage long-duration
+energy storage and first-of-a-kind flexible
+clean capacity and open the path to
+clean power and new opportunities for
+consumers to save.
+
+
+
+
+                                                                                              9
+                                                                                             Clean Power 2030 Action Plan
+
+
+
+
+Summary
+
+
+
+
+         Clean Power by 2030 will herald a new era of clean energy
+         independence and tackle three major challenges: the need for a secure
+         and affordable energy supply, the creation of essential new energy
+         industries, supported by skilled workers in their thousands, the need
+         to reduce greenhouse gas emissions and limit our contribution to the
+         damaging effects of climate change. Clean power by 2030 is a sprint
+         towards these essential goals.
+
+
+
+We have accepted independent advice                                    The path to 2030
+from the National Energy System Operator
+(NESO), on the energy infrastructure required                          Successful delivery will require rapid
+to deliver Clean Power 2030. In a typical                              deployment of new clean energy capacity
+weather year, the 2030 power system will                               across the whole of the UK, reflecting the
+see clean sources produce at least as                                  shared renewable ambitions of the UK,
+much power as Great Britain consumes                                   Scottish and Welsh Governments. In this plan,
+in total over the whole year, and at least                             we are accepting government’s central role
+95% of Great Britain’s generation; reducing                            in steering the creation of this new energy
+the carbon intensity of our generation                                 system, setting our expectations for the 2030
+from 171gCO2e/kWh in 20231 to well below                               capacities of key technologies at national
+50gCO2e/kWh in 2030.                                                   and regional level.
+
+                                                                       We have high ambition. That means
+                                                                       43-50 GW of offshore wind, 27-29 GW
+                                                                       of onshore wind, and 45-47 GW of solar
+                                                                       power, significantly reducing our fossil-fuel
+                                                                       dependency. These will be complemented
+                                                                       by flexible capacity, including 23-27 GW of
+
+1
+    Department for Energy Security and Net Zero (DESNZ) (2024), ‘Digest of UK Energy Statistics (DUKES) 2024’ (viewed in December 2024).
+
+10
+Clean Power 2030 Action Plan
+
+
+
+
+battery capacity, 4-6 GW of long-duration                               The new industries and employment
+energy storage, and development of                                      opportunities created by the huge
+flexibility technologies including gas                                  investment ahead will also ensure there are
+carbon capture utilisation & storage,                                   lasting economic benefits from clean power
+hydrogen, and substantial opportunity for                               throughout the country.
+consumer-led flexibility2.
+                                                                        Delivering Clean Power 2030 also paves the
+In line with the NESO advice, this new                                  way to decarbonising the wider economy
+capacity must be underpinned by the                                     by 2050 as we pursue the electrification of
+rapid delivery of 80 network and enabling                               heat in buildings, transport, and industry. By
+infrastructure projects, most of which are                              2050, annual electricity demand is likely to at
+already at an advanced stage of planning                                least double. Clean power by 2030 prepares
+and development.                                                        us for the rapid growth in power demand
+                                                                        expected over the 2030s and 40s.4
+Over the period to 2030, security of supply
+will be protected with the maintenance                                  Actions we are taking to
+of an expected 35 GW of unabated gas
+reserve capacity.                                                       accelerate delivery
+                                                                        To hold to our path to 2030, we know
+Growing our clean energy system in this way
+                                                                        that the government must take radical
+will see once-in-a-generation levels of energy
+                                                                        action, quickly. This document sets out our
+investment – an estimated £40 billion3 on
+                                                                        first major steps towards clean power, in
+average per year between 2025-2030,
+                                                                        partnership with the Scottish and Welsh
+spreading the economic benefits of clean
+                                                                        Governments, industry and the public:
+energy investment throughout the UK with
+the collaboration of the Scottish and Welsh                             Electricity Networks and connections
+Governments. These investments will protect
+electricity consumers from volatile gas prices                          We need to reform the grid connections
+and be the foundation of a UK energy system                             process and reduce the queue to connect,
+that can bring down consumer bills for good.                            working with NESO and Ofgem to provide
+Every choice we make will be scrutinised to                             a framework through which NESO can
+maximise the impact it can have in reducing                             work with Transmission Owners (TOs) and
+consumer bills.                                                         Distribution Network Operators (DNOs) to
+                                                                        prioritise projects needed for 2030, while
+                                                                        maintain a robust pipeline beyond 2030.
+                                                                        Around twice as much new transmission
+                                                                        network infrastructure will be needed in the
+                                                                        nation’s grid by 2030 as has been built in
+                                                                        the past decade5.
+
+2
+  These voluntary offers of flexibility by energy consumers (whether households or industries) can also be referred to as demand side
+response (DSR) or demand flexibility.
+3
+  Undiscounted, 2024 prices. This includes £30bn investment in generation assets, and £10bn investment in transmission network assets.
+See the Technical Annex for more detail on how this was calculated.
+4
+  Department for Business, Energy & Industrial Strategy (BEIS) (2022), ‘Electricity networks strategic framework, Appendix 1 – Electricity
+Networks Modelling’ (viewed in December 2024).
+5
+  National Energy System Operator (NESO) (2024), ‘Clean Power 2030’ (viewed in December 2024).
+
+                                                                                                                                             11
+                                                                Clean Power 2030 Action Plan
+
+
+
+Regulatory reform will ensure Clean Power        Planning and consenting
+2030 is better integrated into planning and      With a prioritised grid queue, we can signal
+decision making, so investment can be            key projects for clean power and speed up
+made ahead of need and the time taken to         planning and consenting processes across
+build and deliver network projects can be        Britain. We will ensure communities directly
+reduced in line with 2030 requirements. This     benefit from hosting new clean energy
+includes working with Ofgem to explore the       infrastructure. We know that the majority
+appropriateness of tightening the incentives     of 2030 clean power projects are already
+and penalties on electricity transmission        in the pipeline, and so there is therefore a
+owners and distribution network operators        major opportunity in rewiring the planning
+to drive the acceleration of network delivery.   system and unblocking bottlenecks to ensure
+The Scottish and Welsh Governments               projects can receive timely decisions so they
+are considering how their planning and           can get building.
+consenting regimes will also integrate with
+Clean Power 2030.                                We will do this first by upgrading the planning
+                                                 system itself, equipping organisations with
+An improved planning and consenting              the flexibility they need to manage the
+environment will accelerate the expansion        increased caseload it faces. This includes
+and upgrade of transmission and distribution     workforce reform and development as well
+networks. We will consult on expanding           as a commitment to reviewing resourcing
+planning consent exemptions to include           within the system.
+low-voltage connections and upgrades
+in England, and engage with MHCLG on             Next, we will ensure the system can
+opportunities to provide further flexibilities   prioritise 2030-critical projects. We will
+for the consenting of electrical substations.    make 2030 a core priority in updated
+It is essential that we engage effectively and   planning policy vehicles and guidance.
+thoroughly with communities that will host       We have brought onshore wind back in
+new transmission network infrastructure,         to the Nationally Significant Infrastructure
+so they can be a part of the change to our       Project (NSIP) regime. We will bring
+system and benefit from it.                      forward a Planning and Infrastructure Bill
+                                                 with measures to streamline the delivery
+The Scottish Government will shortly             of critical infrastructure in the planning
+consult on the refresh of its Good Practice      process, and convene community, nature,
+Principles for community benefits for            and industry groups on complex projects to
+onshore and offshore net zero energy             stress-test them prior to application. In line
+infrastructure. The government’s view is         with Lord Banner’s recommendations, we
+that communities that host clean energy          will also progress work exploring changes
+infrastructure should benefit from it. As a      to the legal challenge process for major
+first step, we will publish guidance to          infrastructure projects.
+increase the quantum and consistency of
+Community Funds and support the launch of        We will ensure that a reformed planning
+industry public communications campaigns         system enhances the restoration of nature.
+to encourage public awareness on the             We will do this by delivering the Marine
+importance of networks infrastructure in         Recovery Fund for Offshore Wind and are
+supporting net zero.                             considering strategic mitigation approaches
+                                                 for onshore infrastructure in England. The UK
+                                                 government and the Scottish Government
+
+
+
+12
+Clean Power 2030 Action Plan
+
+
+
+are also working together to establish            to relax eligibility criteria for fixed-bottom
+a similar Marine Recovery Fund for                offshore wind projects so projects that have
+projects in Scotland.                             yet to obtain full planning consents can
+                                                  participate. We will consult on these changes
+Devolved administrations are taking               ahead of Allocation Round 7.
+positive steps towards speeding up energy
+infrastructure planning and consenting too.       We will leverage Great British Energy, and
+In Wales, the Infrastructure (Wales) Act 2024     wider policy measures to support local
+sets out the new consenting process for           and community-led renewable capacity,
+significant infrastructure projects, replacing    including for homes, businesses, public
+multiple consenting processes in Wales            buildings and land, and shared spaces.
+with a single process. In Scotland, work is       Great British Energy will provide support to
+underway to secure the pipeline of future         deliver the Local Power Plan, putting local
+planners and increase skills and capacity         authorities and communities at the heart
+within planning authorities. We are working       of restructuring our energy economy. It will
+closely with the Scottish Government              also align with NESO’s publications and the
+on reform to deliver a streamlined and            government’s response to identify locations
+efficient legislative framework for electricity   for new generation projects on private
+infrastructure consenting.                        land and undertake development on public
+                                                  land, unlocking scope for generation on
+Renewable and nuclear project delivery            government estates.
+Addressing blockages to networks,
+connections and planning progress will            Solar panels are already an eligible measure
+significantly help us deliver the renewable       in existing programmes like the Warm Homes
+capacity we need for 2030. But there are          Local Grant and Warm Homes Social Housing
+specific issues to address.                       Fund, and we will provide further details on
+                                                  how else solar could be supported in the
+The Contracts for Difference allocation           Warm Homes Plan after the second phase
+process needs to meet our 2030 ambitions          of the Spending Review. We will also assess
+and put an end to the stop-start failures         the potential to drive the construction of solar
+of recent years. We need high levels of           canopies on outdoor carparks through a call
+renewables to protect consumers and               for evidence next year.
+they need to be secured at the best
+price. Offshore wind has a particularly      We are also committed to nuclear, including
+important role as the backbone of the        the lifetimes of existing nuclear projects
+clean power system.                          where possible, and the development
+                                             of emerging low carbon and renewable
+Following discussions with industry and      technologies that will play an important
+subject to further assessment, we are minded role beyond 2030, continuing to
+to implement a package of targeted reforms. recognise that the policy of the Scottish
+We will consider changes to the information  Government is not to support new nuclear
+the Secretary of State can use to inform     developments in Scotland.
+the final budget for fixed-bottom offshore
+wind, an auction schedule to improve         Electricity market reform
+transparency and predictability, and review  Reforming the electricity markets will support
+auction parameters, including our approach   clean power generation and networks.
+to the reference prices used to estimate the Reform is vital in ensuring our market
+budgetary impact of bids. To maximise the    arrangements are fit for the 2030s and
+competitive process, we are also minded      beyond. We must ensure that the market
+
+                                                                                               13
+                                                                                                 Clean Power 2030 Action Plan
+
+
+
+works in tandem with support schemes to                                   grid-scale batteries within the Environmental
+deliver the right investment and operational                              Permitting Regulations.
+signals and that any sector-specific barriers
+to deployment are addressed, to enable                                    We will consider financing options for retrofit
+the huge volume of deployment that will                                   works, including batteries, in the Warm
+underpin Clean Power 2030.                                                Homes Plan in England. We will consult to
+                                                                          remove external display requirements for
+A significant increase in short-duration                                  device meters from the Measuring Instrument
+flexibility of 29-35 GW6 across battery                                   regulations, and, in Summer 2025, we
+storage, consumer led flexibility and                                     will publish a consultation on consumer
+interconnection capacity from 2023                                        engagement, including on how to help
+levels will reduce the amount of more                                     coordinate and amplify accurate messaging
+costly generation and associated network                                  on consumer-led flexibility. We will also
+infrastructure that needs to be built, whilst                             consider reform on the Maximum Resale
+maintaining security of supply. Reforming the                             Price and will introduce new Guaranteed
+transmission network charging (Transmission                               Standards of Performance relating to smart
+Network Use of System (TNUoS) charges)                                    metering in 2025.
+is critical in order to enable the increased
+deployment of future generation.                                          We will respond to recent consultations on
+                                                                          Energy Smart Appliance interoperability, a
+The REMA Autumn Update outlines our                                       new licensing regime for service providers
+ambition to conclude the policy development                               for consumer-led flexibility and load
+phase of the REMA programme by around                                     controllers, and tariff data accessibility.
+mid-2025 and confirms that the timetable for                              These will be followed up with detailed
+REMA decisions will align with the timetable                              consultations on draft ‘first phase’ Energy
+for the next allocation round (AR7) for the                               Smart Appliance legislation, establishing
+Contracts for Difference (CfD) scheme in                                  minimum cyber security requirements for
+order to reduce uncertainty.                                              appliances in scope and a smart mandate
+                                                                          for heat pumps; draft consumer-led flexibility
+Short‑duration energy storage                                             service providers and load controller
+and flexibility                                                           regulations and licence conditions, and
+As we build an energy system reliant                                      measures to improve time of use tariff data
+increasingly on variable renewables,                                      accessibility. We will implement Capacity
+improving the flexibility of the wider                                    Market policy proposals, including permitted
+electricity system is key. A Low Carbon                                   augmentation of storage, adjustments to
+Flexibility Roadmap will be published next                                Extended Performance Testing Requirements
+year, with new actions to drive clean power                               and making 3-year Capacity Markets
+flexibility by 2030. We will introduce new                                agreements to low carbon technologies
+market reforms to provide batteries and                                   requiring no capital expenditure.
+consumer-led flexibility with appropriate
+and fair access to, and utilisation within,                               Long‑duration flexibility
+relevant markets, and we will consult on how                              We are projected to need 40-50 GW7 of
+grid-scale batteries could be referenced in                               dispatchable and long-duration flexible
+future planning reforms, and on including                                 capacity in 2030 to support our power
+
+6
+  See Table 1. This is the difference between the current capacity of batteries, interconnectors, and consumer-led flexibility, and capacities in
+2030 under the DESNZ ‘Clean Power Capacity Range’. Differences in total figures are due to rounding.
+7
+  The sum of with low carbon dispatchable power, unabated gas, and LDES capacities in Table 1, rounded to the nearest 5GW. Dispatchable
+technologies are ones which combust fuel to produce electricity and, by varying the rate at which fuel is burned, can respond to meet the
+needs of the grid with varying levels of flexibility.
+
+14
+Clean Power 2030 Action Plan
+
+
+
+system in extended periods of low                    green hydrogen, carbon capture, ports,
+renewable output. We are determined                  gigafactories, and green steel, while Great
+to drive the development of low carbon               British Energy will support the growth of
+long-duration flexibility, which presents a          clean power supply chains around the UK.
+substantial opportunity. We have announced
+Final Investment Decision for Net Zero               The clean power transition also needs a
+Teesside, the world’s first at scale gas power       skilled workforce, with thousands of new
+plant with carbon capture, and we are also           jobs throughout low carbon sectors. Details
+developing a Hydrogen to Power business              of the Clean Energy Skills Challenge have
+model which will de-risk investment and              been published alongside this Plan. The
+bring forward capacity. We also need to scale        Office for Clean Energy Jobs will work with
+up deployment of pump storage hydropower             the sector, trade unions and the devolved
+and foster further innovation in more nascent        governments to support regions transitioning
+long-duration storage technologies such as           from carbon-intensive industries to clean
+liquid air energy storage. The cap and floor         energy sectors, to ensure jobs are high
+scheme, which could open in Q2 2025, will            quality, with fair pay, favourable terms, and
+support investment in the sector. Unabated           good working conditions. This work includes
+gas will continue to play a back-up role             targeted interventions to reskill and upskill
+throughout the transition to clean power,            workers across the economy, supporting
+ensuring security of supply. This means that         access to training schemes, and promoting
+we will retain sufficient capacity until it can be   the opportunities of clean energy jobs so that
+safely replaced by low carbon technologies.          a lack of skilled workers does not become a
+                                                     bottleneck in the achievement of our Clean
+Supply chains and workforce                          Power ambition.
+Clean power by 2030 is a signal to investors         How we will work, as government and
+to locate in the UK and build strong domestic        with everyone involved, to deliver
+supply chains for key aspects of our clean
+power system. Actions to support and                 The Clean Power 2030 Unit will look across
+accelerate delivery will give developers             delivery of the key 2030 projects, working
+greater route-to-market certainty, but we will       to identify blockages and ensuring that the
+go further, including with the forthcoming           clean power programme stays on track.
+Industrial Strategy, which will include a sector
+                                                     To do this we will draw together a mix of
+plan for clean energy industries. We will
+                                                     skills and experience from government
+convene a new supply chains and workforce
+                                                     and the clean power sector, underpinned
+industry forum for key Clean Power 2030
+                                                     by an Advisory Commission of leading
+sectors, including trade unions, to develop a
+                                                     figures from across industry and academia.
+deep understanding of system-level supply
+                                                     The Unit will work closely with those
+chain and workforce planning needs for
+                                                     involved in practical delivery, including
+Clean Power 2030 delivery and devise
+                                                     the devolved governments, to cut through
+targeted collective actions to ensure they
+                                                     issues quickly and to build a comprehensive
+are met. The Clean Industry Bonus will
+                                                     view of the power infrastructure currently
+support manufacturing in coastal and energy
+                                                     in development.
+communities and cleaner, more sustainable
+supply chains, while increased transparency
+and predictability in future Contracts for
+Difference allocation rounds will support
+investment. The National Wealth Fund will
+focus at least £5.8 billion of its capital on
+
+                                                                                                   15
+                                                 Clean Power 2030 Action Plan
+
+
+
+This insight, coupled with a strong underlying
+data capability that will bring together data
+and insight from across government and the
+clean energy sector, will help understand
+what is likely to be delivered, by when, and
+quickly identify emerging challenges. This
+will help the Unit take rapid action wherever
+it is needed to ensure delivery.
+
+This Action Plan is our first major step
+towards Clean Power by 2030. The coming
+months and years will see a new programme
+of activity emerge, relying on the work of
+a wide range of businesses, many parts of
+government at central, regional and local
+level across England and the Devolved
+governments, the third sector, communities,
+and individuals.
+
+
+
+
+16
+Clean Power 2030 Action Plan
+
+
+
+
+Why Clean Power by 2030?
+
+
+
+
+Our whole way of life relies on our energy       in one direction: towards the clean power
+supply. But the world is changing, and           sources that have become the core of
+the way we have powered our nation for           modern energy systems.
+decades, built around oil, gas, and coal is no
+longer something we can take for granted.        A clean, affordable, and secure system is
+Millions of us have experienced hardship         a realistic prospect – and we must seize
+in recent years, as the dangers of relying       this opportunity. The National Energy System
+too much on oil and gas, in an increasingly      Operator has produced independent advice
+volatile world, have become all too clear.       which indicates what infrastructure we will
+                                                 require to deliver Clean Power 2030.
+The solution is clean homegrown power.
+The answer to some of the biggest                If we get this right, this is a huge
+challenges we face – building an energy          opportunity for our country. We can
+system that is affordable for the long term,     protect households and businesses from
+keeping our supply secure, and cutting our       price shocks, we can attract substantial
+emissions before it’s too late – now all point   amounts of investment and employment,
+
+                                                                                             17
+                                                                                            Clean Power 2030 Action Plan
+
+
+
+and we can set the stage for further growth                            However, we are also acting to raise the
+as we decarbonise our heat and transport                               level of ambition right across the system, as
+– while also building a path towards                                   well as taking action to deliver the industrial
+2050 and beyond.                                                       supply chains, and the skilled workforce,
+                                                                       that we need to build a vast amount of new
+We start with some sizeable advantages.                                infrastructure.
+As a nation we pioneered several of the
+renewable technologies that have become                                The energy consumer is at the very
+the low-cost workhorses of a modern energy                             heart of Clean Power 2030, because as
+system. We have an abundance of natural                                a government our core aim is making sure
+resources, and so the gradual decline of                               everyone has a reliable and affordable
+our oil and gas reserves can be more than                              energy supply, in a way that protects our
+offset by our substantial wind and solar                               environment and quality of life. We also want
+energy resource.                                                       everyone to have the benefit from the new
+                                                                       power sources and technology that can keep
+But to get this right we need to act – and                             bills down for good.
+act quickly – because 6 years is a short
+time in building energy infrastructure.                                This means a real change to how we
+We are not alone in wanting to rebuild our                             deliver as a government. We will now be
+energy system and are competing with                                   working with specific projects on the ground
+other countries for investment and to secure                           to understand their ongoing development in
+supply chains.                                                         detail, and we’ll be ready to do what it takes
+                                                                       to keep key investments on track. This also
+Many of the new investments that will                                  means we’ll be working across traditional
+be part of our 2030 power system have                                  department lines, and that we’ll be ready
+already started their journey and a core                               to adapt and learn as we go, developing
+focus of our work will be ensuring that an                             new actions wherever we need them to
+ambitious pipeline of new projects with                                support delivery.
+potential to be up and running by 2030 are
+successfully delivered.                                                Clean Power 2030 supports the wider
+                                                                       missions of this government, to make
+This plan therefore sets out practical                                 working people better off by delivering
+actions across every part of the power                                 economic growth for every part of our
+system, where we are determined to remove                              country. Clean power also contributes
+the blockages that have, for too long, added                           to improving health outcomes for
+cost and delay to the development process.                             the British people, including through
+These actions will accelerate delivery                                 reducing air pollution.
+in many of the core generation areas –
+removing barriers, untangling blockages,                               Clean Power 2030 will set in motion an
+and accelerating support. Some of our                                  age of electricity. A time where we have an
+priorities will not come as a surprise: we have                        abundance of clean, homegrown energy,
+to put an end to interminable delays in the                            backed by a host of British companies in
+system that mean it can take over a decade                             all four corners of the country. It’s about
+to develop and build renewables projects.                              fixing the foundations of our economy so
+We also need to reform the connections                                 we can protect businesses and families
+queue process, where the current queue                                 from increased energy bills resulting from
+adds up to 739 GW.8                                                    volatile global gas markets, give ourselves
+
+
+8
+    Including Demand. Correct as of end-October 2024. Connections data is published monthly by the Connections Delivery Board.
+
+18
+Clean Power 2030 Action Plan
+
+
+
+a secure energy supply for the long term,     This is the real story of Clean Power 2030;
+and create stable and well-paid new jobs      transforming the way this country invests in
+and growth in our manufacturing heartlands.   and builds its future.
+
+
+
+
+                                                                                             19
+                                                            Clean Power 2030 Action Plan
+
+
+
+            Impact of Clean Power 2030
+
+Consumers   CP2030 will protect and empower consumers by:
+            • Helping to shield consumers from international energy price spikes by
+              reducing our reliance on fossil fuels.
+            • Providing the foundation to build an energy system that can bring down
+              bills for households and businesses for good.
+            • Ensuring communities benefit from hosting new clean energy infrastructure.
+            • Developing more consumer-friendly digital products and services to
+              increase consumer understanding and control over their electricity
+              products, such as apps to manage smart appliances. By increasing the use
+              of digital technologies, consumers can choose to save money on their bills
+              by using appliances when electricity is cheaper or via automated systems
+              managing this on their behalf – for example charging their car overnight
+              and selling excess energy back to the grid, or programming their smart
+              electronic appliances such as dishwashers to complete their cycle within
+              cheaper timeslots.
+            • Increasing consumers’ ability to reduce their global footprint by making
+              green spending and lifestyle choices easier/the default.
+            • Increasing consumers’ energy independence through the rollout of rooftop
+              solar panels alongside domestic batteries, EV charging, heat pumps, and
+              other green technologies to cut down on the cost of bills and to flatten the
+              peak demand curve.
+            • Reducing our reliance on fossil fuels, which contribute to air pollution -
+              cleaner air will benefit both human health and wildlife.
+Business    CP2030 will provide stability for businesses and confidence for investors by:
+            • Accelerating the transition to clean energy sources to create a more stable
+              environment that helps create growth, minimises energy-price-led inflation
+              and also helps shield businesses from energy price spikes.
+            • Giving developers greater route-to-market certainty through a clear
+              national plan for our power system and reforming our planning and grid
+              connections processes, enabling developers to plan and mobilise the
+              supply chains and workforce they need to deliver new infrastructure,
+              unleashing £40 billion of investment per year.
+            • Maximising domestic opportunities for clean energy supply chains,
+              including mobilising investment into the clean power sector and through
+              the upcoming Industrial Strategy where clean energy industries are a
+              priority growth sector.
+            • Stimulating local economies through investment in innovative clean energy
+              projects and accompanying employment opportunities.
+Workers     CP2030 will help workers by:
+            • Playing a key part in supporting hundreds of thousands of jobs, as part of
+              the wider transition to net zero
+            • Stimulating skilled new jobs and economic opportunities across the
+              country, including our industrial heartlands.
+            • Boosting awareness of well-paid, high quality jobs in clean energy sectors,
+              in collaboration with the Office for Clean Energy Jobs
+
+20
+Protecting energy consumers
+for good
+
+The UK’s dependence on fossil fuels has left us vulnerable to
+unstable energy prices, a vulnerability that was exposed by Putin’s
+invasion of Ukraine and saw the electricity price cap increase by
+over £1,300 in a year, peaking at £2,0009. Government spent over
+£44 billion supporting energy bills between October 2022 and
+March 2024, the most ever provided to subsidise household bills
+in UK history10. By producing the clean energy we need at home
+and being more efficient in how we use it, we can boost our energy
+independence. This transition is the only way to protect businesses
+and families for good from increased energy bills resulting from
+volatile global gas markets.
+By accelerating the switch to domestic renewable electricity sources and
+accelerating the application of clean electricity to the wider energy system, we will
+be able to reduce our reliance on fossils fuels faster. This enhances energy security,
+making the UK less vulnerable to global market disruptions or geopolitical tensions
+that affect energy prices.
+
+
+9
+ Office of Gas and Electricity Markets (Ofgem) (2024), ‘Energy price cap (default tariff) policy’ (viewed in December 2024).
+ National Audit Office (NAO) (2024), ‘Report – Value for Money – Energy bills support: an update’ (viewed in December
+10
+
+2024).
+
+                                                                                                                               21
+     Central to delivering decarbonisation in the energy system is ensuring it benefits
+     consumers and businesses.
+
+     By building a diverse energy system, we can make the most of our abundant natural
+     resources to protect consumers from future price shocks. However, this mission
+     will not be delivered from Westminster alone – local communities, the clean power
+     sector (comprising industry, academia, and investors) and local government also
+     have a key role to play, and we will empower them to participate in and benefit from
+     decisions on local infrastructure.
+
+     We want to ensure that consumers are supported to make choices that benefit them,
+     which will help us deliver on our net zero ambitions.
+
+     Market reform and the rollout of flexible technologies will give consumers
+     greater control over their energy bills. For example, consumers might see the
+     impact of Clean Power by installing solar panels which give them greater energy
+     independence or having smart flexible technologies, such as electric vehicles or
+     heat pumps, which enables consumers to take advantage of cheaper tariffs at
+     different times of day.
+
+     The government’s Warm Homes Plan will provide help for people, including those
+     from fuel poor households, to live in better insulated homes with the ability to take
+     advantage of these new flexible home heating technologies.
+
+
+
+
+22
+Ensuring energy security
+When Putin cut off most gas supplies to Europe in 2022, energy
+prices for families and businesses in Great Britain increased
+dramatically, even though Russia provided only 4% of our gas
+imports11. Our dependence on globally traded gas for heating and
+electricity generation was the reason: so long as our energy supply
+can be weaponised by others, we will remain exposed to global
+supply shocks and price surges.
+In an era of heightened geopolitical risk, switching fossil fuelled generation for
+homegrown clean energy from renewables and other clean technologies offers us
+security that fossil fuels simply cannot provide.
+
+We understand that this is not always a like-for-like exchange. As we aim for
+clean power by 2030, it is crucial we complement renewables with flexible
+capacity to ensure we can deliver clean power no matter the weather. Historically,
+unabated fossil fuels have provided this flexibility, but that leaves us exposed to
+the rollercoaster of fossil fuel prices. This Action Plan sets out a pathway towards
+deploying low carbon flexible capacity technologies like long-duration electricity
+storage, power carbon capture, usage and storage (CCUS), and hydrogen to power,
+working alongside technologies such as nuclear generation, which provide round
+the clock reliable power.
+
+
+
+
+11
+     BEIS (2022), ‘Energy Trends special article – Energy imports from Russia’ (viewed in December 2024).
+
+                                                                                                            23
+     Our 2030 mission will grow the UK’s overall generation capacity and expand our
+     network infrastructure so that we can safely and securely meet changing demand
+     patterns in 2030 and beyond, driven by consumers’ greener choices through the
+     net zero transition. Taking account of this generational change in the UK’s energy
+     system, we are improving electricity market arrangements to ensure secure supply
+     in a clean system transition, as outlined in further detail in the REMA Autumn Update.
+
+     As we rapidly deploy new infrastructure, we will maintain high levels of resilience
+     and security – including to severe weather events which are expected to increase in
+     intensity and frequency as a result of climate change, and in managing threats to our
+     national security, such as cyber threats, as our energy system becomes increasingly
+     interconnected. The government has empowered the independent National Energy
+     System Operator with the responsibility to carry out resilience functions across the
+     electricity and gas systems and we will continue to work with industry, regulators
+     and other stakeholders to improve and maintain the resilience of old, new, and
+     future energy infrastructure.
+
+     Our energy system must meet demand while protecting families and businesses
+     from global supply shocks and volatile prices. That is what energy security means to
+     this government, and that is what this Clean Power Action Plan delivers.
+
+
+
+
+24
+Clean Power 2030 Action Plan
+
+
+
+
+Our pathway to 2030
+
+
+
+
+      Defining the Clean Power target
+      Clean Power means that by 2030, Great Britain will generate enough
+      clean power to meet our total annual electricity demand, backed up by
+      unabated gas supply to be used only when essential.
+
+
+
+In line with independent advice from the                           Carbon Budget 6 advice14. The figures below
+National Energy System Operator (NESO),                            visualise this target and set out the current
+our clean power target means transitioning                         generation mix.
+to an electricity system with the following
+characteristics in a typical weather year:                         To achieve the mission, we will aim to
+                                                                   deliver above this ambition where the
+•    Clean sources produce at least as                             system and consumer benefits align so that
+     much power as Great Britain consumes                          potential challenges in some areas of clean
+     in total, and;                                                power delivery can be compensated by
+                                                                   deployment elsewhere.
+•    Clean sources produce at least 95%12 of
+     Great Britain’s generation.                                   Delivering this target aligns with our
+                                                                   ambitious 2030 Nationally Determined
+We expect delivering a clean power system                          Contribution15 and will help us meet
+with these characteristics will make Great                         Carbon Budget 6.
+Britain a net exporter of electricity and will
+reduce the carbon intensity of electricity
+generation from 171gCO2e/kWh in 202313
+to well below 50gCO2e /kWh in 2030, well
+within the Climate Change Committee’s
+
+
+12
+   See the technical annex for more detail on the definition of 2030 Clean Power.
+13
+   DESNZ (2024), ‘DUKES’ (viewed in December 2024).
+14
+   Climate Change Committee (CCC) (2020), ‘The Sixth Carbon Budget’ (viewed in December 2024).
+15
+   BEIS (2022), ‘UK’s Nationally Determined Contribution’ (viewed in December 2024).
+
+                                                                                                             25
+                                                                               Clean Power 2030 Action Plan
+
+
+
+Metric 1a:                                                  Metric 1b:
+        Clean
+           Clean
+               sources
+                 sourcesproduce
+                          produce atat
+                                     least
+                                       least                          Clean
+                                                                        Clean
+                                                                            sources
+                                                                              sourcesproduce
+                                                                                       produce atat
+                                                                                                  least
+                                                                                                    least
+        asasmuch
+              muchpower
+                   power asasGreat
+                               Great
+                                   Britain
+                                      Britain                         95%
+                                                                        95%ofof
+                                                                              Great
+                                                                                Great
+                                                                                    Britain’s
+                                                                                      Britain’s
+        consumes
+           consumesinin
+                      total.
+                        total.                                        generation.
+                                                                        generation.
+
+                                     2030
+                                       2030                                                      2030
+                                                                                                   2030
+                 2023
+                   2023         Clean
+                                  Clean Power
+                                          Power                               2023
+                                                                                2023         Clean
+                                                                                               CleanPower
+                                                                                                     Power
+                 Clean sources produce at least                              Clean sources produce at least
+                 as much power as Great Britain                              95% of Great Britain’s
+                 consumes
+                 56%*
+                  56%*     in total. >100%
+                                       >100%                                 generation.
+                                                                              60%*
+                                                                               60%*               95%
+                                                                                                    95%
+                             2030                                                                     2030
+            2023          Clean Power                                       2023                   Clean Power
+ 4444
+    points
+      points
+           below
+             below
+                 target
+                   target                                       3535
+                                                                   points
+                                                                     points
+                                                                          below
+                                                                            below
+                                                                                target
+                                                                                  target
+
+                   56%*                   >100%                                60%*                      95%
+* This is the closest available official statistic to the clean power 2030 definition at the point of publication.
+This statisticEmissions
+               isEmissions
+                  for the UKintensity
+                              intensity
+                                    thanof of
+                                            well
+                                               well below
+                                                       below
+                                                          and50gCO2e/kWh
+                                                                50gCO2e/kWh    bythe
+                                                                                  by
+                                                                                   2030
+                                                                                     2030
+   COCO
+                             rather       Great   Britain     includes gas CHP in    denominator    and EfW in
+     2   2
+
+
+
+both the numerator (the proportion assumed to be from bioenergy) and denominator. Official statistics will be
+    44 at
+reviewed points    below
+               a future         allow us to accurately track delivery.35 points below target
+                           target
+                        date to
+                       2023
+                        2023                                                 2030
+                                                                              2030Clean
+                                                                                    Clean
+                                                                                        Power
+                                                                                          Power
+Metric 2:
+                                 171
+                                   171
+     CO2
+                   Emissions intensity of well below 50gCO2e/kWh
+                                                         <50
+                                                           <50   by 2030
+
+
+                          2023                                                2030 Clean Power
+         Low
+           Low                      High
+                                      High                           Low
+                                                                       Low                  High
+                                                                                              High
+                                  171
+         00                         350
+                                      350                             00                         350
+                                                                                                   350
+                                 gCO2/kWh
+                                   gCO2/kWh                          <50                       gCO2/kWh
+                                                                                                gCO2/kWh
+
+
+
+             Low                         High                           Low                          High
+             0                       350                                 0                         350
+                                   gCO2/kWh                                                      gCO2/kWh
+
+
+
+
+26
+Clean Power 2030 Action Plan
+
+
+
+Figure 1: Shares of electricity generated (GWh), 2023
+
+
+
+
+                                         17.0%                             13.9%
+
+
+
+
+                                                                                   4.7%
+
+
+
+
+                                                                                                  1.3%
+                                                                                   2.1%
+
+
+                                                                                                  1.0%
+
+  34.7%                                  11.7%                 11.2%               1.9%           0.6%
+
+
+           Coal                         Oil                      Gas                      Nuclear
+
+           Hydro
+                                        Onshore wind             Offshore wind            Solar
+           (natural flow)
+           Thermal
+                                        Other fuels              Energy storage
+           renewables
+Source: DESNZ (2024), ‘DUKES’
+Note: The shares of electricity generated are on a UK basis.
+
+
+
+
+                                                                                                         27
+                                                                                                                       Clean Power 2030 Action Plan
+
+
+
+What a Clean Power system will look like
+Whilst the expansion of renewables in the                                                  homegrown renewables means we will be
+power system has reduced the share of fossil                                               able to run our power system for increasing
+fuel generation to date – see figure 2 – all                                               periods on low carbon generation, with
+routes to a Clean Power system will require                                                renewables providing the vast majority of
+mass deployment of offshore wind, onshore                                                  generation, and nuclear continuing to deliver
+wind, and solar16. Securing affordable,17                                                  a backbone of vital firm low carbon power.
+
+Figure 2: Electricity generation mix (TWh), 2000-2023
+      450
+      400
+      350
+      300
+      250
+TWh
+      200
+       150
+       100
+        50
+          0
+              2000   2001   2002   2003   2004   2005   2006   2007   2008   2009   2010   2011   2012   2013   2014   2015   2016   2017   2018   2019   2020   2021   2022   2023
+
+                Coal                                       Oil                                       Gas                                           Nuclear
+
+                Hydro                                                                                                                              Shoreline
+                                                           Onshore Wind                              Offshore Wind
+                (natural flow)                                                                                                                     wave / tidal
+                                                           Thermal
+                Solar                                                                                Other fuels                                   Energy storage
+                                                           renewables
+
+Source: DESNZ (2024), ‘DUKES’
+Note: The generation mix is on a UK basis.
+
+
+
+
+16
+  NESO (2024), ‘Clean Power 2030’ (viewed in December 2024).
+17
+  BEIS (2023), ‘Electricity Generation Costs 2023’ (viewed in December 2024). The published evidence demonstrates that intermittent
+renewable electricity sources like offshore wind, onshore wind and solar PV are the cheapest sources of new electricity generation to build
+and operate.
+
+28
+Clean Power 2030 Action Plan
+
+
+
+However, there will be periods over the year,                          Whilst deploying of longer-duration
+mostly during winter and autumn, where                                 technologies will help reduce unabated gas
+weather conditions and higher electricity                              generation, we recognise the importance of
+demand mean our fleet of renewables and                                gas capacity to maintain security of supply.
+firm generation alone are not able to meet                             We will see a fundamental shift in the role
+electricity demand. Many of these periods                              and frequency of unabated gas generation,
+will only be for a few hours. These short                              moving from generating almost every day
+periods offer opportunities for flexible, low                          of the year, to an important backup to be
+carbon solutions to meet our needs.                                    used only when essential, with generation
+                                                                       decreasing as we move towards 2030 – see
+Where renewables alone are unable to meet                              figures 3-5. This is consistent with NESO’s
+demand for longer periods, we will enable                              view18 and aligns with the Climate Change
+a suite of technologies to be deployed                                 Committee’s advice19 that maintaining gas
+and maintained to provide longer-duration                              capacity to use as backup is consistent with a
+power capacity. This could be a combination                            fully decarbonised power system.
+of pumped hydro storage, first-of-a-kind
+low carbon dispatchable technologies like
+gas CCUS or hydrogen to power (H2P), or
+innovative technologies like liquid air energy
+storage (LAES).
+
+Figure 3: Modelled 7‑day hourly generation profile in 2030 in the NESO ‘Further Flex and
+Renewables’ Scenario (MW)
+     Winter                                                              Summer
+
+
+
+
+     Spring                                                              Autumn
+
+
+
+
+0h 24h 48h 72h 96h 120h 144h                                           0h 24h 48h 72h 96h 120h 144h
+ Mon Tue Wed Thur Fri Sat Sun                                           Mon Tue Wed Thur Fri Sat Sun
+
+             Firm                                     Weather-dependent                         Dispatchable
+
+             Unabated gas                             Flexibility
+Notes: Firm includes nuclear, hydro, CHP and waste. Weather‑dependent includes onshore wind,
+offshore wind and solar. Dispatchable includes biomass, pumped hydro, gas with CCS and hydrogen
+to power. Flexibility includes batteries and residential flexibility. Chart only shows when flexibility is
+discharging, not charging.
+Source: NESO (2024), ‘Clean Power 2030’
+
+
+18
+     NESO (2024), ‘Clean Power 2030’ (viewed in December 2024).
+19
+     CCC (2023), ‘Delivering a reliable decarbonised power system’ (viewed in December 2024).
+
+                                                                                                                  29
+                                                                            Clean Power 2030 Action Plan
+
+
+
+Figure 4: Modelled 7‑day hourly generation profile in 2030 in the NESO ‘New Dispatch’
+Scenario (MW)
+ Winter                                                    Summer
+
+
+
+
+ Spring                                                    Autumn
+
+
+
+
+0h 24h 48h 72h 96h 120h 144h                              0h 24h 48h 72h 96h 120h 144h
+ Mon Tue Wed Thur Fri Sat Sun                              Mon Tue Wed Thur Fri Sat Sun
+
+         Firm                              Weather-dependent                           Dispatchable
+
+         Unabated gas                      Flexibility
+Notes: Firm includes nuclear, hydro, CHP and waste. Weather‑dependent includes onshore wind, offshore wind
+and solar. Dispatchable includes biomass, pumped hydro, gas with CCS and hydrogen to power. Flexibility
+includes batteries and residential flexibility. Chart only shows when flexibility is discharging, not charging.
+Source: NESO (2024), ‘Clean Power 2030’
+
+Figure 5: Historical 7-day hourly generation profile in 2023 (MW)
+ Winter                                                    Summer
+
+
+
+
+ Spring                                                    Autumn
+
+
+
+
+0h 24h 48h 72h 96h 120h 144h                              0h 24h 48h 72h 96h 120h 144h
+ Mon Tue Wed Thur Fri Sat Sun                              Mon Tue Wed Thur Fri Sat Sun
+
+         Firm                              Weather-dependent                           Dispatchable
+
+         Unabated gas                      Flexibility
+Notes: Firm includes coal, nuclear, hydro, CHP and waste. Weather‑dependent includes wind. Dispatchable
+includes biomass, pumped hydro. Flexibility is not identified in the historical data. Wind and solar generation
+are underestimated because they exclude embedded generation and wind farms which do not have
+operational meters.
+Source: NESO (2024), ‘Clean Power 2030’
+
+30
+Clean Power 2030 Action Plan
+
+
+
+Therefore, the clean power scenarios in           Therefore, whilst the ‘Clean Power Capacity
+Table 1 include technologies that play a          Range’ provides a foundation to guide rapid
+range of key roles – variable generation          policy development and focus delivery,
+that is renewable, firm generation to meet        the scenarios developed now cannot be
+baseload demand, and dispatchable                 exhaustive or definitive, and it is only right
+generation and flexibility for periods of low     that some optionality is retained. In the first
+wind or sun, or higher electricity demand.        instance, this means:
+For each technology, Table 1 shows current
+installed capacity, alongside, NESO’s ‘Further    •   Government accepts the NESO advice
+Flex and Renewables’ scenario, and NESO’s             on the infrastructure required for 2030 –
+‘New Dispatch’ scenario.                              decisions are required now to ensure the
+                                                      grid needed for the system in 2030 can
+Using these scenarios, alongside an                   be put in place.
+assessment of maximum feasible deployment
+based on current knowledge of the project         •   Government sets ranges for deployment
+pipeline, we have developed a DESNZ                   of each technology by 2030 and will
+‘Clean Power Capacity Range’, which is a              maintain some optionality until more
+range of possible installed capacities for            clarity on which scenario is most likely
+each technology in 2030 – see Table 1.                is available. The ‘Clean Power Capacity
+This reflects that there is no singular path to       Range’ is provided in Table 1.
+achieving clean power, but instead, that there
+                                                  There may be technologies not included
+are a range of scenarios that could get us
+                                                  in these scenarios that could have a role
+there. Over time, there will be more clarity on
+                                                  in providing clean power to the system
+which scenarios are most likely, depending
+                                                  and we will continue to refine our view
+on the outcomes of negotiations and other
+                                                  on these. For example, biomethane is a
+contract-award processes, and through
+                                                  domestically-produced low carbon gas
+monitoring delivery of assets with long
+                                                  currently primarily used to decarbonise
+lead-times, such as the transmission network,
+                                                  heating. Biomethane can be used flexibly
+offshore wind, and nuclear. This new
+                                                  across many different end-uses – heat,
+information will allow the pathway to 2030 to
+                                                  power, industry, transport, agriculture, and
+be refined over time, enabled where needed
+                                                  hydrogen production – and it may also be
+through prioritising connections offers,
+                                                  able to contribute to low-carbon dispatchable
+helping to determine the precise capacity
+                                                  power generation.
+mix required to deliver Clean Power 2030.
+
+
+
+
+                                                                                                31
+                                                                                                      Clean Power 2030 Action Plan
+
+
+
+Table 1: Installed capacity in 2030 in the NESO ‘Further Flex and Renewables’ and
+‘New Dispatch’ scenarios, and the DESNZ ‘Clean Power Capacity Range’, compared to
+current installed capacity (GW)
+
+ Technology                                   Current                     NESO                       NESO ‘New                  DESNZ
+                                              installed                   ‘Further                   Dispatch’                  ‘Clean Power
+                                              capacity20                  Flex and                   Scenario                   Capacity
+                                                                          Renewables’                                           Range’21
+                                                                          Scenario
+ Variable
+ Offshore wind                                14.8                        51                         43                         43 – 50
+ Onshore wind                                 14.2                        27                         27                         27 – 29
+ Solar                                        16.6                        47                         47                         45 – 47
+ Firm
+ Nuclear                                      5.9                         4                          4                          3–4
+ Dispatchable
+ Low Carbon
+                                              4.3                         4                          7                          223 – 7
+ Dispatchable Power22
+ Unabated gas                                 35.6                        35                         35                         3524
+ Flexible
+ LDES                                         2.9                         8                          5                          4–6
+ Batteries                                    4.5                         27                         23                         23 – 27
+ Interconnectors                              9.8                         12                         12                         12 – 14
+ Consumer-led flexibility25                   2.5                         12                         10                         10 – 12
+
+
+
+
+20
+    Latest publicly available data for Great Britain at the point of publication. The data source for renewables is DESNZ (2024), ‘Energy Trends 6.1’, Q2
+2024 data. The data source for nuclear, unabated gas, and LDES is DESNZ (2024), ‘DUKES 5.12’, 2023 data. The data source for consumer-
+led flexibility is NESO (2024), ‘Clean Power 2030 Table 2’, 2023 data. The data source for batteries is Modo Energy (2024),
+‘Indices & Benchmarks’, Q4 2024 data. The data source for interconnectors is Ofgem (2024), ‘Interconnectors’, 2024 data. Low carbon
+dispatchable power includes biomass, power BECCS, gas CCUS and hydrogen to power. The data source for biomass/ power BECCS is
+NESO (2024), ‘Clean Power 2030 Table 2’, 2023 data. Gas CCUS & hydrogen are new technologies so there is no installed capacity at the
+point of publication.
+21
+   In addition to the two NESO scenarios, these ranges have been informed by internal modelling and an assessment of maximum feasible
+deployment based on current knowledge of the project pipeline. Therefore, the range differs from the range of the two NESO scenarios in
+some instances. However, for solar, there is scope to exceed the 47GW upper limit, subject to system need, noting for example the potential
+of rooftop solar to boost deployment – see Connections Annex for further details.
+22
+    Dispatchable technologies are ones which combust fuel to produce electricity and, by varying the rate at which fuel is burned, can
+respond to meet the needs of the grid with varying levels of flexibility. This category includes biomass, power BECCS, gas CCUS and
+hydrogen.
+23
+    The low end of the range represents the minimum capacity we expect to have in 2030. There is uncertainty on the amount of biomass
+capacity that will be on the system in 2030 with some existing support arrangements ending from 2027 onwards. HMG is considering the
+position on potential future support arrangements, but no decisions have yet been taken.
+24
+    While delivering its Clean Power ambition for 2030, the government’s aim is to ensure there will be sufficient flexible capacity on the
+system to meet security of supply. This includes retaining existing unabated gas capacity.
+25
+    Excluding storage heaters.
+
+32
+Clean Power 2030 Action Plan
+
+
+
+Figure 6: Installed capacity in 2030 in the NESO ‘Further Flex and Renewables’ and ‘New
+Dispatch’ scenarios, compared to current installed capacity (GW)
+     250
+
+
+
+     200
+
+
+
+     150
+
+GW
+
+     100
+
+
+
+      50
+
+
+
+       0
+                  Current installed               NESO ‘Further Flex      NESO ‘New
+                      capacity                     and Renewables’         Dispatch’
+                                                       Scenario            Scenario
+
+
+             Offshore wind                   Onshore wind         Solar        Nuclear
+
+             Low Carbon
+                                             Unabated gas         LDES         Batteries
+             Dispatchable Power
+                                             Consumer-led
+             Interconnectors
+                                             flexibility
+
+Note: Numbers for this visual can be found in Table 1
+Source: Table 1 and NESO (2024), ‘Clean Power 2030’
+
+
+
+
+                                                                                         33
+                                                                    Clean Power 2030 Action Plan
+
+
+
+Figure 7: Generation in 2030 in the NESO ‘Further Flex and Renewables’ and ‘New
+Dispatch’ scenarios, compared to current generation (TWh)
+      400
+
+      350
+
+      300
+
+      250
+
+TWh   200
+
+      150
+
+      100
+
+       50
+
+       0
+        Current generation (2023)          NESO ‘Further Flex and       NESO ‘New Dispatch’
+                                            Renewables’ scenario             scenario
+                                          Low carbon
+            Gas                                                         Other fossil
+                                          dipatchable power
+
+            Nuclear                       Onshore Wind                  Offshore Wind
+
+            Solar                         Other renewables
+
+Source: NESO (2024), ‘Clean Power 2030’
+
+
+
+
+34
+   Clean Power 2030 Action Plan
+
+
+
+   Figure 8: Changes in consumer electricity demand (TWh annual demand, GW peak
+   demand), 2023‑ 2030
+                    300
+                                                                                                          80
+
+
+
+
+TWh Annual Demand
+                    200                                                                                   60
+
+
+
+
+                                                                                                               GW Peak Demand
+                                                                                                          40
+
+                    100
+
+                                                                                                          20
+
+
+
+
+                     0                                                                                    0
+                             2023        Residential    I&C growth       Transport          2030
+                                          reduction                        growth
+
+                          Total Road Transport                       Total Residential
+
+                          Total Industrial and Commercial            Peak demand
+
+
+   Note: Peak demand is Average Cold Spell (ACS) peak demand. Peak demand is after smart charging and heat
+   flexibility that occur daily, but does not include V2G and DSR that are less frequently used in the modelling.
+   Source: NESO (2024), ‘Clean Power 2030’
+
+   Delivering Clean Power 2030                                Delivering new capacity for 2030 could be
+                                                              more challenging for some technologies
+   Delivering capacity that aligns with the ‘Clean            with longer lead-times. Clean Power
+   Power Capacity Range’ in Table 1 requires                  2030 capacities are most stretching for
+   deployment at a very significant scale and                 hydrogen to power and power bioenergy
+   pace, which can only be delivered by taking                with carbon capture and storage (BECCS),
+   rapid action to unblock delivery challenges.               due to limited availability of transport and
+   For most technologies, meeting the ‘Clean                  storage infrastructure for hydrogen and CO2
+   Power Capacity Range’ is achievable through                respectively. The amount of overall capacity
+   delivering and accelerating projects already               required also depends heavily on peak
+   in the pipeline. Still, these technologies                 demand, which is driven by consumer uptake
+   require significant policy action to unblock               of technologies such as electric vehicles and
+   barriers to ensure timely delivery.                        heat pumps, usage patterns, and levels of
+                                                              consumer-led flexibility.
+
+
+                                                                                                                35
+                                                                                            Clean Power 2030 Action Plan
+
+
+
+To increase our chances of delivery, the                              •     Strategic Spatial Energy Plan: Our
+‘Clean Power Capacity Range’ provides                                       2030 capacity range is a key input to
+a foundation to prioritise the most critical                                the development of this Plan, forming
+infrastructure to meet Clean Power 2030,                                    its baseline. The SSEP will build from
+which we know will be key to supporting                                     the 2030 capacity range to offer a
+further progress into the 2030s:                                            longer-term spatial plan for the energy
+                                                                            system beyond 2030. This will help to
+•    Connections: Fundamental reform of                                     ensure strategic coherence between
+     the connections process is urgently                                    short-term action to deliver 2030 Clean
+     needed to operationalise Clean Power                                   Power and longer-term spatial planning,
+     2030 and ensure the electricity system                                 to enable long-term decarbonisation and
+     meets longer-term strategic needs. Our                                 energy security.
+     capacity range provides a framework
+     for NESO to work with Transmission                               •     Planning: Accelerating clean
+     Owners and Distribution Network                                        infrastructure projects through the
+     Operators to prioritise connection offers                              planning system is critical to achieving
+     for strategically aligned projects that                                our goal and unleashing investment
+     can demonstrate they have the means                                    to support the Prime Minister’s Growth
+     to deliver. To enable NESO to deliver                                  Mission. Our capacity range will ensure
+     efficient reform, we have set out regional                             that planners and statutory consultees at
+     breakdowns of our capacity range for                                   the national and local level have a clear
+     onshore wind, solar, and batteries –                                   sense of which projects to prioritise for
+     providing clarity to developers, investors                             consideration and, where appropriate,
+     and network operators on what to                                       fast-track through the process to
+     connect, where. To continue progressing                                enable decisions on consent to be
+     infrastructure required beyond 2030,                                   taken sooner27. See the ‘Planning and
+     our Connections Annex also sets out                                    consenting for new energy infrastructure’
+     technology capacity ranges that NESO                                   section for more detail.
+     proposes to use as an indication of what
+     is required on the system by 2035, to                            •     Visibility to industry and investors: As a
+     guide new connection offers until the                                  challenging goal, delivery of Clean Power
+     Strategic Spatial Energy Plan is published                             2030 will only be possible if there is a
+     in 2026. This will provide a 10-year                                   clear understanding across the sector
+     horizon for connection agreements.                                     of what needs to be achieved, and if we
+     These ranges are mostly derived                                        offer to investors a clear prospectus of
+     from NESO’s net zero-aligned Future                                    the opportunities.
+     Energy Scenarios (FES), with a bespoke
+     approach26 proposed for onshore wind
+     and unabated gas. See the ‘Networks
+     and Connections’ section for more detail.
+
+
+
+
+26
+   We are proposing a bespoke approach for onshore wind because the FES projections are based on assumed ONW growth rates in
+England and Wales which pre-date the decision taken by Secretary of State in July to remove the de-facto onshore wind ban. As a result,
+we have increased the capacity range for onshore wind to 2035 – see Connections Annex for further detail.
+27
+   Final decisions on planning consent remain subject to meeting necessary planning and other regulatory approvals.
+
+36
+    Clean Power 2030 Action Plan
+
+
+
+    Cost and consumer impacts of                                          This broadly aligns with NESO’s investment
+                                                                          estimate – see figure 9. In addition, by
+    Clean Power 2030                                                      transforming the way we generate electricity,
+    The level of deployment set out in Table 1                            we will build a power system that is not just
+    will require substantial investment across                            cleaner, but importantly less reliant on fossil
+    the country, an estimated £40 billion28 on                            fuels, thereby reducing our exposure to
+    average per year between 2025-2030,                                   volatile gas prices.
+    much of which will be private investment.
+
+    Figure 9: Average annual investment in the NESO ‘Further Flex and Renewables’ and
+    ‘New Dispatch’ scenarios, 2025‑2030, £ billions, 2024 prices, undiscounted
+                                  50
+
+
+
+
+£bn (2024 prices, undiscounted)
+                                  40
+
+
+                                                  34.0
+                                  30
+                                                                                                       30.9
+
+
+                                  20
+                                                                                                                              Avg
+                                                                                                                              investment
+                                                                                                                              2020-2024
+                                                   6.3                                                  5.0                   £11bn
+                                  10
+                                                   3.4                                                  3.4
+                                                   4.7                                                  4.7
+                                  0
+                                          NESO 'Further Flex and                           NESO 'New Dispatch'
+                                          Renewables' Scenario                                 Scenario
+
+
+                                       Transmission network CAPEX                     Distribution network CAPEX
+
+                                       Offshore network CAPEX                         Generation CAPEX
+
+    Source: NESO (2024), ‘Clean Power 2030’
+
+
+
+
+    28
+       Undiscounted, 2024 prices. This includes £30bn investment in generation assets, and £10bn investment in transmission network assets.
+    See the technical annex for more detail on how this was calculated.
+
+                                                                                                                                         37
+                                                                                              Clean Power 2030 Action Plan
+
+
+
+In their advice, NESO set out their analysis of                        renewables, we will see a significant
+potential impacts of delivering Clean Power                            reduction in wholesale prices, the foundation
+on electricity costs in 203029. This indicated                         for building an energy system that can bring
+it could be delivered with similar costs to                            bills down for good.
+today, with scope for lower electricity costs
+and bills by 2030 as wider changes are                                 During the recent energy crisis, following the
+taken into account.                                                    invasion of Ukraine, we saw the electricity
+                                                                       price cap increase by over £1,300 in a year,
+This plan proceeds on the basis of the NESO                            peaking at £2,000. To protect businesses
+analysis. The precise impact we will see on                            and consumers, government put in place
+bills in coming years will depend on a range                           energy support schemes at an estimated
+of factors, including the pathway chosen and                           cost of £44 billion30. If a clean power system
+other policy choices made going forward                                had been in place at the peak of the gas
+as well as the impacts of exogenous factors                            price crisis, it could have saved significant
+such as gas prices. As set out above, there                            sums for households, businesses and
+are multiple capacity mixes that can achieve                           taxpayers. This is the scale of the prize on
+Clean Power in 2030. The government will                               offer in terms of stability and energy security.
+scrutinise every policy choice for the impact it
+can have in reducing bills facing consumers,                           The role of a clean power
+as well as value for money and affordability.
+                                                                       system in reaching net
+The new, more flexible consumer-led energy                             zero by 2050
+system will also offer many opportunities to
+lower the bills customers face. We already                             Meeting the Clean Power 2030 goal is
+see individuals with solar panels and EVs                              key to accelerating to net zero, not only in
+taking advantage of these technologies.                                eliminating emissions that currently come
+The government is determined to ensure it                              from electricity generation but also via the
+is not just those who are the best informed                            application of clean power in the buildings,
+or better off who have access to these                                 transport and industry sectors. A range of
+ways to save money. That is why rolling                                technologies, including electric vehicles and
+out half-hourly settlement, for example,                               heat pumps, can help us switch away from
+is so important so that consumers have                                 the use of fossil fuels in these sectors, often
+lower tariffs on offer for consumption at                              improving the efficiency of the energy system
+different times of day.                                                in the process.
+
+Importantly, Clean Power will protect                                  The shift to a clean power system by 2030
+electricity consumers from volatile gas prices.                        forms the backbone of the transition to net
+As the electricity system decarbonises,                                zero, as we move to an economy much
+unabated gas generation is used less often.                            more reliant on electricity. By 2050, annual
+As a result, there will be an increase in                              electricity demand is likely to at least double
+the proportion of generation being paid a                              as a result of electrification.31 Over the period
+contracted price rather than the potentially                           to 2030, most of the emissions reduction
+volatile wholesale price, while the wholesale                          from clean power will come directly through
+electricity price itself will also be increasingly                     displacing fossil fuel electricity generation.
+decoupled from gas prices. As we rollout                               By contrast, in the period from 2030 to
+                                                                       2050, the further emissions reductions from
+
+29
+   NESO (2024), ‘Clean Power 2030’ (viewed in December 2024).
+30
+   NAO (2024), ‘Report – Value for money: Energy bills support: an update’ (viewed in December 2024).
+31
+   BEIS (2022), ‘Electricity networks strategic framework, Appendix 1 – Electricity Networks Modelling’ (viewed in December 2024).
+
+38
+Clean Power 2030 Action Plan
+
+
+
+clean power will come indirectly, through its                               through technology readiness levels
+application to displace fossil fuel use in other                            in the coming years, to enable mass
+sectors, for example in boilers and vehicles.                               deployment in the decades to come.
+
+The Climate Change Committee estimate                                  •    Nuclear: Nuclear will play an important
+in the Sixth Carbon Budget report that a                                    role in our future energy system,
+clean power system will nearly eliminate the                                providing low-carbon, baseload power
+emissions relating to electricity generation by                             to the grid. Government will continue to
+2050 (currently 12% of total UK greenhouse                                  seek to streamline regulatory processes,
+gas emissions)32. In addition, a clean power                                and foster innovation in nuclear
+system will enable transport, buildings and                                 technology, to ensure that nuclear
+industry sectors to switch from fossil fuels to                             continues to play an important role in the
+electricity and contribute 47% of the further                               net zero transition after 2030. The budget
+emissions reductions required by 2050.33                                    set out that final decisions on Sizewell C
+                                                                            and the Great British Nuclear-led Small
+However, although electrification provides                                  Modular Reactor programme will be taken
+the most potential for reaching net zero, it                                at the Spending Review.
+is not the solution for every use of energy
+across the economy, and will need to be                                •    An ever‑smarter system: As the extent of
+supplemented by targeted deployment                                         electrification of the wider energy system
+of CCUS and hydrogen, alongside action                                      grows, so will the opportunity for a huge
+outside the energy system. Delivering                                       amount of short-duration consumer-led
+Clean Power 2030 is the first part of a                                     flexibility through flexible use of electric
+longer journey and the challenges for the                                   heating and smart charging of vehicles –
+clean power system will change over time,                                   promising wider access to smart tariffs for
+reflecting the greater long-term emphasis                                   consumers aiming at lowering their bills,
+on electrification and the opportunity and                                  and lower system costs for the nation.
+necessity to deploy technologies with
+long lead-times:                                                       •    More seasonal and spikier demand:
+                                                                            While the within-day picture for electricity
+•      At least a doubling of demand:                                       demand may be quite smooth in the
+       Electrification and other needs for clean                            longer term, electrification of space
+       power as part of net zero are likely to                              heating for buildings will lead to demand
+       result in at least a doubling of electricity                         for electricity that is considerably
+       consumption compared to today, with                                  more seasonal than today, and more
+       even larger amounts required if there are                            changeable due to the requirements
+       significant roles for electricity-intensive                          for heat on particularly cold days. This
+       decarbonisation routes such as green                                 suggests a particularly important role
+       hydrogen and e-fuels for aviation and                                for offshore wind in matching demand,
+       maritime. This will require strong growth                            as it tends to generate more strongly
+       in power generation from a diverse                                   in the winter than other times of year,
+       range of clean sources on a sustained                                as well as low carbon dispatchable
+       basis through the 2030s and 2040s.                                   power to provide a very long-duration
+       There is an essential role for innovation                            storage solution, including meeting
+       on the path to 2030, to ensure the right                             demand during periods that are cold
+       technologies are supported to progress                               but less windy.
+
+
+32
+     DESNZ (2024), ‘UK territorial greenhouse gas emissions national statistics’ (viewed in December 2024).
+33
+     CCC (2020), The Sixth Carbon Budget - The UK’s path to Net Zero, Figure 2.6 (viewed in December 2024).
+
+                                                                                                                      39
+                                                      Clean Power 2030 Action Plan
+
+
+
+•    Reforming our market arrangements:
+     Our current electricity markets were
+     largely designed for the fossil fuel-based
+     power system of the past. The Review
+     of Electricity Market Arrangements
+     (REMA) Programme is considering the
+     reforms needed to ensure that our
+     market arrangements remain fit for the
+     renewables-dominated power system
+     of the future.
+
+•    Further need to strengthen networks:
+     Higher, and spikier demand for electricity
+     due to electrification will inevitably require
+     strengthening of electricity networks,
+     particularly at the distribution level. The
+     timing and extent of this will, to some
+     extent, depend on the precise mix of heat
+     decarbonisation solutions deployed.
+
+These are all challenges that we need to
+plan for now in order that the 2030 Clean
+Power system is fit for its pivotal role beyond
+2030 in reaching net zero. Our actions
+sit alongside a wider framework being
+developed to lay the foundation for the
+longer-term plans for the GB energy system:
+the Strategic Spatial Energy Plan (SSEP),
+Centralised Strategic Network Plan (CSNP),
+and Regional Energy Strategic Plans (RESPs).
+
+
+
+
+40
+Integrating clean power and the
+natural environment
+The world is facing twin climate and nature crises which threaten our global
+health, wealth and security. These are inextricably linked. The government is
+committed to accelerating to net zero, to delivering clean power by 2030, and
+also to restoring nature – for example through its commitment to delivering the
+Environment Act targets in England and honouring our international commitments
+under the UNCBD. This will mean halting the decline in species abundance by
+2030, and effectively protecting our Marine Protected Areas as part of the global
+30 by 30 commitment.
+
+The UK is one of the most nature depleted countries in the world, so it is not
+enough for us to “protect” or “conserve” the nature we still have left. This is why this
+Government has committed to restoring nature through such targets, and our related
+international commitments.
+
+Climate change is itself one of the greatest threats to nature in the years ahead,
+which is why one of the most important things we can do to protect nature is deliver
+clean power by 2030 - tackling the UK’s dependence on fossil fuels and driving
+international climate action. Equally, nature is a key ally in helping us tackle the
+climate crisis, both through mitigation and adaptation.
+
+We should therefore ensure delivery of our climate and nature targets wherever
+possible, in an integrated and joined up way. This means ensuring habitats
+like peatlands store rather than emit greenhouse gas emissions; or restoring salt
+marshes and sea grasses so that they are sequestering carbon as well as protecting
+
+
+
+                                                                                           41
+     our coastal communities from rising sea levels and extreme weather. This means
+     that new energy infrastructure should be built in a way that protects the natural
+     environment by following a “mitigation hierarchy” to do what is possible to avoid
+     damage to nature, and then minimising, restoring and delivering compensation
+     when damage is impossible to avoid.
+
+     The real opportunity available to the UK is to deliver clean power by 2030
+     in a nature positive way, such as rewetting lowland peat soils at the same time
+     as constructing new solar farms or creating new wildlife corridors alongside or
+     underneath linear energy infrastructure.
+
+     This approach is not so much about “balancing” energy and the environmental
+     needs; it’s about integrating them. It’s about rebuilding our natural infrastructure at
+     the same time as building the new energy infrastructure we need.
+
+     Government will launch an engagement exercise in early 2025 to invite
+     communities, civil society and wider stakeholders to submit their ideas on
+     how government can best encourage nature‑positive best practice into energy
+     infrastructure planning and development. Feedback from this exercise will allow
+     government to better understand how we can integrate nature restoration through
+     Clean Power 2030.
+
+
+
+
+42
+Supporting businesses and
+promoting growth
+With 90% of global GDP covered by net zero targets34, clean energy industries
+represent a significant potential growth area. These industries can generate new
+jobs through domestic manufacturing and services and preserve our Energy
+Intensive Industries in a decarbonised economy. Additionally, the only way to
+guarantee our energy security and protect billpayers permanently is to speed up the
+transition away from fossil fuels and towards homegrown clean energy.
+
+By accelerating the transition to renewable energy sources, we are creating a more
+stable environment that is conducive to growth and minimises energy price led
+inflation. This stability is crucial for businesses, as it helps ensure that energy bills
+stay low, and allows them to plan and invest with confidence, knowing that they will
+not be subject to the volatility of fossil fuel prices. If gas price spikes occurred even
+once every decade, it could cost the UK between 2-3% of GDP annually, adding 13%
+of GDP to public debt by 205035.
+
+Another of the key benefits of Clean Power 2030 and the scale up of clean
+energy sectors is the creation of new job opportunities in locations across the
+UK, particularly in coastal regions for offshore wind farms and in regions like the
+North West of England and North Wales for hydrogen production and carbon
+capture36 whilst also supporting industrial jobs.
+
+
+
+
+34
+   Climate Action Tracker (CAT) (2023), ‘CAT net zero target evaluations’ (viewed in December 2024).
+35
+   Office for Budget Responsibility (OBR) (2023), ‘Fiscal Risks & Sustainability’ (viewed in December 2024).
+36
+   CCC (2023), ‘A Net Zero Workforce’ (viewed in December 2024).
+
+                                                                                                               43
+     As we invest in the development of wind, solar, and other renewable energy
+     projects, we will see a surge in demand for skilled workers in these industries and
+     the industries and services that support their deployment. Reskilling our workforce
+     will play a crucial role, with evidence suggesting a high degree of transferability
+     between the UK’s oil and gas workforce and the offshore renewables sector37.
+     This will not only provide employment opportunities but could also stimulate local
+     economies and drive innovation38. Studies have shown that green jobs tend to
+     provide increased productivity and higher wages than non-green jobs, especially
+     for middle and lower skilled workers39. A significant proportion of these jobs are
+     expected to be in the energy efficiency and low carbon heating sector40. Increased
+     jobs are also expected in low carbon energy, CCUS, hydrogen and electric vehicle
+     manufacturing.
+
+     Decarbonising the UK economy could reduce regional inequalities, creating new
+     jobs and supporting existing jobs in industrial heartlands and preventing decline in
+     areas dependent on the oil and gas sector. For example, according to EDF41, the
+     Hinkley Point C project is helping young people stay and thrive in Somerset. The
+     local area has seen a 25% growth in young people aged 25-39 – 3 times greater
+     than the national average and local areas seeing a growth in the number of medium-
+     sized companies that is ten times higher than anywhere else in the South West42.
+
+     The Scottish Government has invested in a package of skills interventions in the
+     North East of Scotland, supporting the transferability of the workforce across sectors
+     to meet the needs of the net zero transition. This includes an Energy Skills Transition
+     Hub and National Energy Skills Accelerator.
+
+     There are also opportunities for the UK to capture more of the value chain for key
+     clean energy industries and the potential to drive inward investment in domestic
+     supply chains. In Spring, the government will publish the new Industrial Strategy, with
+     Clean Energy Industries as a priority growth sector.
+
+
+
+
+     37
+        Robert Gordon University (2023) ‘Powering up the workforce’ (viewed in December 2024).
+     38
+        Zenghelis et al. (2024), ‘Boosting growth and productivity in the United Kingdom through investments in the sustainable economy’
+     (viewed in December 2024) and CCC (2023), ‘A Net Zero Workforce’ (viewed in December 2024).
+     39
+        CCC (2023), ‘A Net Zero Workforce’ (viewed in December 2024).
+     40
+        CCC (2023), ‘A Net Zero Workforce’ (viewed in December 2024).
+     41
+        EDF (2024), ‘Socio-economic Impact Report 2024’ (viewed in December 2024).
+     42
+        EDF (2024), ‘Helping Britain achieve net zero’ (viewed in December 2024).
+
+44
+How Clean Power 2030 will
+transform our energy system
+Clean Power 2030 will be a major step towards realising an ambition of a clean,
+contemporary, digitalised energy system based largely on electricity, to be
+developed further in later years as part of decarbonising the whole economy.
+For energy consumers and citizens this will be a transformation in their relationships
+with energy.
+
+Just as it has in so many other sectors before, such as banking, media, and retail,
+digitalisation will pave the way for a consumer-led transformation of the energy
+system, characterised by new business models, firms, and markets. While this will
+gain momentum in the period to 2030, it will continue to do so far beyond that date,
+as part of decarbonising the whole economy.
+
+Lessons from other sectors are clear: digitalisation can increase consumer choice,
+bring down costs for everyone, and lead to the development of more consumer-
+friendly products and services.
+
+Importantly for the energy system, this digitalisation will simultaneously unlock
+transformation of the demand side, a critical part of the energy system in the move
+to clean power and one which has been historically overlooked, failing to serve the
+best interests of consumers.
+
+
+
+
+                                                                                         45
+     The system of the future will give consumers choice over how they engage, ranging
+     from little change to today, through to being able to benefit from bill discounts
+     thanks to smart tariffs. They will be able to engage physically by using appliances
+     when electricity is cheaper or via automated systems managing this on their behalf.
+     These would control how major appliances like car chargers, heat pumps, water
+     heaters, washing machines/dryers, and fridge/freezers use their electricity to take
+     advantage of low prices within the day and integrate the outputs of any residential
+     generation such as rooftop PV, and household energy stores, potentially including
+     the battery in your electric car.
+
+     The government is clear that engagement with these systems will be entirely
+     voluntary, led by consumers. Under the previous government, consumers were
+     offered the option to take advantage of different tariffs at different times. The
+     evidence was that consumers were enthusiastic about the possibilities43. But this
+     should not be a choice just given to the most informed consumers but to all. That is
+     what the system of the future is about.
+
+
+
+
+     43
+          NESO (2023) ‘Household engagement with the Demand Flexibility Service 2022/23’
+
+
+
+
+46
+What Clean Power means for
+local places
+Boosting industry and transforming local economies with clean,
+homegrown energy
+
+After the grid was first consolidated from 1926-33, energy became a lot cheaper, and
+this had a beneficial impact on industry, driving down costs44.
+
+In the same manner but on a much larger and more transformative scale, Clean
+Power 2030 will catalyse a new era of renewable energy, opening up the possibility
+for new ventures previously held back by the price of fossil fuels.
+
+It will ensure that the benefits of clean power are spread throughout the country,
+driving new investment and industry into local places and communities. For example,
+enabling the development and growth of new energy intensive industries such as
+data centres across Scotland.
+
+These changes will have a profound impact on people’s livelihoods, as they bring
+with them new, higher value, future-proof jobs and employment.
+
+
+
+
+ Butler (2001), ‘The nature of UK electricity transmission and distribution networks in an intermittent renewable and
+44
+
+embedded electricity generation future’ (viewed in December 2024).
+
+                                                                                                                        47
+     Creating a fairer, more equitable energy system
+
+     Clean Power 2030 will create the conditions needed to drive investment in, and
+     scale, locally led, owned and managed energy developments. Local leadership will
+     be empowered to play a more active role in delivering the transition – for example,
+     through partnering with and providing support to community energy groups and
+     local and combined authorities, GBE’s Local Power Plan will support the rollout of
+     renewable energy projects using established technologies to contribute up to 8GW
+     of clean, homegrown energy.
+
+     Communities and the people who live in them and the businesses that serve them,
+     will see clearer links between local projects, and local benefits.
+
+     For example, the UK’s first hospital-owned solar farm has not only contributed to the
+     daily power needs of Morriston Hospital in Swansea, but also covered 100% of its
+     demand for prolonged periods of time, helping save carbon and bills.
+
+     Through its Community and Renewable Energy Scheme, the Scottish Government
+     supports the growth of community energy and helps communities engage in
+     and benefit from the energy transition. To date, the Scheme has advised over
+     1200 organisations and provided over £67 million in funding to communities
+     throughout Scotland, supporting over 960 projects and the installation of 63 MW of
+     renewable energy.
+
+     Building trust, knowledge and confidence to support household
+     technology adoption
+
+     Enabling truly local energy led by local citizens, businesses and local leaders will
+     also play a vital role in citizen engagement, with local developments and business
+     models in some cases representing the first real, ‘tangible’ occasion that local
+     people can learn about and experience renewable energy.
+
+     These experiences will help to grow public trust and knowledge. Greater visibility
+     and demystifying of renewable energy at the local level across Great Britain will
+     support electrification right down to the level of the individual household, providing
+     citizens with the confidence to adopt low carbon technologies, keeping us on track
+     for our wider net zero targets beyond 2030.
+
+
+
+
+48
+Clean Power 2030 Action Plan
+
+
+
+
+Removing roadblocks: lowering
+barriers to investment,
+development and deployment
+
+
+
+    Delivering Clean Power 2030 will require reforms to the overarching
+    structures that underpin delivery and operation of the energy
+    system, to ensure they do not act as blockers to deployment of clean
+    power projects.
+
+
+
+We need to make sure that consenting             This section of the Action Plan sets out how
+regimes work to bring new projects through       government will ensure this is delivered, with
+the system at pace, that the network             chapters covering:
+expands rapidly so that our vast supply
+of clean electricity can be transported          •   Planning and consenting for new energy
+to centres of demand, and that the                   infrastructure
+underpinning supply chain and workforce
+                                                 •   Networks and connections
+are available and capable to ensure this
+transformation is delivered.                     •   Renewable and nuclear project delivery
+We also need to ensure that the market           •   Reforms to electricity markets
+works in tandem with support schemes to
+deliver the right investment signals, and that   •   Short‑duration flexibility
+any sector-specific barriers to deployment
+are appropriately addressed, to enable           •   Long-duration flexibility
+the huge volume of deployment that will
+underpin Clean Power 2030.                       •   Supply chains and workforce
+
+
+
+
+                                                                                            49
+                                                               Clean Power 2030 Action Plan
+
+
+
+
+Planning and consenting
+
+
+
+
+     Summary
+     Our current planning systems across Great Britain are not working at the pace
+     required to meet our target for clean power by 2030. Planning systems are
+     devolved and the regimes vary across Scotland, England and Wales, although
+     similar problems are encountered in each. Lengthy paperwork and often-delayed
+     processes for infrastructure projects hinder our energy security, our economic
+     growth, and fails to deliver for the natural environment. The increased risks
+     to projects associated with delays in planning decisions also increase costs
+     across the system.
+
+     Our planning system needs to quickly change to enable government’s missions
+     to grow the economy and deliver clean power. Since July, the government has
+     taken decisive steps towards making planning work better for clean power and
+     economic growth. We’ve lifted the de facto ban on onshore wind in England and
+     have committed to updating our National Policy Statements. We must go further.
+     Processes are not suitable nor are examining authorities well-equipped to deal with
+     the increase in new clean power projects and wider infrastructure that we expect in
+     the coming years to achieve government’s missions. There is particular urgency to
+     accelerate the planning process across Great Britain for energy infrastructure since
+     we do not have long for many clean power projects to begin construction if they are
+     to be operational for 2030, especially networks and offshore wind developments.
+
+
+
+50
+Clean Power 2030 Action Plan
+
+
+
+
+       The urgent need for change means we must undertake a wide‑ranging reform
+       programme, encompassing not only deep changes through primary legislation
+       over the course of this Parliament, but to also get moving with operational and
+       regulatory reforms across the system within the next year. Therefore, to enable
+       clean power 2030:
+
+     1. We will equip organisations across the planning system with the tools they
+        need to help deliver Clean Power 2030 and government’s wider missions,
+        including the Planning Inspectorate, statutory consultees, local planning
+        authorities, and government consenting teams. We will enable them to better flex
+        and prioritise their resource so that they can examine mission-critical projects
+        faster. To complement these more immediate changes, we will deliver workforce
+        reform, enhanced training, and reformed career development packages for
+        certain organisations involved in the planning system. We will review resourcing
+        in key organisations to determine whether they are suitable for handling an
+        increased number of projects in the coming years, including the Planning
+        Inspectorate and departmental consenting teams. The Clean Power 2030 Unit
+        will assist planners by convening early engagement between stakeholders for
+        complex applications.
+
+     2. We will update the National Policy Statements for Energy and Planning Policy
+        Guidance in 2025, and we have confirmed changes to our National Planning
+        Policy Framework to reflect the needs of Clean Power 2030, improving policy
+        certainty for developers and examining authorities.
+
+     3. We will undertake an ambitious programme of legislative reform, including
+        through the Planning and Infrastructure Bill. Building on the reforms in the
+        Nationally Significant Infrastructure action plan45, we will introduce legislative
+        changes to update the NSIP planning system in the Planning Act 2008 in England
+        and Wales for all infrastructure projects. We will also reform the legislative
+        framework for electricity infrastructure consenting in Scotland, where there is
+        executive devolution but where legislation under the Electricity Act is reserved for
+        Westminster, to deliver a streamlined and efficient framework that is fit for purpose.
+        We will explore reforming Judicial Review processes following recommendations
+        from Lord Banner’s review.
+
+     4. We will ensure that the protection of nature is embedded into the delivery
+        of Clean Power 2030, including by delivering the Marine Recovery Funds for
+        Offshore Wind, and using development to fund nature recovery where currently
+        both are stalled. The UK government and Scottish Government are exploring a
+        separate Marine Recovery Fund for projects in Scotland
+
+
+45
+  Department for Levelling Up and Housing Communities (DLUHC) (2023), ‘Nationally Significant Infrastructure: action plan for reforms to
+the planning process’ (viewed in December 2024)
+
+                                                                                                                                       51
+                                                                                Clean Power 2030 Action Plan
+
+
+
+
+     5. We will ensure communities directly benefit from clean energy infrastructure
+        they host by building upon existing approaches and encourage consistency in
+        community benefits across technologies.
+
+     6. The Scottish and Welsh Governments have implemented programmes
+        of planning reform which support the delivery of clean power. We
+        are working closely with both the Scottish and Welsh Governments to
+        accelerate reform further to deliver for 2030.
+
+
+
+The challenge                                                       system we have identified the pathways
+                                                                    for delivery for 2030 and are working
+The projects we need for Clean Power 2030                           towards accelerating them, but we need
+need to begin construction soon. Advice                             to ensure the judicial and wider permitting
+from the NESO indicated that there are                              processes work to reflect the critical
+enough projects in the pipeline for most                            importance of these projects.
+technologies, but delivery of the pipeline
+would require accelerated rates of planning                      Our planning reform programme for
+and consenting decisions46. Increased                            larger scale energy infrastructure will
+pace in the planning system is essential to                      need to be tightly coordinated. Terrestrial
+support effective delivery of the connections                    and Marine planning regimes are either
+queue and wider actions enabling Clean                           fully or executively devolved. The delivery
+Power 2030. Though construction timelines                        of energy infrastructure in Great Britain is
+for clean power technologies vary, it is                         split between interacting systems that differ
+clear we must act urgently to get them                           between nations, with varying roles for
+through the planning system, while also                          central, local, and devolved governments.
+delivering positive outcomes for nature                          Some of the planning reforms referenced
+and communities.                                                 in this plan relate to consenting in England
+                                                                 (and Wales for large NSIPs) while others
+•     Most new transmission network and                          will affect Scotland given that elements
+      offshore wind projects will need all                       of the legislation governing parts of the
+      permissions for construction by 202647                     Scottish planning and consenting regime are
+      if they are to be operational by 2030 with                 reserved to Westminster. In addition, there
+      current construction timelines                             are a range of actions also underway in
+                                                                 Scotland and Wales.
+•     New onshore renewable and battery
+      projects typically have shorter                            NESO will be delivering the Strategic Spatial
+      construction timelines, but most                           Energy Plan in 2026 to enable long-term
+      large-scale projects would likely still need               planning of the energy system out to
+      to receive consent by around 202848                        delivering Net Zero by 2050. We also need
+                                                                 a long-term, holistic approach to managing
+•     For much of the firm generation, low                       growing demand for use of the seabed. The
+      carbon-flexibility and unabated gas that                   Crown Estate’s Marine Delivery Routemap
+      we need to underpin a clean power                          will provide an opportunity to positively plan
+
+
+46
+   NESO (2024), ‘Clean Power 2030’, (viewed in December 2024).
+47
+   Internal DESNZ estimate informed by stakeholder engagement.
+48
+   Internal DESNZ estimate informed by stakeholder engagement.
+
+52
+Clean Power 2030 Action Plan
+
+
+
+for shared outcomes across different sectors             changes will need to be made that cut across
+with an agreed set of design parameters                  many different areas, involving multiple
+that incentivise best environmental practice             organisations, including developers, supply
+across the project lifecycle. This will                  chains, and investors. The different systems
+encourage development areas to be brought                with different requirements and obligations
+forward in the right locations that avoid the            across the planning landscape are complex
+most vulnerable areas of biodiversity.                   and were not designed to deliver at the
+                                                         speed and volumes now required of them.
+For the planning and

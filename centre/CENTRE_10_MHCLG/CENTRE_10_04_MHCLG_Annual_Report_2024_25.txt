@@ -1,0 +1,1996 @@
+Annual Report
+and Accounts
+2024-25
+This report is filed in respect of the accounts up to 31 March 2025 incurred by Ministry of Housing, Communities &
+Local Government (MHCLG).
+
+MHCLG has discharged the responsibilities set out in the Accounts Direction and Supply Estimate in respect of MHCLG
+in the preparation of this Annual Report and Accounts.
+
+
+
+
+HC 1062
+Ministry of Housing, Communities
+& Local Government
+Annual Report and Accounts 2024-25
+(For the year ended 31 March 2025)
+
+
+
+
+Accounts presented to the House of Commons pursuant to section 6(4)
+of the Government Resources and Accounts Act 2000
+
+Annual Report presented to the House of Commons by Command of His Majesty
+
+
+
+
+Ordered by the House of Commons to be printed 21 July 2025
+HC 1062
+This is part of a series of Departmental publications which, along with the Main Estimates
+2024-25 and the document Public Expenditure: Statistical Analyses 2024, present the
+government’s outturn for 2024-25 and planned expenditure for 2025-26.
+
+
+
+
+© Crown copyright 2025
+
+This publication is licensed under the terms of the Open Government Licence v3.0
+except where otherwise stated. To view this licence, visit
+www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Where we have identified any third-party copyright information you will need to obtain
+permission from the copyright holders concerned.
+
+This publication is available at www.gov.uk/official-documents
+
+Any enquiries regarding this publication should be sent to us at:
+
+Ministry of Housing, Communities & Local Government
+Fry Building
+2 Marsham Street
+London, SW1P 4DF
+Telephone 030 3444 0000
+
+ISBN: 978-1-5286-5554-5
+
+E03321480 07/25
+
+Printed on paper containing 40% recycled fibre content minimum
+
+Printed in the UK by HH Associates Ltd on behalf of the Controller of His Majesty’s
+Stationery Office
+                                                                            Foreword to the Annual Report and Accounts 2024–25
+
+
+
+
+Foreword from the Deputy Prime Minister
+
+It is an honour to serve as your Deputy Prime Minister and Secretary of State for Housing,
+Communities and Local Government, and I am very grateful for the continued dedication
+and expertise of staff across MHCLG and our arm’s length bodies. Over the past year, our
+department has been paving the way to a better Britain: ensuring access to safe and
+affordable housing is a right not a luxury; giving councils the tools they need to run
+high‑quality public services; and shifting power out of Westminster and into our local
+communities.
+
+I am proud that all of this has been underpinned by an absolute commitment to protecting
+the most vulnerable people in our society and ensuring living standards are improved in
+every corner of the UK. I look forward to continuing this vital work in the years ahead.
+
+Building safe, affordable and decent homes
+Our housing agenda is at the very heart of this government’s mission to raise living standards and grow the economy
+across the country. To that end, I was delighted to secure a further £500 million for the Affordable Homes Programme at
+Autumn Budget, ensuring 2025-26 has the biggest annual budget for affordable housing in over a decade. By continuing
+to prioritise the delivery of new social rented homes, we are directly addressing the core drivers of child poverty and
+homelessness. Alongside this, our transformational reforms to the National Planning Policy Framework will allow us to
+ramp up wider housing delivery in pursuit of our 1.5 million homes target. Building more homes will not only create
+thousands of well-paid jobs across the country, but give ordinary working families a safe, secure home to call their own.
+
+We are also taking action to improve the safety and decency of existing housing stock. In response to the final report of
+the Grenfell Tower Inquiry, we have published a Remediation Acceleration Plan, including a commitment to end the unfair
+system which has treated social housing tenants as second-class citizens. And the Renters’ Rights Bill – the most
+transformative private rented sector legislation in a generation – will offer millions of private renters security and dignity
+in their homes when it receives Royal Assent later this year.
+
+Finally, we are continuing to tackle the scourge of homelessness by investing a further £233 million in 2025-26, taking
+our total spend to £1 billion. This vital investment will give councils the resources they need to ensure nobody is left
+without a secure roof over their head.
+
+Restoring councils to financial sustainability
+Local government is the bedrock for every one of this government’s missions, and fundamental to ensuring Britain’s
+renewal is felt in the everyday lives of working people around the country.
+
+This year, we made real progress in ensuring £70 billion in local government funding reflects up-to-date local need.
+These changes, along with vital reforms to local audit, pensions, and funding mechanisms for high-cost services like
+Special Educational Needs and Disabilities and social care, are creating a more resilient foundation for local delivery.
+
+We’ve also responded to local crises, intervening decisively where necessary, including in Birmingham, to protect services
+and local accountability. And we’ve acted with urgency to stabilise the homelessness system, providing a homelessness
+funding uplift of £233 million to curb the rise in families in temporary accommodation and people sleeping rough.
+
+
+
+
+                                                                                         Annual Report and Accounts 2024–25 01
+Putting power back into the hands of local communities
+Elsewhere, our department is radically reshaping how power is distributed across the country by giving local communities
+the tools and funding they need to shape their own destinies. As part of our “devolution revolution,” we are widening and
+deepening the powers available to Mayors and elected leaders across England. And building on the success of John
+Prescott’s New Deal for Communities, our new Plan for Neighbourhoods – recently expanded at the Spending Review –
+will put real money and decision-making powers in the hands of the people who know their areas best.
+
+As we prepare for the rest of this Parliament, our priorities are clear. We are working to build a country where everyone
+has a safe, affordable and decent place to call home; to create places with modernised local government, sustainable
+public services and high-quality infrastructure; and to shape an economy that delivers higher living standards everywhere
+and for everyone.
+
+The year ahead will not be without challenges, but the achievements of the past 12 months show that, together, we can
+match ambition with action.
+
+
+
+
+The Rt Hon Angela Rayner MP
+Deputy Prime Minister and Secretary of State for Housing, Communities and Local Government
+
+
+
+
+02   Ministry of Housing, Communities & Local Government
+                                                                             Foreword to the Annual Report and Accounts 2024–25
+
+
+
+
+Foreword from the Permanent Secretary
+
+As Permanent Secretary, I am proud of the huge amount of work carried out at the department
+and our arm’s length bodies this year. Whether it is by supporting ministers to design and
+implement vital reforms, delivering priority government programmes on the ground, or working
+directly with local authorities and our key sectors, every single member of staff has played a
+crucial role in improving lives across the United Kingdom.
+The department has already achieved so much under the new government. We gave the local
+government sector a significant boost to deliver the vital public services we use every day –
+with a 6.8% increase in their core funding compared to the previous year. We overhauled the
+planning system and gave a significant cash injection to social and affordable housing, setting
+the government on the right path to delivering 1.5 million homes. And we published the government’s response to the
+Grenfell Tower Inquiry Phase 2 Report, with a commitment to take action on all 58 recommendations to restore public trust
+in the building safety system. The Spending Review settlement we have agreed since then will enable us to build on this
+momentum.
+Alongside this extensive policy programme, MHCLG has been leading the charge on the government’s ambition to rewire
+the state. Earlier this year the department undertook an in-depth Zero-Based Review of day-to-day spending as part of the
+Spending Review process. Through this, we committed to delivering at least 5% savings and efficiencies over the Spending
+Review period, cut communications and marketing spend by 70%, abolished one of our arm’s length bodies, and committed
+to cultivating a more agile and leaner civil service workforce. These savings will ensure every pound of our budgets is spent
+directly on achieving the government’s priorities – ultimately providing a better value-for-money service to the citizens
+we serve.
+Finally, I was delighted to welcome Mo Baines to the Board as our Interim Lead Non-Executive Director this year, who
+brings extensive experience in public policy, local government finance, and service delivery, which is invaluable across
+MHCLG’s work.
+None of this would have been possible without the hard work of colleagues across the department and our arm’s length
+bodies. While we have already achieved a lot, there is more to do, and I look forward to continuing to support ministers to
+deliver their priorities.
+
+
+
+
+Dame Sarah Healey DCB CVO
+Permanent Secretary
+
+
+
+
+                                                                                          Annual Report and Accounts 2024–25 03
+Foreword from the Lead Non-Executive Director
+
+The department has experienced a year of transition and renewal, marked by the formation of
+a new government in July 2024. Led by the Deputy Prime Minister, a new ministerial team was
+appointed, setting the department’s priorities and delivery ambitions. I was delighted to be
+welcomed as the department’s Interim Lead Non-Executive Director during the reporting year,
+and recruitment is underway to appoint further non-executive directors to join our Board.
+
+Over the course of the year, we have considered how best to develop our departmental
+Board meetings to support delivery of this government’s agenda. As a result we have
+developed and implemented a new Ministerial Priorities Dashboard, which supports a
+data‑driven and transparent approach to tracking ministerial priorities.
+
+We have also placed particular emphasis on the critical enablers underpinning ministerial priorities. Flagship programmes,
+such as the Affordable Homes Programme and broader Planning Reform work have been identified as mission-critical to
+the government’s Plan for Growth, representing major delivery efforts with wide-ranging impacts on communities and
+long-term national priorities.
+
+As Interim Lead Non-Executive Director, I have worked to support the department in strengthening governance, oversight
+and delivery capability. The non-executive function remains focused on advising on strategic risks, improving delivery
+confidence, and enhancing the department’s overall maturity in project and programme management.
+
+Throughout the year, the Audit and Risk Assurance Committee (ARAC) has continued to provide independent scrutiny of
+the department’s internal controls, risk management and financial reporting. The Committee has paid particular attention
+to the department’s quarterly risk report and the findings of both internal and external audit. In April, the ARAC endorsed
+the findings of the refreshed Governance Assurance Review process and set clear ambitions for targeted actions to
+continue to strengthen MHCLG’s governance during the coming year.
+
+I would like to thank the dedicated teams across MHCLG for their hard work and commitment across the department and
+in support of the wider housing, local government and communities sectors.
+
+
+
+
+Mo Baines
+Lead Non-Executive Director
+
+
+
+
+04   Ministry of Housing, Communities & Local Government
+                                                                                             Contents
+
+
+
+
+Contents
+
+
+Forewords                                                                                          1
+
+Performance Report
+
+1. Performance Summary                                                                             6
+2. Performance Analysis                                                                          12
+3. Sustainability Report                                                                         27
+
+Accountability Report
+
+Accountability Report                                                                            41
+Corporate Governance Report                                                                      42
+Remuneration and Staff Report                                                                    66
+Parliamentary Accountability and Audit Report                                                    83
+
+Financial Statements
+
+Financial Statements                                                                            125
+Notes to the Departmental Accounts                                                              131
+
+Annexes
+
+Annex A: Section 70 Grant Payments to Charities                                                 167
+Annex B: European Regional Development Fund                                                     169
+
+Business Rates Retention and Non-Domestic Rates Trust Statement
+
+The Trust Statement                                                                             171
+
+
+
+
+                                                                  Annual Report and Accounts 2024–25 05
+1. Performance Summary
+
+
+    Overview
+    The Annual Report comprises the Performance Report, the Accountability Report and the Financial Statements
+    which together set out the progress we made in 2024-25 to deliver against our strategic priorities, how we used
+    the resources voted to us by Parliament and our detailed financial accounts. This section summarises our purpose,
+    how we have performed against the department’s strategic priorities and our key risks. It also sets out how
+    significant events, such as domestic and worldwide economic challenges, and the change in government, have
+    affected the department’s ability to deliver on its objectives.
+
+
+
+
+Our department
+Our role and purpose
+The Ministry of Housing, Communities and Local Government (MHCLG) is at the forefront of supporting people, places and
+communities. The department has policy responsibility for housing and planning, building safety, communities and local
+growth, local government, homelessness and democracy and elections.
+
+How we are organised
+The Departmental Group consists of the department, including its executive agencies, and its sponsored non-
+departmental and other arm’s length public bodies. During 2024-25 the department consisted of the core department
+and fifteen other arm’s length bodies (ALBs). A full list of bodies included in the MHCLG Group is listed in Note 24 to
+the accounts.
+
+The Deputy Prime Minister heads the department’s ministerial team, which is accountable to Parliament. She is supported
+by the Permanent Secretary who has executive responsibility for the department and for safeguarding public funds as the
+Accounting Officer. The Permanent Secretary is in turn supported by the Executive Team.
+
+MHCLG operates a portfolio management model of governance, to ensure all elements of the department’s work and
+organisation effectively support delivery of its overarching strategic objectives. Directors General are responsible for
+implementing appropriate portfolio management arrangements within their group, to support discharge of their
+delegated authority and responsibilities towards delivery of the department’s priority outcomes. We have reviewed our
+portfolio structures during 2024-25 to ensure these are best structured to support delivery, as well as maximising
+opportunities for alignment across groups.
+
+Non-executive directors provide an important external perspective to the department but do not have decision-making
+or spending powers. The department is currently in the process of recruiting additional non-executive directors to
+complete the Board, following changes resulting from the 2024 General Election.
+
+Further detail on the department’s organisation and governance is included in the governance statement and
+accompanying remuneration report.
+
+
+
+
+6   Ministry of Housing, Communities & Local Government
+                                                                                                            Performance Report
+
+
+
+
+Our strategic priorities
+This report covers a period of significant change as a result of the General Election and subsequent change of
+government mid-year. In July 2024, the department changed its name to the Ministry of Housing, Communities and Local
+Government (previously, the Department for Levelling Up, Housing and Communities). This reflected the Deputy Prime
+Minister’s new strategic priorities for the department, linked to the government’s wider missions.
+
+The Deputy Prime Minister and her ministerial team identified seven priority outcomes, which contribute to our overall
+objectives to build good quality homes and strong communities where people can live, work, and thrive. These are:
+
+1.    Build 1.5 million new homes
+
+2.    Remediate unsafe buildings
+
+3.    Get back on track to end homelessness and rough sleeping
+
+4.    Deliver financial stability for local government
+
+5.    Deliver local growth and devolution
+
+6.    Strengthen community cohesion
+
+7.    Strengthen workers’ rights (alongside the Department for Business and Trade)
+
+Directors General are each responsible for driving activity across their portfolios to support collective delivery of the
+department’s overall objectives.
+
+Strategic enablers
+During 2024-25, we have continued to strengthen our corporate centre – including a dedicated strategy and
+communications function – and build our capability and expertise in line with government functional standards.
+This includes work across our analytical, commercial, communications, digital, finance, human resources (HR), project
+and risk professions.
+
+Further detail on key deliverables across our priorities and strategic enablers is included in the performance analysis
+section of this report.
+
+Principal risk summary
+The department groups its risks under 13 principal risk categories. These have not changed in 2024-25, though funding
+pressures challenge the department to prioritise efficiently and effectively, and to deliver with less. Our ability to achieve
+outcomes is also significantly affected by global events and the associated economic challenges.
+
+Our principal risks are covered in more detail in the governance section of this report, with further detail of specific risks
+to delivery across our portfolios outlined in the Performance Analysis section section.
+
+
+
+
+                                                                                           Annual Report and Accounts 2024–25 7
+Our highlights in 2024-25
+
+
+
+
+Laying the groundwork for building 1.5 million new homes
+• Published a new National Planning Policy Framework (NPPF), restoring mandatory housing targets and
+  implementing a strategic and targeted approach to Green Belt policy.
+
+• The government’s housing delivery agency, Homes England, over-delivered on its targets for 2024-25, completing
+  over 36,000 homes, up 14% from the year before. Affordable housing delivery increased by 12%, with a 43% increase in
+  homes for social rent.
+
+
+
+Responding to the Grenfell tragedy
+• Published the Remediation Acceleration Plan (RAP), detailing our strategy to accelerate the remediation of unsafe
+  buildings and how residents will be supported.
+
+• Supported the independent Grenfell Tower Memorial Commission as the community choose a design team to create
+  a fitting and lasting memorial.
+
+• Set out the department’s response and commitment to take forward action on all of the 58 Grenfell Tower Inquiry
+  recommendations to ensure the regulatory system is trusted to keep people safe.
+
+
+
+
+8   Ministry of Housing, Communities & Local Government
+                                                                                                           Performance Report
+
+
+
+
+Getting back on track to end homelessness & rough sleeping
+• Introduced the Renters’ Rights Bill in Parliament, a key step towards abolishing ‘no fault’ evictions.
+
+• Paid £800 million to support local authorities to tackle homelessness and rough sleeping.
+
+
+
+Working towards financial stability for local government
+• Agreed £69 billion Local Authority Funding Settlement, representing an increase of 6.8% in cash terms
+  from 2024‑25.
+
+• Consolidated 11 grants worth more than £650 million into the Local Government Finance Settlement.
+
+• Introduced regulations to clear the backlog of unaudited local accounts through statutory backstops – supported by
+  a new Code of Audit Practice published by the National Audit Office (NAO) – and committed to a programme of reform
+  to overhaul the local audit system and prevent recurrence of the backlog issues.
+
+
+
+Delivering local growth & devolution
+• Expanded the English devolution programme to include six new areas, which will increase devolution coverage
+  to 77% of the English population.
+
+• Announced ten new Community Regeneration Partnerships, worth £480 million.
+
+
+
+
+                                                                                         Annual Report and Accounts 2024–25 9
+Strengthening community cohesion
+• Delivered the £15 million Community Recovery Fund to support communities impacted by the violent disorder
+  during Summer 2024.
+
+• Set up the cross-government Social Cohesion Taskforce to get to the heart of the issues that threaten community
+  cohesion.
+
+• Delivered the STEP Ukraine programme, providing over 13,000 Ukrainians across the UK with intensive English
+  language and employment support.
+
+Provided a £1 million Strategic Migration Partnerships (SMP) grant to boost English for Speakers of Other Languages
+(ESOL) teacher capacity across nine English regions and support integration through expanded access to language provision.
+
+
+
+Strengthening workers’ rights
+• Supported the Deputy Prime Minister as chair of the Future of Work Cabinet Committee, which is responsible for
+  considering and taking decisions on matters related to the Make Work Pay package of reforms to employment law.
+
+• Alongside the Department for Business and Trade, introduced the Employment Rights Bill which will deliver the
+  biggest upgrade in workers’ rights for a generation.
+
+
+
+Delivering high-quality corporate functions for the department
+• Delivered outturn spends against RDEL and CDEL grants within 1.5% for the second consecutive year, ensuring
+  maximum impact from our resources.
+
+• Onboarded 17 grants through the Digital Funding Service, with estimated delivery savings of £6 million for the
+  department and £5 million for local government annually.
+
+• Developed a ministerial delivery dashboard to show progress against departmental priorities, driving data and insight
+  to the Deputy Prime Minister and ministerial team.
+
+
+
+10   Ministry of Housing, Communities & Local Government
+                                                                                                        Performance Report
+
+
+
+
+Focus for the coming year
+Looking ahead to 2025-26 and beyond, MHCLG will build on its achievements from the past year, with a vision to build
+good homes and strong communities where people can live, work and thrive. The department is clear on its strategic
+objectives and outcomes for the rest of this Parliament, namely:
+
+ (i)     To build a country where everyone has access to a safe, affordable and decent homes;
+
+ (ii)    To create places with modernised local government, sustainable public services and high-quality infrastructure;
+
+ (iii)   To shape an economy that delivers tangible growth everywhere, and for everyone.
+
+MHCLG’s published Main Estimate and associated explanatory memorandum set out the department’s plans for
+expenditure for 2025-26, the changes compared with 2024-25, and how this aligns with departmental priorities.
+
+The Spending Review 2025 (SR25) confirmed an annual average real terms growth rate of 3.0% over the next SR period,
+with annual average real terms growth in capital investment of 3.2%. Local government core spending power will also
+increase by an average of 3.1% per annum in real terms across the SR period. This investment is significant, demonstrating
+this government’s commitment to delivering against the Plan for Change, and allowing MHCLG to create a Britain where
+everyone can build a good life on the foundations of a decent home, secure job, and strong community – all while driving
+sustainable growth.
+
+
+
+
+                                                                                       Annual Report and Accounts 2024–25 11
+2. Performance Analysis
+
+
+     Overview
+     This section sets out the department’s performance against its priority outcomes and its strategic enablers for
+     2024-25, organised by each Director General-led portfolio (as they were at the end of the financial year).
+     The significant events and challenges that had an impact on delivery activity and outcomes are also specified
+     where applicable.
+
+
+
+
+Delivering in a changing environment
+Change of Government
+In response to the general election and change of government in July 2024, the department has realigned its priorities to
+support delivery of the new government’s manifesto commitments and Plan for Change. We have implemented changes
+to our organisational design – alongside wider machinery of government changes – as well as reviewing our programmes
+and reporting, to enable more targeted focus on delivering ministers’ priority outcomes.
+
+Social context
+MHCLG is leading efforts to tackle social inequality and strengthen local economies, with the aim of creating safe, secure
+and thriving communities across the UK. We continue to work closely with local officials, key faith leaders and community
+groups, and partners across government to support community cohesion. We have been at the forefront of the
+government’s response to incidents of social unrest within local communities during 2024-25, as well as responding to
+the impacts of new and existing challenges at a global level. This includes ongoing support to those arriving in the
+UK under resettlement schemes from Ukraine, Hong Kong and Afghanistan.
+
+Inflationary and economic pressures
+While the rate of inflation has slowed during the year, it has continued to contribute to a difficult economic climate,
+presenting challenges across our portfolios. Increased costs and effects on the cost of construction and labour, rising
+rental costs and mortgage lending have impacted the housing market and affected local authorities and their ability to
+deliver against their priorities, including providing homes and homelessness support. The department has worked closely
+with stakeholders to utilise available levers to mitigate the impacts where possible and support delivery of our outcomes,
+including Exceptional Financial Support for local authorities to help set budgets.
+
+Climate change and Net Zero
+The department continues to play a central role in the government’s Net Zero goals and initiatives, especially in planning
+for Net Zero infrastructure, as well as working closely with other government departments to support Net Zero transition.
+The department worked closely with wider stakeholders to ensure compliance with policy and legislation, with
+programmes focusing on decarbonisation and green innovation opportunities.
+
+
+
+
+12   Ministry of Housing, Communities & Local Government
+                                                                                                        Performance Report
+
+
+
+
+Departmental Outcome Performance
+Local Government, Growth and Communities
+The Local Government, Growth and Communities portfolio was established in January 2025, combining functions from
+the previous Levelling Up and Local Government portfolio and Resilience and Communities portfolio. It has policy
+responsibility for supporting and strengthening local economies, communities and places by delivering devolution of
+powers, ensuring financial stability and accountability across local government, boosting local economic growth and
+embedding community cohesion.
+
+What we achieved in 2024-25
+
+Progress towards local government financial stability and accountability
+
+• Agreed the Local Government Finance Settlement for 2025-26, which made available over £69 billion to local
+  authorities, providing a 6.8% cash terms increase in councils’ Core Spending Power compared to 2024-25. This included
+  an £880 million uplift to the Social Care Grant, £270 million for the Children’s Social Care Prevention Grant and a £600
+  million Recovery Grant to help places most in need. The increase was approved by Parliament and contributes to our
+  objective of bringing stability to local government finances.
+
+• Consolidated 11 grants, collectively worth over £650 million, into the Local Government Finance Settlement. This is
+  only the first step in our ambitions beyond 2026-27 to simplify local government funding, which will give councils much
+  greater certainty and flexibility.
+
+• Published two consultations on local government finance reform – Local authority funding reform: objectives and
+  principles and the Fair Funding Review 2.0 – better aligning funding with local need and on track to deliver the first
+  multi-year Settlement since 2016.
+
+• In February 2025, confirmed support for 30 councils through the Exceptional Financial Support framework to
+  manage financial pressures, including support to individual councils where there had been indications of best value
+  failure. For 8 councils this also included agreement to provide support relating to prior financial years.
+
+• Implemented a series of statutory backstop dates to clear the backlog of audited local accounts, followed by a
+  commitment to a series of measures to overhaul the underlying local audit system. These latter measures include:
+  setting a clear purpose and vision for local audit, establishing a Local Audit Office to provide clear and independent
+  central co-ordination; improving capacity (including consultation on developing public provision); and reducing systemic
+  complexity.
+
+Expanding devolution
+
+• Delivered an engagement programme with all councils in two-tier areas (areas where responsibilities are split between
+  County- and District-level councils) and small neighbouring unitary authorities, to develop reorganisation proposals.
+  Achieved a 100% return rate, receiving submissions from all 21 areas, to improve local services. This is a fundamental
+  milestone in the largest structural reform of local government in over half a century.
+
+• Continued to deliver devolution across English regions, by inviting six new areas to join the Devolution Priority
+  Programme, with new mayors due to be elected in May 2026. This will increase devolution coverage to 77% of the
+  English population.
+
+Delivering local growth
+
+• Supported Mayoral Combined Authorities to finalise local growth plans setting out how they will use their devolved
+  powers and funding to support the delivery of the industrial strategy (plans developed in-year were provisional, subject
+  to the outcomes of the Spending Review). This forms a piece of the strategy that will shape the economy to deliver
+  tangible growth to everyone, everywhere.
+
+
+                                                                                       Annual Report and Accounts 2024–25 13
+• Paid over £6 billion to places in receipt of local growth funds, investing in towns and infrastructure and supporting
+  local businesses to kickstart economic growth, bringing economic improvements to communities.
+
+• Announced policy packages for 10 new Community Regeneration Partnerships, bringing the total value of packages
+  announced to nearly £400 million across 20 selected areas, with development underway on a further four worth an
+  additional £80 million.
+
+• Launched the Plan for Neighbourhoods in March, naming 75 communities across the country, who will each receive
+  £20m funding over the next decade to revitalise local areas, helping progress towards several sustainable development
+  goals, improving the quality of life for communities through enhanced local services and amenities.
+
+• Announced the Barrow Transformation Fund worth £200 million, in recognition of Barrow’s vital role in upholding
+  our national security, to strengthen the local economy by supporting and delivering growth.
+
+• Commenced seven Investment Zones in 2024-25, creating partnerships where central and local government work
+  with research institutions to unlock opportunities in the advanced manufacturing, creative industries, digital, clean
+  energy and life sciences sectors. This supports the government’s goals on enhancing localised economic growth, and
+  achieving greener industry.
+
+Supporting community cohesion
+
+• Delivered the £15 million Community Recovery Fund to support communities impacted by the violent disorder over
+  the summer of 2024. Provided 20 local authorities with £600,000 to aid immediate recovery and medium-term
+  community cohesion activity.
+
+• Set up the cross-government social cohesion taskforce, working in partnership with a wide range of other
+  government departments to provide an evidence-backed, long-term vision for repairing social cohesion in the UK.
+  This will focus particularly on British values; connection between different groups; isolation, participation and
+  opportunity; and extremism. It will make initial recommendations to the Deputy Prime Minister in Summer 2025.
+
+Supporting elections and democracy
+
+• Oversaw the implementation of the provisions in the Elections Act 2022, including changes to voter identification
+  requirements, the rights of overseas electors, and campaigning and political finance. All of the electoral measures came
+  into force and were implemented prior to the July 2024 UK Parliamentary General Election (UKPGE), supporting goals
+  of greater community engagement and empowerment.
+
+Key delivery risks
+
+Local government financial stability and accountability
+
+• Financial instability threatens local government’s ability to support communities and deliver essential services. Local
+  government is critical to supporting local communities and delivering government’s missions, including housing, health,
+  growth, energy, and opportunity. Financial instability within the sector places all of these critical areas in jeopardy,
+  potentially resulting in an inability to deliver discretionary services, and impacting upon the quality of statutory duties.
+
+While we do not hold all the levers to mitigate against this risk fully, we continue to implement wide-ranging measures to
+support local authorities and other delivery stakeholders to address risks relating to local government finance. In 2024-
+25, we supported 30 local authorities through the Exceptional Financial Support (EFS) scheme, helping to set their
+budgets and maintain delivery of critical public services.
+
+We are committed to introducing significant funding reforms – as well as wider reforms to local government organisation
+and devolution – to fix the foundations of the sector and support its financial sustainability. Not least among these reforms
+is our commitment to overhaul the local audit system – restoring effectiveness, timeliness and sustainability to this key
+component in providing independent transparency and accountability for local government finances. Implementing these
+
+
+
+14   Ministry of Housing, Communities & Local Government
+                                                                                                           Performance Report
+
+
+
+
+reforms successfully is a complex multi-year task that will require effective joint working with multiple stakeholders across
+the local audit system.
+
+Economic uncertainty
+
+• Economic headwinds remain a key factor affecting our ability to deliver capital programmes and projects to time and
+  budget. This includes impacts arising from interest rates on borrowing, challenges associated with attracting private
+  sector investment, inflation and supply chain disruption, which affect economic growth and impact all funds within our
+  portfolio. We are implementing targeted measures to help mitigate local government’s exposure to risk associated with
+  economic uncertainty. This includes continued support through the Local Government Association, extensions to capital
+  spend projects, and work invested into funding simplification.
+
+Regeneration, Housing and Planning
+The Regeneration, Housing and Planning Group is central to both the government’s overarching growth mission and the
+department’s ambition to deliver 1.5 million new homes over the course of this Parliament. It also supports our overall
+objective to build a country where everyone has access to a safe, affordable and decent home. In January 2025, the
+Group absorbed responsibility for homelessness policy, previously held by the Local Government, Resilience and
+Communities portfolio.
+
+What we achieved in 2024-25
+
+Progress towards building 1.5 million new homes
+
+• Published a new National Planning Policy Framework (NPPF), restoring mandatory housing targets and
+  implementing a strategic and targeted approach to Green Belt policy.
+
+• Introduced the Planning and Infrastructure Bill (PIB) to streamline and expedite the delivery of homes and critical
+  infrastructure.
+
+• Established the New Homes Accelerator Scheme, supporting the rapid development of 20,000 new homes. We stood
+  up a multidisciplinary team of built environment specialists across MHCLG and Homes England who provided support to
+  26 large sites to unblock complex planning issues and distributed £3 million of grant funding to local authorities
+  for site-specific support.
+
+• Announced an additional £3 billion in guarantees to help builders access loans – reopening the Private Rented
+  Sector Guarantee Scheme with £2 billion of capacity to support build to rent developers, and increasing the capacity
+  of ENABLE Build from £1 billion to £2 billion to support small and medium size developers to access the funding
+  required to build and deliver new homes. ENABLE Build is a ‘portfolio product’, where a guarantee is provided to a
+  lender that covers a portfolio of eligible loans to SME housebuilders. We are also on track to deliver 54,000 new homes
+  through the Home Building Fund, which provides development finance to small and medium-sized housebuilders. This
+  is supported by a £625 million investment in construction training by the Department for Education.
+
+• Announced an extra £800 million for the existing Affordable Homes Programme in 2025-26 to deliver up to 7,800
+  additional homes. Also announced a £2 billion downpayment on a new programme for social and affordable housing,
+  ahead of the Spending Review.
+
+• Laid secondary legislation to reduce maximum Right to Buy cash discounts back to 2012 levels and increase
+  protections for newly built social homes. Councils are now permitted to keep 100% of the receipts generated by Right
+  to Buy sales, supporting local government funding.
+
+• Established the New Towns Taskforce to deliver on our commitment to deliver a new generation of New Towns, with
+  potential sites identified, as well as land acquisition infrastructure requirements. A report is scheduled to be submitted
+  to ministers in Summer 2025, outlining proposed locations and funding plans.
+
+
+
+                                                                                         Annual Report and Accounts 2024–25 15
+Back on track to end homelessness
+
+• Introduced the Renters’ Rights Bill into Parliament, which will abolish ‘no fault’ evictions for private tenants and
+  improve practices in the rental sector.
+
+• Published the Commonhold White Paper, setting out how leasehold tenures will be replaced with a fairer,
+  commonhold model.
+
+• Reopened the Private Rented Sector Guarantee Scheme for new applicants to enable the full deployment of the
+  £3.5 billion capacity of the scheme and support the Build to Rent sector, which will increase availability of high quality,
+  secure and affordable housing.
+
+• Delivered over £800 million to local authorities and other partners to provide a wide range of support for
+  homeless people, rough sleepers and those in need of temporary accommodation, putting us back on track to end
+  homelessness and rough sleeping.
+
+Housing Quality
+
+• Introduced new social housing regulatory regime which came into effect on 1 April 2024, giving the Regulator of
+  Social Housing enhanced powers to hold social landlords accountable for the services they provide to their residents.
+
+• In response to the tragic death of Awaab Ishak, confirmed that Awaab’s Law would be introduced on a phased basis
+  from October 2025, setting new requirements for social landlords to address hazards in social homes within fixed time
+  periods, beginning with damp and mould and all emergency repairs, before expanding out to a wider range of hazards
+  in 2026 and 2027.
+
+• Confirmed government would consult in 2025 on the introduction of a new Decent Homes Standard and minimum
+  energy efficiency standards (MEES), and would direct the Regulator to set new standards for the Competence and
+  Conduct of sector staff and new access to information requirements for private registered providers.
+
+• Consulted on reforms to supported housing to deliver the measures in the Supported Housing (Regulatory Oversight)
+  Act 2023, including proposals for a local licensing scheme and national support standards to improve the quality of
+  support and protect some of the most vulnerable in society.
+
+• Supported 26 Local Authorities with £8.1 million funding as part of the Supported Housing Improvement
+  Programme to improve the oversight and value for money of supported housing.
+
+Resettlement and integration
+
+• Continued to provide Ukrainians with temporary sanctuary in the UK through the Homes for Ukraine Scheme, with
+  161,602 so far supported through locally led accommodation schemes for individuals and families escaping the conflict.
+
+• Delivered the STEP Ukraine programme, providing over 13,000 Ukrainians across the UK with intensive English
+  language and employment support.
+
+• Provided the £1 million Strategic Migration Partnerships (SMP) grant to expand access to language provision and
+  integration support. Boosted ESOL teacher capacity across nine regions in England, including training 374 new teachers,
+  recruiting 250 teachers into paid and voluntary roles and supporting over 2,590 learners.
+
+Key delivery risks
+
+Housing supply
+
+• Delivering 1.5 million new homes over the Parliament will represent the highest levels of housebuilding since the
+  1960s, and will require a step change in delivery across all parts of the housing market. In order to achieve this target,
+  we have already announced major reforms to the planning system, a significant boost to social and affordable housing
+  funding, and a package of measures to transform the market including by supporting more small and medium-sized
+
+
+16   Ministry of Housing, Communities & Local Government
+                                                                                                           Performance Report
+
+
+
+
+  businesses to build homes, and to get councils building again. Further measures, including the launch of the New
+  Homes Accelerator and New Towns Taskforce, will secure a longer-term pipeline of sites for development.
+
+  In terms of financial support, on 11 June 2025 the government announced the biggest boost to social and affordable
+  housing investment in a generation, with a £39 billion commitment to a successor to the Affordable Homes Programme
+  (AHP) over 10 years from 2026-27 to 2035-36. Prior to this, we announced an additional £2.8 billion in funding for
+  Affordable Housing in 2025-26 and 2026-27, a £3 billion expansion of the Private Rented Sector Guarantee Scheme
+  and £50 million to improve capacity in the planning system. A new affordable housing programme will be launched
+  later this year.
+
+  In June 2025, the Deputy Prime Minister announced a new government-backed National Housing Bank to further
+  support housebuilding. The Bank, a subsidiary of Homes England, will be publicly owned and backed with £16 billion of
+  financial capacity, on top of £6 billion of existing finance to be allocated this Parliament, in order to accelerate
+  housebuilding and leverage in £53 billion of additional private investment. This will enable Homes England to issue
+  government guarantees directly and have greater autonomy and flexibility to make the long-term investments that are
+  needed to reform the housing market and deliver strong returns.
+
+  We have also implemented a robust governance structure, in conjunction with Homes England, to help us track progress
+  and ensure active oversight and decision-making on the policy and investment needed to meet 1.5 million homes.
+
+Ending homelessness
+
+• There is a risk to the delivery of the government’s manifesto commitment to ‘get back on track with ending
+  homelessness.’ To mitigate this, we delivered a sixfold increase in emergency winter funding from £10 million to £60
+  million for local authorities to step in early and keep people in their homes before they are served eviction notices, or
+  support people off the streets into accommodation. We also announced an allocation of over £1 billion to local
+  authorities for 2025-26 to tackle the causes of homelessness, and secured an additional £320 million in 2025-26 for
+  the Homelessness Prevention Grant (HPG), bringing the total to £633 million. Local authorities are required to spend
+  49% of their entire HPG allocation on prevention, relief and staffing, supporting people to be able to live in safe housing.
+
+Buildings and Resilience
+The Buildings and Resilience Group (previously called Safer Greener Buildings) oversees the department’s response to the
+Grenfell Tower Inquiry, leading on the remediation of unsafe buildings. The tragedy underscored the urgent need for
+comprehensive building system reform. In January 2025, the Group absorbed responsibility for the department’s
+resilience and recovery functions, previously held by the Local Government, Resilience and Communities portfolio. From 1
+April 2025, the Group also took on policy responsibility for all fire functions previously held by the Home Office, and was
+renamed as the Buildings, Resilience and Fire Group.
+
+What we achieved in 2024-25
+
+Continued progress to remediate unsafe buildings
+
+• Published the Remediation Action Plan (RAP), outlining a detailed strategy to accelerate the remediation of unsafe
+  buildings, setting out, for the first time, targets for the completion of this work, working towards creating safe homes.
+
+• Led a consultation around the Energy Performance of Buildings, focusing on reforms to the regulatory framework to
+  improve energy certificate quality and data usage, updating metrics and refining when certificates are required to
+  provide the best possible service to the public. This supports our work to deliver warm, safe homes.
+
+Delivery of Grenfell memorial and Inquiry recommendations
+
+• Shared the decision that the Grenfell Tower will be carefully taken down, which was reached after listening to the
+  community and considering independent expert advice. We continue to engage with families as we prepare for this
+
+
+
+                                                                                          Annual Report and Accounts 2024–25 17
+  work to start in the autumn of 2025, as well as working with other government departments and local partners to
+  ensure the community has the support they need for the long term.
+
+• Supported the independent Grenfell Tower Memorial Commission who launched the process to appoint the future
+  design team for a memorial at the Grenfell Tower site in July 2024 and announced the five shortlisted design teams
+  in January 2025. This is an important step towards the creation of a fitting and lasting memorial determined by the
+  community to honour those who lost their lives and those whose lives were forever changed in the tragedy.
+
+• Set out our commitment to take forward action on all 58 of the Grenfell Tower Inquiry Report’s Phase 2
+  recommendations, to build on the foundations of wider reforms to ensure the regulatory system is robust.
+
+• Published the Construction Products Green Paper, setting out proposals for system-wide reform of the construction
+  product regime to put people and safety at its heart, hold manufacturers to account and bring construction products
+  into the regulatory regime.
+
+• Implemented a significant Machinery of Government change for 2025-26, moving responsibility for all fire-related
+  functions from the Home Office to MHCLG. This means all fire functions will be co-located with building safety and
+  emergency response functions under one Secretary of State, to strengthen coordination, improve policy implementation
+  and reinforce the government’s commitment to making homes, buildings and communities safer.
+
+• Supported 38 Local Resilience Forums (LRFs), issuing £7.45 million to build capacity and capability. Provided
+  operational support for emergencies, supporting local services and amenities.
+
+Impact
+
+Remediation of unsafe cladding: number of buildings identified, started and completed
+
+The number of buildings remediated by the end of 2024-25 was 1,637, which is 33% of all buildings identified.
+Remediation work has commenced or completed on 49% of buildings identified.
+
+Through this remediation work, progress has been made to ensure that buildings established as being potentially unsafe
+are made safe and secure, meeting safety standards in line with the RAP.
+
+Cumulative number of buildings:                                                              2024-25
+
+                                                              Q1                    Q2                     Q3                      Q4
+ Identified                                                  4,613                 4,821                  5,011                  5,031
+ Started or completed remediation*                           2,301                 2,412                  2,403                  2,459
+ Completed remediation                                       1,332                 1,412                  1,472                  1,637
+* The number of buildings reported to have started remediation saw a decrease at the end of 2024 due to developers and social housing providers
+revising their remediation data in their returns.
+Source: www.gov.uk/government/publications/building-safety-remediation-monthly-data-release-april-2025/building-safety-remediation-monthly-
+data-release-april-2025
+Note, this data is published and updated on a monthly basis on gov.uk.
+
+
+Energy Performance: CO2 emissions per m2 in new dwellings by year
+
+MHCLG is responsible for the energy efficiency of new build homes through Part L of the Building Regulations. Improving
+regulations over this time period have reduced carbon emissions. The last update was in 2021, and is a stepping stone to
+the delivery of the Future Homes Standard, the government’s Net Zero-ready standard for new homes. The Future
+Homes Standard is due to be delivered in Autumn 2025 and will ensure new homes are built with low carbon heating
+and high energy efficiency standards.
+
+
+
+
+18   Ministry of Housing, Communities & Local Government
+                                                                                                                     Performance Report
+
+
+
+
+Year              2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
+KG/CO per
+        2
+                     21       20       19      17       17       17      17       16      16   16      16      16     15      15     13
+sqm.
+Source: Table NB3, Live tables on Energy Performance of Buildings Certificates – GOV.UK
+
+
+Key delivery risks
+
+Meeting our priority outcome relies on restoring trust across building systems and delivering a regulatory system that
+delivers safer and higher-quality buildings. The buildings system is complex, requiring the co-ordination of many actors
+where incentive structures are not always aligned.
+
+Building safety
+
+• There is a risk that a further building safety incident occurs, resulting in loss of life. We are mitigating this through
+  implementation of the Building Safety Act regime and our remediation and enforcement work – overseeing remediation
+  of unsafe cladding defects in existing buildings over eleven metres. We will continue to reform the system, driven by
+  the government’s response to the Grenfell Inquiry, whilst continuing to drive performance of the existing regime,
+  including through supporting the Building Safety Regulator (BSR).
+
+• There is a linked risk that building safety regulations fail to address critical safety issues that lead to structural building
+  failure, heightened risk of fire, and/or harm to building occupants. We continue to support the BSR to provide a more
+  stringent regulatory regime for high-rise and high-risk buildings.
+
+Capacity
+
+• There is a risk that there is insufficient capacity in the system to deliver remediation of unsafe cladding. To accelerate
+  remediation and strengthen the supply chain, we are implementing targeted actions through the Remediation
+  Acceleration Plan. As part of this, we are publishing pipeline data to build contractor confidence and stimulate
+  investment in skills, capacity, and training. In parallel, we are working with the Industry Competence Steering Group
+  (ICSG) to develop modular training for cladders, with an expected launch in Autumn 2025.
+
+• There is a risk that BSR capacity is insufficient to clear the decision backlog and/or reduce processing times in respect
+  of gateway applications. This could lead to further delays to new housing developments and impact market confidence
+  in the regulatory regime. We are supporting the BSR in operational improvements, including implementing a fast-track
+  process to increase capacity, acquire specialist resource which will clear the backlog, and improve application
+  processing times.
+
+Strategic Enablers
+Our corporate centre brings together core functions and strategic enablers to support effective departmental operations
+and delivery, including influencing the successful design and implementation of our policies and programmes. During
+2024-25, responsibility for delivering these strategic enabling functions was split across two portfolio groups: the Strategy
+and Communications Group and the Corporate Group.
+
+Corporate Group
+The Corporate group brings together a range of functional capability and expertise to influence and enable great
+outcomes for both citizens and our colleagues. This functional support covers Digital and Data, Delivery and Risk, Finance,
+Commercial, Human Resources, Analysis, Change, Estates and Security. We ensure there is a joined-up functional offer
+to advise and influence the design of policy and programmes as well as ensuring we enable colleagues across the
+department to perform their roles effectively, efficiently and in a way that ensures delivery of value for money to
+taxpayers. For 2025-26, the group has also brought together a number of teams to form a new AI and Advanced
+Analytics Directorate with a focus on maximising the impact these new opportunities can bring to the department
+as well as Local Government.
+
+                                                                                                    Annual Report and Accounts 2024–25 19
+What we achieved in 2024-25
+
+Workforce, Skills and Locations
+
+• Made changes to the organisational design of the department to deliver the Secretary of State’s priorities and to
+  align accountability and reduce duplication. This has included bringing two Director General-led groups together and
+  embedding more of our analytical resource directly with our policy teams.
+
+• Announced and started the implementation of a new location strategy for the department. This will ensure we retain
+  a presence across the UK but will reduce the number of our offices from 22 to 16. The strategy will enable higher
+  quality offices with increased scale and leadership visibility.
+
+• Continued to make progress against our ambition to have more roles, opportunities and career paths available to
+  colleagues based outside of London, and to ensure we represent the communities we serve. At the end of March
+  2025, we had 45% of colleagues and 22% of SCS based out of London. This compares to our 2020 baseline of 23% and
+  6%, when the Places for Growth programme was first launched.
+
+• Piloted a new ‘Going Forward into Employment’ scheme and gained full accreditation from the Cabinet Office in the
+  year. This is called the Civil Service Masterclass scheme and is aimed at individuals from a lower socio-economic
+  background to help enhance social mobility within the Civil Service.
+
+Innovation, Technology and Data
+
+• Onboarded 17 MHCLG grants to the Funding Service, transforming the way the department delivers grants to councils
+  and communities. As well as a more consistent approach for internal and external users, we estimate this activity will
+  enable efficiencies worth up to £6 million each year within the department and close to £5 million each year for local
+  authorities.
+
+• Continued focus on recruiting more Data and Digital expertise that enabled us to reduce spend and reliance on
+  contractor and contingent labour support. Also rolled out a wider department training package as well as a bespoke
+  offer aimed at members of the SCS.
+
+• Successfully launched the MHCLG Digital Strategy in October 2024, which has been well received by colleagues, other
+  government departments, and a broad range of public and private sector organisations.
+
+• Completed the first cycle of the new GovAssure process for three of our most critical digital services. This process
+  enables departments to follow a pattern of continuous improvement with more services assured through each cycle.
+  The department also introduced the “Secure by Design” approach into all new digital services.
+
+• Launched the Cyber Assurance Framework (CAF) for local government in October 2024, which sets a clear cyber security
+  standard for the sector. To help councils undertake the CAF for local government, we also introduced the ‘Get CAF Ready’
+  support offer, which was available to all English local authorities and which over two-thirds of the sector signed up to.
+
+Delivery, Evaluation, and Collaboration
+
+• Made strong progress in the delivery of departmental programmes, with a stable portfolio of programmes firmly
+  in the delivery phase. The delivery confidence in our 12 Government Major Priority Projects Portfolio (GMPP)
+  programmes, with Whole Life Costs (WLC) of £40 billion, continued to improve. The Electoral Integrity Programme
+  was delivered on time, and in time for the earlier than anticipated General Election.
+
+• Delivered cashable commercial savings of £9.9 million in 2024-25, which exceeded our target and was 12.5% ahead
+  of prior year. Further commercial benefits of £5.1 million were also delivered.
+
+• Continued to work closely with the 12 Private Finance Initiatives that are within 5 years of expiry and supported
+  Lambeth Council to refinance, which delivered a substantial financial benefit to the council.
+
+
+
+20   Ministry of Housing, Communities & Local Government
+                                                                                                                            Performance Report
+
+
+
+
+• Made strong progress in building the maturity of the delivery function across the department, through our Delivery
+  Improvement Plan. Our investment in capability saw 79 people achieve a project delivery accreditation, ahead of our
+  target of 60. Since the summer, much of our focus has been on planning for the effective mobilisation of the new
+  government’s delivery programmes.
+
+• Launched our new Delivery and Risk Manager tool and started roll-out, which will bring the department up to an
+  industry standard in how we manage projects and programmes and oversee delivery.
+
+Financial Forecasting and Management
+
+• Continued to make progress with our forecasting accuracy and proactive budget management. Our outturn
+  spending against non-ringfenced RDEL1 and CDEL grant budgets was within 1.5% for the second consecutive year,
+  ensuring maximum impact from our resources.
+
+• Worked collaboratively with the department’s Strategy function to secure and allocate funding across the
+  departmental group, to ensure continued delivery of our strategic priorities.
+
+Strategy and Communications Group
+The Strategy and Communications Group (SCG) is a new Portfolio which was formed during the 2024-25 Financial Year.
+SCG is responsible for setting out the department’s strategy, ensuring that it delivers the government’s missions and
+priorities. SCG provides direct support to the Deputy Prime Minister and the department’s Executive Team, providing the
+necessary information and communication support to ensure we achieve ambitious, high-quality outcomes for the public
+and wider government.
+
+What we achieved in 2024-25
+
+Strategy
+
+• Supported the Deputy Prime Minister’s wider responsibilities, including in her role as Chair of Future of Work
+  Cabinet Committee, the delivery of cross cutting priorities on Make Work Pay, and in her international agenda.
+
+• Worked closely with Finance teams and HM Treasury to agree the department’s budgets for 2025-26 in line with the
+  Deputy Prime Minister’s priorities. These were announced at Autumn Budget on 31 October 2024. Work then
+  commenced on the second phase of the Spending Review to agree budgets from 2026-27 onwards.
+
+• Took a leading role in the department’s business planning process, in conjunction with the Financial Strategy team,
+  which concluded at the beginning of the year, to ensure the department’s resource was aligned with ministerial
+  priorities for the coming year.
+
+• Created a new ministerial dashboard, providing up-to-date data to the Deputy Prime Minister and ministers to track
+  priority outcomes.
+
+Communications
+
+• Provided core communications support to the department and our ministers, including comprehensive
+  communications to support major milestones including launching the English Devolution White Paper, publishing the
+  government’s response to the Grenfell Tower Inquiry, introducing the government’s landmark Employment Rights Bill,
+  and announcing measures to reform the planning system and deliver 1.5 million homes.
+
+• Ran public information campaigns to tackle poor social housing quality, reduce rough sleeping, diversify talent in the
+  construction sector, and encourage participation in local consultations for devolution.
+
+
+
+
+1   Ringfenced RDEL underspends, outside the direct control of the department, include technical items such as expected credit losses on loan
+    products, non-retainable income, and funding Returning Officer costs for the general election.
+
+
+                                                                                                        Annual Report and Accounts 2024–25 21
+Data
+
+• Launched the Atlas mapping tool for all colleagues, driving better local growth and spending data.
+
+• Set up the Mayoral Data Council and delivered on data support commitments for devolution.
+
+• Delivered insight and data modelling in priority policy areas to support decision-making on policy areas including
+  1.5 million homes, homelessness, devolution, new towns, community recovery, Make Work Pay, child poverty, planning
+  AI and subnational expenditure data.
+
+• Rolled out a data ownership model and Power BI capability, upskilling over 500 MHCLG colleagues.
+
+• Developed a Spatial Data Infrastructure Platform, enabling the development, testing, and publishing of data
+  products, pipelines, and analysis.
+
+Key delivery risks
+
+Skills and capability
+
+• There is a risk that that the department fails to retain and build the required skills and capabilities to deliver the
+  government’s agenda, whilst at the same time meeting our overall efficiency and admin reduction targets. We are
+  maintaining engagement alongside a large change programme, including a Voluntary Exit Scheme (VES) that opened to
+  staff in May 2025, and completing the closure of six offices as part of our location strategy.
+
+Finance
+
+• There is a risk that the department fails to provide accurate forecasting and proactive budget management to ensure
+  the department achieves maximum value from the funding it has available. Mitigating actions include continued
+  scrutiny to ensure all spend represents Value for Money and to ensure suitable controls and assurance are in place over
+  the increasing amount of Financial Transactions Capital funding following the Spending Review settlement. This applies
+  to the core department and its arm’s length bodies.
+
+Cyber security
+
+• There is a risk that we fail to keep pace with this threat which continues to evolve. We will continue to follow the new
+  GovAssure process as we assess more of our key systems and identify then rectify any issues. In addition, we need to
+  continue our progress on supporting local authorities to develop their cyber security capabilities.
+
+
+
+
+22   Ministry of Housing, Communities & Local Government
+                                                                                                            Performance Report
+
+
+
+
+Sustainable Development Goals
+Introduction
+In 2015, all UN member states adopted the 2030 Agenda for Sustainable Development, a shared blueprint for peace and
+prosperity for people and the planet, now and into the future. At its heart is an urgent call for action to be taken by all
+countries against the 17 Sustainable Development Goals (SDGs). These goals acknowledge that ending poverty and other
+deprivations must go together with strategies that improve health and education, reduce inequality, and spur economic
+growth, all while tackling climate change and working to preserve our oceans and forests.
+
+The UK Government’s response
+As a UN member state, the UK is committed to these goals. The UK Government makes visible its action against and
+contribution to these goals via its existing planning and performance reporting frameworks. In practice, this means that
+each department is responsible for including consideration of the goal(s) most relevant to the policy areas for which it
+is accountable within its business plan, and must report from time-to-time on delivery. SDGs applicable to our policy
+areas are:
+
+• SDG1: End poverty in all its forms everywhere.
+
+• SDG3: Ensure healthy lives and promote well-being for all at all ages.
+
+• SDG8: Promote sustained, inclusive, and sustainable economic growth, full and productive employment, and decent
+  work for all.
+
+• SDG9: Build resilient infrastructure, promote inclusive and sustainable industrialisation, and foster innovation.
+
+• SDG10: Reduce inequality within and among countries.
+
+• SDG11: Make cities and human settlements inclusive, safe, resilient, and sustainable.
+
+• SDG13: Take urgent action to combat climate change and its impacts.
+
+• SDG16: Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build
+  effective, accountable, and inclusive institutions at all levels.
+
+The following table illustrates where the work of the portfolios that deliver our outcomes contributes towards the UK’s
+action on these goals.
+
+                                                                Portfolio         Local          Buildings,    Regeneration,
+                                                                               Government,
+                                                                                                 Resilience     Housing &
+                                                                                Growth &
+                                                                               Communities         & Fire        Planning
+Goal identifier
+SDG1:    End poverty
+SDG3:    Health
+SDG8:    Growth
+SDG9:    Infrastructure
+SDG10: Reduce inequality
+SDG11: Safe, sustainable cities and communities
+SDG13: Climate change
+SDG16: Inclusive societies
+
+
+
+
+                                                                                          Annual Report and Accounts 2024–25 23
+Our Expenditure and Financial Position
+Group Budget
+This section and the diagram below represent the 2024-25 Departmental Group budget. Actual expenditure compared to
+budget can be found on page 87. Our total net expenditure budget of £48.2 billion is shown in the centre of the diagram.
+This is then split between two segments: local leadership (£35.5 billion) and other priority outcomes (£12.7 billion). The
+outer circle shows the main components of spend within each segment.
+
+This chart is mapped against the priority outcomes and is a different classification from that shown in the Statement of
+Outturn against Parliamentary Supply on page 89, which shows core and local government budgets as separate control
+totals rather than classifying by priority outcome.
+
+Figure 1: Net Expenditure Budget 2024-25
+
+                                                                                      Strategic Enablers
+                                                             Safer and Greener              £0.3bn
+                                                                   £0.6bn
+                                                                                                           The Union £42.5m
+
+
+
+                                                                          U
+                                                                      ing
+                                                                  ell     n
+                                                               Lev 3.9b
+                                                                   £
+                                                                        P
+
+
+
+
+                                     Reg
+                                        ene               Levelling Up,
+                                       £7. ration
+                                          9bn           Housing and Other
+                                                            £12.7bn
+
+
+                                                                              Total Managed
+                                                                                                                              Business Rates
+                                                                               Expenditure                                       & NNDR
+                                                                               £48.2 billion                                      £17bn
+
+
+          Homelessness and
+        Rough Sleeping £1bn
+
+     Local Growth, Communities                      e
+                                                 nu t
+                                              ve
+        & Devoluton £1.3bn                 Re ppor bn                              Local Leadership
+                                             Su £2.1                                   £35.5bn
+                                                  t
+                                               an
+                                            Gr
+                                                       O
+                                                    £2 the
+                                                      .2 r
+                                                        bn                                                      l
+                                                                                                              ca nt
+                                                                                                            Lo me
+                                                                           al Ca                               rn
+                                                                                                             ve bn
+                                                                         £5b re                            Go £6.9
+                                                                       Soci  n
+
+
+
+
+24    Ministry of Housing, Communities & Local Government
+                                                                                                               Performance Report
+
+
+
+
+Group Loans, Investments and Returns
+In order to achieve its objectives more efficiently, the department has increasingly made investments or given loans
+instead of grants, sometimes from its own reserves and sometimes by guaranteeing loans made from other entities.
+All loans are due to be repaid in full with an appropriate rate of interest. However, as with any investment product, there
+is a risk of loss and expected credit loss provisions are recorded as required. The department aims to lend in situations
+where commercial lending would be unavailable and as a result by their very nature our loans may be higher than
+average risk.
+
+Equity loans under the Help to Buy scheme are provided for a period of 25 years, finance extended under the guarantee
+programmes have maturities of up to 30 years, and the majority of the department’s direct loans mature in less than
+10 years.
+
+Figure 2: MHCLG Financial Assets
+
+               25000
+
+
+
+               20000
+
+
+
+               15000
+
+   £ million
+               10000
+
+
+
+                5000
+
+
+
+                    0
+                             2020-21            2021-22          2022-23               2023-24                2024-25
+
+               Help to Buy      Private Sector Loans      Other Fair Value Financial Assets          Public Sector Loans
+
+
+Source: Annual Report and Accounts
+
+Group Financial Position
+The department’s Statement of Financial Position as at 31 March 2025 (page 126) shows the size of our asset base which
+is predominantly made up of the department’s investment in the Help to Buy scheme. The Governance Statement
+describes how the department manages the financial and credit risk of its portfolio of financial instruments.
+
+
+
+
+                                                                                              Annual Report and Accounts 2024–25 25
+Figure 3: Department’s Statement of Financial Position 31 March 2025
+
+      25,000
+
+                                                                  Investments £62 million
+                                                                  Investments in associates and joint ventures.
+                                                                  Property, equipment and intangibles £287 million
+                                                                  Includes investment property, right of use assets, buildings,
+                                                                  office equipment and computer software.
+      20,000                                                      Trade and other receivables £1,169 million
+                                                                  Mainly comprised of payments due to be received from the
+                                                                  European Commission and land asset receivables.
+                                                                  Inventory £1,156 million
+                                                                  Comprised of the value of land and property held by the
+                                                                  department for development as well as payments made to
+                                                                  projects under the European Regional Development Fund
+      15,000                                                      (ERDF) programme yet to be certified.
+                                                                  Financial Assets at Amortised Cost £1,714 million
+                                                                  Mainly comprised of loans to fund housing developments.
+
+£ million
+                                                                  Cash and cash equivalents £424 million
+                                                                  Cash held with the government banking service.
+                                                                  Fair Value Financial Assets £16,815 million
+      10,000                                                      Mainly comprised of the value of government’s share of
+                                                                  houses purchased under the Help to Buy scheme.
+
+
+
+
+            5,000
+
+
+                                                                  Trade and other payables -£2,556 million
+                                                                  The largest payables relate to amounts due to HMT and
+                                                                  accruals.
+                                                                  Pensions -£319 million
+                  -                                               Audit Commission Pension Fund and ALB pension funds.
+                                                                  Provisions -£86 million
+                                                                  Liabilities reflecting payments to be made in the future that
+                                                                  have some uncertainty attached to them.
+                                                                  Financial Guarantees -£31 million
+                                                                  Valuation of housing guarantees based on government’s
+        -5,000                                                    expected losses on defaults of the debt being guaranteed.
+
+
+
+
+26          Ministry of Housing, Communities & Local Government
+                                                                                                                       Performance Report
+
+
+
+
+3. Sustainability Report
+
+The MHCLG Property Team provides an intelligent client function which sets the department’s estates strategy and plans
+for operational delivery. The Government Property Agency (GPA) is the department’s delivery partner and responsible for
+managing the estate on a day-to-day basis. Under the direction of our Property Team, the GPA is responsible for delivery
+of actions which drive forward and support the department’s work towards meeting the Greening Government
+Commitments (GGC)2.
+
+This Sustainability Report covers the department and the following arm’s length bodies (ALBs), where data is recorded by
+the GPA: Homes England, HM Land Registry (HMLR), the Planning Inspectorate (PINS), the Regulator of Social Housing
+(RSH), the Housing Ombudsman (HO), the Valuation Tribunal Service (VTS) and the Local Government and Social Care
+Ombudsman (LGSCO)3. In addition, MHCLG holds the freehold to the Queen Elizabeth II Conference Centre (QEII), which is
+managed by another ALB but its building data is also incorporated.
+
+For the purposes of this section of the report, ‘the department’ is used to refer to the core department and these bodies.
+The data does not include information from all our ALBs, as some do not meet the reporting requirement threshold of
+having 50 full time employees (FTE) and 500m2 of office space. We recognise the importance of expanding data
+collection in future to include the wider departmental group and ensuring there is greater consistency in data collection.
+We will seek to include further information in the 2025-26 reporting cycle.
+
+The data includes the performance for the financial year 2024-25 against the 2017-18 baseline (unless otherwise stated4).
+HMLR has been a partner body of MHCLG since 1 June 2023. Therefore, the 2017-18 baseline and the data from previous
+reporting periods have been updated to include HMLR, to ensure accurate commentary of the department’s progress
+against the GGC targets. As HMLR are not within MHCLG’s financial reporting boundaries, we have excluded them from
+any financial figures.
+
+The department is a minor tenant in most of the buildings it occupies and generally shares with other government
+departments or departmental bodies. Performance against sustainability targets is therefore a shared endeavour.
+
+
+
+
+2   The GGCs framework for 2021 to 2025 sets out the actions that government will take to improve the environmental impact of the government
+    estate and its operations. The government aims to have met, or exceeded, the GGCs by the end of the financial year 2024-25.
+3   As a tenant to a private landlord VTS have no data and LGSCO only currently have data for their London office they share with MHCLG.
+4   Environmental data is for a 12-month reporting period from 01 April 2024 to 31 March 2025.
+
+
+                                                                                                    Annual Report and Accounts 2024–25 27
+Mitigating climate change: working towards Net Zero by 2050
+Our overall Greenhouse Gas Emissions (GHG) performance
+
+2025 GGC Target               2017-18   2018-19   2019-20   2020-21   2021-22   2022-23   2023-24   2024-25
+                             baseline reduction reduction reduction reduction reduction reduction reduction
+Reduce overall                  16,593
+GHG emissions by             tonnes of            27%      33%     66%          60%         65%          59%         61%
+47%                                CO2
+Reduce direct GHG                3,190
+emissions by 25%             tonnes of             8%      5%      34%          26%         27%          26%         32%
+                                   CO2
+
+The department has reduced its total gross GHG emissions by 61% against the 2017-18 baseline year, surpassing the target
+of a 47% reduction by 2025. Direct GHG emissions have additionally decreased by 32% over the same period, also meeting
+the 2025 target to reduce direct GHG emissions (by 25%).
+
+There has also been a 2% reduction against the baseline and a 5% reduction in the department’s overall GHG emissions
+between 2023-24 and 2024-25. This is due to a decrease in the usage of electricity across the MHCLG estate. Further
+information is included under the “Scope 2 – Energy indirect GHG emissions” section.
+
+Outside of GHG emissions, the department has met the 2025 targets for reductions in relation to waste sent to landfill,
+water consumed, and paper purchased. The department has also met the target of 25% of the Government car fleet to
+be ULEV by 31 December 2022, and is on track for 100% by 31 December 2027.
+
+The department has not achieved the 2025 reduction target for waste recycled and volume of waste produced, which is
+explained in the relevant section below. Additionally, the department has not achieved the 2025 domestic air travel
+target of a 30% reduction.
+
+
+
+
+28   Ministry of Housing, Communities & Local Government
+                                                                                                                              Performance Report
+
+
+
+
+Sustainability reporting
+HM Treasury (HMT) published the 2024-25 Sustainability Reporting Guidance which gives minimum reporting
+requirements for central reporting against the Greening Government Commitments (GGCs). HMT asks for reporting against
+three ‘scopes’.
+
+The gross expenditure for 2024-25 is as follows:
+
+                                                        Direct and indirect GHG              Official business travel
+                                                                 emission costs5                                costs
+                                                                              £                                              £
+
+Gross Expenditure for 2024-25                                             1,099,570                                4,768,141
+
+
+Scope 1 – Direct Greenhouse Gas Emissions
+Scope 1 focuses on fuels for combustion, fugitive emissions from vehicles owned or leased, physical/chemical processing,
+and fugitive gas (gas emissions from refrigerators and air conditioning equipment).
+
+Combustion fuels
+
+Natural gas consumption has decreased against both the 2017-18 baseline and the previous reporting period.
+
+The following table shows the 2017-18 baseline and the last four years of consumption in line with the UK Government’s
+GGC framework for 2021 – 20256.
+
+                                            2017-18                                  2021-22          2022-23           2023-24          2024-25
+                                           baseline
+Kilowatt hour of the total
+                                        14,975,968                                12,744,885       13,548,583        12,630,601       10,843,598
+estate (kWh)
+Tonnes of CO2 emitted                           2,911                                   2,334             2,474             2,311            1,980
+
+NB. The department has never manufactured or processed chemicals or disposed of chemicals and has not produced any
+industrial-based fugitive emissions.
+
+Emissions from vehicles owned or leased by the department
+
+The data on fleet cars relates only to Homes England, which is the only ALB in the department to maintain a fleet of
+cars7. The core department does not own or lease any vehicles; instead, it uses a hire car system, where employees can
+book a hire car through our travel booking provider.
+
+For the first time the department is also reporting on its non-fleet car usage (i.e. employed-owned or hire car vehicles).
+
+
+
+
+5   GPA have not separated gas and electricity costs out. PINS energy, waste, and water are all included in the service charge so there is no
+    breakdown cost which can be included in these figures.
+6   Note, because of an office relocation for PINS in the second quarter, gas consumption data for the third and fourth quarters was unavailable at
+    the time of reporting. Consequently, estimates have been derived based on the consumption data from the second quarter.
+7   Homes England corrected their 2023-24 data after last year’s annual accounts were published, and so figures have been amended to include
+    correct 2023-24 data.
+
+
+                                                                                                         Annual Report and Accounts 2024–25 29
+Petrol cars
+
+                                           2017-18             2021-22      2022-23          2023-24      2024-25     2024-25
+                                          baseline                                                                   Non Fleet
+                                                                                                                          Cars
+Km travelled (petrol)                      501,680             171,886      258,593          294.167         9,782 2,756,254
+Tonnes of CO2 emitted                          95.7                  31.3         46.6              51         1.7         450
+
+Diesel cars
+
+                                           2017-18             2021-22      2022-23          2023-24      2024-25     2024-25
+                                          baseline                                                                   Non Fleet
+                                                                                                                          Cars
+Km travelled (diesel)                    1,024,165              41,097        27,370          18,425        9,881      545,621
+Tonnes of CO2 emitted                         182.5                   6.9           4.5             3          1.6          89
+
+Ultra-Low Emissions Vehicles (ULEVs)8
+
+                                           2017-18             2021-22      2022-23          2023-24      2024-25     2024-25
+                                          baseline                                                                   Non Fleet
+                                                                                                                          Cars
+Km travelled (ULEV)                             N/A                    0          7,729      758,329     1,103,662     202,323
+Tonnes of CO2 emitted                           N/A                    0            0.5             56       104.1          18
+
+In 2024-25, Homes England used both fewer diesel and more significantly, petrol cars for business travel compared to
+2023-24. This is because they are transferring their fleet to 100% electric vehicles (EVs). Homes England has grown the
+number of ULEVs, from 90.7% in 2023-24 to 98.6% in 2024-25. This is supporting the GGC target for departmental car and
+van fleets to be fully zero-emissions by 2027. The overall increase in kilometre (km) travelled was due to several of
+Homes England’s projects being difficult to access by public transport.
+
+Although MHCLG does not own a fleet of cars, the cars it has hired in 2024-25 were 100% ULEVs and so are also on track
+to meet the government’s GGC target.
+
+Scope 2 – Energy indirect GHG emissions
+Scope 2 focuses on purchased electricity, heat, steam and cooling.
+
+                                             2017-18                   2021-22            2022-23        2023-24       2024-25
+                                            baseline
+Total electricity consumption
+                                         29,029,765                  14,466,139     11,368,468       14,287,987      13,070,648
+(kWh)
+
+                                             2017-18                   2021-22            2022-23        2023-24       2024-25
+                                            baseline
+Mains standard grid
+                                         13,069,507                  4,776,247        6,351,216      11,214,329        702,932
+electricity consumption (kWh)
+
+
+
+
+8    Note that ULEVs includes hybrid electric vehicles.
+
+
+30   Ministry of Housing, Communities & Local Government
+                                                                                                          Performance Report
+
+
+
+
+                                           2017-18                     2021-22        2022-23        2023-24       2024-25
+                                          baseline
+Green tariff/zero carbon
+                                       15,960,258                    9,689,892       5,017,252     3,073,658     12,367,716
+electricity consumption (kWh)
+
+Total electricity consumption has decreased by 55% since the 2017-18 baseline, including a 9% decrease between 2023-24
+and 2024-25 (green and non-green tariff combined). This reduction forms a key driver for overall GHG emissions decrease
+between 2023-24 and 2024-25.
+
+There has been a significant shift of electricity from non-green to green tariffs (mains to green) in the last 12 months.
+This is due to the GPA, which manages most of the department’s properties, using a zero carbon for business tariff9.
+MHCLG currently has no infrastructure in place to self-generate energy.
+
+Scope 3 – Official business travel
+Scope 3 focuses on the use of public transport and the specific GGC targets10 for domestic flights has been included in
+the relevant table.
+
+Total Business Travel
+
+                                           2017-18                     2021-22        2022-23        2023-24       2024-25
+                                          baseline
+Total travel (km)                       16,289,919                    4,937,785    10,246,139     14,378,413     21,871,345
+Total tonnes of CO2 emitted                    1390                         187           385            579            927
+
+Rail travel
+
+                                           2017-18                     2021-22        2022-23        2023-24       2024-25
+                                          baseline
+Rail travel (km)                        15,596,670                   4,883,434      10,181,402    14,247,059     21,205,621
+Tonnes of CO2 emitted                           730                         173            361           505            755
+
+Taxi travel
+
+                                           2017-18                     2021-22        2022-23        2023-24       2024-25
+                                          baseline
+Taxi travel (km)                             32,539                      10,196         12,312          6,231          7,935
+Tonnes of CO2 emitted                           532                          1.5           1.8            1.3               1.7
+
+Bus travel
+
+                                           2017-18                     2021-22        2022-23        2023-24       2024-25
+                                          baseline
+Bus travel (km)                                7,710                        148           843           1,871         2,309
+Tonnes of CO2 emitted                            0.8                        0.0            0.1            0.2               0.2
+
+
+
+
+9 Zero carbon for business tariff is 100% nuclear energy.
+10 LGSCO and VTS travel data was not available.
+
+
+                                                                                        Annual Report and Accounts 2024–25 31
+London Underground travel
+
+                                           2017-18                        2021-22          2022-23        2023-24    2024-25
+                                          baseline
+London Underground
+                                            23,670                             1,916         1,917          4,952       7,200
+travel (km)
+Tonnes of CO2 emitted                            1.1                             0.1           0.1            0.1         0.2
+
+Domestic air travel
+
+                              2017-18        2018-19       2019-20   2020-21     2021-22      2022-23      2023-24   2024-25
+                             baseline
+Tonnes of CO2 from
+                                     46             70         71         0            9             18         59         92
+domestic flights
+
+International air travel
+
+                                           2017-18                        2021-22          2022-23        2023-24    2024-25
+                                          baseline
+International air travel (km)              599,140                         42,091           48,313        108,060    514,785
+Tonnes of CO2 emitted                          81.2                              3.4           3.8           13.0        77.4
+
+Eurostar travel
+
+                                           2017-18                        2021-22          2022-23        2023-24    2024-25
+                                          baseline
+Eurostar travel (km)                        30,190                                0          1,352         10,240      13,774
+Tonnes of CO2 emitted                            0.4                              0             0             0.1         0.1
+
+Overall emissions from business travel have decreased by 33% compared to the 2017–18 baseline. The significant
+reduction is primarily attributed to an increased reliance on rail travel over higher-emission transport modes. This is in the
+context of a 34% year-on-year increase in official business travel (km) in 2024-25 across both MHCLG and its ALBs.
+
+Domestic air travel accounted for 10% of the department’s official business travel CO2 emissions in 2024-25. The GGC
+target for travel is only focused on the reduction of emissions from domestic flights by at least 30% from the 2017-18
+baseline. We have not met this target. This shortfall is primarily due to HMLR and PINS opting for the most cost-effective
+mode of transport, which in some instances included flights. MHCLG has also opened an office in Belfast during this
+period. We will endeavour to prioritise more sustainable modes of transport over flying moving forwards.
+
+International business travel via air and Eurostar accounted for 8% of the department’s official business travel CO2
+emissions in 2024-25, and increased in the last year. Both remain below the 2017–18 baseline. The year-on-year increase
+in international air travel can be partly attributed to the increase in significant international conferences that were
+attended by Homes England staff during the latter part of the financial year. MHCLG was the sole body within the Group
+to report Eurostar travel for this financial year.
+
+
+
+
+32   Ministry of Housing, Communities & Local Government
+                                                                                                                     Performance Report
+
+
+
+
+Water Usage
+
+                              2017-18        2018-19        2019-20        2020-21        2021-22    2022-23      2023-24      2024-25
+                             baseline
+Reduce water
+consumption (m3)              100,095         110,348       113,084          52,193        62,840      69,759       62,247       69,461
+by 8%
+
+There has been a 31% reduction in water consumption compared with the 2017-18 baseline, significantly exceeding the
+GGC target of an 8% reduction.
+
+The cost of water usage and waste for 2024-25 was £29,92311.
+
+Waste minimisation and management
+
+The figures below exclude waste generated by disposal of ICT equipment which is now reported to DEFRA separately.
+All data below is in tonnes.
+
+2025 GGC Target               2017-18   2018-19   2019-20   2020-21   2021-22   2022-23   2023-24   2024-25
+                             baseline reduction reduction reduction reduction reduction reduction reduction
+Reduce the overall
+                                  1672
+amount of waste                                   -22%             0%            81%         64%          43%        -103%          -4%
+                                tonnes
+generated by 15%
+Reduce the amount
+of waste going to
+                                                    4%             3%                4%       4%           2%           0%           0%
+landfill to less than
+5% of overall waste
+Increase the
+proportion of waste
+which is recycled                                 80%            75%            70%          63%          75%          86%          29%
+to at least 70% of
+overall waste
+
+There has been an increase in waste generation across the department’s estate compared to the 2017-18 baseline,
+resulting in us failing to meet our reduction target of 15%. These figures have, however, improved significantly on the
+2023-24 data. In 2024-25 only 29% of the department’s waste was recycled, which falls short of the target of 70% and is
+a reduction from the 86% achieved last year. The department’s waste management data is extremely sensitive to office
+relocation projects and over the last two years the department’s targets have been significantly affected by site
+relocations for both HMLR and PINS.
+
+In 2024-25 only 2 tonnes (less than 1%) of our waste went to landfill, which exceeds the target of 5%.
+
+
+
+
+11 MHCLG, RSH and HE costs only (HE only has cost costs for its Northstowe Office)
+
+
+                                                                                                    Annual Report and Accounts 2024–25 33
+This waste can be further broken down in 2024-25 into the following categories:
+
+                                 Total Total ICT Total waste Total waste Total waste                             Total       Total       Total
+                                 waste Recycled composted/ incinerated incinerated                               waste       waste      Waste
+                              recycled            food wase         with     without                            not to          to
+                            externally                           energy       energy                           landfill    landfill
+                                                              recovery 12
+                                                                            recovery
+Amount of waste in
+                                    484             013               89              213              935       1,722             2        1724
+tonnes
+
+The GPA has not reported any instances of hazardous waste produced across the MHCLG estate during the year.
+
+The cost of waste management for 2024-25 was £13,803.
+
+Paper purchased
+
+                              2017-18        2018-19        2019-20        2020-21       2021-22        2022-23        2023-24         2024-25
+                             baseline
+Reduce the amount
+of A4 reams of
+                                34,226         41,646        40,700           3,823         30,437        14,784          13,472            8,923
+paper or equivalent
+by 50%
+
+The Department has achieved a 74% reduction in paper purchased compared to the 2017-18 baseline. These reductions
+may be overstated due to an incomplete data set.
+
+Consumer Single Use Plastics (CSUP)14
+
+                                           2017-18                                2021-22            2022-23        2023-24            2024-25
+                                          baseline
+Consumer Single-Use Plastics           No baseline
+                                                                                   103,256            14,207          59,325            26,542
+                                         recorded
+
+There has been a significant decrease in the amount of CSUPs since the previous reporting period, demonstrating
+progress towards the goal of removing CSUP from the central government office estate. This is due to a more stringent
+procurement strategy regarding CSUPs, which is based on a sustainable procurement policy.
+
+In addition, as we are tenants in the buildings we occupy, the department does not have responsibility for the catering
+outlets. However, initiatives to reduce single use plastic have been introduced in these catering outlets. For example, a
+number of our offices – including our London headquarters – offer discounts on hot beverages for providing a reusable
+cup.
+
+Sustainable Procurement
+High procurement standards are upheld across the estate. These standards include using only Forest Stewardship Council
+(FSC) certified timber in capital projects to minimise unsustainable wood consumption and sourcing fabrics exclusively
+from UK supply chains for office refurbishments. The department uses the sustainable procurement framework for the
+selection of suppliers and ensures all goods and services meet the minimum Government Buying Standards (GBS).
+
+
+12 There is no waste incinerated without energy recovery across the department.
+13	Although the department does not have details on the tonnage of ICT equipment recycled, 100% of assets are either recycled or reused.
+    HMLR are currently not reporting on CSUP usage; however, they endeavour to collect this data moving forward.
+14 HM Land Registry are currently not reporting on CSUP usage and core department were unable to provide the data before the reporting
+    deadline; however, they endeavour to collect this data moving forward.
+
+
+34   Ministry of Housing, Communities & Local Government
+                                                                                                                          Performance Report
+
+
+
+
+The UK has implemented measures to increase sustainability and social value in the procurement of goods and services,
+such as the Public Services (Social Value) Act 2012, the UK Climate Change Act, the Equality Act, and the Modern Slavery
+Act. The department will, where relevant, utilise procurement to meet local and national priorities.
+
+Reducing Environmental Impacts of ICT and Digital
+Environmental impact is considered in all ICT procurements, and the department aligns to the vision and targets in the
+Government Greening: ICT & Digital Strategy. For example, the services requirements in the Strategy are incorporated into
+all new contracts the department issues, with the ICT hardware contract awarded to a supplier who has committed to a
+carbon reduction plan15. IT equipment is also not sent to landfill with laptops either reused or recycled, which contributes
+to the overall target of zero waste to-landfill.
+
+The department encourages the use of virtual meetings wherever possible at all levels to reduce travel, with 370,000
+attendees at virtual meetings (both internally organised and externally organised) in a 180-day period.
+
+Climate Adaptations
+As a department, we recognise the real-world impacts of rising global temperatures, and our role and responsibilities to
+support effective climate change adaptation – from our work to support on-the-ground community response and
+resilience to severe weather events, to supporting energy efficiency and mitigating the impacts on our built environment
+and infrastructure.
+
+As detailed in the wider Performance and Sustainability Reports included within this Report, MHCLG is committed to
+meeting a wide range of climate-related targets, including commitments under the UN Sustainable Development Goals
+and the Greening Government Commitments. This includes ensuring appropriate governance and assurance arrangements
+are in place to enable effective decision-making and performance and project management, including where this
+intersects with climate change. The incorporated Statement on the required Taskforce on Climate-related Financial
+Disclosures (TCFD) at page 38 provides detail of our departmental governance around climate-related issues.
+
+In line with our commitments under the Climate Change Act 2008 and the third National Adaptation Programme (NAP),
+the department expects all policy teams to appropriately consider climate adaptation when developing new policy. At a
+project and programme level, all teams are required to comply with the Environmental Principles Duty in developing
+business cases for proposed investment and financial transactions. This includes completion of the department’s new
+Environmental Principles Assessment in business cases, which supports consideration of climate adaptation and other
+environmental factors at key decision points and through gateway and assurance processes. Business Cases are also
+reviewed through internal governance forums such as the Investment Sub-Committee (ISC), which provides second-line
+assurance that environmental and adaptation considerations are appropriately assessed before approval.
+
+The department’s various climate-related hubs (covering buildings, planning and local government issues) consider climate
+adaptation in relation to wider MHCLG policies. For example, following public consultation during 2024-25, the
+government has amended the National Planning Policy Framework to support climate change mitigation and adaptation
+through increased deployment of renewables and sustainable drainage systems, amendments to transport policy and
+changes to emphasise the importance of climate considerations in both plan-making and decisions in planning. There is
+also reference to climate adaptation in the Devolution Framework, and some individual funding schemes like the new
+Plan for Neighbourhoods also incorporate climate adaptation. Additionally, the department introduced Part O of the
+Building Regulations in 2021 to mitigate the significant risk of overheating in new homes. The department continues to
+monitor the effectiveness of Part O’s introduction to understand whether it needs to be amended or refined. Coordinating
+teams also work with DEFRA to ensure that we are monitoring and tracking our commitments in the NAP regularly.
+
+
+
+
+15 This is in compliance with the Procurement Policy Note 06/21: ‘Taking account of Carbon Reduction Plans in the procurement of major
+   government contracts’.
+
+
+                                                                                                      Annual Report and Accounts 2024–25 35
+The department does not mandate any specific learning on climate change and climate adaptation. However, all policy
+professionals are encouraged to engage with the Policy Profession Learning Hub, which offers a range of climate
+adaptation learning and development tools through its “Climate, Energy and the Environment” career anchor. We also
+have a departmental climate-related staff network, the Climate Awareness Network (CAN), which runs regular teach ins
+on a range of topics related to climate change, including sessions on climate adaptation and resilience.
+
+As part of the Greening Government Commitments there are requirements to develop an organisational climate change
+adaptation strategy across estates and operations, including conducting climate change risk assessments to better
+understand any likely risks. Identified risks and mitigations should be captured in a climate change adaptation action plan.
+As GPA manage MHCLG’s estate, they are leading on the strategy and risk assessment on our behalf. As part of their
+Climate Change Adaptation Strategy and Action Plan, the GPA completed a Climate Change Adaptation Risk Assessment
+in 2023-24. The rollout of this action plan will continue in 2025, and they anticipate adding further actions as more
+information at site level is collected.
+
+In the coming year, we will continue to work closely with DEFRA and ensure we are monitoring our actions in the NAP,
+as well as improving internal governance and programme management to ensure we are capturing future opportunities
+to factor in climate adaptation.
+
+Nature Recovery
+The GPA updated their Nature and Biodiversity Recovery Annex to their Workplace Design Guide in October 2024
+(originally published in March 2024). This annex includes a range of actions to enhance biodiversity and nature recovery,
+particularly in new constructions and when refurbishing outdoor areas. It also includes actions to maintain compliance
+with legal requirements including the Biodiversity Net Gain (BNG) mandated in planning requirements. The department
+will liaise with the GPA regarding projects within existing buildings that it occupies.
+
+Focus for the coming year
+In the coming year, the department will focus on improving arrangements for the collection, analysis, and reporting on
+sustainability data and using the improved arrangement to drive better sustainability outcomes.
+
+
+
+
+36   Ministry of Housing, Communities & Local Government
+                                                                                                        Performance Report
+
+
+
+
+Other Sustainability Commitments
+As in the main Sustainability Report above, the information in this section is based on data from the core department and
+relevant ALBs.
+
+Procurement of Food and Catering
+All food provided in our catering outlets is procured by the GPA’s preferred suppliers and is produced to UK or equivalent
+food standards, is local and in season where possible. The GPA intends to buy food from farming systems that minimise
+harm to the environment, such as produce certified by LEAF, the Soil Association or Marine Stewardship Council. Catering
+outlets also offer fair trade and ethically sourced products.
+
+Sustainable Construction
+During 2024-25, the GPA published an update to the Net Zero and Sustainability Annex design guide. The Annex sets out
+the ambitions for both new buildings as well as major refurbishments undertaken for clients. The guide includes
+consideration of carbon emissions from construction and daily operations, as well as other sustainability requirements
+such as minimum Building Research Establishment Environmental Assessment Method (BREEAM), National Australian Built
+Environment Rating System (NABERS) UK, and Energy Performance Certificate (EPC) standards. The red lines for all GPA
+projects are:
+
+• New Build: >Excellent BREEAM, with a NABERS UK rating of >5* and an EPC rating of A.
+
+• Major Refurbishment: >Very Good BREEAM, with a NABERS UK raring of >4* and an EPC rating of B.
+
+In the last reporting year, HVAC, BMS and LED upgrades were completed at London, 2 Marsham Street. Currently, in the
+MHCLG pipeline of new office space, the Manchester First Street building and Bristol Temple Quay House are targeting a
+BREEAM rating of ‘Excellent’ and Manchester First Street has a predicted EPC rating of A (25).
+
+Small and Medium Sized Enterprises (SMEs)
+The total procurement spend made to SMEs will be published by Cabinet Office in a separate publication. This figure
+includes both direct and indirect SME spend. The department recognises the important role of SMEs and looks to procure
+through methods that will support the involvement of SMEs and Voluntary, Community and Social Enterprises (VCSE)
+where possible.
+
+Biodiversity and Natural Environment
+The department’s estate comprises mainly of buildings with minimal outside space and limited opportunity to enhance
+the natural environment. The GPA is, however, actively exploring opportunities to undertake biodiversity actions within
+office spaces. For example, planting in all relocation projects or new offices forms part of the Workplace Services
+Blueprint.
+
+Sustainable Development
+Sustainable development remains integral to policy work for the department, notably in planning policy and economic
+growth activities. The National Planning Policy Framework (NPPF) sets out the government’s view of what sustainable
+development means for the planning system.
+
+
+
+
+                                                                                       Annual Report and Accounts 2024–25 37
+Task Force for Climate-Related Financial Disclosures (TCFD)
+The Financial Stability Board (FSB), founded by the G20 economies, established the Task Force on Climate-Related
+Financial Disclosures (TCFD) in 2015 to bring greater transparency on the financial implications of climate change.
+HM Treasury has taken up their recommendations on the types of information that companies should disclose in relation
+to climate change, and directed government departments to undertake a phased approach to reporting.
+
+TCFD reporting focuses on the four thematic areas, with a series of recommended disclosures for each:
+
+• Governance
+
+• Strategy (reporting to be introduced in 2025-26)
+
+• Risk Management
+
+• Metrics and Targets
+
+Compliance Statement
+The Ministry of Housing, Communities & Local Government has reported on climate-related financial disclosures
+consistent with HM Treasury’s TCFD-aligned disclosure application guidance, which interprets and adapts the framework
+for the UK public sector. The department’s ALBs within scope of the TCFD requirements are responsible for reporting on
+this within their own Annual Report and Accounts.
+
+MHCLG does not consider climate to be a principal risk category in its own right, and has therefore complied with the
+TCFD recommendations and recommendations disclosures around:
+
+• Governance – recommended disclosures (a) and (b)
+
+• Risk Management – recommended disclosures (a) to (c)
+
+• Metrics and Targets – recommended disclosures (b) [note, further recommended disclosures are only mandatory
+  (subject to comply or explain) where climate is deemed a principal risk, and therefore do not apply in this case]
+
+This is in line with central government’s TCFD-aligned disclosure implementation timetable for Phase 2.
+
+MHCLG intends to provide recommended disclosures for Strategy and further disclosure of Metrics and Targets in future
+reporting periods in line with the central government implementation timetable.
+
+TCFD Governance: Disclosures (a) and (b)
+Under the department’s Board model and governance framework, primary governance and oversight is managed at a
+portfolio level and Directors General are responsible for ensuring effective governance arrangements are in place for
+their areas in the discharge of their delegated authority and responsibilities. Director General-chaired Portfolio Boards
+provide high-level oversight of climate-related risks, issues and commitments within their scope. This includes
+consideration of issues raised through risk escalation processes from a sub-board or programme level, as well as standing
+items and/or deep dives on issues of particular relevance, as required. Portfolios also have responsibility for managing
+engagement with other government departments on climate-related issues relating to policies and programmes.
+
+The MHCLG Climate Change Board provides cross-cutting strategic oversight and direction on climate-related issues across
+the department, including work on Net Zero, government commitments to its carbon emissions targets (including carbon
+budgets) and adapting to a changing climate. The Board is chaired by the Director General for Buildings, Resilience and
+Fire and core membership comprises directors from a number of portfolios across the department. We are currently
+refreshing our climate change governance, including to reflect changes to our Director General portfolios during 2024-25.
+
+
+
+
+38   Ministry of Housing, Communities & Local Government
+                                                                                                          Performance Report
+
+
+
+
+MHCLG has particular responsibility for leading government’s work on energy standards for new buildings, and we work
+closely with DESNZ on improving the energy efficiency and carbon emissions of existing homes and buildings. This is
+managed within the Buildings, Resilience and Fire group

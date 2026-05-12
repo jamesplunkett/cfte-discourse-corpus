@@ -1,0 +1,1763 @@
+Research Briefing
+
+12 March 2026
+
+By Francesco Masala
+                      Making Tax Digital:
+                      Developments since 2020
+
+
+
+
+                      Summary
+                      1  Making Tax Digital for income tax: Factsheet
+                      2 Making Tax Digital for VAT: Factsheet
+                      3 The MTD project up to 2019: A brief summary
+                      4 Development of Making Tax Digital since 2020
+
+
+
+
+                      commonslibrary.parliament.uk
+Number CBP-10573           Making Tax Digital: Developments since 2020
+
+
+
+
+Image Credits
+Attribution: Laptop and smartphone by Cytonn Photography / image
+cropped. Licensed under Unsplash – no copyright required.
+
+Disclaimer
+The Commons Library does not intend the information in our research
+publications and briefings to address the specific circumstances of any
+particular individual. We have published it to support the work of MPs. You
+should not rely upon it as legal or professional advice, or as a substitute for
+it. We do not accept any liability whatsoever for any errors, omissions or
+misstatements contained herein. You should consult a suitably qualified
+professional if you require specific advice or information. Read our briefing
+‘Legal help: where to go and how to pay’ for further information about
+sources of legal advice and help. This information is provided subject to the
+conditions of the Open Parliament Licence.
+
+Sources and subscriptions for MPs and staff
+We try to use sources in our research that everyone can access, but
+sometimes only information that exists behind a paywall or via a subscription
+is available. We provide access to many online subscriptions to MPs and
+parliamentary staff, please contact hoclibraryonline@parliament.uk or visit
+commonslibrary.parliament.uk/resources for more information.
+
+Feedback
+Every effort is made to ensure that the information contained in these publicly
+available briefings is correct at the time of publication. Readers should be
+aware however that briefings are not necessarily updated to reflect
+subsequent changes.
+
+If you have any comments on our briefings please email
+papers@parliament.uk. Please note that authors are not always able to
+engage in discussions with members of the public who express opinions
+about the content of our research, although we will carefully consider and
+correct any factual errors.
+
+You can read our feedback and complaints policy and our editorial policy at
+commonslibrary.parliament.uk. If you have general questions about the work
+of the House of Commons email hcenquiries@parliament.uk.
+
+
+                           2                                             Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+
+Contents
+
+
+Summary                                                                                     5
+
+1      Making Tax Digital for income tax: Factsheet                                         8
+
+1.1    What is changing in April 2026?                                                      8
+1.2    How will the process work?                                                           8
+1.3    Exemptions                                                                          10
+1.4    Planned expansion of MTD                                                            10
+1.5    The penalty regime                                                                  11
+1.6    Legislation                                                                         12
+1.7    Further help                                                                        12
+
+2      Making Tax Digital for VAT: Factsheet                                               13
+
+2.1    Exemptions                                                                          13
+2.2    The penalty regime                                                                  13
+
+3      The MTD project up to 2019: A brief summary                                         15
+
+4      Development of Making Tax Digital since 2020                                        17
+
+4.1    Evaluation of MTD for VAT (Spring 2020)                                             17
+4.2    Update on MTD for income tax (Spring 2020)                                          19
+4.3    Revision to the MTD timetable (Autumn 2021)                                         19
+4.4    Full implementation of MTD for VAT (Spring 2022)                                   20
+4.5    Delay of MTD for income tax (Winter 2022)                                           21
+4.6    National Audit Office report on MTD (Summer 2023)                                   22
+4.7    Changes to the MTD programme (Autumn 2023)                                          24
+4.8    Public Accounts Committee report (Winter 2023)                                      25
+4.9    Preparation for MTD for income tax and change in government
+       (Spring/Summer 2024)                                                                26
+4.10 HMRC publishes final evaluation of MTD VAT (Spring 2025)                              28
+4.11 Recent developments                                                                   29
+4.12 Additional information: HMRC data project                                             31
+
+
+
+3                                             Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+
+4                                             Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+
+Summary
+
+
+The Conservative government launched Making Tax Digital (MTD) in 2015 to
+modernise how taxpayers keep records and submit tax information.
+Originally, MTD was planned to be rolled out for Value Added Tax (VAT),
+income tax, and corporation tax by 2020. The programme has undergone
+major timetable changes and revisions.
+
+
+Making Tax Digital: Overview
+The government originally planned to introduce MTD for income tax in 2018,
+for VAT in 2019 and for corporation tax in 2020. Only the VAT element is now in
+full force. The government is planning to begin the roll-out of MTD for income
+tax from April 2026, eight years later than initially proposed. HM Revenue and
+Customs (HMRC) has confirmed it does not intend to introduce MTD for
+corporation tax.
+
+
+MTD for income tax
+MTD for income tax will apply to self-employed people and landlords with
+annual qualifying income from self-employment or property. HMRC has said
+that from April 2026, those with income above £50,000 must follow the new
+Making Tax Digital rules unless they are specifically exempt. Those with
+income above £30,000 will be included from April 2027, and those with
+income above £20,000 from April 2028.
+
+Taxpayers will have to keep digital records of income and expenses using
+compatible software, send quarterly updates to HMRC and complete a digital
+tax return by 31 January following the end of the tax year. Quarterly updates
+provide year-to-date figures and are not equivalent to filing four tax returns.
+After the final quarterly update, taxpayers make year-end adjustments and
+claim reliefs in the software before filing the return. HMRC can grant
+exemptions to taxpayers (for example, if they are digitally excluded).
+
+Penalties under MTD are points-based. A penalty point is issued for a late
+quarterly update or return. A £200 financial penalty applies if a taxpayer
+reaches four points within two years. Separate rules apply for late payment,
+including penalties that increase according to how long a payment is
+overdue. The government has said that late submission penalty points will not
+apply to quarterly updates in the first year of mandation.
+
+
+
+
+5                                             Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+Provision for MTD for income tax is included in sections 60 to 62 and schedule
+14 of the Finance (No. 2) Act 2017, and The Income Tax (Digital Requirements)
+Regulations 2021, as amended by The Income Tax (Digital Requirements)
+(Amendment) Regulations 2024.
+
+
+MTD for VAT
+MTD for VAT applies to all VAT-registered businesses from April 2022.
+Businesses must keep specified records digitally and file VAT returns using
+MTD-compatible software. Exemptions may be granted where businesses
+cannot comply due to factors such as age, disability, religious grounds or
+lack of internet access.
+
+VAT penalties include fines for filing using non-compatible software and for
+failing to keep digital records. A points-based system applies for late returns.
+
+
+Developments since 2020
+The government published an initial evaluation of MTD for VAT alongside the
+2020 Budget. It said most businesses had met the requirements but some
+faced challenges, including higher than expected transition costs.
+Professional bodies reported that transition costs appeared higher than
+government estimates and raised concerns about the limited number of
+software products for income tax.
+
+In September 2021, the government delayed the introduction of MTD for
+income tax to April 2024, citing pressures on businesses following the
+pandemic. Professional bodies welcomed the delay. In relation to MTD for
+VAT, HMRC said research showed MTD VAT was reducing errors and likely
+increasing tax revenue, although the National Audit Office (NAO) later said
+some uncertainty remained about the causes of the additional revenue.
+
+In December 2022, the government delayed MTD for income tax again to April
+2026 and confirmed phased introduction. The NAO reported in June 2023 that
+the original timetable for the whole MTD programme had been unrealistic,
+with increased costs and unresolved design issues. Following consultation,
+the government announced design changes in Autumn 2023, including
+removing the end-of-period statement and reducing reporting requirements
+for jointly owned property.
+
+In an inquiry linked to the 2023 NAO report, the Public Accounts Committee
+criticised HMRC’s planning and design of MTD, noting rising costs and lack of
+clarity for taxpayers.
+
+A pilot for MTD for income tax began in April 2024. Stakeholder commentary
+in 2024 and 2025 continued to highlight concerns about quarterly reporting,
+
+
+
+6                                             Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+software availability, costs and preparedness among taxpayers and agents.
+HMRC’s final evaluation of MTD for VAT in 2025 reported that digital
+record-keeping reduced errors and most businesses found software easy to
+use, though many reported costs as well as benefits.
+
+Alongside these developments, HMRC has been migrating taxpayer records
+from legacy systems to a new digital platform. Delays in this work have
+contributed to revisions in the wider programme timetable.
+
+
+
+
+7                                             Commons Library Research Briefing, 12 March 2026
+                    Making Tax Digital: Developments since 2020
+
+
+
+
+1                   Making Tax Digital for income tax:
+                    Factsheet
+
+
+1.1                 What is changing in April 2026?
+
+                    From April 2026, self-employed people and landlords (henceforth just
+                    referred to as ‘self-employed’) with qualifying income exceeding £50,000 will
+Qualifying income   have to use specific software to comply with requirements under Making Tax
+includes income     Digital (MTD). This specific tranche of MTD is called MTD for income tax.
+from self-          Under MTD for income tax, self-employed people will have to use software
+employment and      that’s compatible with MTD to:
+property income
+                               -    Create, store and correct digital records of your self-employment and
+                                    property income and expenses
+
+                               -    Send your quarterly updates to HMRC
+
+                               -    Submit [their] tax return and pay tax due by 31 January the following year. 1
+
+                    Those in scope of MTD will have to find compatible software to comply with
+                    the new rules. 2 HMRC has a software finding tool to help people search
+                    software that matches their business needs. Some software options are free
+                    to use.
+
+
+1.2                 How will the process work?
+
+                    Signing up
+                    Taxpayers (or agents) will have to choose software compatible with MTD, as
+                    explained in the previous section. Following this, they will have to sign up for
+                    MTD. The process differs depending on whether the person signing up is an
+                    agent or an individual. 3
+
+
+
+
+                    1
+                        HM Revenue and Customs (HMRC), Making Tax Digital for Income Tax for sole traders and
+                        landlords: step by step, updated 17 December 2025
+                    2
+                        HMRC, Choose the right software for Making Tax Digital for Income Tax, updated 29 January 2026
+                    3
+                        HMRC, Using Making Tax Digital for Income Tax – Signing up, updated 9 February 2026
+
+
+
+
+                    8                                                  Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+
+Creating digital records
+Taxpayers will have to continue keeping records as they normally would for
+self assessment (for example, keeping original documentation). 4 Additionally,
+for incomes and expenses, they will have to create a “digital record”, which is
+a recording of their income or expense using MTD-compatible software. 5
+
+Sending quarterly updates
+Depending on the type of software that is chosen, a self-employed person
+may be able to create digital records and send updates to HMRC using the
+same software. In some cases someone may have to use two (or more)
+different software options to create the records and send them to HMRC. 6
+
+Self-employed people will use the MTD-compatible software to send them
+‘quarterly updates’ (every three months) about their income and expenses. 7 If
+someone uses the “standard update period”, which is based on the tax year
+(6 April to 5 April), then the update period would be 7 August, 7 November, 7
+February, and 7 May (one month after the end of the reporting period). 8
+
+In general the MTD-compatible software will add together the digital records
+of income and expenses. The taxpayer does not need to make any
+adjustments before sending these updates to HMRC. 9
+
+HMRC has said using quarterly updates “will make it easier for you to correct
+errors throughout the tax year. This will mean you do not need to resend the
+original quarterly update after making a correction.” 10 The quarterly updates
+will include any digital records for income and expenses in the previous three
+months, as well as any digital records already created in previous report
+periods. 11
+
+Are quarterly updates equivalent to four tax returns?
+No. The quarterly updates are a report of income and expenses of that year to
+date. Self-employed people will only be required to file a self assessment tax
+return once, in line with current practice. 12
+
+
+
+
+4
+     HMRC, Using Making Tax Digital for Income Tax – Create digital records, updated 9 February 2026
+5
+     HMRC, Using Making Tax Digital for Income Tax – Create digital records, updated 9 February 2026
+6
+     HMRC, Using Making Tax Digital for Income Tax – Create digital records, updated 9 February 2026
+7
+     HMRC, Using Making Tax Digital for Income Tax – Send quarterly updates, updated 9 February 2026
+8
+     As above
+9
+     As above
+10
+     As above
+11
+     As above
+12
+     PQ 110460 [on Self-employed: Income Tax], 10 February 2026
+
+
+
+
+9                                                  Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+
+      Filing the tax return
+      Following the fourth quarterly update (the last of the relevant year), the MTD-
+      compatible software will show a balance of income and expenses, drawn
+      from the digital records. The taxpayer will then be able to:
+
+      •      Make any adjustments (for example to deduct allowable expenses)
+
+      •      Claim any reliefs or allowances
+
+      •      Make any other adjustments as needed. 13
+
+      After that, the taxpayer can use the software to complete and submit the tax
+      return. As is the case currently, the tax return needs to be submitted by 31
+      January following the end of the relevant tax year. So, for 2025/26, the
+      submission deadline will be 31 January 2027.
+
+
+1.3   Exemptions
+
+      In certain circumstances taxpayers may be eligible for exemptions from
+      having to comply with MTD requirements. In many cases, the taxpayer has to
+      apply to HMRC to be exempted. For example, this is the case if the taxpayer
+      believes to be “digitally excluded”, meaning it is not reasonable for them to
+      use MTD-compatible software, for instance due to age or a health condition. 14
+
+      HMRC has a webpage with information on how people can apply for an
+      exemption from MTD for income tax. 15
+
+
+1.4   Planned expansion of MTD
+
+      The government is planning to further phase in MTD for income tax as follows:
+
+      •      From April 2027, self-employed people and landlords with qualifying
+             income above £30,000 will be required to comply with MTD
+
+      •      From April 2028, MTD for income tax will extend to those with qualifying
+             income above £20,000
+
+
+
+
+      13
+           HMRC, Use Making Tax Digital for Income Tax - Adjust your self-employment and property income, 9
+           February 2026
+      14
+           HMRC, Find out if you can get an exemption from Making Tax Digital for Income Tax, updated 29
+           January 2026
+      15
+           HMRC, Apply for an exemption from Making Tax Digital for Income Tax, 29 January 2026
+
+
+
+
+      10                                                  Commons Library Research Briefing, 12 March 2026
+                                  Making Tax Digital: Developments since 2020
+
+
+
+                                  The government has said it will continue to explore how those with qualifying
+                                  income below £20,000 will be able to benefit from the digitisation of the tax
+                                  system. 16
+
+
+1.5                               The penalty regime
+
+                                  Penalties will apply to the MTD regime and already do for those that have
+                                  begun using it voluntarily. The penalty system is points-based. So, taxpayers
+                                  are charged a penalty point if they:
+
+                                  •      Submits a quarterly update late, or
+
+                                  •      Submits the end-of-year tax return late
+
+                                  This means there is no immediate financial penalty. If someone reaches four
+                                  penalty points in a two-year period, they are charged a financial penalty of
+                                  £200. 17
+
+                                  For late payment of tax, late payment penalties will apply. The first deadline
+                                  for payment of tax under MTD for income tax will be 31 January 2028 (for the
+                                  2026/27 tax year).
+
+                                  A monetary penalty will apply for payments more than 15 days late. 18
+                                  Penalties will increase proportionally according to how long the delay in
+                                  payment is. The table below shows the late payment penalty regime that will
+                                  apply to MTD. This already applies to those who joined MTD voluntarily.
+
+
+
+
+  Payment penalties under MTD ITSA
+  2025/26 onwards
+                                               First late payment penalty                 Second late payment penalty
+  Payments up to 15 days late                  None                                       None
+  Payment between 16 and 30 days late          3% of tax owed at day 15                   None
+                                                                                          An annual rate of 10% per year on the
+                                               3% of what was outstanding at day 15,      outstanding balance, charged daily
+                                               plus 3% of what is still outstanding at    from day 31, until the outstanding
+  Payment 31 days or more late                 day 30                                     balance is paid in full
+
+Source: HMRC, Penalties for Making Tax Digital for Income Tax volunteers, updated 26 November 2025
+
+
+
+
+                                  16
+                                       HM Treasury, Spring Statement 2025 (HTML), 26 March 2025. See also HMRC, Technical note:
+                                       Modernising the tax system through Making Tax Digital, 26 March 2025
+                                  17
+                                       Low Incomes Tax Reform Group, Making Tax Digital Penalties, updated 23 January 2026
+                                  18
+                                       HMRC, Penalties for Making Tax Digital for Income Tax volunteers, updated 26 November 2025. See
+                                       also Institute of Chartered Accountants of England and Wales, MTD for income tax penalties,
+                                       updated 17 December 2025
+
+
+
+
+                                  11                                                  Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      The government has said at Budget 2025 that penalty points will not apply to
+      late filing of quarterly updates for 2026/27. 19
+
+
+1.6   Legislation
+
+      Provision for MTD for income tax is made in:
+
+      •      Sections 60 to 62 and schedule 14 of the Finance (No. 2) Act 2017
+
+      •      The Income Tax (Digital Requirements) Regulations 2021, as amended by
+             The Income Tax (Digital Requirements) (Amendment) Regulations 2024 20
+
+
+1.7   Further help
+
+      HMRC’s Use Making Tax Digital for Income Tax guidance has further detail on
+      each step of the process for taxpayers and agents.
+
+      The Low Incomes Tax Reform Group (LITRG), a charity providing guidance
+      particularly to unrepresented taxpayers, has published the guide Making Tax
+      Digital for Income Tax, providing practical support on different aspects of the
+      programme ahead of the April 2026 implementation.
+
+
+
+
+      19
+           HM Treasury, Budget 2025 (HTML), updated 28 November 2025
+      20
+           Further technical documentation can be found in HMRC, Making Tax Digital: Technical publications,
+           7 May 2025
+
+
+
+
+      12                                                  Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+
+2     Making Tax Digital for VAT: Factsheet
+
+
+      MTD for VAT (MTD VAT) has been in place for all businesses since April 2022.
+      VAT-registered businesses should be signed up to MTD VAT automatically,
+      without needing the individual business to sign the business up themselves. 21
+
+      Businesses have to register for VAT and start charging VAT on relevant goods
+      or services if their turnover exceeds £90,000. 22
+
+      Businesses then have to keep several types records digitally, using MTD-
+      compatible software. These include the VAT on goods and services supplied
+      and received. 23 If a business does not use MTD-compatible software, they
+      have to use software that can connect with HMRC systems.
+
+      Businesses that are liable for VAT have to send VAT returns according to their
+      assessment period (in most cases this is each quarter). The returns have to be
+      sent using MTD-compatible software. HMRC has more information about what
+      businesses have to include in a VAT return. 24
+
+
+2.1   Exemptions
+
+      Similarly to MTD for income tax, may be exempt from MTD for VAT. Businesses
+      can apply for an exemption due, for example, to their age or disability, their
+      religious practices, or due to a lack of Internet access. 25
+
+
+2.2   The penalty regime
+
+      Software compliance
+      Businesses have to file VAT returns using compatible software. Businesses
+      who do not use compatible software to file their VAT returns may be liable to
+      a penalty of up to £400. 26 This would apply for each return filed incorrectly.
+
+
+
+      21
+           HMRC, Making Tax Digital for VAT, updated 9 February 2024
+      22
+           Gov.uk, How VAT works, accessed 16 February 2026
+      23
+           Gov.uk, How VAT works: Keeping VAT records, accessed 16 February 2026
+      24
+           Gov.uk, Sending VAT return: What to include in the VAT return, accessed 17 February 2026
+      25
+           HMRC, Apply for an exemption from Making Tax Digital for VAT, updated 29 October 2024
+      26
+           HMRC, Compliance checks: How to avoid penalties for Making Tax Digital for VAT – CC/FS69, 31 May
+           2022
+
+
+
+
+      13                                                  Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+Additionally, as noted above, there are records that businesses must keep
+digitally. Businesses do not keep such records digitally may be liable to a
+penalty ranging between £5 and £15 pounds per day that this requirement is
+not met. 27
+
+The Association of Taxation Technicians (ATT) has been critical of this part of
+the MTD VAT penalty regime. In a press release, the ATT explained that the
+penalties were not being introduced alongside MTD VAT, but were based on
+existing penalty legislation, and its application to a new digital filing process
+was not appropriate:
+
+            It is inappropriate to apply penalties first introduced over 25 years ago, and
+            designed for a world of pen and paper, to the new digital era of MTD. […] A
+            new digital system needs new rules which reflect just how different the
+            requirements are. 28
+
+In the release the ATT also said HMRC was developing a sensible penalty
+system for late submission or payment, and expressed concern about
+maintaining “some very outdated style penalties” in relation to software. 29
+The government has not responded to this criticism.
+
+Late submission or payment
+Additionally, a separate penalty system applies when the business submits
+VAT return late or pays any outstanding amount late. This system was
+implemented starting from January 2023. 30
+
+Overall, late submission penalties work on a points-based system. 31 A penalty
+point is added each time a late return submitted. A monetary penalty of £200
+is charged once the number of penalty points exceeds a threshold. The
+threshold varies depending on the business’ accounting period. For example,
+if a business submits their VAT returns quarterly (the most common situation),
+the penalty point threshold is 4. 32
+
+
+
+
+27
+     HMRC, Compliance checks: How to avoid penalties for Making Tax Digital for VAT – CC/FS69, 31 May
+     2022
+28
+     ATT press release, HMRC’s MTD for VAT penalties are outdated and unfair, says ATT, 16 June 2022
+29
+     As above
+30
+     HMRC, Penalty fines and penalties to submit your VAT return late, updated 1 March 2023
+31
+     As above
+32
+     As above
+
+
+
+
+14                                                  Commons Library Research Briefing, 12 March 2026
+    Making Tax Digital: Developments since 2020
+
+
+
+
+3   The MTD project up to 2019: A brief
+    summary
+
+
+    Making Tax Digital (MTD) is a programme launched by the Conservative
+    government in 2015.
+
+    The aim of the programme was to “re place existing complex, costly and time
+    consuming tax processes and lead to the abolition of the annual tax return.” 33
+    The government intended to reap several benefits from digitalising the tax
+    system, particularly:
+
+    •      closing the tax gap by ensuring the correct tax is collected at the right
+           time
+
+    •      creating a better experience for businesses by giving them certainty over
+           their cashflow
+
+    •      a reduction in administrative burdens for businesses when dealing with
+           HMRC. 34
+
+    The government intended for MTD to cover income tax, VAT, and corporation
+    tax. These taxes together raised over 56% of total tax receipts in 2024/25
+    (around £574 billion out of just over £1,015 billion raised in tax revenue). 35
+
+    When the Conservative government launched the Making Tax Digital (MTD)
+    programme, it intended to roll it out:
+
+    •      In 2018 for income tax returns
+
+    •      In 2019 for VAT
+
+    •      In 2020 for corporation tax. 36
+
+    The government anticipated that MTD, once implemented, would reduce the
+    scope of taxpayer error in filing tax returns and raise a substantial amount of
+    money.
+
+    There have been concerns, particularly from professional organisations and
+    taxpayers potentially included in the proposals, about the compliance burden
+
+
+
+    33
+         HMRC, Making Tax Digital: Bringing business tax into the digital age (PDF), November 2016
+    34
+         As above, paragraph 2.4
+    35
+         Office for Budget Responsibility (OBR), Economic and Fiscal Outlook: November 2025 (PDF),
+         November 2025, table A.5, page 186
+    36
+         HMRC, Making tax digital, 14 December 2015
+
+
+
+
+    15                                                  Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+of MTD, in terms of record-keeping, transition costs, and the risks for digitally
+excluded taxpayers.
+
+The timetable for implementing MTD was delayed several times by the
+Conservative government. In 2017, Mel Stride (then the Financial Secretary to
+the Treasury) said the government would postpone the implementation of
+MTD for income tax and corporation tax at least until 2020. MTD VAT would be
+implemented in 2019 as planned, but only for businesses with turnover above
+the VAT registration threshold (£85,000 at the time). 37 Businesses with a
+turnover below the threshold may choose to be VAT-registered, and
+businesses in this position could still join MTD VAT if they wished.
+
+At Spring Statement 2019, then Chancellor Philip Hammond said it would not
+mandate MTD for any other tax in 2020. He added that for the first year of
+implementation of MTD VAT, penalties would only be issued for late payment,
+and not for late fining, to help the transition to the new system. 38
+
+The Library briefing Making Tax Digital: Developments up to 2019 has detail of
+the inception of the MTD programme, its analysis from professional bodies
+and MPs, and developments of its first roll-out. The briefing was last updated
+in July 2019.
+
+
+
+
+37
+     HCWS 47, Finance Bill, 13 July 2017
+38
+     HC Deb 13 March 2019, c18WS
+
+
+
+
+16                                            Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+
+4     Development of Making Tax Digital since
+      2020
+
+
+4.1   Evaluation of MTD for VAT (Spring 2020)
+
+      HMRC evaluation exercise
+      Alongside Budget 2020, the government published an evaluation of MTD for
+      VAT. 39 HMRC acknowledged that it had been logical to start rolling out MTD
+      with VAT, because “the existing obligations on businesses matched the MTD
+      requirements quite closely.” 40
+
+      HMRC noted that the roll-out of MTD VAT had benefitted from collaboration
+      with representative bodies, who HMRC said would be “fundamental in helping
+      HMRC design the next stage of the programme.” 41
+
+      The evaluation found that a “vast majority of businesses and agents have
+      proved able to meet the requirements of the first phase of MTD.” 42 It also
+      found that some businesses and agents were encountering challenges in the
+      transition to MTD. It also found that certain categories of businesses and
+      agents, such as those that were continuing to use spreadsheets with bridging
+      products 43 were struggling more to adapt to MTD. 44
+
+      HMRC also found that:
+
+      •      Some businesses had found operating MTD easier than they had thought.
+             This was particularly true for those who were using fully integrated
+             software.
+
+      •      Some businesses and agents incurred higher costs than expected. HMRC
+             said that there were over 500 MTD-compatible software solutions, and
+             “invariably costs will differ from business to business.” 45
+
+
+
+      39
+           HMRC, Making Tax Digital: An evaluation of the VAT service and update on the Income Tax service
+           (PDF), March 2020
+      40
+           As above, para 5.8
+      41
+           As above, para 1.20g
+      42
+           As above, para 1.13
+      43
+           Bridging products allow businesses to continue to use spreadsheets instead of fully integrated
+           software. The bridging product then collects the relevant data from the spreadsheet and ‘bridges’ it
+           to HMRC, see para 3.5.4
+      44
+           As above, para 1.15
+      45
+           As above, para 1.20.b
+
+
+
+
+      17                                                    Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+•      Business awareness of the MTD roll-out had increased significantly
+       “although [having started] with a low level of business awareness.” 46
+
+In general, HMRC also noted that it was continuing to monitor stakeholder
+responses to the transition and “[making] a number of improvements and
+enhancements to the service”. 47
+
+Views from professional bodies and practitioners
+The Chartered Institute of Taxation (CIOT) and the Association of Tax
+Technicians (ATT), two professional tax bodies, released the results of a
+survey they conducted about the roll-out of MTD VAT in January 2020. They
+argued the “survey results contradict[ed] government claims of realising
+benefits of digital tax reporting.” 48
+
+Overall, the survey, which attracted almost 1,100 responses, led the
+organisations to argue that “the costs of complying with MTD for VAT have so
+far been significantly above HMRC estimates, and that generally it is not
+reducing mistakes.” 49 Among other figures, they found that over 70% of
+respondents believed the programme had not had a big impact on reducing
+errors made. Furthermore, 45% of respondents estimated the cost of
+transitioning to MTD for VAT was between £109 and £500, and 12% estimating
+their costs exceeding £5,000. HMRC had originally said the transition cost
+would be £109 for VAT-registered businesses. 50 Speaking for the two bodies,
+the chair of the Digitalisation and Agent Services Committee, Tina Riches,
+said this supported their concerns about the further roll-out of MTD:
+
+             These initial results underline our concerns that, far from bringing benefits to
+             businesses and the Exchequer, MTD for VAT has so far created additional,
+             costly obligations for most businesses beyond what was predicted by HMRC.
+             The results suggest there is a very long way to go to achieve the benefits
+             claimed by the Government about MTD for VAT. The Government should
+             undertake a detailed review of MTD for VAT, and determine any benefits,
+             before rolling out MTD more widely. 51
+
+Writing in the Tax Journal, former president of the Institute of Chartered
+Accountants for England and Wales (ICAEW), Paul Aplin, endorsed the views
+expressed by the CIOT and ATT. Additionally, he analysed the results of a
+different survey led by the ICAEW, which in many ways mirrored the results of
+the CIOT and ATT survey: for example, it reported significant transition costs
+for some, decreases in productivity for a significant proportion of
+
+
+
+
+46
+     HMRC, Making Tax Digital: An evaluation of the VAT service and update on the Income Tax service
+     (PDF), March 2020, para 1.20.h
+47
+     As above, para 3.10
+48
+     CIOT, Survey results contradict government claims of realising benefits of digital tax reporting, 28
+     January 2020
+49
+     As above
+50
+     As above
+51
+     As above
+
+
+
+
+18                                                     Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      respondents, and limited impact on the reduction in errors. 52 Mr Aplin agreed
+      with the ICAEW, CIOT, and ATT in saying that the transition to a wholly digital
+      system should be gradual rather than mandated. 53
+
+
+4.2   Update on MTD for income tax (Spring 2020)
+
+      HMRC’s evaluation on MTD for VAT also included an update on the state of
+      play for MTD for income tax. HMRC reiterated that, under MTD for income tax,
+      businesses and landlords would have to “keep their records digitally and
+      submit their tax return directly from those records using MTD-compatible
+      software”, not dissimilarly to MTD VAT. 54 Those mandated to use MTD for
+      income tax would have to send quarterly updates of their income and
+      expenditure to HMRC, with a “finalisation process at the end of the year.”
+
+      HMRC said that because the focus had primarily been on MTD VAT, the market
+      for software compatible with MTD for income tax was not as rich, “with only
+      six products currently listed on HMRC’s software choices page.” The MTD for
+      income tax pilot that had been running since April 2017 remained “on a small
+      scale”. 55 HMRC added it would ensure the software market for MTD would
+      contain some free software products available. 56
+
+      The evaluation document did not include a specific date the government
+      intended to initiate the roll-out of MTD for income tax.
+
+      Views from professional bodies and practitioners
+      As mentioned above, the views of key professional bodies (ICAEW, CIOT, and
+      ATT) underlined that, because of the not-yet-realised objectives of MTD for
+      VAT, the government should review the timeline for any further
+      implementation of MTD. 57
+
+
+4.3   Revision to the MTD timetable (Autumn 2021)
+
+      Throughout most of 2021 there was little commentary surrounding MTD,
+      particularly in relation to income tax.
+
+
+
+
+      52
+           Tax Journal, Making tax digital: taking stock, 22 May 2020. This resource is available via Lexis+ from
+           the Commons Library online catalogue.
+      53
+           As above
+      54
+           HMRC, Making Tax Digital: An evaluation of the VAT service and update on the Income Tax service
+           (PDF), March 2020, para 4.1.1
+      55
+           As above, para 4.2.1
+      56
+           As above, para 4.3.5
+      57
+           Tax Journal, Making tax digital: taking stock, 22 May 2020
+
+
+
+
+      19                                                     Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      On 23 September, the then Financial Secretary to the Treasury, Lucy Frazer,
+      announced a revision of the implementation timetable for MTD for income tax,
+      delaying it to April 2024:
+
+                  The Government recognises the challenges faced by many UK businesses and
+                  their representatives as the country emerges from the pandemic over the last
+                  year. In recognition of this and of stakeholder feedback, we will now be
+                  introducing MTD for [income tax self-assessment] a year later, in the tax year
+                  beginning in April 2024. 58
+
+      The announcement did not attract significant attention in Parliament.
+
+      Professional organisations welcomed it. The Association of Taxation
+      Technicians (ATT) and the Chartered Institute of Taxation (CIOT) said the
+      delay gave “HMRC a fighting chance of achieving the goals of MTD […]”. 59 The
+      bodies added that there was still a lot to be done so that MTD could deliver
+      the benefits the government had advertised without adding a significant
+      burden to its customers. 60 Similarly, the Institute of Chartered Accountants in
+      England and Wales (ICAEW) “welcome[d] the opportunity that this additional
+      time present[ed].” 61
+
+
+4.4   Full implementation of MTD for VAT (Spring
+      2022)
+
+      From April 2022, all VAT-registered business (regardless of turnover) became
+      legally required to follow the requirements of MTD VAT. 62 Unless exempt, they
+      were all mandated to use MTD-compliant software and submit quarterly
+      updates to HMRC. In a letter to the then chair of the Public Accounts
+      Committee, Dame Meg Hillier (Labour), then Financial Secretary Lucy Frazer
+      said this was HMRC’s “first substantive commitment” on the government’s
+      strategy of “building a trusted, modern tax administration system.” 63
+
+      The then Financial Secretary added that evaluation carried out by HMRC, peer
+      reviewed by independent academics, showed MTD VAT was succeeding in
+      reducing taxpayer errors in their tax returns. 64
+
+      The research showed that it was “likely that there is positive additional tax
+      revenue from Making Tax Digital.” 65 Its findings, that HMRC would gain £19
+      per business per quarter for businesses under the registration threshold, and
+
+
+      58
+           HCWS308, Update on Making Tax Digital, 23 September 2021
+      59
+           ATT press release, Leading tax bodies respond to the Making Tax Digital delay, 23 September 2021
+      60
+           ATT press release, Leading tax bodies respond to the Making Tax Digital delay, 23 September 2021
+      61
+           ICAEW, MTD ITSA and basis period reform postponed, updated 4 November 2021
+      62
+           HMRC, Extension of Making Tax Digital for VAT, 7 September 2021
+      63
+           HM Treasury, Letter from Rt Hon Lucy Frazer QC MP to Dame Meg Hillier MP (PDF), 1 April 2022
+      64
+           As above. For the research, see HMRC, Evaluating additional tax revenue from Making Tax Digital
+           for VAT, 10 March 2022
+      65
+           HMRC, Evaluating additional tax revenue from Making Tax Digital for VAT, 10 March 2022
+
+
+
+
+      20                                                   Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      £57 per business per quarter for businesses over the registration threshold,
+      broadly held with HMRC’s original forecasts. The research also discussed its
+      limitations: for example, the potential of self-selection bias, where a business
+      that joined MTD for VAT voluntarily may already have had higher propensity to
+      digitisation. 66 As a result of this, the OBR said in its March 2023 Economic and
+      Fiscal Outlook that MTD for VAT would “generate an average of £0.4 billion a
+      year over the forecast, around 40 per cent higher than [the] original
+      estimate.” 67
+
+      In a later review of the MTD project, the National Audit Office (NAO) said there
+      remained “some uncertainty as to whether some of the increased revenue
+      was not due to other factors.” 68
+
+      The Financial Secretary said that MTD for income tax would be “the next
+      major milestone for the programme” with its planned roll-out in April 2024. 69
+
+      Throughout 2022 the MTD for income tax pilot continued and was not subject
+      to significant scrutiny. In September 2022, formed ICAEW president Paul Aplin
+      warned that HMRC’s timetable for MTD was “very challenging.” 70
+
+
+4.5   Delay of MTD for income tax (Winter 2022)
+
+      In December 2022 the government announced further delays to the
+      implementation of MTD for income tax, citing difficult circumstances
+      businesses were facing:
+
+                  Understanding that self-employed individuals and landlords are currently
+                  facing a challenging economic environment, and the transition to Making Tax
+                  Digital (MTD) for Income Tax Self Assessment (ITSA) represents a significant
+                  change to taxpayers and HMRC for how self-employment and property income
+                  is reported, the government is giving a longer period to prepare for MTD. The
+                  mandatory use of software is therefore being phased in from April 2026, rather
+                  than April 2024. 71
+
+      HMRC gave more detail about the phased mandation of MTD, saying it would
+      apply to the self-employed and landlords:
+
+      •      With income exceeding £50,000 from April 2026
+
+      •      with income exceeding £30,000 from April 2027. 72
+
+
+
+      66
+           HMRC, Evaluating additional tax revenue from Making Tax Digital for VAT, 10 March 2022
+      67
+           OBR, Economic and Fiscal Outlook: March 2023 (PDF), March 2023, para 3.23, p70
+      68
+           NAO, Progress with Making Tax Digital, 12 June 2023, para 12
+      69
+           HM Treasury, Letter from Rt Hon Lucy Frazer QC MP to Dame Meg Hillier MP (PDF), 1 April 2022
+      70
+           Tax Journal, “Comment – MTD: an emerging image”, 9 September 2022
+      71
+           HMRC press release, Government announces phased mandation of Making Tax Digital for ITSA, 19
+           December 2022
+      72
+           As above
+
+
+
+
+      21                                                 Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      HMRC added the government would review “the needs of smaller businesses,
+      and particularly those under the £30,000 income threshold.” 73 The review
+      would inform how to further roll out MTD for income tax beyond April 2027.
+
+      HMRC added “mandation of MTD for [income tax self assessment] will not be
+      extended to general partnerships in 2025 as previously announced.” 74
+
+      At Spring Budget 2023, the government said the deferral would cost the
+      government over £1.75 billion by 2027/28. 75 Speaking for professional bodies
+      ATT and CIOT, Alison Hobbs said deferring the implementation, and
+      implementing it in phases, were the correct choices. She expressed criticism
+      about how the process had been handled up to that point, arguing that
+      consultations with professional bodies had started too late in the policy
+      development process. 76
+
+
+4.6   National Audit Office report on MTD (Summer
+      2023)
+
+      A key development in the MTD project was the publication of the National
+      Audit Office’s report Progress with Making Tax Digital. 77 In summary, the
+      report concluded that:
+
+      •      stakeholders endorsed HMRC’s objective to modernise the tax system
+
+      •      HMRC’s original timescale to implement the entirety of MTD by 2020 was
+             unrealistic
+
+      •      HMRC’s capacity to implement MTD was reduced since it had to redeploy
+             resources to deal the response to Brexit
+
+      •      HMRC had not resolved “some important elements of its design” despite
+             an eight year delay to the original timetable
+
+      •      HMRC’s cost-benefit analysis “omitted significant costs to customers”,
+             although HMRC believes it would have not changed its decision-making
+
+      •      The scale of work to deliver MTD for income tax in April 2026 remained
+             uncertain as HMRC would have to deliver “many aspects of the
+             programme in parallel.”
+
+
+
+      73
+           HMRC press release, Government announces phased mandation of Making Tax Digital for ITSA, 19
+           December 2022
+      74
+           As above
+      75
+           HM Treasury, Spring Budget 2023: Policy Costings (PDF), March 2023, p52
+      76
+           Taxation Magazine, “Cost of postponing making tax digital”, 23 March 2023. This resource is
+           available via Lexis+ from the Commons Library online catalogue.
+      77
+           NAO, Progress with Making Tax Digital, 12 June 2023
+
+
+
+
+      22                                                 Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+The NAO also noted that stakeholders wanted more engagement with HMRC
+and wanted a “more comprehensive pilot, a detailed plan and more
+transparency on HMRC’s progress.” 78
+
+The NAO also noted the project had already overspent compared to its
+original budget, primarily due to the lack of awareness of the scale and
+challenge of delivering the programme:
+
+            HMRC’s estimated costs have increased to £1.3 billion (a 400% increase in real
+            terms since 2016), with £642 million already spent by March 2023. 79
+
+The NAO also discussed the MTD for income tax pilot and expressed concerns
+about its progress, particularly due to the limited amount of taxpayers that
+participated in it:
+
+            HMRC launched a pilot in April 2017. Despite the range of potential scenarios
+            to test, the scale of testing and piloting was limited – in part because HMRC
+            set restrictive requirements including that participants must have an
+            accounting year that aligns with the tax year.
+
+            Since 2017, more than a thousand taxpayers signed up for the pilot but HMRC
+            needed to remove most of these due to ineligibility, leaving only 15 participants
+            when the pilot was closed to new entrants in 2022.
+
+            Delays in moving VAT records in 2022-23 reduced HMRC’s capacity to build its
+            Self Assessment system and support development of commercial software.
+            HMRC has not yet resolved some design issues including how to: allow for
+            multiple agents to represent taxpayers; handle jointly owned property; and
+            deal with changes in taxpayers’ circumstances. 80
+
+The NAO set out several recommendations for HMRC on the MTD project,
+including on design, delivery, and appraisal. Recommendations included
+reassessing the delivery plan to see if it was still realistic, preparing a
+separate business case to give a full understanding of costs, benefits, and
+risks, and seeking independent assurance of its plans.
+
+Analysing the NAO’s report in the Taxation Magazine, editor in chief Andrew
+Hubbard called the report “devastating” and added that it should lead to
+HMRC rethinking its approach to digitalising income tax. 81
+
+Mr Hubbard also questioned the scale of benefits that MTD VAT had
+generated, arguing that the money HMRC had argued MTD had raised
+seemed very small, questioning the foundation of the project itself.
+
+The article also argues that HMRC needs to understand its rationale for
+quarterly reporting for MTD for income tax, questioning the rationale put
+forward by HMRC that quarterly reporting would ensure taxpayers stay on
+
+
+
+78
+     NAO, Progress with Making Tax Digital, 12 June 2023
+79
+     As above, para 14
+80
+     NAO, Progress with Making Tax Digital, 12 June 2023, para 13
+81
+     Taxation Magazine, “Making tax digital – a wake up call”, 15 June 2023
+
+
+
+
+23                                                   Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      track with their tax affairs. 82 In April 2023, the ICAEW had also called for a
+      rethink of the MTD project. In a letter to HMRC, the organisation said “the
+      administrative burden associated with quarterly updates is disproportionate
+      and needs a rethink.” 83 Writing for the Tax Journal, former ICAEW President
+      Paul Aplin also expressed concerns about quarterly reporting, as well as the
+      pilot which had only gathered 15 participants. Since MTD for income tax would
+      be a harder undertaking than MTD VAT, he called the pilot “mission-
+      critical.” 84
+
+      In November 2023, the CIOT and ATT wrote to the newly appointed Financial
+      Secretary to the Treasury, Nigel Huddleston, expressing their concerns about
+      the MTD programme. The organisations said they were not convinced MTD
+      would contribute to significantly reducing the tax gap or bring about
+      efficiencies for businesses. They added they were not suggesting the project
+      should be scrapped, but that a thorough look at the programme and whether
+      it was fit for purpose was needed. 85
+
+
+4.7   Changes to the MTD programme (Autumn
+      2023)
+
+      At Autumn Statement 2023 the government announced a package of changes
+      to the MTD for income tax programme “to simplify [its] design”, following a
+      consultation exercise analysing how MTD for income tax could impact small
+      businesses. 86
+
+      Writing in the Tax Journal, Paul Aplin said this showed HMRC was listening to
+      taxpayers’ and representatives’ concerns, but the task of delivering MTD by
+      April 2026 was still difficult. 87
+
+      In November 2023, HMRC published the outcome of its review of MTD for small
+      businesses, and announced the implementation of the following changes to
+      the MTD programme:
+
+      •      The removal of duplicate efforts by removing the ‘end of period
+             statement’, which would have required a further submission
+
+      •      The reduction of the amount of detail that joint landlords have to submit
+             each quarter
+
+
+
+
+      82
+           Taxation Magazine, “Making tax digital – a wake up call”, 15 June 2023
+      83
+           ICAEW, Making Tax Digital small business review (letter to HMRC) (PDF), 27 April 2023, p2
+      84
+           Tax Journal, “Analysis – Making Tax Digital: lessons from the NAO report”, 23 June 2023
+      85
+           ATT and CIOT, Letter to Nigel Huddleston MP (PDF), 14 November 2023
+      86
+           HM Treasury, Autumn Statement 2023, updated 30 November 2023; for the consultation, see HMRC,
+           Outcome of the Making Tax Digital Small Business Review, 22 November 2023
+      87
+           Tax Journal, Autumn Statement 2023: More work to do on Making Tax Digital, 24 November 2023
+
+
+
+
+      24                                                Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      •      The creation of automatic exclusions from MTD for income tax in certain
+             circumstances – for example, for foster carers
+
+      •      The commitment to ensure software can accommodate multiple agents
+
+      •      The move from single to cumulative reporting, where each quarterly
+             update includes previous quarters as well, allowing an easier correction
+             process. 88
+
+
+4.8   Public Accounts Committee report (Winter
+      2023)
+
+      Following the NAO’s report, the Public Accounts Committee (PAC) launched
+      an inquiry on HMRC’s progress with the MTD programme. 89 The PAC published
+      its report in December 2023. 90 The report was heavily critical of HMRC’s
+      approach to MTD, particularly in terms of its planning of MTD and the rising
+      cost of the programme:
+
+                  Widespread and repeated failures in HMRC’s planning, design and delivery of
+                  Making Tax Digital have led to increased costs and several delays to the
+                  Making Tax Digital programme.
+
+                  […]
+
+                  It is unacceptable that seven years in, with £640 million of taxpayers’ money
+                  spent on the programme as a whole, so many questions remain about how
+                  Making Tax Digital for Self Assessment will work. 91
+
+      The PAC added that HMRC’s design of MTD had not taken into account the
+      practical impact it could have on taxpayers and agents, including in relation
+      to cost. 92 The report also expressed concern that the problems with MTD were
+      “deterring software providers from developing quality products, [ultimately
+      putting] customers at risk.” 93
+
+      The PAC set out several recommendations, such as:
+
+      •      HMRC should test its existing MTD plans to make sure they’re sufficiently
+             rigorous
+
+      •      HMRC should resolve MTD design issues and write to the PAC to explain
+             how design issues have been resolved
+
+
+      88
+           HMRC, Making Tax Digital Small Business Review: outcome, 22 November 2023. See also Taxation
+           Magazine, Digital ready, 23 May 2024
+      89
+           Public Accounts Committee, Progress with making tax digital, accessed 11 February 2026
+      90
+           PAC, Progress with making tax digital (PDF), 24 November 2023, HC 1333 2022-23
+      91
+           As above, paragraphs 1-2
+      92
+           As above, para 3
+      93
+           As above, para 6
+
+
+
+
+      25                                                Commons Library Research Briefing, 12 March 2026
+      Making Tax Digital: Developments since 2020
+
+
+
+      •      HMRC should update its MTD for income tax business case, taking into
+             account further factors such as inflation and the cost to customers.
+
+      In their answer to the report, the government accepted all but three
+      recommendations from the PAC report.
+
+      They disagreed with the recommendations that “HMRC should, by Summer
+      2024, undertake and publish a robust assessment of how much difference to
+      tax revenue is made by (i) more frequent submissions of Self Assessment data
+      and (ii) digital submissions. 94 The government said it was not possible to
+      estimate the effects of individual parts of MTD in isolation. They pointed to a
+      2022 evaluation that showed MTD for VAT was helping to reduce the tax gap. 95
+
+      The government also disagreed with the recommendation that “in addition to
+      Making Tax Digital, HMRC should research what services customers would
+      find most helpful, drawing on customer views as well as international
+      research, and publish its findings by Autumn 2024.” The government said it
+      would not produce a standalone publication by autumn 2024, but explained
+      as part of its strategy it had conducted several pieces of research, including
+      on customer insight. 96
+
+      The government also disagreed with the following recommendation:
+
+                  HMRC should ensure that all its future proposals for digitalising the tax
+                  system: start with what taxpayers need; are demonstrably better for them than
+                  existing arrangements; and the plans are supported and therefore can be
+                  championed by taxpayer representatives, including its own Administrative
+                  Burdens Advisory Board. 97
+
+      The government said it needed to “balance several objectives for the tax
+      system, including raising revenue and tackling the tax gap”, and highlighted
+      several HMRC initiatives to improve the taxpayer experience of using the tax
+      system. 98
+
+
+4.9   Preparation for MTD for income tax and
+      change in government (Spring/Summer 2024)
+
+      HMRC launched a pilot (a ‘private beta’ phase) of MTD for income tax in April
+      2024. 99
+
+
+
+      94
+           Treasury Committee, Government response to the Eightieth report of Session 2022-23 – Making Tax
+           Digital (PDF), p4
+      95
+           As above, paras 2.6-2.8
+      96
+           As above, paras 3.1-3.3
+      97
+           As above, p6
+      98
+           Treasury Committee, Government response to the Eightieth report of Session 2022-23 – Making Tax
+           Digital (PDF), para 3.7
+      99
+           CIOT, MTD for Income Tax Self-Assessment, accessed 12 February 2026
+
+
+
+
+      26                                                  Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+In the same month, HMRC’s then Chief Executive and Accounting Officer, Jim
+Harra, published a report on the assessment of the MTD programme. 100 Mr
+Harra concluded that the project was deliverable and that it constituted
+value for money, with positive returns in terms of additional tax revenue:
+
+             MTD lifecycle costs over 12 years (tax year 2016 to 2017 to tax year 2027 to
+             2028) are currently predicted to generate Additional Tax Revenue (ATR)
+             savings of £6.38 billion over 15 years (full investment appraisal period from tax
+             year 2019 to 2020 to tax year 2033 to 2034), underpinning a healthy overall
+             programme Return on Investment (RoI) of 4.8:1. These latest baselined
+             estimates are set out in a Change Request (CR), with no change to overall
+             scope, and represent an increase from the business case in June 2023 (ATR of
+             £3.9 billion and RoI of 3.0:1) due to significantly higher yield forecasts agreed
+             with Office for Budget Responsibility (OBR) at Autumn Statement 2023. 101
+
+In July 2024, the Labour party won the general election and formed a new
+government. The Labour manifesto did not include anything in relation to
+MTD. 102
+
+Writing in the Tax Journal in September 2024, Paul Aplin said there was a
+strong case for reviewing the MTD programme. 103 He said one of the most
+controversial points was the mandation of quarterly reporting for businesses,
+and argued it could actually lead to more errors and therefore a negative
+impact on tax revenues. He added that it was likely too late for HMRC to
+consider alternatives since the implementation of MTD for income tax in April
+2026 had not been altered, so he suggested ways he believed could improve
+the existing proposals. In particular, he believed the transfer of taxpayer data
+from a number of legacy systems to a single customer account would be the
+most pivotal part of the digitisation of the UK tax system. 104
+
+The Taxation Magazine reported in October 2024 that a survey conducted by
+HMRC’s Administrative Burdens Advisory Board had showed that taxpayers
+and agents had low awareness of MTD for income tax, with many believing
+the programme would not bring them benefits, and that they thought it would
+bring costs instead. 105
+
+In December 2024, the then Exchequer Secretary to the Treasury, James
+Murray, spoke to the Tax Journal and confirmed the existing timetable for the
+delivery of MTD for income tax, with the full roll-out starting in April 2026. He
+said he had scrutinised the programme upon taking office, alongside HMRC
+officials, and said he was satisfied the targets were deliverable. He
+
+
+
+
+100
+      HMRC, Making Tax Digital Programme: Accounting Officer's Assessment summary, 25 April 2024
+101
+      As above
+102
+      Labour Party, Change: Labour Party Manifesto 2024, accessed 12 February 2026
+103
+      Tax Journal, “Comment – The path ahead for MTD: review or reflect?”, September 2024
+104
+      As above
+105
+      Taxation Magazine, “Making tax digital will not benefit clients, survey finds”, 10 October 2024
+
+
+
+
+27                                                    Commons Library Research Briefing, 12 March 2026
+       Making Tax Digital: Developments since 2020
+
+
+
+       particularly welcomed an announcement by software firm Sage that free
+       MTD-compatible software would be available by April 2026. 106
+
+       As the implementation date for MTD for Income Tax came closer, stakeholders
+       continued to raise concerns about the programme and the awareness among
+       taxpayers. Speaking to the Tax Journal, the ICAEW said that the programme
+       remained controversial with many people in the tax profession, that
+       taxpayers were still not very aware of the requirements, and that the MTD for
+       income tax programme was falling short of Mr Osborne’s original promise a
+       decade prior. 107 The ICAEW further expressed concerns about the availability
+       of software options, and the lack of clarity of what functions different
+       software solutions may have, and the potential cost to taxpayers. 108
+
+
+4.10   HMRC publishes final evaluation of MTD VAT
+       (Spring 2025)
+
+       In February 2025 HMRC published a final evaluation of MTD VAT. 109 The
+       evaluation concluded that:
+
+       •       Maintaining and updating digital records was reducing errors in returns,
+               thus contributing to tackling the tax gap
+
+       •       Most businesses found it easy to find compatible software and to use it.
+
+       •       Most businesses found at least one benefit in MTD compliance, although
+               most also incurred costs
+
+       •       Many businesses experienced wider operational and financial benefits,
+               for example by saving time on record keeping. 110
+
+       As previously noted, the National Audit Office (NAO) evaluated HMRC’s work
+       on MTD VAT in its 2023 report Progress with Making Tax Digital. In relation to
+       MTD VAT, the NAO noted that the implementation of this part of the project
+       was always likely to prove simpler than for self assessment:
+
+                    Introducing digital record keeping for VAT was always likely to be simpler than
+                    for the other two taxes. Most taxpayers already submitted records quarterly or
+                    monthly, and there were no changes to the nine data fields required under VAT
+                    returns. The replacement of HMRC’s legacy VAT system was the most
+                    complicated element of MTD for VAT. 111
+
+
+
+       106
+             Tax Journal, “Exchequer Secretary committed to MTD timetable following ‘robust’ conversations
+             with HMRC”, 6 December 2024
+       107
+             Tax Journal, “Concerns remain over Making Tax Digital”, 21 March 2025
+       108
+             As above
+       109
+             HMRC, Making Tax Digital for VAT final evaluation, 27 February 2025
+       110
+             HMRC, Making Tax Digital for VAT final evaluation, 27 February 2025
+       111
+             NAO, Progress with Making Tax Digital, 12 June 2023, para 2.6
+
+
+
+
+       28                                                   Commons Library Research Briefing, 12 March 2026
+       Making Tax Digital: Developments since 2020
+
+
+
+       Commenting on the report in the Taxation Magazine, editor-in-chief Andrew
+       Hubbard also agreed with this, saying that the VAT process was already
+       largely based on quarterly reporting, whereas those mandated to comply
+       with MTD for income tax would “have to cope with quarterly reporting for the
+       first time.” 112 He also said that, on average, the results of the evaluation
+       showed that a business was saving five minutes a day due to MTD VAT, and
+       said that “these sorts of tiny amounts just disappear in the rounding”,
+       suggesting that the economic benefit of MTD VAT was not particularly
+       significant. 113
+
+
+4.11   Recent developments
+
+       Government confirms MTD roll-out for those with
+       income exceeding £20,000 (Spring 2025)
+       At Spring Statement 2025, the government confirmed that MTD for income tax
+       would be extended to self-employed people and landlords with qualifying
+       income exceeding £20,000 a year from April 2028. 114 The government added
+       that it would continue to explore how those with qualifying income below
+       £20,000 a year could receive the benefits of tax digitisation. 115
+
+       IFS report on standards for tax return software
+       (Summer 2025)
+       In July 2025, the Institute for Fiscal Studies’ Tax Law Review Committee
+       published the report Setting standards for tax software: Recommendations
+       for HMRC and software developers to support taxpayers. The report set out
+       several recommendations, chiefly that HMRC should set standards for
+       software used by taxpayers and agents to file their returns, to create
+       standardisation and monitor compliance effectively. The report argued HMRC
+       “should not simply accept assurance from software providers.” 116 Speaking to
+       the Tax Journal about the report, chair of the Tax Law Review Committee
+       Professor Judith Freedman said HMRC could enhance taxpayer protection by
+       setting standards for software providers, to make it easier to spot when error
+       or failure to take reasonable care was at least partly due to software issues. 117
+
+
+
+
+       112
+             Taxation Magazine, “Economic benefit may not be all that it seems”, 6 March 2025
+       113
+             As above
+       114
+             HMRC, Technical note: Modernising the tax system through Making Tax Digital, 26 March 2025
+       115
+             As above
+       116
+             IFS, Setting standards for tax software: Recommendations for HMRC and software developers to
+             support taxpayers, para 1, p7
+       117
+             Tax Journal, HMRC should take active role in tax return software, says IFS, 1 August 2025
+
+
+
+
+       29                                                   Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+
+Parliamentary and external engagement (Autumn
+2025)
+In answer to a Parliamentary Question in September 2025, Exchequer
+Secretary to the Treasury Dan Tomlinson confirmed that HMRC would not
+produce its own software option for taxpayers to comply with MTD
+requirements. Mr Tomlinson added that an HMRC-produced solution would
+undermine the competitive market for products, which “includes free and
+low-cost options.” 118
+
+In October 2025, the Taxation Magazine reported that according to polling by
+IRIS Software Group, only 3% of accountants had fully prepared their clients
+for the implementation of MTD for income tax, with almost 80% identifying
+the programme as a compliance challenge. 119 Separately, the CEO of charity
+TaxAid, Valerie Boggs, said the charity was expecting an increase in demand
+of its services as MTD rolled out. She added that many, particularly the most
+disadvantaged, would struggle to comply with the new digital reporting
+requirements. 120
+
+On the other hand, the 2024/25 survey by the Administrative Burdens Advisory
+Board showed increased levels of awareness of MTD for income tax from
+respondents: 46.4% said they were aware or very aware, compared to 33.3%
+the previous year. 121 The results of the survey also highlighted taxpayers
+believed MTD would result in higher costs for them, with a majority (nearly
+70%) of respondents thinking MTD would not result in benefits for their
+businesses or clients. 122 Researched prepared by Verian for HMRC showed that
+half of agents believed MTD would deliver at least one benefit to their client,
+while a third believed MTD would bring about increased costs, and that
+clients would require more support from them. 123
+
+At Budget 2025 the government announced it would not apply late submission
+penalties for the filing of quarterly updates for the first year of
+implementation of MTD for income tax, fully implementing the regime from 6
+April 2027. 124
+
+Parliamentary engagement with MTD for income tax has increased as the first
+implementation date is approaching. Several Parliamentary Questions have
+been tabled asking the government for information on MTD, in particular:
+
+
+
+
+118
+      PQ 72433 [on Taxation: Electronic Government], 5 September 2025
+119
+      Taxation Magazine, Accountants are not ready for digitalisation, 23 October 2025
+120
+      Tax Journal, TaxAid preparing for MTD surge in demand, 7 November 2025
+121
+      HMRC, Administrative Burdens Advisory Board ‘Tell ABAB’ report 2024 to 2025, 31 October 2025
+122
+      As above
+123
+      HMRC, Research into agents’ preparedness for Making Tax Digital for Income Tax – headline findings
+      report, 6 November 2025
+124
+      HM Treasury, Budget 2025 (HTML), updated 28 November 2025
+
+
+
+
+30                                                   Commons Library Research Briefing, 12 March 2026
+       Making Tax Digital: Developments since 2020
+
+
+
+       •       guarantees that the digitally excluded will not be mandated to use MTD
+               ITSA. The government has maintained that those who are digitally
+               excluded are able to apply for exemptions from MTD for income tax. 125
+
+       •       analyses of the cost of complying with MTD for income tax for businesses.
+               The government has said it has worked with stakeholders to understand
+               potential costs and benefits, and that it has ensured free software is
+               available for businesses to comply. 126
+
+       •       analyses of the potential impact of MTD for income tax on childminders,
+               since the government had confirmed at Budget 2025 that childminders
+               would be in scope of the reforms. 127 The government has said that
+               childminders will be in scope of MTD and that they will be able to claim
+               expenses (particularly on wear and tear) by deducting relevant costs. 128
+
+
+4.12   Additional information: HMRC data project
+
+       Alongside the implementation of MTD in relation to income tax and VAT
+       returns, the project also involved a significant change in the storing and
+       handling of taxpayer data. As the National Audit Office (NAO) stated in a 2023
+       report, this involved HMRC “moving its tax systems and tax records onto a
+       modern tax management platform”, with an intention to do so by 2020. 129 The
+       NAO acknowledged that maintaining legacy systems was costly and risky, for
+       example because of susceptibility to cyber-attacks. 130 This part of the project
+       has also been subject to delays. The NAO has said that by choosing to
+       implement this part of MTD alongside the changes to VAT and income tax,
+       HMRC had not fully “assess[ed] the scale of work required […] or the
+       additional complexity of introducing digital record keeping for business
+       taxpayers at the same time as replacing legacy systems.” 131 As a result, HMRC
+       “took 15 months longer than planned to move all 3.2 million VAT records” from
+       legacy systems. 132 This has had knock-on effects on HMRC’s timetable in
+       dealing with income tax data systems.
+
+       HMRC’s 2025 Transformation Roadmap gives further detail of HMRC’s
+       progress and strategic vision for its digital systems, including but not limited
+       to those required for the effective delivery of MTD. Writing for the Tax Adviser
+       publication, former director of the Office of Tax Simplification Bill Dodwell has
+       said that those joining MTD for income tax will be the first ones whose records
+
+
+
+
+       125
+             For example, PQ 99455 [on Taxation: Electronic Government], 17 December 2025
+       126
+             For example, PQ 104880 [on Sole Traders: Income Tax], 20 January 2026
+       127
+             HM Treasury, Budget 2025 (HTML), updated 28 November 2025
+       128
+             For example, PQ 103476 [on Childminding: Tax Allowances], 13 January 2026
+       129
+             NAO, Progress with Making Tax Digital, 12 June 2023, paragraph 2
+       130
+             As above, para 4
+       131
+             As above, para 8
+       132
+             As above, para 11
+
+
+
+
+       31                                                  Commons Library Research Briefing, 12 March 2026
+Making Tax Digital: Developments since 2020
+
+
+
+will migrate from legacy systems to the new ‘Enterprise Tax Management
+Platform’. 133
+
+
+
+
+133
+      Tax Adviser, HMRC’s Transformation Roadmap: the future tax system, 21 August 2025
+
+
+
+
+32                                                  Commons Library Research Briefing, 12 March 2026
+The House of Commons Library is a research and
+information service based in the UK Parliament.
+Our impartial analysis, statistical research and
+resources help MPs and their staff scrutinise
+legislation, develop policy, and support constituents.
+
+Our published material is available to everyone
+on commonslibrary.parliament.uk.
+
+Get our latest research delivered straight to your inbox.
+Subscribe at commonslibrary.parliament.uk/subscribe
+or scan the code below:
+
+
+
+
+    commonslibrary.parliament.uk
+
+    @commonslibrary
+a
+

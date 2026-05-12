@@ -1,0 +1,227 @@
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+
+
+
+      Dark Matter Labora… · Follow publication
+
+
+
+
+      Building Climate Resilience in Croydon: A Data-
+      Driven Approach to Adaptation
+      5 min read · Jan 19, 2026
+
+                 Dark Matter Labs              Follow
+
+
+
+                Listen                   Share
+
+
+
+
+                            The analysis per OA applying a hyperlocal lens to climate adaptation planning
+
+
+      The Challenge
+      Councils across the UK must act now to ensure their communities are resilient to
+      climate-change. But while local authorities are facing growing climate risks, they
+      are also sitting on vast amounts of data. The challenge? This data, while rich, is
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 1/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+      often not disaggregated or synthesised in a way that supports actionable decision-
+      making.
+
+      How we got here
+      At Trees As Infrastructure, we understand that data alone won’t drive change. It’s the
+      starting point, but the next step is turning it into something useful for local
+      authorities — actionable insights that can guide adaptation measures and build
+      political momentum. We’ve had the opportunity to help cities like Songpa, Seoul
+      and Stuttgart (read more here about how we implemented location-based scoring in
+      Stuttgart) develop risk-based vulnerability assessments, and with that experience in
+      mind, we set out to link these insights directly to adaptation actions. Thanks to some
+      Innovate UK funding, we were able to explore how vulnerability assessments could
+      be linked to adaptation pathways, read more here about our Heat Sensing
+      Collaboration, which we could then test in place thanks to a recent partnership with
+      Croydon.
+
+      With Croydon we’ve been working to build the first steps of their climate adaptation
+      evidence base, blending geospatial analysis with local data to provide a framework
+      for resilience. This project is an exciting and essential step towards creating
+      adaptable, scalable solutions that can be used across London’s diverse boroughs. See
+      the analysis here by navigating to Climate Risk.
+
+      What We Did: Data-Driven Adaptation Planning
+      Croydon, like many other councils, faces a range of climate-related challenges.
+      From increasing flooding risks to rising temperatures and poor air quality. To tackle
+      this Croydon also has a wealth of data at its disposal, much of it collected by the
+      Greater London Authority, but it lacked the tools to turn that data into a clear,
+      actionable strategy for adaptation.
+
+
+                                           Get Dark Matter Labs’s stories in your inbox
+                                              Join Medium for free to get updates from this writer.
+
+
+                                                      Enter your email
+
+
+                                                                           Subscribe
+
+
+                                                               Remember me for faster sign in
+
+
+
+
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 2/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+      To tackle these challenges, we used a locational approach, which means we looked
+      at Croydon on a very granular level, breaking it down into Output Areas (OAs). This
+      allowed us to get very precise about where the highest risks were, and where
+      adaptation measures would be most effective.
+
+
+
+
+                                             Map showing top 10 areas vulnerable to climate risks
+
+      The Methodology: Making Data Actionable
+      We used a combination of Python programming and Geographic Information
+      Systems (GIS) to create tailored maps that help us visually represent the data. Here’s
+      how it worked:
+
+
+
+
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 3/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+         1. Data Integration: We started by collecting and integrating a wide range of data,
+             including demographic information (e.g., income levels, age distribution, and
+             ethnicity), hazard data (e.g., flood risks, heat risks, air quality), and local green
+             and built infrastructure (e.g., parks, tree canopy, schools, railways, building
+             typologies etc.). This data was processed and analysed to create a profile for
+             each OA in Croydon.
+
+         2. Adaptation Measures: We developed a locally tailored set of 50 adaptation
+             measures, 20 of which were spatial interventions. We then created a matrix to
+             match the spatial adaptation measures with the different data points —
+             matching an OA’s profile with relevant measures. For example, areas with high
+             heat risks and a high percentage of elderly people could benefit from social
+             interventions such as community check-ins, while areas with high heat risks but
+             a high share of flat roofs might benefit from initiatives to green rooftops.
+
+         3. Tailored Maps: With all this data, we created maps showing the areas most at
+             risk and the recommended adaptation measures for each area. This process was
+             made repeatable and flexible, so Croydon can update the maps in the future as
+             new data becomes available or priorities change.
+
+       Vivina Vincent, Carbon Neutral Programme Manager at Croydon Council, said: “This tool
+       can be used to determine where, and what, work needs to be done. For instance, when
+       we’re developing a new strategy, we can use this data to provide a quick estimation of
+       which neighbourhoods should be prioritised, with which measures. As the tool is
+       adaptable, we can develop new maps quickly if environmental priorities change.”
+
+
+
+
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 4/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+
+
+
+          Map showing where different measures in category Adaptive Spaces could go, darker yellow highlights
+                                      where more measures should be prioritised.
+
+
+      Key Lessons Learned: Flexibility and Collaboration are Key
+      Through this work, we learned that adaptability is essential. The framework we’ve
+      developed can be continuously updated with new data and measures, making it a
+      tool that evolves alongside changing risks. This adaptability ensures that the
+      adaptation strategy remains responsive to the borough’s evolving needs, whether
+      that’s from new data or shifting political priorities.
+
+      However, as we know data alone won’t build political momentum. It’s not enough to
+      just create useful tools, we must engage the people who will use these tools and
+      ensure their buy-in across departments. We found that cross-departmental
+      collaboration was key to moving from planning to action, and we now recognise
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 5/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+      that building this collaboration into the early stages of a project can help avoid
+      challenges later on.
+
+      What’s Next: Scaling Up and Expanding
+      Now that we’ve developed the tool and methodology, we’d love to work with other
+      councils to explore how it could be used to break down departmental silos,
+      overcome resource limitations, and generate the political will needed to implement
+      adaptation measures.
+
+      While these tools are essential, the real work lies in ensuring that stakeholders
+      across departments collaborate, and that the solutions we propose are politically
+      viable and community-supported. The challenge of turning data into action remains
+      daunting, but we believe that with the right tools, collaboration, and engagement,
+      councils can take meaningful steps towards climate resilience.
+
+      So with that we humbly say, we know our approach is not the full picture, but we’re
+      hoping it’s a useful step and are eager to continue refining our methodology, testing
+      it in other areas, and working closely with councils to co-create long-term solutions.
+
+      Here is the link for anyone keen to dive into the data and outputs. If you’re a local
+      authority looking to begin your own adaptation journey or if you’d like to learn more
+      about our data-driven approach, we’d love to hear from you — email us at
+      treesai@darkmatterlabs.org
+
+          Nature Based Solutions                     Trees            Urban Planning                  London              Croydon
+
+
+
+
+                                                                                                                                                Follow
+
+
+
+      Published in Dark Matter Laboratories
+      5.2K followers · Last published Apr 22, 2026
+
+      Dark Matter Labs team works with partners, clients, and collaborators across the world, researching and
+      developing new institutional support frameworks for collaborative system change.
+
+
+
+
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 6/7
+29/04/2026, 21:27                Building Climate Resilience in Croydon: A Data-Driven Approach to Adaptation | by Dark Matter Labs | Dark Matter Laboratories
+
+
+
+
+                                                                                                                                                Follow
+
+
+
+      Written by Dark Matter Labs
+      3.4K followers · 48 following
+
+      We are building options for the next economies.
+
+
+
+
+      No responses yet
+
+                Write a response
+
+
+         What are your thoughts?
+
+
+
+
+https://provocations.darkmatterlabs.org/building-climate-resilience-in-croydon-a-data-driven-approach-to-adaptation-1bddf92ca14a                                 7/7
+

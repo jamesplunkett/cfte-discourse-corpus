@@ -1,0 +1,694 @@
+Data for people
+Principles and priorities for the collection, storage, sharing
+and use of data around care and support
+     Overview of key principles
+
+The key principles which should inform policy and practice around
+the collection, storage, sharing and use of data on care and support
+identified through this work are:
+
+1.	Approaches to data should be co-produced with people who draw
+    on care and support, and family and friend carers
+2.	The primary purpose of data in care and support must be to improve
+    people’s lives, in line with established policy including the wellbeing
+    principle
+3.   The data we collect must be used to drive equity and inclusion
+4.	The data collected around individuals’ care and support should relate
+    to the things that matter to them
+5.	People who draw on care and support must define the outcomes
+    against which care and support provision is assessed
+6.	Datasets on care and support must be inclusive of everyone who
+    draws on care and support, of family and friend carers and of the
+    range of different models of care
+7.	Personal stories and statements and other qualitative data should be
+    valued alongside quantitative data
+8.	Data about individuals’ care and support belongs to them – people
+    need choice and control over how their data is collected, used and
+    shared, even when it is shared anonymously, and options to opt out
+    of data sharing if they choose                                            Acknowledgement
+9.	Individuals’ data should not be sold for profit or used to generate       Thanks go to Kate Jopling
+    revenue without their explicit consent                                    who was commissioned
+10.	People should have access to their own data, in formats that are         to undertake this project
+     accessible and appropriate for them                                      on behalf of TLAP. Kate
+                                                                              organised and facilitated
+11.	Family and friend carers should be able to access data around the
+                                                                              three workshops with
+     people to whom they provide care and support, where consent has
+                                                                              people with lived
+     been given and with appropriate safeguards
+                                                                              experience, wrote these
+12.	People should be able to verify, and update their own data, using        up, and is the main
+     simple mechanisms                                                        author of this report.
+13.	Data collection, storage, sharing and use should be regularly audited
+                                                                              Thanks also to Caroline
+     to ensure that systems and processes are of high quality, to eliminate
+                                                                              Waugh and Rachel
+     any bias or inequity, and to ensure all protocols are being followed
+                                                                              Mason from the National
+14.	Organisations using care and support data should be transparent in       Co-Production Advisory
+     their activities and accountable for its use                             Group who helped co-
+15.	People must have access to mechanisms for recourse if their data is      design the workshops.
+     mishandled, falsified, or shared inappropriately.
+
+
+
+
+                                                                                                     2
+  Introduction
+
+This paper sets out a series of principles to inform policy and practice
+around the collection, storage, sharing and use of data in relation to care
+and support in England. These have been co-produced with a group of
+people who draw on care and support, and family and friend carers.
+
+The group met in a series of three workshops which took place between
+October and December 2023, convened by Think Local Act Personal
+(TLAP) with a view to informing its future positioning and proactive work.
+For more details of the approach taken see Annex 1.
+
+The focus of the discussions was on data relating to care and support in
+England. However, the issues identified through the discussions and the
+principles set out are also relevant to wider data that may be collected
+and used in relation to people who draw on care and support, family and
+friend carers and those who may need care and support in the future.
+In particular, they are relevant to the debates about health data, as this
+is increasingly collected, stored and used alongside, and in combination
+with, data on care and support. In addition, people who draw on care and
+support often rely on data being shared between different organisations
+working across health and social care. Some of the experiences people
+shared related to health data, and to how it had been linked to data on
+care and support and used to inform social care provision.
+
+Similarly, while our discussions covered all forms of data, regardless
+of the means by which it is collected, stored or used, we recognised
+the close links between the data and digital agendas. In particular,
+discussions were informed by the increasing use of technology to support
+data collection, storage, sharing and processing and the potential for
+digital tools to streamline these processes further. We also recognised
+the growing interest in, and use of, artificial intelligence to process data
+linked to care and health.
+
+The starting point for our discussions was our participants’ own
+understandings, experiences and aspirations for care data. However,
+our co-production group recognised that people who draw on care and
+support, and family and friend carers are not the only stakeholders with
+an interest in care data – either as contributors to the overall set of care
+data, or as users of that data. We were therefore pleased to be joined
+by a small number of key stakeholders from the Department for Health
+and Social Care, the Care Quality Commission, the Local Government
+Association & Association of Directors of Adult Social Services, and the
+Care Provider Alliance, in one of our sessions, to share their perspectives
+on, and aspirations for, care data in the future.
+
+These external perspectives were helpful in informing our thinking about
+data. However, the focus of this document remains on what people who
+draw on care and support and family and friend carers want from care data,
+and the principles that they think should inform future policy and practice.
+
+
+                                                                               3
+In our discussions, we recognised that participants’ aspirations and needs
+may not be the same as those of other stakeholders, and that at times
+different aspirations can conflict. In these circumstances we believe
+compromises need to be reached through mutual discussion. One of the
+key messages emerging from our discussion is that all stakeholders who
+might have an interest in, or contribute to, data on care and support
+need to work together to build understanding of our different needs and
+aspirations and to find solutions that work.
+
+
+    Context
+
+The Government has made improving data in care a core plank of its
+programme for reform of social care1. This emphasis on data was, in part,
+a response to experiences during the COVID-19 pandemic, when the
+inadequacies of the data around people who draw on care and support
+were laid bare, and severely hampered the Government’s capacity to
+respond.
+
+The Government’s programme for reform of data is set out in its
+roadmap, entitled Care Data Matters2. The roadmap is intended to
+support the Government in realising the benefits of data as an enabler
+for changing and improving people’s lives and the care they receive.
+
+Care Data Matters says that better social care data will support:
+
+ Better joined up care for individuals
+ More staff time to care
+ Greater understanding of people’s care journeys
+ Better management of the health and care system.
+
+The roadmap sets out a number of packages of work on social care data,
+including around digitalisation of data, improving the consistency of data
+and reducing duplication, and addressing data gaps including around
+outcomes for people who draw on care and support. Importantly, it also
+makes a clear commitment to ongoing engagement and co-design with
+stakeholders across the care and support system, including people who
+draw on care and support.
+
+The Care Data Matters programme sits under the Government’s wider
+Data Saves Lives strategy which covers data transformation in health
+as well as social care3. This strategy sets out a highly ambitious agenda
+for improving health and care services through data, in particular
+through the increasing digitalisation of health data and the creation
+of more sophisticated datasets for use in research, service planning
+and innovation. Some aspects of this programme have proved highly
+
+
+1
+ DHSC (2023) Next steps to Put People at the Heart of Care
+2
+ DHSC (2023) Care Data Matters: a roadmap for better adult social care data
+3
+ DHSC (2022) Data saves lives: reshaping health and social care with data
+
+
+                                                                              4
+controversial - in particular the awarding of a contract for a new
+Federated Data Platform to support data sharing across NHS hospitals,
+to a partnership led by Palantir. It was clear that several of our co-
+production participants were aware of these controversies and had some
+concerns about the role of commercial entities in NHS data systems.
+
+In addition to work at national level there are other programmes going
+on at local and regional levels. For example, efforts are underway in
+different parts of the country to bring together health and care data in
+Shared Care Records – these are being pioneered in London, Yorkshire
+and Humber, Thames Valley and Surrey, Greater Manchester and Wessex
+– with a view to being rolled out nationally. In these areas conversations
+around digital record keeping in health and social care and sharing data
+are already more advanced. Some of our co-production participants had
+been involved in conversations around digital record keeping and Shared
+Care Records in their local areas.
+
+With this increasing emphasis on data as a key tool in improving health
+and social care, TLAP identified a need to develop its own position on
+care data, and wanted to ensure that this started from the perspectives
+of people who draw on care and support.
+
+The aim of this project was to co-produce a set of principles with people
+who draw on care and support and family and friend carers, and to use
+this to inform TLAP’s positioning in the discussion about care data and
+to enable it to be more proactive in shaping the development of data
+around care and support.
+
+
+  Concerns and issues emerging
+
+A range of concerns about the collection, storage, sharing and usage of
+data around care and support emerged during the course of discussions.
+Participants’ perspectives were influenced by:
+
+	Their experiences of their personal data being collected, stored, shared
+   and used
+	Information gleaned from the media, or as a result of being involved in
+   previous consultative or participative exercises, about changes to data
+   collection, storage, sharing and usage at national or local level
+	Their aspirations for their future care and support, and their
+   understandings of how data could support the delivery of improved
+   care and support
+
+Limited information about current data collection
+While the primary purpose of discussions was for people to share their
+own perspectives, we heard a range of inputs through our sessions
+outlining the current context and position on data collection. It was clear
+from the discussions surrounding these inputs that most participants did
+
+
+
+                                                                              5
+not have a full picture of the data already being collected about their care
+and support and how this was being used.
+
+In particular, few participants were aware of the shift towards local
+authorities collecting and sharing “client level data” around care and
+support with national bodies. Participants recognised that this change
+meant significantly more information about their own care was being
+shared nationally. While this data is shared in anonymised form, some
+participants felt that there had not been adequate consultation about
+this change.
+
+Negative experiences around data
+Several participants came into the discussions with reservations about
+data collection, storage, sharing and use; these were often informed by
+negative experiences in relation to their own data. Common experiences
+included:
+
+	Inaccurate data being recorded and shared, in some cases leading to
+   adverse or inappropriate decisions being made about their care
+	Not being able to access their own data, or data relating to people for
+   whom they provided care and support
+	Data being recorded using insensitive, or inappropriate language
+	Data being inaccessible to them, for example not being provided in
+   formats they could understand
+	Physical records being lost.
+
+Another common experience was of repeatedly having to provide the
+same data to different providers, or finding that data had not been
+shared as expected, leading to a lack of continuity of care. This was
+particularly common in relation to sharing data between health and care
+providers, and as people transitioned from child to adult services.
+
+Data for different purposes
+Throughout discussions, participants recognised that data collection and
+use in social care operated at several different levels and served different,
+important, purposes:
+
+	Data at the individual level – Participants recognised that a range of
+   data was collected in relation to them as individuals, in one or several
+   individual care records, including data about their characteristics,
+   circumstances, needs, strengths, service use and outcomes. Participants
+   were aware that this data could be shared between different providers,
+   and across authorities, and used to inform day-to-day care provision as
+   well as to assess the quality of service delivery.
+	Data collected across communities – Participants recognised that data
+   was often aggregated at provider level, or at local authority / health
+   authority level to inform the planning of services and monitor provider
+   performance. They understood that data was usually anonymised for
+
+
+
+                                                                                6
+  these purposes, but several reflected that individuals from minoritised
+  communities, or with particular combinations of circumstances, may in
+  effect still be identifiable at this level.
+	Data to inform research, development and policy-making – Participants
+   also recognised that data was often aggregated at national level (or
+   regional / integrated care system level) to identify patterns, including
+   in particular equity and inclusion concerns, and to inform funding and
+   policy decisions. This data was also used to support service planning,
+   development and innovation. Again, participants were aware that this
+   data was usually anonymised.
+
+Participants were clear that their individual data – i.e. people’s personal
+health and care records – needs to be collected, stored and shared with
+particular caution. They accepted that data which has been aggregated
+and anonymised may not need to be subject to the same level of control.
+However, participants felt that they still needed to have rights over their
+data, even if it would be shared in an anonymised and aggregated form.
+
+While participants understood that data can be collected for a range
+of reasons, they emphasised that data collection creates burdens and
+risks for individuals. In some circumstances data may be collected from
+individuals, even though it may not impact their individual care and
+support, because it is important for use at community or national level.
+For example, data around some protected characteristics – which could
+be used to track diversity, equity and inclusion issues – may fall into
+this category. Participants recognised that this data collection was also
+important, but emphasised that consent and buy-in to data collection
+was most likely to be secured where approaches have been co-produced
+with people who draw on care and support, and were subject to
+ongoing scrutiny and refinement in co-production.
+
+
+
+  Key principles
+
+Throughout our discussions, the following key principles emerged:
+
+Commitment to co-production
+ Approaches to data should be co-produced with people who draw
+   on care and support, and with family and friend carers
+
+Co-production should be an ongoing process in relation to data policy,
+systems and process. It should involve all those with a stake in care and
+support data, including people who draw on care and support and family
+and friend carers, alongside care workers, providers, commissioners,
+funders, researchers and others, so that different perspectives and needs
+can be worked through together. Co-production should be built into all
+stages of the work in this field – from identifying the priorities for action,
+developing approaches, to implementation, monitoring, and refinement.
+
+
+
+
+                                                                                 7
+Data for better care and support
+ The primary purpose of data in care and support must be to
+   improve the lives of people who draw on care and support, in line
+   with established policy including the wellbeing principle
+
+Data is not neutral – the approach taken to data collection, storage,
+sharing and use, is informed by a set of values. The overall principle
+informing the approach should be one of “data for good” - leveraging
+data to enhance the well-being of individuals and society in line with the
+wellbeing principle already enshrined in the Care Act 2014.
+
+In practice, this means collecting the right data to support the
+development of new models of care and to drive ongoing improvement
+across the care and support system, rather than simply tracking existing
+models. It also means creating feedback loops so that data can be used
+to improve the experiences of care and to develop better services and
+more support.
+
+To achieve this we need to go beyond collecting data about current
+services to ensure that we have the data needed to assess the extent
+to which people are able to lead the lives they want. We also need to
+share data with people who draw on care and support so that they can
+identify new ways to meet their own needs, and with other community
+groups and organisations so that local people have the tools they need
+to take action, to organise and to identify opportunities to develop new
+approaches together.
+
+To meet this principle, the priorities for improving data systems and
+processes should be set in relation to their potential to deliver benefits to
+people who draw on care and support and in line with core aims set out
+in legislation.
+
+Equity and inclusion
+ The data we collect must be used to drive equity and inclusion
+
+We need to ensure data is used ethically, transparently, and inclusively to
+drive positive outcomes and address societal challenges, including aims
+around equity and inclusion.
+
+Too often we do not have the data needed to ensure that people
+have fair and equitable access to care and support and, in some cases,
+approaches to data can reinforce inequity by building in biases. We
+therefore need to take proactive action to address existing gaps and
+biases in data collection, and to ensure that the increasing use of artificial
+intelligence does not introduce new problems - algorithms must be fair
+and equitable.
+
+To achieve this we need to ensure that our datasets are comprehensive
+across the full diversity of the population of people who would have
+reason to draw on care and support, including those not currently
+
+
+
+
+                                                                                 8
+accessing services, and are able to capture intersectional issues. The
+workforces involved in data collection, processing and auditing must also
+be diverse, and people from minoritised communities must be involved
+in developing and auditing approaches taken to data collection, and
+processing including the development of algorithms.
+
+The data we collect and the mechanisms through which it is used must
+be transparent and open to scrutiny. There must be accessible systems of
+redress to hold those responsible for any unethical practices to account.
+
+We also need to ensure that all communities have access to the data
+collected from people who draw on care and support, to enable the
+development of new, innovative and inclusive models. To this end,
+community groups, voluntary sector organisations and innovators should
+be able to access the same data as is made available to existing providers
+and commissioners, subject to appropriate safeguarding and rights and
+responsibilities.
+
+Focus on what matters
+ The data collected around individuals’ care and support should
+   relate to the things that matter to them
+ People who draw on care and support must define the outcomes
+   against which care and support provision is assessed
+
+Too often the data we gather around care and support focuses on the
+delivery of services rather than whether systems enable more people to
+live the lives that they want. The data collected should reflect people’s
+lives (taking an intersectional approach) rather than reflecting services. In
+particular we need better ways of assessing whether services and support
+are achieving better outcomes for individuals.
+
+Data across the breadth of care and support
+ Datasets on care and support must be inclusive of everyone who
+   draws on care and support, of family and friend carers and of the
+   range of different models of care
+ Personal stories and statements and other qualitative data should
+   be valued alongside quantitative data
+
+We need to ensure that we collect data from those who pay for their own
+care and support (self-funders); from those who self-direct care or have
+direct payments; from family and friend carers; and from community-
+based services, including those provided through more informal
+associations and groups. We must avoid the trap of equating data on
+care and support with data on services. Data should include information
+about people’s needs, strengths and outcomes not just services received;
+and data about the system of care and support in a given area needs to
+encompass informal and unpaid care and support as well as that offered
+by regulated providers and / or organised through the local authority.
+
+
+
+
+                                                                                9
+We also need to ensure that personal narratives and personal statements
+can be included in data systems around care and support, both in personal
+care data, and at aggregate levels. These can be particularly important in
+conveying information about people who are not able to articulate their
+own needs well.
+
+Ownership
+ Data about individuals’ care and support belongs to them – people
+   need choice and control over how their data is collected, used and
+   shared, even when it is shared anonymously, and options to opt out
+   of data sharing if they choose.
+
+Individuals’ data should not be sold for profit or used to generate
+revenue without their explicit consent. We need proper mechanisms
+to ensure that people who draw on care and support retain control over
+their own personal data, recognising that their willingness to share data
+may change over time, or may differ depending on the organisation with
+which data is being shared. We also need appropriate mechanisms for
+people who lack capacity to consent to data sharing, covering who can
+access their data and when it can be shared.
+
+While trade-offs can be made between individual privacy and the need
+to gather comprehensive data, individuals must always retain control over
+their own data.
+
+There is clearly a balance to be struck between people’s desire for privacy
+and control and the need to share data to streamline support at the
+individual level and to enable the collation of wider datasets that can
+inform service provision and planning, support research development and
+innovation and inform funding and policy decisions.
+
+Most people want data to be shared so that they can “say it once” to
+those who are supporting them – but they want to have control over who
+sees what data. Shared data can help address the issues across health and
+care. It can improve the coordination of care and support transitions of
+care (across services / areas etc). Shared data can also help inform better
+services in the future and help people identify new areas of need. For all
+these reasons, we need to avoid a position where people are not willing
+to share their data. However, data sharing requires trust – that data will be
+shared safely and appropriately.
+
+At present, people have real concerns about how their data is being
+shared, which is leading to mistrust. People want to be able to control
+who sees their personal data and who can use data that is about them.
+Even though aggregated data tends to be anonymised it originates with
+people - as one participant put it “data has soul”. People want to have a
+say over how the data they contribute to aggregate datasets is used and
+to have clarity around how to opt out.
+
+
+
+
+                                                                                10
+We also need clear information about the pros and cons of sharing our
+data and need the right to withdraw our data / opt out of data sharing.
+This may require the development of specific resources and information
+around data sharing.
+
+People’s willingness to share data may depend on who is using it. While
+some participants were concerned about sharing data with private sector
+bodies under any circumstances, for most the key issue is not the nature
+of the organisations with whom data is shared but rather their intentions
+and the purposes for which they are allowed to use data.
+
+Data access
+ People should have access to their own data, in formats that are
+   accessible and appropriate for them
+ Family and friend carers should be able to access data around the
+   people to whom they provide care and support, where consent has
+   been given and with appropriate safeguards
+
+People want to be able to access their own data, and (where appropriate)
+the data of people for whom they are providing care and support. Many
+participants had struggled to access their own data, or had found that
+data that had been shared with them was not accessible. Provision must
+be made for those who have additional communication needs or who
+are digitally excluded. There also need to be clearer standards around
+access for family and friend carers.
+
+Data quality
+ People should be able to verify, and update their own data, using
+   simple mechanisms
+ Data collection, storage, sharing and use should be regularly
+   audited to ensure that systems and processes are of high quality, to
+   eliminate any bias or inequity, and to ensure all protocols are being
+   followed
+
+We need robust processes for ensuring the quality of the data that is
+collected.
+
+Data must not be treated as static because things change all the time.
+We need mechanisms to keep our data up to date. We also need
+to be able to correct inaccurate data, which can have deadly serious
+consequences at the individual level, and can lead to bad decision
+making at community or national level.
+
+We also need to pay attention to who collects data – recognising that
+people may not always feel comfortable sharing personal information
+with staff involved in providing their care and that staff may not be
+neutral observers in relation to the data they record. There need to be
+robust mechanisms for avoiding biases.
+
+We also need mechanisms to assure quality in how data is used. We
+need to ensure that data is being used in ways that are appropriate
+
+
+                                                                            11
+and methodologically rigorous. This is particularly important where
+technology is used to process and interpret data – where mechanisms to
+identify and correct errors and biases are needed.
+
+Trust and transparency
+ Organisations using care and support data should be transparent in
+   their activities and accountable for its use
+ People must have access to mechanisms for recourse if their data is
+   mishandled, falsified, or shared inappropriately
+
+There is work to be done to restore trust in data systems among people
+who draw on care and support and among family and friend carers,
+many of whom have had negative experiences with inaccurate data or
+poor or inappropriate data sharing in the past.
+
+Transparency is critical to ensure that people have confidence that
+they know what is happening with their data. There must also be clear
+accountability when things go wrong.
+
+
+
+      Priorities for action
+
+   In our discussions, as well as identifying the principles that needed to guide action, we also
+   identified some priorities for action among those leading efforts to improve data on care and
+   support. These are:
+
+   1.	Bringing all stakeholders with an interest in data around care and support together
+       to identify areas of mutual interest and concern and any areas where aspirations or
+       approaches may be in conflict, and to work towards resolutions.
+   2.	Developing a standing mechanism at national level to support co-production of
+       approaches to data, collection, storage, sharing and use and in monitoring the
+       implementation of data policies. This should encompass approaches to:
+      	Individual level data
+      	Organisational / system data
+      	Data to inform strategic planning.
+
+   3.	Developing better metrics for assessing the impact of care and support interventions –
+       starting with co-producing new outcome measures with people who draw on care and
+       support.
+   4.	Introducing a uniform approach to consent for care and support data, and
+       communicating people’s rights clearly.
+   5.	Establishing clear protocols for keeping individual data up to date, and around how data
+       to inform strategic planning and commissioning can be kept current.
+   6.	Negotiating workable compromises around data sharing that balance people’s right
+       to privacy with the need to gather high-quality data to support service development,
+       improvement and innovation.
+
+
+
+                                                                                                    12
+  Conclusions and potential next steps
+
+This project has confirmed that people who draw on care and support and
+family and friend carers share an interest in improving data around social care.
+They want better data to be collected, shared and used in relation to their
+own individual care and support needs and journeys so that their care is more
+streamlined and they do not have to repeat their stories. They want more data to
+be available to enable people to make meaningful choices about their care and
+support. They also want data to be used by authorities at local and national level
+to drive action on equity and inclusion, and to support the development of new
+models of care that can better meet people’s needs and aspirations – supporting
+“gloriously ordinary lives”.
+
+However, in this project, we saw that individuals had experienced significant
+issues in relation to data collection, storage, sharing and use at present, and
+these have fuelled mistrust of data-driven approaches in social care. It has also
+shown that people do not currently feel they have enough information about
+how their data is being handled, and that they want to have more choice and
+control.
+
+A strong message emerging from these discussions was the need for ongoing
+work in co-production with people who draw on care and support, family and
+friend carers and the wide range of other stakeholders in social care data. These
+include government bodies at local and national level, regulators, providers,
+and researchers, but also the social care workforce, innovators and community
+groups. Our participants recognised that there were trade-offs between different
+perspectives, needs and aspirations for care data and wanted to play an active
+role in the work to find appropriate solutions.
+
+This publication will be used to inform and stimulate further discussion across
+the TLAP partnership and with those leading key data programmes, including
+colleagues in the DHSC leading on the Care Data Matters programme, who
+expressed interest in our conclusions during their contribution to our workshop.
+
+These discussions will help inform our further activity to contribute to the work
+to improve data around care and support, which could include:
+
+	Supporting ongoing co-production and co-design processes around care and
+   support data – including in relation to the Care Data Matters roadmap which
+   includes several commitments to ongoing co-design and engagement with
+   people who draw on care and support
+	Developing outcome measures around social care – also noted as a future
+   aspiration in the Care Data Matters strategy
+	Engaging with those leading data transformation programmes within
+   Integrated Care Systems, in particular those pioneering Shared Care Records.
+	Working directly with local authorities around their use of new client level data
+   in social care to support the development of innovative models of care, and in
+   particular how they are sharing data with community organisations, innovators
+   and providers.
+
+
+                                                                                       13
+Annex 1: Methods
+The approach to this project was designed by a small co-design group consisting
+of TLAP staff, members of the National Co-production Advisory Group, and the
+TLAP associate, Kate Jopling who facilitated and supported the workshops and
+wrote up this report.
+
+Three online workshops were held between October and December 2023, each
+lasting around 2 hours, bringing together around 20 individuals with experience
+of drawing on care and support or acting as family and friend carers. These
+individuals were recruited by TLAP and drawn from the National Co-production
+Advisory Group and from a wider network of people with lived experience.
+
+The first session involved open discussions around participants’ understandings
+and experiences of data collection, storage, sharing and use in relation to care
+and support, and of the key principles they thought should inform approaches
+in future.
+
+The second session started with a recap of the discussions during the first
+session, followed by brief contributions from staff from the Department for
+Health and Social Care, from the Local Government Association and Directors
+of Adult Social Services, from the Care Quality Commission and from the Care
+Providers Alliance who were invited to make short presentations focussed on
+their own sense of the key data challenges in relation to care and support and
+their priorities for improvement. These discussions were followed by a closed
+discussion to consider how these inputs might further inform the principles
+which TLAP should put forward.
+
+The key issues and principles emerging from the first and second sessions were
+circulated for further reflection between the second and third sessions. During
+the final session participants shared their reflections on how to refine and
+prioritise the principles that had emerged during the discussions.
+
+A note of these discussions was shared back with participants for any final
+reflections, after which this report was drafted.
+
+
+
+References
+DHSC (2023) Next steps to Put People at the Heart of Care
+DHSC (2023) Care Data Matters: a roadmap for better adult social care data
+DHSC (2022) Data saves lives: reshaping health and social care with data
+
+
+
+
+Report design: Matt Crane mattcrane@outlook.com
+
+
+
+                                                                                   14
+

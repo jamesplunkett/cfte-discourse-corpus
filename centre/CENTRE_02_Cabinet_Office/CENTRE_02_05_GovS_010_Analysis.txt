@@ -1,0 +1,1139 @@
+Government
+Functional Standard
+
+
+
+
+GovS 010: Analysis
+Version 2.2
+Date issued: 26 August 2025   Approved
+             Government Functional Standard
+
+
+
+This functional standard is part of a suite of management standards that promotes consistent
+and coherent ways of working across government, and provides a stable basis for assurance,
+risk management and capability improvement. Working as a suite, the Functional standards
+cross-refer to each other where needed.
+The suite of standards, and associated guidance, can be found at Functional Standards -
+GOV.UK.
+They contain both mandatory and advisory elements, described in consistent language (see
+the table below.
+
+ Term         Intention
+
+ shall        denotes a requirement: a mandatory element.
+
+ should       denotes a recommendation: an advisory element.
+
+ may          denotes approval.
+
+ might        denotes a possibility.
+
+ can          denotes both capability and possibility.
+
+ is/are       denotes a description.
+
+
+The meaning of words is as defined in the Shorter Oxford English Dictionary, except where
+defined in the Glossary in Annex B.
+It is assumed that legal and regulatory requirements are always met.
+Version 2.1 replace version 2 GovS 003, now titled “People” instead of “Human Resources”,
+highlighting a shift towards inclusive and comprehensive management of the workforce across
+government. It reflects updates based on feedback, usage, and changes to other standards,
+particularly integrating diversity and inclusion in more areas.
+
+
+
+
+© Crown copyright 2025
+Produced by the People Function
+
+
+You may re-use this information (excluding logos) free of charge in any format or medium,
+under the terms of the Open Government Licence. To view this licence, visit
+http://www.nationalarchives.gov.uk/doc/open-government-licence/ or email:
+psi@nationalarchives.gov.uk
+Where we have identified any third party copyright material you will need to obtain
+permission from the copyright holders concerned.
+
+
+
+
+   ii
+Version 2.2 - 26 August 2025                         GovS 010: Analysis
+
+
+
+  Contents
+  1.     About this government functional standard                               4
+  1.1    Purpose of this standard                                                4
+  1.2    Scope of this standard                                                  4
+  1.3    Government standards references                                         4
+
+  2.     Principles                                                              5
+  3.     Context                                                                 6
+  3.1    Introduction                                                            6
+  3.2    The role of analysis in government                                      6
+  3.3    How analysis is organised in government                                 6
+  3.4    Analytical practices                                                    6
+
+  4.     Governance                                                              8
+  4.1    Governance and management framework                                     8
+  4.2    Assurance of analysis                                                   8
+  4.3    Decision Making                                                         9
+  4.4    Roles and accountabilities                                              9
+
+  5.     The analytical cycle                                                   12
+  5.1    Overview                                                               12
+  5.2    Initial customer engagement and scoping                                13
+  5.3    Designing the analysis                                                 13
+  5.4    Conducting and checking analysis                                       14
+  5.5    Delivering the analysis                                                14
+  5.6    Sign off: Approving the analysis results                               14
+
+  6.     Supporting practices                                                   16
+  6.1    Overview                                                               16
+  6.2    Public interest                                                        16
+  6.3    Inputs and methods                                                     16
+  6.4    Supporting decision-making                                             17
+  6.5    Uncertainty                                                            17
+  6.6    Analytical verification and validation                                 17
+  6.7    Documentation and record keeping                                       17
+  6.8    Quality assurance                                                      18
+  6.9    Collaborative working                                                  18
+  6.10   Learning from experience                                               18
+  6.11   Analytical models                                                      18
+  6.12   Statistics                                                             19
+  6.13   Appraisal and evaluation                                               19
+  6.14   Personal data                                                          19
+
+
+
+
+                                                                          iii
+                Government Functional Standard
+
+
+
+A.        References                             20
+B.        Glossary                               21
+C.        The analytical professions             23
+
+
+
+
+     iv
+Version 2.2 - 26 August 2025                                  GovS 010: Analysis
+
+
+
+
+  Figure 1: Structure and scope of this functional standard
+
+
+
+
+                                                                                   1
+             Government Functional Standard
+
+
+
+1. About this                                   department, arm’s length body, or any other
+                                                entity that is identified as being within scope
+   government                                   of a functional standard.
+
+   functional standard                          1.3 Government standards
+                                                    references
+1.1 Purpose of this standard                    The following standards are necessary for
+The purpose of this government functional       the use of this standard:
+standard is to set expectations for the         •   GovS 002, Project delivery
+planning and undertaking of analysis to
+                                                •   GovS 005, Digital
+support well informed decision making to
+deliver better outcomes and improve the         •   GovS 007, Security
+lives of citizens.                              •   GovS 008, Commercial
+This standard provides direction and
+                                                •   GovS 011, Communication
+guidance for:
+                                                A functional standard supports achievement
+•   permanent secretaries, directors general
+                                                of the outcomes sought by an organisation.
+    and chief executive officers of arm’s
+                                                It sets expectations for what needs to be
+    length bodies and suppliers, to ensure
+                                                done and why relating to the functional work
+    appropriate governance of analysis
+                                                within its scope, in order to achieve those
+•   users and producers of government           organisational outcomes.
+    analysis, including non-analysts and
+                                                Note: for expectations relating to
+    external consultants to ensure quality
+                                                management of a function across
+    and consistency of analysis across
+                                                government, and management of functional
+    government organisations
+                                                standards, please see GovS 001,
+                                                Government functions.
+1.2 Scope of this standard
+This standard applies to all government
+analysis carried out by anyone within or on
+behalf of government, whether they are an
+analyst or not:
+•   in departments and arm’s length bodies
+•   informing decisions on policies, project
+    delivery and operational services and
+    informing the public
+•   whether published externally or an
+    integral part of internal decision making
+•   regardless of analytical methodology or
+    technique used
+Other public sector organisations might find
+this standard useful.
+Note: an organisation, in the context of
+government functional standards, is the
+generic term used to describe a government
+
+
+
+    2
+Version 2.2 - 26 August 2025                   GovS 010: Analysis
+
+
+
+  2. Principles
+  Those engaged in analysis shall ensure:
+  1. Analysis is for the public good and
+     is aligned to government policy and
+     organisational objectives
+  2. Analysis uses appropriate inputs and
+     methods to produce high quality results
+  3. Analysis supports effective decision-
+     making through presenting outputs
+     clearly
+  4. Ongoing quality assurance and
+     continuous improvement is embedded in
+     the way analysis is carried out
+  5. Public service codes of conduct
+     and ethics and those of associated
+     professions are upheld
+
+
+
+
+                                                                    3
+             Government Functional Standard
+
+
+
+3. Context                                        can also proactively suggest solutions
+                                                  to problems based on evidence, set out
+                                                  innovative approaches, and may provide
+3.1 Introduction                                  constructive challenge.
+This section provides essential background
+information for the use of this functional
+standard.
+
+3.2 The role of analysis in
+    government
+Analysis is a collaborative activity supporting
+the development and delivery of policy,
+project delivery and operations.
+The scale and timing of analysis work can
+vary, ranging from on-going advice on
+policy papers to major projects or phased
+programmes of work.
+Ministers and other leaders rely on analysis
+to inform their decisions. Understanding          Figure 2: The Government’s policy
+the rationale for a decision enables the          development and review cycle
+appropriate type and rigour of analysis
+to be undertaken. A variety of analytical         3.3 How analysis is organised
+approaches can be used to build the                   in government
+evidence to support decision-makers and
+different approaches can be used at different     Accountability for analysis ultimately rests
+points in the development of the analysis         with the respective Accounting Officer of
+results.                                          each government organisation; however,
+                                                  they are supported by an assurance regime
+Analysis contributes to the government’s
+                                                  to make sure the advice given to decision
+established policy development and
+                                                  makers is sound.
+review cycle [4], which considers rationale,
+objectives, appraisal, monitoring, evaluation     The responsibility for defining the subject
+and feedback (known as the ‘ROAMEF’               specific standards and practices used by
+cycle), as shown in Figure 2.                     analysts is generally held by the appropriate
+                                                  government analysis profession (listed in
+The role of analysts is to proactively apply
+                                                  Annex C).
+their professional knowledge, skills and
+experience to addressing issues of public
+concern, and to ensure that the formulation
+                                                  3.4 Analytical practices
+of government policy is founded on sound          Government analysts use a range of
+analytical principles and procedures.             analytical tools, as outlined in the guidance
+                                                  documents which are produced by the
+                                                  professions and outlined in this document.
+This means that analysts are partners             They include models and methods to
+to policy makers and other colleagues.            produce consistent, trusted and transparent
+Analysts are often commissioned to do             results.
+work, as described in this document. They
+
+
+
+
+   4
+Version 2.2 - 26 August 2025                        GovS 010: Analysis
+
+
+
+  Analytical models use information or
+  data to provide insight into a question.
+  Different types of models, for example
+  analytical, simulation or forecasting, can
+  help understand a problem as part of an
+  analytical method.
+  Analytical and scientific methods can be
+  used to understand possible solutions or to
+  mitigate against adverse impacts. Analytical
+  methods provide a defined process which,
+  combined with the scientific method, provide
+  a series of steps to identify a problem, test a
+  hypothesis, implement a solution.
+  Analytical tools are models or methods that
+  are used to produce calculations (especially
+  repetitive or lengthy ones) in a consistent
+  and efficient manner when following
+  guidance and methods.
+
+
+
+
+                                                                         5
+             Government Functional Standard
+
+
+
+4. Governance                                   supports safe and successful delivery of
+                                                policy, strategy, and objectives.
+                                                Organisations should have a defined and
+4.1 Governance and                              established approach to assurance, which
+    management framework                        should be applied proportionately to the
+                                                risk and value of the activity and integrated
+4.1.1 Overview                                  with the organisation’s overall assurance
+Governance comprises prioritising,              framework. Typically, assurance should be
+authorising, directing, empowering and          on at least three separate and defined levels
+overseeing management, and assuring and         including:
+reviewing performance.                          •   by, or on behalf of operational
+The governance and management of                    management: inputs and procedures
+analysis should be proportionate to the work        used and testing undertaken by the
+and levels of uncertainty (see 6.5).                analysts
+                                                •   by, or on behalf of senior management,
+4.1.2 Governance and management of
+                                                    independent of operational management:
+      analysis across government
+                                                    analytical peer review by skilled and
+A senior officer (see 4.4.2) should be              competent persons
+appointed to ensure there is a defined and
+established governance and management           •   by independent bodies: analytical
+framework for analytical standards                  audits where appropriate (which may
+across government, which should include             be undertaken by internal or external
+requirements together with associated               specialists)
+guidance.                                       The work of internal and external
+                                                assurance providers should be planned
+4.1.3 Governance and management of              to minimise disruption to other work,
+      analysis in an organisation               avoiding overlaps with other assurance
+Each organisation shall have a senior officer   activities and duplication of effort, whilst
+accountable for its analysis activities (see    remaining rigorous and meeting the needs
+4.4.4).                                         of stakeholders. Where assurance includes
+Each organisation should have a defined         formal review activity, the customer for the
+governance and management framework             review should be clearly identified.
+which complies with this functional standard,   Advice relating to assurance should be
+the cross-government governance and             proportionate to the impact of the analysis
+management framework (see 4.1.2) and the        and should include:
+organisation’s policies.                        •   challenging and testing the
+The governance of analysis within an                understanding of the problem
+organisation should be an integrated part of
+                                                •   challenging the requirements,
+that organisation’s overall governance.
+                                                    boundaries, assumptions, and scope
+                                                    and assessing whether sufficient views
+4.2 Assurance of analysis                           have been considered
+The purpose of assurance is to provide,
+through a systematic set of actions,
+confidence to senior leaders and
+stakeholders that work is controlled and
+
+
+
+
+  6
+Version 2.2 - 26 August 2025                                      GovS 010: Analysis
+
+
+
+  •   ensuring the planned and actual level         in the relevant governance and management
+      of quality checking of the analysis           framework and assigned to people with
+      is appropriate for the decision being         appropriate seniority, skills and experience.
+      supported                                     This should include, but is not limited to,
+  •   ensuring an audit trail is in place           the activities, outputs, or outcomes they are
+                                                    responsible for, and the person they are
+  The requirements of the Orange Book:              accountable to.
+  management of risk – principles and
+  concepts, should be met [2].                      4.4.2 Senior officer accountable for
+                                                          analysis across-government
+  4.3 Decision Making                               The senior officer accountable for analysis
+  Decisions relating to analysis work               across government is accountable to the
+  should be made and approvals given in             Chief Operating Officer of the Civil Service
+  a timely manner, in accordance with the           for ensuring effective analytical practices
+  organisation’s analysis governance and            and standards across government,
+  management framework. Government policy           including:
+  and professional codes of practice should         •   overseeing the effective and efficient
+  be complied with. Decisions should be made            application of this functional standard
+  by assessing options against defined criteria         across government
+  and in consultation with stakeholders,            •   ensuring appropriate standards of
+  subject matter experts and specialists.               professionalism in analysis
+  Decisions may relate to:
+                                                    The senior officer accountable for analysis
+  •   approving data, models, and methods to        across government should be supported by
+      be used                                       the heads of the analytical professions for
+  •   approving the scope and design of             providing specific guidance relating to their
+      analysis and other aspects of planning        analytical discipline.
+      (see 5.2)                                     Note: This role is often done by the same
+  •   approving the results and timing of the       person who leads the Analysis Function
+      dissemination of outputs (see 5.6)            across government; for more detail, see
+                                                    GovS 001, Government Functions which
+  •   terminating or suspending analysis work       sets common expectations for managing
+      if deemed to be unfit for purpose             government functions and functional
+  Decisions should:                                 standards.
+  •   be holistic, taking account of the external   4.4.3 Accounting Officer
+      context and uncertainty (see 6.5)
+                                                    The permanent head of a government
+  •   be communicated to the relevant               department is usually its Principal
+      stakeholders                                  Accounting Officer.
+  GovS 005, Digital shall be followed, with         An organisation’s Accounting Officer is
+  respect to where digital is used in decision      accountable (via a Principal Accounting
+  making.                                           Officer where appropriate) to Parliament
+                                                    and the public for the stewardship of public
+  4.4 Roles and accountabilities                    resources, ensuring they are used effectively
+                                                    and to high standards of probity.
+  4.4.1 Overview
+                                                    The Principal Accounting Officer generally
+  Roles and accountabilities shall be defined,
+
+
+
+                                                                                            7
+             Government Functional Standard
+
+
+
+appoints the most senior executive in the        4.4.5 Analysis commissioner
+arm’s length bodies within the department’s      The analysis commissioner is accountable
+ambit as an Accounting Officer.                  to a named person for commissioning a
+4.4.4 Senior officer accountable for             specific piece of analysis and for the use
+      analysis in an organisation                and dissemination of the results. Working
+                                                 in consultation with the analytical assurer
+The senior officer accountable for analysis      (see 4.4.6) and analyst (see 4.4.7), activities
+in an organisation is accountable to the         include:
+Accounting Officer (or equivalent in an arm’s
+length body) for the quality and value of        •   ensuring governance is proportionate
+analysis produced in the organisation:               and supports the analysis and its
+                                                     intended use
+•   ensuring the organisation’s governance
+    and management framework includes            •   ensuring the brief and context for
+    analysis work appropriately                      the analysis are defined and clearly
+                                                     communicated and that the criticality of
+•   ensuring the organisation has the                the analysis is understood by the analyst
+    capability and capacity to conduct the           and the analytical assurer
+    analyses it needs
+                                                 •   identifying key stakeholders so their
+•   providing leadership and direction for           views can be considered
+    analysis within the organisation
+                                                 •   agreeing the use of specific data and
+•   ensuring appropriate ownership of                assumptions
+    recommended practice models used in
+    the organisation                             •   ensuring appropriate dissemination and
+                                                     use of the results
+•   ensuring analysis is carried out
+    appropriately and complies with this         For project delivery the commissioner may
+    standard and the associated guidance         be a senior responsible owner or someone
+                                                 acting on their behalf.
+•   ensuring the required benefits from
+    analysis are realised, at an acceptable      4.4.6 Analytical assurer
+    level of risk and cost                       The analytical assurer is accountable to
+•   engaging, at senior level, with those        the analysis commissioner for providing
+    involved in analysis                         independent advice on a specific analysis
+                                                 assignment and in particular:
+•   providing advice and guidance to senior
+    officers and their teams                     •   confirming appropriate and sufficient
+                                                     analytical quality assurance has taken
+This role may be divided across several
+                                                     place
+individuals provided the scope of each
+individual’s accountabilities is defined and     •   confirming the use of the analysis’
+the full scope of what is required is covered.       outputs is appropriate and that
+                                                     assumptions and risks are understood
+Note: The senior officer accountable for
+analysis in a government department is           4.4.7 Analyst
+often called the Chief Analyst. The Chief
+                                                 The analyst is accountable to the analysis
+Statistician has specific accountability for
+                                                 commissioner for designing, conducting, and
+statistics (see Annex C).
+                                                 delivering the analysis and in particular:
+
+
+
+
+    8
+Version 2.2 - 26 August 2025                      GovS 010: Analysis
+
+
+
+  •   assisting the analysis commissioner in
+      structuring the question(s) to ensure the
+      right analysis is performed
+  •   agreeing the scope, boundaries, and
+      assumptions of the analysis with
+      the analysis commissioner and key
+      stakeholders
+  •   ensuring stakeholder expectations are
+      managed to keep them aligned with what
+      can be delivered
+  •   defining or choosing the models
+      and methods to be used and, where
+      appropriate, producing the plan and
+      design documentation
+  •   conducting the analysis in accordance
+      with the agreed plan and design
+  •   ensuring the results of the analysis are
+      delivered and approved
+  •   timely, clear, and insightful
+      communication of results, with
+      appropriate caveats and limitations
+      communicated. GovS 011,
+      Communication shall be followed,
+      where a wide range of stakeholders are
+      involved
+  For large, complicated, or multi-disciplinary
+  analyses, an assigned analyst should act
+  as a lead, supported by a team of specialist
+  analysts.
+
+
+
+
+                                                                       9
+             Government Functional Standard
+
+
+
+5. The analytical cycle
+5.1 Overview
+The primary practices required for a commissioned analysis project are shown in Figure
+3. Project commissioners can be policy professionals, analysts, or others. These activities
+should be supported by those in section 6 where appropriate and be applied proportionately.
+The types of analytical practices which can be used within these activities are highlighted in
+section 3.4. The activities may be iterative and incremental until an acceptable result has been
+achieved.
+
+
+
+
+Figure 3: The analytical cycle
+In addition to being commissioned to carry out projects, analysts can also proactively suggest
+solutions, set out innovative approaches and provide constructive challenge (see 3.2).
+
+
+
+
+  10
+Version 2.2 - 26 August 2025                                     GovS 010: Analysis
+
+
+
+  The stages of the analytical cycle are:          appropriate subject matter experts to design
+  1. Initial customer engagement and               the analysis. Learning from relevant earlier
+     scoping                                       work should be incorporated (see 6.9).
+
+  2. Designing the analysis                        Innovative approaches should be considered
+                                                   where the costs and risk of their use is
+  3. Conducting and checking the analysis          proportionate to the complexity of the
+  4. Delivering the analysis                       problem and the benefits they bring. Costs
+                                                   of analysis can be reduced through reuse
+  5. Sign-off: approving the analytical results
+                                                   of models and methods and the linking and
+  Detailed guidance on the analytical cycle        sharing of data.
+  and management of analysis, included in the      A design and plan, covering the analytical
+  Aqua Book [1] should be followed.                cycle should be developed where
+                                                   appropriate and communicated to those
+  GovS 005, Digital, shall be followed with        involved in its conduct or who have an
+  respect to where data is used or shared          interest in its results. This may include:
+  during the analytical cycle.                     •   analytical assurance activities (see 4.2)
+                                                   •   decision making (see 4.3)
+  5.2 Initial customer engagement
+                                                   •   roles and accountabilities (see 4.4)
+      and scoping
+                                                   •   the inputs, procedures, techniques,
+  Scoping ensures that an appropriate
+                                                       and tools to be used, and the expected
+  understanding of the problem is defined and
+                                                       outputs
+  that expectations are aligned with what can
+  be delivered.                                    •   timescales, phasing, costs, and
+                                                       resources needed
+  The analysis commissioner should work with
+  the analyst to ensure the requirements and       •   escalation routes to enable analysts and
+  scope for the work are defined and clearly           stakeholders to raise concerns
+  understood, including:                           GovS 008, Commercial shall be followed
+  •   recording the perceived purpose of the       with respect to the procurement and
+      analysis and the levels of quality and       management of analytical products and
+      certainty required to achieve it (see 6.5)   services.
+  •   exploring the requirements, boundaries,      The designed approach should:
+      and scope with the stakeholders,             •   be repeatable, producing the same
+      seeking a wide range of perspectives             results for the same inputs if others
+                                                       repeat the analysis
+  5.3 Designing the analysis                       •   consider uncertainty (see 6.5)
+  Effective design and planning ensures            •   consider the fitness-for-purpose of
+  that the analysis undertaken is sufficient to        underlying data sources to address the
+  answer the question posed, is proportionate,         analytical question
+  reflects known uncertainties (see 6.5) and
+  represents value for money.                      •   be appropriately documented (see 6.7)
+  From the outset, the analyst should              The plan may be incorporated within the
+  proactively ensure that the proposed design      management framework of the work the
+  and plan meets the analysis commissioner’s       analysis supports.
+  requirements. Analysts should work with
+
+
+
+                                                                                          11
+             Government Functional Standard
+
+
+
+The analytical assurer should, in                5.5 Delivering the analysis
+consultation with relevant subject matter
+experts, check that the proposed design          The draft analysis results should be
+meets the commissioner’s requirements.           delivered to the analysis commissioner to
+                                                 ensure the results are sufficiently understood
+The design should be approved by the             by the commissioner prior to approval. The
+analysis commissioner before work                results should include:
+proceeds. GovS 002, Project Delivery,
+should be followed where analysis is             •   an assurance statement including
+extensive, involving a team over a protracted        assumptions, uncertainty (see 6.5),
+time scale, with respect to the management           limitations, and comments on the
+of the work as a programme or project.               applicability and use of the results
+                                                 •   links to references, computer code and
+5.4 Conducting and checking                          data; data should be kept in compliance
+    analysis                                         with statutory and contractual
+                                                     requirements
+The analysis should be undertaken following
+the approved design and plan (see 5.3).          •   any other critical information, for
+The analyst should, in consultation with             example survey questions, sampling
+subject matter experts and the analysis              details, models used
+commissioner:
+•   keep the commissioner informed of
+                                                 5.6 Sign off: Approving the
+    progress, agreeing assumptions, and              analysis results
+    raising issues or requests for direction     A formal approval of the analysis results
+•   provide the analytical assurer access to     ensures that the analysis has been carried
+    the work and information, as required        out in the right way, as outlined below.
+•   ensure data is handled correctly             The analysis commissioner should formally
+                                                 approve the results of the analysis for
+•   address uncertainty (see 6.5)                dissemination. They should:
+•   carry out validation and verification (see   •   be satisfied that the analysis has been
+    6.6)                                             undertaken competently and the results
+•   maintain a record of the analysis as             are valid (see 6.6)
+    appropriate (see 6.7)                        •   provide open and transparent reasons
+•   identify lessons which are likely to             relating to decisions made
+    benefit future analysis work, and models     •   confirm, or otherwise, that the brief was
+    and methods (see 6.9)                            fulfilled and, if appropriate, approve the
+The analysis commissioner, working with              analysis work as complete
+the analytical assurer, should monitor           The approval of results may be phased as
+progress and be satisfied that the analysis is   work progresses.
+proceeding as planned and remains relevant
+and is likely to produce a result which can      The analysis commissioner should ensure
+inform subsequent decisions.                     appropriate and timely dissemination of the
+                                                 results of the analysis. The results should
+When necessary, the analysis design              be presented in a clear, accessible, and
+and plan may be amended to account               transparent manner and include appropriate
+for emerging information or changing             caveats to ensure the results are used
+circumstances.
+
+
+
+    12
+Version 2.2 - 26 August 2025                        GovS 010: Analysis
+
+
+
+  appropriately, bearing in mind the context,
+  uncertainty (see 6.5) and constraints.
+  The results may be published in different
+  formats for diverse audiences and to ensure
+  accessibility requirements are met. The
+  commissioner may encourage those using
+  the results of the analysis in decision making
+  to publish how the analysis has been used.
+  GovS 011, Communication shall be followed
+  where the dissemination of results involves a
+  wide group of stakeholders.
+  Dissemination of official statistics should
+  follow the Code of Practice for Statistics [3].
+
+
+
+
+                                                                         13
+             Government Functional Standard
+
+
+
+6. Supporting                                  undertaken in the public interest, means that
+                                               analytical expertise is being used in the most
+   practices                                   effective way. To help meet this aim, analysis
+                                               should be:
+                                               •   Carried out in the interests of the public
+6.1 Overview
+                                                   and be aligned to government policy and
+This section includes practices which              organisational objectives
+supplement those in section 5 and which
+                                               •   Undertaken in partnership with those
+can be used throughout the analytical
+                                                   setting strategy, policy and delivery,
+cycle. It sets expectations for how analysts
+                                                   and analysts provide challenge where
+should follow the principles in general and
+                                                   appropriate
+for particular aspects of analysis.
+                                               •   Carried out by people providing proactive
+                                                   leadership in the understanding of policy
+Detailed requirements and guidance on              and delivery problems and in innovation
+these topics are published separately, and         in identifying solutions
+should be followed:
+                                               •   Proportionate and provide value for
+•   The Aqua Book provides detailed                money
+    guidance on producing quality analysis
+    for government (see sections 6.2 to        GovS 008, Commercial shall be followed
+    6.10) [1]                                  with respect to procurement and
+                                               management if analytical products and
+•   The Orange Book provides guidance on       services are used.
+    the principles and concepts of risk (see
+    6.5) [2]                                   6.3 Inputs and methods
+•   The Code of Practice for Statistics
+                                               Using the correct methods and methodology
+    determines the production,
+                                               means user needs are met and data is used
+    dissemination and use of official
+                                               appropriately. Analysts should ensure that it:
+    statistics and may be used for other
+    data or analysis [3]                       •   Is designed to meet the needs of
+                                                   stakeholders, with users’ needs sought,
+•   The Green Book [4] and Magenta                 understood, and acted upon
+    Book [5] set requirements and provide
+    guidance on appraisal and evaluation       •   Uses data drawn from a wide range
+    (see 6.12)                                     of sources, and is used appropriately,
+                                                   recognising its limitations
+•   The Data Ethics Framework [6]
+    provides guidance for organisations        •   Uses the most appropriate available
+    on how to use data appropriately               analytical methods, with results
+    and responsibly when planning,                 triangulated where possible, while
+    implementing, and evaluating a new             also recognising the limitations and
+    policy or service                              uncertainty around the analysis
+                                               People involved in analysis should be
+6.2 Public interest                            proactive in identifying and implementing
+                                               innovations in inputs and methods.
+Ensuring analysis in government is
+
+
+
+
+    14
+Version 2.2 - 26 August 2025                                     GovS 010: Analysis
+
+
+
+  6.4 Supporting decision-making                      relevant
+
+  The purpose of government analysis is to        •   be balanced, avoiding unwarranted
+  inform, guide and improve decision making,          confidence in a particular option
+  through data.                                   Note: guidance on uncertainty can be found
+  Analysis should support decision-making by:     in the Aqua Book [1]. See also the Orange
+                                                  Book [2].
+  •   Providing timely insights through outputs
+      to inform, address and/or challenge
+      the relevant policy issue, question, or
+                                                  6.6 Analytical verification and
+      decision                                        validation
+  •   Presenting the analysis in a way that       The purpose of analytical verification and
+      is suitable for the intended audience,      validation is to assure that the analysis has
+      with findings, and the limitations and      been conducted properly (verification) and
+      uncertainty around them, communicated       that the right type of analysis has been used
+      clearly, objectively, and impartially to    (validation).
+      users and stakeholders                      Analytical verification and validation should
+  •   Having an impact on decisions               be proportionate to the purpose and
+                                                  constraints of the analysis and conducted
+  GovS 011, Communication shall be followed
+                                                  through the analytical cycle (see section 5)
+  where the dissemination of results involves a
+  wide group of stakeholders.                     Analysts should document verification and
+                                                  validation activities undertaken and the
+  6.5 Uncertainty                                 associated conclusion so that the utility
+                                                  and reliability of the analysis work can be
+  The purpose of managing uncertainty is          assessed.
+  to ensure commissioners and decision
+  makers are aware of the implications of their   6.7 Documentation and record
+  decisions.
+                                                      keeping
+  Uncertainty should be addressed during the
+  analytical cycle (see section 5) so that:       Record keeping and documentation ensures
+                                                  necessary information is reliable and
+  •   the analysis can be proportionately
+                                                  available for future needs.
+      designed, planned and conducted
+                                                  Record keeping and documentation should
+  •   assumptions, options, and scenarios can     be proportionate to the analysis being
+      be appropriately chosen                     undertaken and model being used and can
+  Sources of uncertainty should be identified,    include:
+  and their impacts considered. Uncertainty       •   specification and design documentation
+  should be analysed at the level required
+  to support decision-making and at a level       •   notes of any deviations from the plan
+  of detail appropriate to the decision being     •   a log of data and assumptions
+  made. Options for managing uncertainty
+                                                  •   an outline of the verification and
+  should be developed and appropriate control
+                                                      validation activities carried out (see 6.6)
+  and mitigation actions taken.
+                                                  •   user/technical documentation
+  When disseminating results expressions of
+  uncertainty should:                             •   customer report
+  •   be quantitative where possible and          •   •essons learned (see 6.9)
+
+
+
+
+                                                                                          15
+              Government Functional Standard
+
+
+
+Documentation, data, and other records              •   Ensure a diverse range of professional
+(both physical and electronic) should be                skills and perspectives are included
+version controlled, securely stored as
+needed and retrievable if needed to support         6.10 Learning from experience
+and evidence analyses.
+                                                    Learning from experience avoids repeating
+Information and data should be:                     mistakes and helps spread improved
+•   classified and securely managed in              practices to benefit current and future
+    accordance with GovS 007, Security              analyses.
+•   retained to meet statutory and                  At the start of the analysis, those involved
+    contractual requirements and the                and key stakeholders should identify and
+    requirements of the Data Ethics                 apply relevant lessons from previous
+    Framework [6]                                   experience when planning the work.
+                                                    Lessons should be captured throughout the
+6.8 Quality assurance                               analytical cycle (see section 5), evaluated
+                                                    and action taken to mitigate risk and
+Proportionate quality assurance helps               facilitate continual improvement of the final
+ensure that analysis is robust. To ensure           outputs.
+good quality assurance, analysis should be:
+                                                    Senior officers accountable for analysis in
+•   Undertaken by those with the                    organisations (see 4.4.4), and owners of
+    appropriate skills, information, and tools      recommended practice models and methods
+•   Tailored to the complexity, risk and            should update their knowledge sources and
+    impact of the analysis being conducted          communicate learning as appropriate.
+•   Quality assured throughout the analytical
+    life cycle, and the quality assurance
+                                                    6.11 Analytical models
+    process should be communicated clearly          Models used in decision making should be
+•   Peer reviewed by independent                    robust and fit for purpose.
+    individuals or groups                           Each recommended practice model should
+                                                    have:
+•   Undertaken by people proactively
+    finding and implementing innovations            •   a named officer accountable for it
+    to continuously improve the analysis            •   a statement of its intended use
+    process, sharing lessons learned
+                                                    •   up to date user documentation
+•   Aligned to GovS 005, Digital, in respect
+    to managing data quality and in respect         •   guidance on quality assurance
+    to managing data assets                         •   confirmation from the accountable officer
+                                                        that it is suitable for its intended use
+6.9 Collaborative working                           If a model is defined as business critical,
+Analysts should consider collaboration at           consideration should be given to the skills
+the start of analysis, this will be of benefit by   and knowledge required by those using and
+allowing access to skills and knowledge held        assuring it, and whether specialist induction
+by others outside of their immediate team,          or training is needed.
+this may:                                           Note: further guidance on business-critical
+•   Avoid duplication and wasted resources          models is provided in the Aqua Book [1].
+•   Avoid conflicting results
+
+
+
+
+    16
+Version 2.2 - 26 August 2025                                    GovS 010: Analysis
+
+
+
+  If a recommended practice model is used for      results can be interpreted and presented,
+  a purpose other than that for which it was       and what should be considered in this
+  originally designed or the context of its use    process.
+  has changed, the senior accountable officer      Appraisal and evaluation should form part
+  should approve such use.                         of the established policy development and
+                                                   review cycle (see Figure 3).
+  6.12 Statistics
+                                                   Proposals for policies, programmes and
+  Producers of official statistics should apply    projects are required to include proportionate
+  the Code of Practice for Statistics [3].         provision for monitoring and evaluation
+  The Code provides a framework for ensuring       before, during and after implementation.
+  that statistics are trustworthy, high quality
+  and of public value. It is maintained by the     6.14 Personal data
+  UK Statistics Authority and underpins the        It may be necessary to use personal data
+  statutory framework for official statistics.     within analysis. Where personal data has
+  The Code sets the standards that producers       been used this should be in accordance with
+  of official statistics should commit to and      the organisation’s policies and prevailing
+  is based on three pillars - Trustworthiness,     legislation [7].
+  Quality and Value.                               Where analysis that uses personal data
+  Those producing data, statistics or analysis     is published, analysts may include within
+  that is not official statistics may apply the    the publication, relevant information on
+  Code to demonstrate a commitment to              when personal data has been used and the
+  trustworthiness, quality and public value.       justification for its use, how guidance has
+                                                   been followed and the steps taken to protect
+  6.13 Appraisal and evaluation                    data.
+  Appraisal and evaluation support objective
+  decision making. Appraisal assesses the
+  costs, benefits, and risks of alternative ways
+  to meet government objectives. Evaluation
+  provides a systematic assessment of an
+  intervention’s design, implementation, and
+  outcomes, and should be used to improve
+  the quality of policy implementation.
+  The Green Book [4] and Magenta Book [5]
+  should be followed by those carrying out
+  appraisals and evaluations.
+  The Green Book [4] should be used to
+  develop, design, and appraise alternative
+  options for policies, programmes, and
+  projects. This might include proposals that
+  concern public spending, taxation, changes
+  to regulations, and changes to the use of
+  existing public assets and resources.
+  The Magenta Book [5] should be used to
+  support the design of an evaluation, how
+
+
+
+
+                                                                                         17
+             Government Functional Standard
+
+
+
+A. References
+All references are correct at the time of publication; users should check for updated versions.
+
+ I.D.       Description: Government References
+ 1          HM Treasury, The Aqua Book: guidance on producing quality analysis for
+            government (2015)
+
+ 2          HM Treasury, The Orange Book: Management of risk – Principles and Concepts
+            (updated 2021)
+
+ 3          UK Statistics Authority, Code of Practice for Statistics (updated 2022)
+
+ 4          HM Treasury, The Green Book: Central government guidance on appraisal and
+            evaluation (2022)
+
+ 5          HM Treasury, The Magenta Book: Central government guidance on evaluation
+            (2020)
+
+ 6          Central Digital and Data Office, Data Ethics Framework (2020)
+
+ 7          Information Commissioners Office, UK General Data Protection Regulation (2016)
+            and the Data Protection Act (2018)
+
+
+
+
+     18
+Version 2.2 - 26 August 2025                                       GovS 010: Analysis
+
+
+
+  B. Glossary
+  See also the common glossary of definitions which includes a list of defined terms and phrases
+  used across the suite of government standards. The glossary includes the term, definition, and
+  which function owns the term and definition.
+
+   Term                 Definiton
+   analytically         Any person fulfilling a role having received both sufficient training
+   qualified            and experience to properly undertake the tasks at hand. This may be
+                        demonstrated through relevant qualifications.
+
+   analytical method    A process, combined with the scientific method, to enable analysts to
+                        examine complex relationships between variables.
+
+   analytical model     A mathematical, simulation or forecasting model that uses equations to
+                        conceptualise characteristics and describe changes in a system.
+
+   analytical           A model that through experience and research has been critically
+   recommended          proven to reliably lead to a desired result and has been adopted by an
+   practice model       analytical community.
+
+   assurance            A general term for the confidence that can be derived from objective
+                        information over the successful conduct of activities, the efficient and
+                        effective design and operation of internal control, compliance with
+                        internal and external requirements, and the production of insightful
+                        and credible information to support decision making. Confidence
+                        diminishes when there are uncertainties around the integrity of
+                        information or of underlying processes.
+
+   assurance            In the context of analysis, an assurance statement is a description of
+   statement            the analytical assurance efforts that have been performed to assure
+   (analysis)           the analysis, making reference to known limitations and conditions
+                        associated with the analysis and the use of its outputs.
+
+   defined (way of      In the context of standards, ‘defined’ denotes a documented way of
+   working)             working which people are expected to use. This can apply to any
+                        aspect of a governance or management framework for example
+                        processes, codes of practice, methods, templates, tools and guides.
+
+   established (way     In the context of standards, ‘established’ denotes a way of working that
+   of working)          is implemented and used throughout the organisation. This can apply
+                        to any aspect of a governance or management framework for example
+                        processes, codes of practice, methods, templates, tools and guides.
+
+
+
+
+                                                                                            19
+                Government Functional Standard
+
+
+
+ Term                   Definiton
+ governance             Governance defines relationships and the distribution of rights and
+                        responsibilities among those who work with and in the organisation. It
+                        determines the rules and procedures through which the organisational
+                        objectives are set and provides the means of attaining those
+                        objectives and monitoring performance. Importantly, it defines where
+                        accountability lies throughout the organisation.
+
+ governance and         A governance and management framework sets out the authority
+ management             limits, decision making roles and rules, degrees of autonomy,
+ framework              assurance needs, reporting structure, accountabilities and roles and
+                        the appropriate management practices and associated documentation
+                        needed to meet this standard.
+
+ plan                   A plan sets out how objectives, outcomes and outputs are to be
+                        delivered within defined constraints, in accordance with the strategy.
+
+ project delivery       Collectively, portfolio, programme and project management are referred
+                        to in government as ‘project delivery’.
+
+ risk                   The effect of uncertainty on objectives. Risk is usually expressed in
+                        terms of causes, potential events, and their consequences:
+                        •   a cause is an element which alone or in combination has the
+                            potential to give rise to risk
+                        •   an event is an occurrence or change of a set of circumstances
+                            and can be something that is expected which does not happen or
+                            something that is not expected which does happen. Events can
+                            have multiple causes and consequences and can affect multiple
+                            objectives;
+                        •   the consequences should the event happen- consequences are the
+                            outcome of an event affecting objectives, which can be certain or
+                            uncertain, can have positive or negative direct or indirect effects on
+                            objectives, can be expressed qualitatively or quantitatively, and can
+                            escalate through cascading and cumulative effects.
+
+ strategy               A strategy outlines longer term objectives, outcomes and outputs, and
+                        the means to achieve them, to inform future decisions and planning.
+
+ validation             In the context of analysis, validation comprises activities that confirm
+ (analysis)             that an analysis has been performed which fulfils the stated need.
+
+ verification           In the context of analysis, verification comprises activities that confirm
+ (analysis)             the analysis has been carried out correctly.
+
+
+
+Analytical professions and their guidance
+
+
+
+   20
+Version 2.2 - 26 August 2025                                     GovS 010: Analysis
+
+
+
+  C. The analytical professions
+  The analytical professions are:
+  •   Digital Data and Technology Profession (DDaT)
+  •   Government Actuary’s Department (GAD)
+  •   Government Economic Service (GES)
+  •   Government Geography Profession (GGP)
+  •   Government Operational Research Service (GORS)
+  •   Government Social Research (GSR)
+  •   Government Statistician Group (GSG)
+  Each profession is responsible for maintaining the guidance most relevant to its work and any
+  necessary models and methods.
+  Profession-specific guidance
+  Below are some key sources of guidance for specific professions.
+  Actuarial Guidance
+  The Financial Reporting Council sets technical standards for actuaries. In the UK actuaries
+  work is produced in accordance with the Financial Reporting Council’s Technical Actuarial
+  Standards. The generic standard, TAS 100, applies to all work which meets the Financial
+  Reporting Council’s definition of technical actuarial work. Additional technical actuarial
+  standards should be applied in specified areas of work, where the Financial Reporting Council
+  has identified risks to the public interest.
+  Institute and Faculty of Actuaries, Standards and Guidance
+  Financial Reporting Council, Actuarial Standards
+  Government Economic Service (GES)
+  The GES Technical Framework 2022 sets out the high-level technical standards, knowledge
+  and skills required to be a Government Economic Service Member.
+  Government Economics Service GES Technical Framework (2022)
+  Government Operational Research Service Code of Practice
+  The purpose of the GORS Code of Practice is to augment the Civil Service code by providing
+  Operational Research analysts with guidance as to how they should operate, particularly when
+  faced with difficult situations.
+  Government Operational Research Service, Code of Practice
+  Government Geography Profession Guidance
+  The Government Geography Profession signposts guidance relating to place.
+  Government Geography Profession, Best Practices and Guidance (2021)
+
+
+
+
+                                                                                         21
+              Government Functional Standard
+
+
+
+Government Social Research Guidance
+The purpose of the GSR guidance is to outline the expected standards and responsibilities
+of any individual who designs and conducts social and behavioural research for on behalf of
+government.
+Government Social Research Profession, GSR Ethical Assurance for Social and Behavioural
+Research (updated 2021) Government Social Research: Publication protocol (updated 2022)
+The Government Social Research Code
+Digital and Data Guidance
+The Government Digital Service (GDS) describes where to find and use open government
+data and a more specific set of criteria to help government design, build and buy technology
+in the Technology Code of Practice. The UK Data Service, funded by the Economic Research
+Council, also provides access to other open data hubs worldwide. The Government Data
+Standards Authority provides general data standards.
+Central Digital and Data Office, Technology Code of Practice (Updated 2025)
+The Data Standards Authority, Guidance and resources for data projects
+Government Statistics Guidance
+The Code of Practice for Statistics [3] includes the quality principles that should be applied to
+the collection, preparation, analysis, and publication of statistics so that they fit their intended
+uses, are based on appropriate data and methods, and are not materially misleading.
+It also states that Heads of Profession for Statistics and Chief Statisticians have sole authority
+for deciding on methods, standards, and procedures, and on the content and timing of the
+release of regular and ad hoc official statistics and are the principal adviser and accountable
+officer on statistical matters within a department.
+
+
+
+
+   22
+

@@ -1,0 +1,280 @@
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+
+
+
+      Dark Matter Labora… · Follow publication
+
+
+
+
+      Navigating Complexity: Embracing the Human
+      Pace
+      7 min read · May 20, 2025
+
+                Dark Matter Labs             Follow
+
+
+
+                Listen                 Share
+
+
+
+      Welcome back to our ongoing reflections on the Many-to-Many project! If you joined
+      us for our first post, you’ll know we’re trying to reimagine complex governance. For
+      over two years, we’ve been working with diverse partners to understand how groups
+      of organisations can collaborate more effectively to tackle challenges bigger than
+      any single entity could manage alone. This journey has generated a wealth of
+      detailed and complex information.
+
+
+
+
+       Many-to-Many is designed for groups who want to collaborate to solve complex challenges but require new
+                                      ideas about value, ownership, and power.
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            1/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+      One part of our team recently spent an intensive week together in Berlin, focusing
+      on transforming this rich knowledge into accessible information, tools, and insights
+      shared via a digital platform. We committed to “working out loud” and sharing our
+      progress and learnings along the way. Several weeks have passed since our Berlin
+      session and our initial blog post. We had ambitious timelines, and as is often the
+      case with complex projects, the path has had its twists and turns. In this post, we —
+      Michelle, Gurden, and Arianna — share an honest update on what we’ve bumped
+      into, how our thinking has evolved, and the human process of building something
+      meaningful.
+
+
+
+
+      Michelle: So, we talked about “working out loud.” It’s been about four or five weeks
+      since we published the last blog post. We had these grand ambitions in Berlin,
+      thinking we’d have much more to share publicly by now, and that hasn’t quite
+      happened. I’m interested in discussing what we bumped into. What were our
+      blockers? We’ve still made progress, but what prohibited us from moving as quickly
+      as we initially thought?
+
+      Gurden: I can start… I think the process, looking back, has been very human. Let’s
+      be honest, this period, at least in Berlin, had holidays almost every week. Arianna
+      took some time off, and I think some of us got sick. So, if we’re slow, that’s one
+      reason. But secondly, and this was a blessing in disguise for me as the newest team
+      member, I got time for my mind to slowly digest everything. Arianna and I talked
+      about this — this pace allowed our perspective to mould in a nice way, rather than
+      forcing something out.
+
+      I’m very happy that after our workshop, we published the first blog and got a really
+      good signal. Many people commented, liked, and shared it on LinkedIn, and some
+      reached out directly via email. That itself shows what we’re building is on a good
+      path. Then you, Michelle, who is working painstakingly on the Many-to-Many
+      System mega model and documenting your thought process — stopping at key
+      milestones and briefing us. This allowed all three of us to bounce ideas off each
+      other, crystallising, and navigating as we go. Arianna and I started wireframing,
+      which is our way to think out loud, understand, and prioritise.
+
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            2/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+      But, there’s so much content, so we asked a question to try and help us simply and
+      hone into the real essence — “What needs to be on the homepage?” We started with
+      the journey from the workshop, and we’re evolving. Our first wireframe to what we
+      have now — it’s becoming very tangible. The tangibility has increased a lot since the
+      workshop. It’s getting more visual and taking on a website-like frame. My feedback
+      on the earlier design was that there was too much, maybe 10 buttons, and now it’s
+      becoming more focused. That’s definitely positive. As a coder, I can imagine how
+      we’ll set up the system, the database. I’m looking forward to validating it with other
+      human beings.
+
+
+
+
+                     Thinking through prototyping, going from stories to wireframing steps in the narration
+
+
+      Arianna: I can go next. After the workshop, we came to realise how complex it is to
+      navigate the vast amount of information we’re dealing with, especially when it
+      comes to understanding what a person wants, and what they’re struggling with or
+      needing. These two aspects are deeply intertwined, but they unfold across many
+      layers of detail.
+
+      At one point, we found ourselves with a triple navigation system, full of sub-
+      navigations. It became clear that this structure, instead of helping, would likely add
+      confusion; even for someone already familiar with the content but searching for
+      something specific.
+
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            3/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+      Therefore we spent a lot of time rethinking categorization and identifying different
+      types of information. We started asking: is this one website, one narration
+      explanation? Or could we introduce a double narration including tools and needs?
+      That’s when it clicked — we actually need stories. Not just technical explanations or
+      dry structures.
+
+      The knowledge Michelle, Annette, and Angela bring is full of stories — rich, lived,
+      and layered. And stories are powerful, especially for someone new to a platform.
+      They provide orientation, connection, and meaning.
+
+      Michelle: I want to quickly revisit what you were saying, Gurden, about the time to
+      digest. It’s fascinating, and I’m making a meta-point here. I’ve been trying to digest
+      everything we’ve learned over the past multiple years into our Many-to-Many
+      System. In almost every fifth slide, I’m thinking, “We didn’t all have enough time to
+      digest this at the time we were doing it.” And I’ve realised that’s a key point because
+      of so many unfulfilled potentials. It created a real centralisation because if the
+      whole collaboration didn’t fully understand what was going on, knowledge tended to
+      centralize back into a few people. So, at the end of the day, learning happens at the
+      pace humans can learn, mixed in with all the other stuff they have going on in their
+      lives. As a meta-reflection, we just have to keep reminding ourselves that no matter
+      how good the structures or digital tools are, a collaboration is ultimately about
+      humans. That’s always going to be a factor.
+
+
+                                         Get Dark Matter Labs’s stories in your inbox
+                                            Join Medium for free to get updates from this writer.
+
+
+                                                   Enter your email
+
+
+                                                                        Subscribe
+
+
+                                                             Remember me for faster sign in
+
+
+
+
+      In terms of the process of building this system, I liked what both of you were saying
+      about refinement, categorization, and creating intelligent information
+      architectures. How do we make this so that someone can actually enter this world
+      and find their way around? For me, that has been the hardest part — consistently
+      zooming in and zooming out. Thinking about something at the highest conceptual,
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            4/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+      strategic level, all the way down to what we learned, how we structured it, and then
+      how we put this information onto a website where people know what button to
+      push. This is a very wide-spanning problem space.
+
+      The last thing is this concept Arianna alluded to: we’ve been bouncing ideas around.
+      The three of us have been pushing ahead in our own parts but checking in regularly.
+      Frankly, without those check-in moments, none of this could have progressed. It’s so
+      dense that it needs more than one brain on it at a time to untangle it.
+
+
+
+
+                                 Bouncing ideas around, but with precise meaning and positionalities
+
+
+      Gurden: Yes, what both of you said resonates with me. We’re calling it “systems,” but
+      humans are at the center and heart of everything. That’s who we’re making it for. In
+      our wireframing, we concluded that the first thing is the mindset people are coming
+      from, and then we came to stories because that’s what humans connect with.
+
+      It’s been great having you both to bounce ideas and discuss any confusion. But I’ll
+      highlight this as a challenge as well: when we put this website out, there will be one
+      brave person going through it by themselves, most likely. How this website gives
+      that companionship is something we’ve been thinking about. We’ve used words like
+      “guide” and “field guide.” Maybe the brand and design should embody this — like,
+      “Hey, we’re here, we understand it’s a hard, human thing, and we’re here to help.”
+
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            5/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+      Michelle: Maybe that’s a great place to kind of end this blog? By asking, has anyone
+      seen that done well? Does anyone know of any really great digital spaces that are
+      trying to be a guide to help people navigate complex information, especially in a
+      collaborative or shared, multi-person context? I haven’t.
+
+      Gurden: A lot of sites have that chatbot thing pop up on the right. I absolutely hate
+      it; for me, that is not the answer. Maybe the bot is getting smarter with AI, but I don’t
+      think that’s enough for our case.
+
+      Arianna: It’s about creating an ongoing, embodied story. One that offers orientation,
+      not just information. At the same time, it needs to provide usable tools. So there’s a
+      dual role: guiding through narrative, and supporting through function.
+
+      Not just about simplifying the complexity, but offering clarity and companionship
+      within it.
+
+
+
+
+      On that note, we’ll pause this reflection. The journey continues, and the challenge
+      of creating a truly supportive and navigable digital space for complex
+      collaboration is one we’re embracing. We’d love to hear your thoughts. Have you
+      encountered digital spaces that go beyond pop up chatbots and effectively guide
+      users through complexity? Share your examples and ideas in the comments below!
+
+      You can find our previous post and stay updated by joining the Beyond the Rules
+      newsletter here.
+
+      And a big thanks to the other members of our team — Annette and Angela, who
+      weren’t with us in Berlin, but are key stewards of this work.
+
+      Visual concept by Arianna Smaron & Anahat Kaur.
+
+
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                            6/7
+29/04/2026, 21:29                           Navigating Complexity: Embracing the Human Pace | by Dark Matter Labs | Dark Matter Laboratories
+
+
+
+
+                                                                                                                                               Follow
+
+
+
+      Published in Dark Matter Laboratories
+      5.2K followers · Last published Apr 22, 2026
+
+      Dark Matter Labs team works with partners, clients, and collaborators across the world, researching and
+      developing new institutional support frameworks for collaborative system change.
+
+
+
+
+                                                                                                                                               Follow
+
+
+
+      Written by Dark Matter Labs
+      3.4K followers · 48 following
+
+      We are building options for the next economies.
+
+
+
+
+      Responses
+      Open in app (1)                                                                                                           Sign up          Sign in
+
+
+                                              Search
+               Write a response
+
+
+        What are your thoughts?
+
+
+
+
+                                                                   See all responses
+
+
+
+
+https://provocations.darkmatterlabs.org/navigating-complexity-embracing-the-human-pace-55bdad83ab98                                                        7/7
+

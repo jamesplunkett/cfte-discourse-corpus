@@ -1,0 +1,1871 @@
+Magenta Book
+Central Government guidance on
+evaluation
+
+
+
+
+                          March 2020
+Magenta Book
+Central Government guidance on
+evaluation
+
+
+
+
+                            March 2020
+© Crown copyright 2020
+
+This publication is licensed under the terms of the Open Government Licence v3.0 except
+where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-
+government-licence/version/3 or write to the Information Policy Team, The National
+Archives, Kew, London TW9 4DU, or email: psi@nationalarchives.gov.uk.
+
+Where we have identified any third party copyright information you will need to obtain
+permission from the copyright holders concerned.
+
+This publication is available at www.gov.uk/official-documents.
+
+Any enquiries regarding this publication should be sent to us at
+public.enquiries@hmtreasury.gov.uk
+
+ISBN 978-1-913635-18-3 PU2957
+Contents
+Executive Summary ................................................................................... 5
+What is evaluation? .............................................................................................. 5
+When is evaluation useful? ................................................................................... 5
+What are its purposes? ......................................................................................... 5
+What does evaluation mean in practice? ............................................................... 6
+Structure of the Magenta Book ............................................................................. 6
+Key terminology ................................................................................................... 7
+CHAPTER 1 Why, how and when to evaluate? ............................................ 8
+1.1. Introduction .................................................................................................. 8
+1.2. What is policy evaluation?.............................................................................. 9
+1.3. Why evaluate? ............................................................................................... 9
+1.4. What role does evaluation have? .................................................................. 10
+1.5. When to evaluate?....................................................................................... 12
+1.6. Why start planning early? ............................................................................ 13
+1.7. Aligning evaluation with business planning .................................................. 14
+1.8. Types of evaluation ...................................................................................... 14
+1.9. What is a ‘good’ evaluation? ........................................................................ 15
+1.10. Who are the stakeholders of evaluation? .................................................... 17
+1.11. Who conducts evaluation? ......................................................................... 17
+1.12. The stages of an evaluation ........................................................................ 18
+CHAPTER 2 Evaluation scoping ............................................................... 21
+2.1. Introduction ................................................................................................ 21
+2.2. Evaluation scoping....................................................................................... 24
+2.3. Designing an evaluation ............................................................................... 38
+Chapter 3 Evaluation methods................................................................. 40
+3.1. Introduction ................................................................................................ 40
+3.2. Choosing the appropriate methods .............................................................. 41
+3.3. Research methods used in both process and impact evaluations .................... 41
+3.4. Theory-based impact evaluation methods ..................................................... 43
+3.5. Experimental and quasi-experimental impact evaluation methods.................. 46
+3.6. Value-for-Money evaluation methods ........................................................... 49
+3.7. Synthesis methods ....................................................................................... 50
+Chapter 4 Data collection, data access and data linking ............................ 53
+4.1. Introduction ................................................................................................ 53
+4.2. Deciding what data is required ..................................................................... 54
+4.3. Sources of data............................................................................................ 55
+4.4. Data quality ................................................................................................. 63
+4.5. Data handling.............................................................................................. 64
+4.6. Data linking ................................................................................................. 65
+Chapter 5 Managing an evaluation .......................................................... 68
+
+                                                       1
+5.1. Introduction ................................................................................................ 68
+5.2. Establishing the evaluation ........................................................................... 68
+5.3. Governance ................................................................................................. 70
+5.4. Linking evaluation to the intervention design ................................................ 71
+5.5. Specifying an evaluation .............................................................................. 72
+5.6. Commissioning an evaluation....................................................................... 74
+5.7. Flexibility and consistency............................................................................. 74
+5.8. Quality assurance......................................................................................... 75
+5.9. Ethics .......................................................................................................... 75
+Chapter 6 The use and dissemination of evaluation findings ...................... 80
+6.1. Introduction ................................................................................................ 80
+6.2. Developing an evaluation use and dissemination plan ................................... 81
+6.3. Disseminating evaluation findings ................................................................ 82
+6.4. Building an evaluation culture ...................................................................... 83
+6.5. Publication .................................................................................................. 83
+6.6. Openness and transparency ......................................................................... 84
+Chapter 7 Evaluation capabilities ............................................................. 85
+7.1. Introduction ................................................................................................ 85
+7.2. Scoping ....................................................................................................... 85
+7.3. Leading and managing ................................................................................ 86
+7.4. Methods ..................................................................................................... 87
+7.5. Use and dissemination ................................................................................. 88
+7.6. Further detail ............................................................................................... 89
+
+
+
+
+                                                        2
+Foreword
+Understanding the efficiency and effectiveness of interventions and their impacts is critical to
+effective decision-making. In 2019, HM Treasury published an updated Public Values
+Framework, in response to the Barber review 1, which reinforces the importance of maximising
+the value delivered from public spending and improving outcomes for citizens. Robust
+evaluation has a crucial role to play in meeting these goals.
+
+This updated version of the Magenta Book provides a comprehensive overview of evaluation in
+government: its scoping, design, management, use and dissemination, as well as the
+capabilities required of government evaluators. It provides new material on the evolving
+approaches and methods used in evaluation; and emphasises the value of evaluation in
+providing evidence for the design, implementation and review stages of the policy cycle.
+
+The Book is written for the policy, delivery and analysis professions; all of which are responsible
+for securing and using good evidence. Evaluation should be built into an intervention’s design
+and delivery from the earliest stages; small changes in intervention design can make a large
+difference to evidence that can be generated.
+
+As before, the Magenta Book has been aligned with the revised HM Treasury Green Book 2,
+which sets out the economic principles that should be applied to both appraisal and evaluation.
+
+High quality evaluation evidence can enable decision-makers to better target their intervention;
+reduce delivery risk; maximise the chance of achieving the desired objectives; and increase our
+understanding of what works. Without robust, defensible evaluation evidence, government
+cannot know whether interventions are effective or even if they deliver any value at all.
+
+Routine, high-quality evaluation is part of a culture of continual improvement and should be
+core to the work of all government departments. It will also provide the source of information
+for others to learn from (across public services and communities).
+
+Signed:
+
+
+
+
+Ian Diamond                                           Jonathan Slater
+
+Head of Analysis Function Board                       Head of the Policy Profession
+
+
+
+
+1 HM Treasury, 2019. The Public Value Framework: with supplementary guidance. Available at:
+  https://www.gov.uk/government/publications/public-value-framework-and-supplementary-guidance
+2 HM Treasury, 2018. The Green Book: Central Government Guidance on Appraisal and Evaluation. London. Crown
+  Copyright. Available at:
+  https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/685903/The_Gree
+  n_Book.pdf
+
+
+                                                       3
+Acknowledgements
+HM Treasury would like to thank the Cross-Government Evaluation Group for steering the
+rewrite of the Magenta Book. In particular, thanks go to the chapter authors and editors:
+
+
+Siobhan Campbell
+Tim Chadborn
+Amy Coleman
+Mike Daly
+Steven Finch
+Catherine Flynn
+Alison Higgins
+Marianne Law
+Tarran Macmillan
+Edmund O'Mahony
+Anna Rios Wilks
+
+
+HM Treasury also gratefully acknowledges the contributions from analysts and policy makers
+across government, in addition to the work of authors of previous versions of the Magenta
+Book.
+Finally, we thank all those involved in the consultation process and in providing feedback,
+including the Centre for the Evaluation of Complexity Across the Nexus (CECAN), who
+developed the supplementary guidance on evaluating complexity, and the UK Evaluation Society
+(UKES), who provided peer review.
+
+
+
+
+                                               4
+Executive Summary
+What is evaluation?
+Evaluation is a systematic assessment of the design, implementation and outcomes of an
+intervention3, 4. It involves understanding how an intervention is being, or has been,
+implemented and what effects it has, for whom and why. It identifies what can be improved
+and estimates its overall impacts and cost-effectiveness.
+
+
+When is evaluation useful?
+Evaluation can inform thinking before, during and after an intervention’s implementation.
+Different questions are answered at each stage:
+    •       BEFORE – What can we learn from previous evaluations of similar
+            interventions? 5 How is the intervention expected to work? How is it expected to be
+            delivered? Are its assumptions valid? Can it be piloted and tested before full roll-
+            out? Can the roll-out be designed to maximise potential learning?
+                 Provides evidence that informs the intervention design, how best to implement
+                 the design and what the likely outcomes might be. Helps identify and reduce
+                 uncertainty.
+    •       DURING – Is the intervention working as intended? Is it being delivered as
+            intended? What are the emerging impacts? Why? How can it be improved? Are
+            there unintended consequences?
+                 Provides evidence on the implementation of the intervention and any emerging
+                 outcomes so that it can be continually improved.
+    •       AFTER – Did the intervention work? By how much? At what cost? What have we
+            learned about its design and its implementation? Are the changes sustained?
+                 Provides evidence on the design, implementation and outcomes, drawing out
+                 lessons for the future and providing an assessment of the overall impact of the
+                 intervention.
+
+
+What are its purposes?
+There are two main purposes for carrying out an evaluation: learning and accountability.
+
+
+
+
+3 Where an “intervention” is any policy, programme or other government activity meant to elicit a change.
+4 HM Treasury. (2018). The Green Book: Central Government Guidance on Appraisal and Evaluation. [pdf]. London.
+Crown Copyright. Available at:
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/685903/The_Green
+_Book.pdf [Accessed 5th November 2019]
+5 The What Works Network uses evidence to improve the design and delivery of public services. It has multiple
+  centres focusing on different policy areas. Gov.UK, (2013). What Works Network Official Website. [online]
+  Available at: https://www.gov.uk/guidance/what-works-network#the-what-works-network [Accessed 5th
+  November 2019]
+
+
+                                                         5
+Learning
+    •       To help manage risk and uncertainty (of the intervention and its implementation);
+    •       To improve current interventions by providing the evidence to make better decisions
+            (and feed into performance-management and benefits-realisation work);
+    •       To gain a general understanding of what works, for whom and when, and generate
+            examples for future policy-making;
+    •       To develop evidence to inform future interventions.
+
+Accountability
+Government departments should be accountable and transparent, to the Accounting Officer
+and other stakeholders. Evidence should be generated that can demonstrate an intervention’s
+impact or wider outcomes. Evidence of its effectiveness is also needed for Spending Reviews
+and in response to scrutiny and challenge from public accountability bodies.
+
+
+What does evaluation mean in practice?
+Monitoring and evaluation are closely related, and a typical evaluation will rely heavily on
+monitoring data. To be done well, both monitoring and evaluation should be done during the
+policy development stage with skilled expertise to ensure real-time evidence is available during
+implementation to aid decision-making. A comprehensive evaluation will typically consist of:
+•       Analysis of:
+        o whether an intervention is being implemented as intended;
+        o whether the design is working;
+        o what is working more or less well and why.
+        Together, these types of questions are typically referred to as a process evaluation.
+•       An objective test of what changes have occurred, the scale of those changes and an
+        assessment of the extent to which they can be attributed to the intervention.
+        This is typically referred to as an impact evaluation and is investigated through theory-
+        based, experimental, and / or quasi-experimental approaches.
+•       A comparison of the benefits and costs of the intervention; typically referred to as a
+        value-for-money evaluation.
+In order to fully understand an intervention’s design, impact and results, all elements need to be
+explored.
+
+
+Structure of the Magenta Book
+This book looks at the types of evaluation (process, impact and value-for-money) and the main
+evaluation approaches (theory-based and experimental), as well as setting out the main stages
+of developing and executing an evaluation. The chapters are:
+    •       Chapter 1: Why, how and when to evaluate?
+    •       Chapter 2: Scoping and early design
+    •       Chapter 3: Evaluation methods
+    •       Chapter 4: Data collection, data access and data linking
+    •       Chapter 5: Managing an evaluation
+
+
+                                                  6
+    •       Chapter 6: The use and dissemination of evaluation findings
+    •       Chapter 7: Evaluation capabilities
+    •       Annex A: Analytical methods for use within an evaluation design
+
+Supplementary guides provide further detail on particular topics:
+    •       Quality in Qualitative Evaluation
+    •       Realist Evaluation
+    •       Handling Complexity in Policy Evaluation
+    •       Government Analytical Evaluation Capabilities Framework
+    •       Guidance for Conducting Regulatory Post Implementation Reviews
+This Book is to be used in conjunction with the Green Book 6, other Government Standards 7
+and Codes of Conduct.
+
+Key terminology
+The table below sets out some key concepts and their terminology used in this Book (note that
+other, non-government guides may use slightly different wording).
+
+             Term                                        Use in the Magenta Book
+
+ Evaluation design                 The overarching design of the whole evaluation, which includes how
+                                   the evaluation will meet the learning aims specified during the scoping
+                                   stage.
+                                   “the whole thing all together”
+                                   Chapters 2, 3, 4, 5 and 6 cover elements that all together form the
+                                   overarching evaluation design.
+
+ Evaluation types                  The type of evaluation is defined by the evaluation questions (see
+                                   Table_of_evaluation_questions). Common types of evaluation include
+                                   process, impact and value-for-money.
+
+ Evaluation approach               The way that the answering of evaluation questions is approached; for
+                                   example, impact evaluations may use a theory-based approach and/or
+                                   an experimental approach.
+
+ Evaluation methods                The way that information is collected and analysed in order to test
+                                   theories and answer the evaluation questions (e.g. difference in
+                                   difference, modelling, randomised control trials)
+
+ Data collection                   The collection of information to use in evaluation; this can be
+                                   quantitative or qualitative.
+
+
+
+
+6 HM Treasury. (2018). The Green Book: Central Government Guidance on Appraisal and Evaluation. [pdf]      London.
+  Crown Copyright. Available at:
+  https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/685903/The_Gree
+  n_Book.pdfGreen Book 2018. CENTRAL GOVERNMENT GUIDANCE ON APPRAISALAND EVALUATION [Accessed 5th
+  November 2019]
+7 Government Analysis Function. (2019). Government Functional Standard GovS 010: Analysis. [pdf]. Crown
+copyright. Available at: https://gss.civilservice.gov.uk/news/government-functional-standard-govs-010-analysis-live/
+[Accessed 5th November 2019]
+
+
+                                                         7
+Intervention   Anything intended to elicit change, including a programme, policy,
+               project, regulation and changes in delivery method.
+
+
+
+
+                                  8
+CHAPTER 1
+Why, how and when to evaluate?
+Summary
+Evaluations of government interventions should be proportionate and fit-for-purpose.
+Evaluation plays a role in policy design, development and delivery, as well as in informing the
+design of subsequent interventions.
+Planning an evaluation early allows for an intervention to be designed in a way that can
+maximise the learning that can be gained. It can also reduce the costs of data collection by
+building this into the intervention’s delivery.
+There are three main types of evaluation: process, impact and value-for-money evaluations;
+each focused on answering different types of questions. For a full understanding of whether an
+intervention worked, how, why and for whom, and at what cost, all three types of evaluation
+are required.
+A good evaluation is useful, credible, robust, proportionate and tailored around the needs of
+various stakeholders, such as decision-makers, users, implementers and the public. By
+responding to potential users’ needs, the outputs should be both usable and useful.
+Planning an evaluation requires consideration of both the design and the project management
+of the evaluation. This typically requires expertise and resource.
+
+
+
+1.1. Introduction
+It is essential that public money is well spent, that government intervention is well-targeted, and
+that any regulation is an appropriate balance between burden and protection. The
+government, public and all other stakeholders should be able to learn from and build on what
+has gone before. They should also be able to scrutinise whether: the intervention was effective,
+the outcomes were achieved and the money was well spent. Evaluation is one way to achieve
+this accountability and learning. All policies, programmes and projects should be subject to
+proportionate evaluation.
+The Magenta Book has been written for government decision-makers and government analysts
+to help them understand the role of evaluation and the processes and methods for conducting
+an evaluation. It should also be of benefit to the wider research community, particularly those
+bidding for government work, and to other commissioners, such as local authorities and
+charities, who also develop and deliver policies and interventions.
+Government aims to conduct proportionate, fit-for-purpose evaluations that are genuinely
+useful to decision makers. In the immediate term they can provide evidence that can improve
+the intervention being examined. In the longer-term, they can help build the evidence base,
+inform future policy development and delivery and assess value-for-money.
+The Magenta Book should be read alongside the Green Book: guidance on appraisal and
+evaluation in central government, which sets out why and how to conduct appraisal of
+government policy, and the rationale for the early planning of evaluation.
+1.2. What is policy evaluation?
+Policy evaluation is the systematic assessment of a Government policy’s design, implementation
+and outcomes. It involves understanding how a government intervention is being or has been
+implemented and what effects it has had, for whom and why. It also comprises identifying
+what can be improved and how, as well as; estimating overall impacts and cost-effectiveness.
+Evaluations differ in scale and ambition, but at their core they all seek evidence to answer
+questions, such as:
+   •     Is the intervention working as intended?
+   •     Is it working differently for different groups?
+   •     Why, or why not, might it be working differently for different groups?
+   •     How is the policy operating in practice?
+   •     Where can the policy be improved?
+   •     What was the overall impact of the policy?
+   •     Is it value-for-money?
+   •     If we were to do it again, what would we do differently?
+
+
+1.3. Why evaluate?
+Two primary reasons to evaluate are learning and accountability.
+
+1.3.1. Learning
+In terms of learning, evaluations can provide the evidence with which to manage risk and
+uncertainty. Especially in areas that are innovative or breaking new ground, there is a need for
+evidence to illustrate whether an intervention is working as intended. Early learning can also
+illuminate which parts are particularly successful or unsuccessful and what needs to be adapted
+to improve performance. Pilots can be useful in this context as they allow the design,
+implementation and outcomes to be tested in a controlled environment at a smaller scale to
+generate evidence to inform a broader policy initiative.
+Even areas with less uncertainty can often benefit from evaluation: to provide evidence to
+inform a benefits management strategy to help realise the anticipated benefits; or to
+understand how to maximise the efficiency and effectiveness of delivery. Even when we are very
+confident that an intervention will be effective, we would at the very least want to monitor
+outcomes and confirm that they are in line with expectations.
+Evaluations also generate learning on what works for whom, when and why. Interventions are
+rarely conducted in isolation, and are typically one strand of a greater programme, building on
+what has gone before and soon replaced with another idea. It is important that we learn from
+interventions, so that we can apply that learning to subsequent policies in the same area or
+other related areas. Even policies that are terminated because they are considered ineffective
+or too costly can produce valuable learning about mistakes to avoid in the future, or identify
+whether any elements of the policy were successful.
+Fundamentally, learning is about good decision-making. Evaluation can provide evidence to
+inform decisions on whether to continue a policy, how to improve it, how to minimise risk, or
+whether to stop and invest elsewhere.
+
+
+
+
+                                                 9
+1.3.2. Accountability
+Another main reason to evaluate is for accountability purposes. Government makes decisions
+on people's behalf and spends tax collected from individuals and businesses. Government also
+uses regulatory initiatives, which run the risk of being overly-burdensome or having perverse
+outcomes for some. Government has a responsibility to maximise public value and outcomes
+delivered for taxpayers’ money and government activity. Evaluation has a crucial role to play in
+this 8.
+Government departments must also inform the public about the outcomes and value of the
+initiatives they put in place and be accountable and transparent to their Accounting Officer for
+their spending. Evidence of policy effectiveness is also required for Spending Reviews and in
+response to scrutiny and challenge from bodies, such as:
+    •    National Audit Office 9 / Public Accounts Committee
+    •    Select Committees
+    •    Infrastructure and Projects Authority (IPA)
+    •    Better Regulation Executive / Regulatory Policy Committee
+    •    International Development Committee.
+In some cases, such as the following, evaluation is mandatory:
+    •    Regulatory policies subject to Post-Implementation Review (PIR) 10, 11
+    •    Regulations containing a Sunset or a Duty to Review clause
+    •    To meet the requirements of the International Development Assistance Act 2015.
+Evaluations for accountability tend to focus on monitoring and assessing impact.
+In practice, balancing learning and accountability can be difficult. There will be more or less of a
+focus on each depending on the role that evaluation will play with the specific intervention
+under consideration and the needs of stakeholders.
+
+
+1.4. What role does evaluation have?
+Evaluation has a role at all stages in the policy lifecycle. The Green Book presents a framework
+for the appraisal and evaluation of all policies, programmes and projects known as
+‘ROAMEF’. The ROAMEF framework is useful for thinking about the key stages in the
+development of a proposal, from the articulation of the rationale for intervention and the
+
+
+
+8 HM Treasury. (2019). The Public Value Framework. [pdf]. London. Crown Copyright. Available at:
+  https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/785553/public_va
+  lue_framework_and_supplementary_guidance_web.pdf [Accessed 5th November 2019]
+9 nao.org.uk. (undated). Assessing Value for Money. [online] Available at: https://www.nao.org.uk/successful-
+  commissioning/general-principles/value-for-money/assessing-value-for-money/# [Accessed 5th November 2018]
+10 The Better Regulation Framework outlines the Post Implementation Review process. Department for Business,
+  Energy and Industrial Strategy. (2018). Better Regulation Framework Guidance. [pdf]. Crown Copyright. Available
+  at:
+  https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/708066/better-
+  regulation-framework-interim-guidance-2018.pdf [Accessed 5th November 2019]
+11 Statutory guidance on reviews includes guidance on when to include a review clause. Department for Business,
+  Energy and Industrial Strategy. (2015). Small Business, Enterprise and Employment Act 2015. Statutory Guidance
+  under s.31 of the Small Business, Enterprise and Employment Act. [pdf]. Crown Copyright. Available at:
+  https://www.gov.uk/government/publications/small-business-enterprise-and-employment-act-statutory-review-
+  requirements [Accessed 5th November 2019]
+
+
+                                                       10
+setting of objectives, through to options appraisal and, eventually, implementation and final
+evaluation, including the feeding back of evaluation evidence back into the policy cycle.
+
+Figure 1.1: The ROAMEF Cycle
+
+
+
+
+                                               11
+In practice, ROAMEF is a simple way of expressing a complex process. In reality, none of the
+steps is an isolated activity and each will inform, and be informed by, the other steps. It will
+rarely proceed as a linear process. Evaluation is useful at all stages.
+The outputs and learning from earlier evaluations should be fed in at the rationale and
+objectives stage, when the issue to be tackled is being explored. Evaluators often take active
+roles in the development of well-defined objectives (e.g. SMART 12), which set out exactly what
+changes the intervention aims to bring about and how these changes will be measured.
+Commencing Theory of Change thinking (see Chapter 2) can be useful at this stage to help
+articulate objectives and stress-test potential intervention ideas.
+At appraisal stage 13, when options to address the issue are being examined in detail, previous
+evaluation evidence will be invaluable to assess the feasibility and cost of these options. Early
+evaluation thinking and piloting can be crucial in testing policy ideas (exploring questions such
+as: will this work? why? how? for whom?). Theory of Change work can help articulate how
+various options are expected to work and the strength of the evidence that underpins them. It
+will become clear what data are available and where uncertainties and risks lie. It is at this
+stage that evaluation planning should start in earnest, so that the intervention and the
+evaluation can be designed in parallel to provide the evidence required to meet the learning and
+accountability objectives.
+
+Evaluation evidence is useful when designing a new intervention or reviewing an existing policy.
+How useful this proves to be is dependent on how tailored the design of the evaluation is to the
+needs of decision-makers. Iteration is common, and early learning from monitoring and
+evaluation can result in speedy changes to the policy design and objectives. ‘Agile’ evaluation
+design is becoming more popular, with fast feedback loops taking place to influence the
+intervention design and delivery.
+
+
+1.5. When to evaluate?
+Evaluation can often be thought of as something that happens after an intervention has been
+implemented. However, evaluation should inform thinking throughout the ROAMEF cycle-
+before, during and after implementation - and has maximum utility if thought about in this
+way.
+Before an intervention is fully formed, evaluation should be used to help shape its design and
+how it will be implemented. Using existing evaluation evidence, working through the Theory of
+Change (Chapter 2), piloting and early testing of policy ideas can explore:
+          •    how the intervention is expected to work and what evidence supports this thinking;
+          •    why the intervention might not work and what evidence is there to support this;
+          •    where the risks and uncertainties lie;
+          •    how the policy works at a smaller scale and in a controlled environment;
+          •    what baseline evidence should be used to measure future change against.
+
+
+
+
+12 SMART stands for Specific, Measurable, Achievable, Realistic and Timebound. By describing objectives in this way,
+  it makes it easier to communicate the aims of the intervention. This can help the evaluator later.
+13 The Department for Transport has produced guidance on how to strengthen the links between appraisal and
+evaluation. Department for Transport. (2016). Strengthening the Links between Appraisal and Evaluation. [pdf].
+National Crown Copyright. Available at:
+https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/540733/strengthening-the-links-between-
+appraisal-and-evaluation.pdf [Accessed 5th November 2019]
+
+
+                                                          12
+During implementation is when there is the greatest opportunity for the evaluation to influence
+decisions and help ensure the policy can realise its intended benefits. During implementation,
+evaluations will typically look at gaining evidence about the efficacy of the policy’s design, its
+implementation and emerging outcomes. It can examine questions such as:
+        •   is the policy being delivered as intended?
+        •   is the policy working as intended?
+        •   is it working in the same way in different areas and for different target groups?
+        •   what are the early indications of possible effect size?
+        •   how is it operating in practice?
+        •   are there any unintended consequences?
+        •   can design or delivery be improved (‘in-flight adjustments’)?
+After a policy has been implemented is when the entire policy can be examined looking at more
+conclusive statements on the design, implementation and outcomes, answering questions such
+as:
+        •   did the policy work?
+        •   what were the effect size and cost (and was it different for different groups)?
+        •   what contribution did the policy make to the outcome?
+        •   how did this relate to what was predicted in the appraisal?
+        •   were there any unintended or negative impacts?
+        •   does this represent value-for-money?
+        •   what have we learned about what works in this space? What are the transferable
+            lessons?
+
+
+1.6. Why start planning early?
+Building evaluation into an intervention’s design is a critical way to ensure that:
+    •   the evaluation delivers useful findings to those designing and implementing policies;
+    •   the evaluation is of appropriate quality for its intended use;
+    •   the right data are collected in the most cost-effective and efficient way possible.
+The relationship between an intervention’s design and evaluation usefulness is crucial. Small
+changes in an intervention’s design can make the difference between a high-quality, useful
+evaluation and one that is not able to answer the key questions under consideration (does it
+work? to what extent? for whom? and why?). These design changes can be large – for example,
+by allocating the intervention randomly to establish a treatment and control / comparison group
+as would happen with a Randomised Control Trial – or small – for example ensuring that
+individual-level administrative data is available for analysis purposes , or by establishing
+mandatory questionnaires to be completed by all recipients of a product or service , or by
+selecting the optimum sequencing in which a programme is rolled out.
+It is particularly important to plan early what data and evidence should be collected before
+implementation and during the lifetime of the intervention. If these activities are left until after
+the lifetime of the intervention, it may limit the ability to conduct appropriate evaluation.
+For example, it may be necessary to find an appropriate comparison group or collect baseline
+data before implementation so that a counterfactual can be estimated. It is also the case that
+recipients may be more amenable to be interviewed while the programme is live and delivery
+bodies may only exist for the lifetime of the programme.
+
+
+                                                 13
+1.7. Aligning evaluation with business planning
+To be in line with the Treasury Approvals Process for programmes and projects 14, evaluation
+needs should be identified in the Strategic Business Case with an initial estimate of resources
+required (Figure 1.2 below). Within the 5 Case Model for business cases, monitoring and
+evaluation plans should be detailed in the Management Case. For regulatory initiatives, a
+similar approach should be taken, developing the monitoring and evaluation plans into the
+Impact Assessment process. To ensure coordination and efficiency, a holistic approach to
+monitoring, benefits management and evaluation should be taken. For regulatory initiatives,
+this may mean defining the scope of the evaluation to be wider than the Statutory Instrument
+in question, broadening it to look at a wider view of the policy being changed. Throughout,
+evaluators should work closely with other analysts finance and policy colleagues to ensure that
+evaluation is embedded as a core component of the programme or project plan (i.e. in the
+management case). They should also ensure that financial provision for the evaluation is
+included in the economic and financial cases.
+
+Figure 1.2: Evaluation planning expected at each appraisal stage.
+
+    Strategic Business Case /
+                                            •Include:
+      Consultation Impact                    • a decision on the scale of a proportionate evaluation
+          Assessment                         • likely scale of data requirements
+                                             • an initial estimate of budgets and resources required
+    An initial assessment of the             • a discussion of the scope for piloting and testing prior to
+    monitoring and evaluation                  implementation
+          activity required
+
+
+     Outline Business Case /                •Include:
+    Final Impact Assessment                  • the main objectives of monitoring and / or evaluation
+                                             • likely uses / users
+  A more developed picture of the            • a high level timetable setting out the main stages of evaluation
+  scale of ambition and emerging               planning and delivery against policy timetables
+               plans                         • outline of budget and resources
+
+
+
+
+        Full Busines Case /
+        Enactment Impact                    •Include:
+                                             • detail on who will be responsible for data access arrangements with
+            Assessment                         delivery partners
+  Firms up scope of work to ensure           • an initial set of evaluation questions
+   sufficient reosurces are secured          • detail of likely research required
+          and data collection                • the budget and resources required for monitoring and evaluation
+       repsonsibilities are clear
+
+
+
+1.8. Types of evaluation
+There are three main types of evaluation activity: process evaluation, impact evaluation and
+value-for-money evaluation.
+
+
+
+
+14 HM Treasury, (2018). Guide to developing the project business case. [pdf] London. Crown Copyright. Available
+at:
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/749086/Project_Bu
+siness_Case_2018.pdf [Accessed 5th November 2019]
+
+
+                                                          14
+1.8.1. Process Evaluation
+               “What can be learned from how the intervention was delivered?”
+
+Process evaluations tend to examine activities involved in an intervention’s implementation and
+the pathways by which the policy was delivered. These might vary quite considerably according
+to the nature of the intervention and will be policy-specific, covering questions such as:
+      •   what worked well and less well, and why?
+      •   what could be improved?
+      •   how has the context influenced delivery?
+Process evaluations typically use a wide-range of methods, both quantitative and
+qualitative. They will often cover subjective issues (such as perceptions of how well a policy has
+operated) and objective issues (the factual details of how an intervention has operated, typically
+using administrative data, where available).
+
+1.8.2. Impact Evaluation
+                         “What difference has an intervention made?”
+
+Impact evaluations focus on the changes caused by an intervention; measurable achievements
+which either are themselves, or contribute to, the objectives of the intervention.
+Typical impact evaluation questions include:
+      •   What measurable outcomes, both intended and unintended, occurred?
+      •   How much of these outcomes can be attributed to the intervention?
+      •   Have different groups been impacted in different ways, how and why?
+      •   How has the context influenced outcomes?
+      •   Can the intervention be reproduced?
+
+1.8.3. Value-for-money Evaluation
+                         “Is this intervention a good use of resources?”
+
+While impact demonstrates and quantifies outcomes, it cannot on its own assess whether those
+outcomes are justified. Value-for-money evaluation considers such issues, including whether
+the benefits of the policy are outweighed by the costs, and whether the intervention remains
+the most effective use of resources.
+The Green Book provides more detailed guidance on cost-effectiveness analysis and cost-benefit
+analysis and the valuation of non-market impacts.
+A basic value-for-money evaluation will compare the costs and benefits achieved through the
+programme against the original expectations outlined in the appraisal, normally a business case
+or impact assessment. A more developed economic evaluation would also compare the benefits
+and costs of other ways of achieving the same strategic objective.
+
+
+1.9. What is a ‘good’ evaluation?
+There are no set criteria for defining a good evaluation; it will be determined by many factors
+relating to the policy, the use the evaluation evidence will be put to, and the design and
+
+
+                                               15
+execution of the evaluation itself. These factors should be considered from the outset of
+evaluation planning and be made clear in the dissemination of evaluation findings.
+In terms of the nature of the policy and the use the evaluation evidence will be put to,
+important factors to consider in evaluation design are:
+        •   the nature of the system before the intervention is introduced, i.e. the complexity of
+            the existing policy landscape, population size, type of market failure, stakeholder
+            interests, etc;
+        •   the scale, complexity, and level of innovation of the intervention;
+        •   existing evidence on the policy and, therefore, the uncertainty involved;
+        •   the nature of the policy: what are the likely consequences and for whom?
+        •   the timing and nature of key policy decisions;
+        •   the scope to change the policy at these times;
+        •   the status and value of the policy.
+A good evaluation will be one that is fit-for-purpose: it is proportionate in scale and reflects the
+needs of decision-makers and those scrutinising the policy from the outside.
+General principles that can guide decisions around evaluation to maintain high quality include:
+        •   Useful: An evaluation is high quality when it is designed to meet the needs of the
+            many stakeholders involved (see section 1.10, Evaluation stakeholders) and produces
+            useful, usable outputs at the right point in time. Tailoring evaluation around known
+            decision-points and areas of policy debate are key to achieving this goal. In
+            addition, clear communication of the limitations of evaluation findings must always
+            be given to ensure results are used responsibly.
+        •   Credible: To be useful, evaluations need to be credible. This is often achieved
+            through ensuring a degree of objectivity. This can be achieved through the
+            evaluation work being conducted by an independent group of evaluators, or
+            through respected independent figures steering and peer reviewing both the design
+            and outputs of the evaluation work. Transparency is crucial.
+        •   Robust: Although there are no objective criteria for quality, an evaluation should be
+            well-designed, with an appropriate evaluation approach and methods, and well-
+            executed (for example, ensure adequate sampling strategies and sample sizes in
+            surveys to identify statistically significant change; achieve sufficient power in
+            experimental designs; qualitative sampling that ensures a wide range of voices are
+            heard; adequate assessment of uncertainty of model inputs and outputs; adherence
+            to ethical principles). The approach to establishing impact should involve rigorous
+            comparison either in time, between groups or to alternative theories. Independent
+            peer review and independent steering can help quality-assure the design and
+            execution of an evaluation.
+        •   Proportionate: Proportionality is a key concept in evaluation. Not all interventions
+            will require the same level of scrutiny or have the same learning needs. In the case
+            of a low-risk, well-evidenced and low priority intervention, a light-touch monitoring
+            and evaluation exercise to ensure it has been delivered as intended and achieved the
+            predicted outcomes is likely to be all that is necessary. On the other hand, a high-
+            risk, high-status policy breaking new ground is likely to require a large-scale
+            evaluation. Criteria for ‘priority’ interventions that require substantial evaluations
+            typically include:
+            o high profile policies;
+            o high levels of uncertainty / risk (including possible negative consequences);
+
+
+                                                 16
+           o   high cost (if evaluating a pilot, the full cost of rolling out the policy should be
+               considered);
+           o   high learning potential (low priority interventions on other criteria can have a
+               high potential for filling strategically important evidence gap).
+
+
+1.10. Who are the stakeholders of evaluation?
+At its core, evaluation should be useful to its many different audiences and users. Building the
+evaluation design around users’ needs will ensure they are engaged and that the outputs are of
+use to, and used by, them.
+In order for evaluation to meet its twin goals of accountability and learning, there are a number
+of different ‘customers’ whose needs should be taken into consideration.
+       •   Those responsible for the intervention under consideration: these are the people
+           who have most to gain from evidence that can reduce risk and uncertainty, and
+           from learning what is working and what is not.
+       •   Those responsible for future policies: this group will require evidence on what
+           worked (and/or did not), why and how, and on transferable lessons.
+       •   Those responsible for appraisal analysis: they will have the most insight into what
+           evidence and data were missing from the appraisal of the intervention, and what
+           will be useful for the appraisal of future policies.
+       •   Those responsible for scrutinising government decisions and spend: those that hold
+           government to account are an eager audience for evidence around the efficacy of
+           the intervention’s design and delivery, and its impact and cost.
+       •   Participants / recipients of the policy: those affected by the policy are typically also
+           key participants in the evaluation. Their input is required, but they will also have
+           evidence needs and a perspective on what elements of the policy should be focused
+           on.
+       •   Those delivering the intervention: typically, although policies are often designed in
+           central government, they are delivered by others, in many cases through a long
+           delivery chain. Evaluation should be alive to the needs and issues of all those in the
+           delivery chain.
+       •   The public (often via the media): a key line of accountability is to the public who are
+           keen to know that government money is being spent wisely, and that we are
+           learning from past experience.
+       •   Academics / other researchers: government is rarely the only interested party in a
+           specific policy area. Academics and other researchers are often able to spend time
+           scrutinising government data. It is important to work with them to ensure the best
+           use of the research evidence is being made and the maximum learning is being
+           extracted.
+Building an evaluation’s design around the users of the service, potential users of the evaluation
+and the use they want to put the evaluation evidence to will help maximise the usefulness and
+use of the evaluation findings.
+
+
+1.11. Who conducts evaluation?
+Evaluation, although a simple concept – in essence, learning from implementation – can be a
+very technical and complex task to do well. There is a large, global evaluation community, and
+a number of specialist techniques and conceptual frameworks that can be used. As a result,
+
+
+                                                17
+evaluation is something that is best designed, overseen and managed by individuals and teams
+with specialist expertise.
+In government, evaluation is typically designed by specialist evaluators or analysts from the
+social research, economics, statistics and operational research professions, in collaboration with
+those designing and implementing an intervention. More often than not, the actual evaluation
+itself – collecting existing and new data and analysing and interpreting findings – is contracted
+out to independent specialists (see Chapter 5).
+
+
+1.12. The stages of an evaluation
+Figure 1.3 below illustrates the main stages in an evaluation. Table 1.1: Table of stages in an
+evaluation provides more detail about each stage, showing the key evaluation steps and the
+project management steps that should accompany them. Each stage is explored in more detail
+in Chapters 2-6 which follow.
+
+
+
+
+                                               18
+Figure 1.3: Overview of the evaluation process
+
+
+
+
+                                                 19
+Table 1.1: Stages in planning and executing an evaluation
+
+     Stage        Chapter                          Key evaluation steps                                               Key project management steps
+
+ Evaluation           2      •    Understand the intervention, what it aims to achieve, by       •   Identify decision-points, learning goals and the type of evaluation
+ scoping                          when and for whom? (develop SMART objectives).                     needed.
+                             •    Understand the evidence base surrounding the intervention.     •   Review programme documentation and have discussions / workshops
+                             •    Develop the Theory of Change.                                      making use of problem structuring methods where appropriate.
+                             •    Understand the questions to be answered.
+
+ Evaluation           2      •    Identify the evaluation approach(es) that will help meet the   •   Agree governance, funds, timetable, and method of delivery
+ design                           learning goals.                                                    (internal/externally commissioned).
+                             •    Begin to plan the evaluation, deciding on the design and       •   Understand whether it is possible to make changes to the policy design
+                                  questions to be answered and the reporting points where            to improve evaluation design.
+                                  evidence is needed.                                            •   Agree required outputs and timings.
+                                                                                                 •   Agree evaluation questions with main stakeholders.
+
+ Choose the           3       •   Decide on the methods, both for analysis and data              •   Estimate the cost of the chosen methods.
+ appropriate                      collection, that can answer the evaluation questions.          •   Estimate timings and likely reporting points.
+ methods                      •   Ensure the chosen methods complement each other and
+                                  are as efficient as possible.
+
+
+ Conduct the        4&5       •   Execute the evaluation, modifying design in response to        •   Draft and quality assure (QA) specification for the work.
+ evaluation                       learning and policy changes/stakeholder needs.                 •   Commission external elements of the work.
+                              •   Feed in evidence where possible in line with known and         •   Agree ongoing QA process.
+                                  new decision points.                                           •   Agree dissemination plans.
+                                                                                                 •   Maintain tight oversight of work.
+                                                                                                 •   Feed in progress and emerging outputs to policy / programme
+                                                                                                     board. Review progress and modify where necessary.
+
+ Disseminate,         6       •   Prepare final evaluation analysis and outputs.                 •   Implement end of project QA plan.
+ use & learning                                                                                  •   Implement dissemination plan, including publication.
+                                                                                                 •   Work with policy/other stakeholders to utilise learning.
+                                                                                                 •   Conduct lessons learned exercise.
+
+
+
+
+                                                                                   20
+CHAPTER 2
+Evaluation scoping
+Summary
+This chapter sets out the first step of an evaluation: the scoping of an evaluation.
+Evaluation scoping is an iterative process that looks at:
+•   defining the intervention;
+•   identifying the evaluation needs;
+•   understanding the most appropriate evaluation approaches.
+Defining the intervention includes identifying and synthesising existing evidence and developing
+a Theory of Change. This should be the first step in any evaluation.
+Identifying the evaluation needs involves working with the potential users of the evaluation to
+understand their key questions and how the evidence will be used.
+The main approaches to evaluation – theory based, experimental and quasi-experimental, and
+value-for-money – will depend on the type of evaluation and questions that need to be
+answered.
+This stage of evaluation planning is iterative. Decisions made throughout evaluation planning
+should always be reviewed in light of the purpose of the evaluation and needs of users.
+
+
+2.1. Introduction
+Evaluations, designed carefully alongside the design of an intervention, can produce timely and
+tailored evidence before, during and after implementation and delivery.
+Figure 2.1, Scoping, designing, conducting evaluation, illustrates the stages involved in an
+evaluation. These stages should be iterative as highlighted in Figure 1.3, Overview of the
+evaluation process, with a strong interaction between the learning goals, the emerging findings
+and more practical issues around decision points and available funds.
+Although iterative, the main early stages of evaluation are:
+
+Evaluation scoping
+    •   understanding the intervention and its current evidence base;
+    •   understanding the type of evaluation required. This depends on the purpose of the
+        evaluation: to understand the process by which the intervention was implemented; the
+        impact of the intervention; or the value-for-money of the intervention;
+    •   understanding the appropriateness of the various evaluation approaches. Suitability will
+        depend on the specific questions that the evaluation will aim to answer, as well as the
+        feasibility of the approach (section 2.2.4, Impact evaluation approaches, has further
+        detail on identifying the most suitable approach to impact evaluation).
+
+Evaluation design
+    •   agree the most appropriate evaluation approach;
+
+
+
+                                                 21
+   •   identify the most appropriate method(s) to be used. Within each evaluation approach,
+       there are a multitude of methods that could be employed. Evaluators must use the
+       scoping work, alongside information on the availability of data, resources and timescales
+       in making their choice (see Chapter 3).
+Chapter 2 focuses on the first stage, evaluation scoping, working through each step described
+above. Chapter 3 describes the common evaluation methods and their pros and cons. Both
+chapters should be worked through before reaching the final step, evaluation design.
+Figure 2.1. below should be read from top to bottom. It describes the steps taken from:
+   -   the scoping stage: where the evaluator determines the purpose of the evaluation and
+       therefore, the type of evaluation required (process, impact or value-for-money), as well
+       as the evaluation question(s) to be answered;
+       to
+   -   the design stage: where the evaluator chooses the most suitable evaluation approach
+       and then the method to be used. In Figure 2.1. below, an example of some of the
+       methods that could be used under each approach are given;
+       to
+   -   conducting the evaluation: where various data collection, research, and review and
+       synthesis methods may be employed to support the evaluation method chosen.
+It is important to note that, although different evaluation approaches will answer different
+evaluation questions, they can often be complementary. For example, the evidence produced
+by a process evaluation can be useful input for theory-based methods, such as process tracing.
+Likewise, value-for-money evaluations often rely on quantitative estimates produced through
+impact evaluations using methods such as experimental and quasi-experimental designs.
+
+
+
+
+                                              22
+Figure 2.1: Scoping, designing and conducting an evaluation
+
+
+
+
+                                                              23
+2.2. Evaluation scoping
+Scoping an evaluation is a crucial step. Taking the time to understand the intervention, the
+questions that need to be answered and the types of evaluation that can be used to answer
+these questions will result in an evaluation that is more likely to be of genuine use.
+
+2.2.1. Understand the Theory of Change
+Good policy-making necessitates a thorough understanding of the intervention and how it is
+expected to achieve the expected outcomes. Good evaluation also requires this understanding.
+Thoroughly examining the proposed intervention ensures:
+    •   an understanding of how the intervention is expected to work in practice, e.g. the
+        problem the intervention aims to address; the change it aims to bring about; the causal
+        chain of events that are expected to bring about the change; the main actors; the
+        groups expected to be impacted; and the expected conditions required for the
+        intervention to succeed;
+    •   exposing the assumptions upon which the intervention is based and the strength or
+        weakness of the evidence supporting these assumptions;
+    •   an examination of the wider context, such as other policy changes or changes in
+        economic, social and environmental factors;
+    •   designers and implementers of the intervention have the opportunity to stress-test the
+        intervention design and ensure they agree on how the intervention is expected to work.
+Understanding the intervention is typically done through synthesising existing evidence and
+producing a Theory of Change. A Theory of Change captures all of the detail listed above,
+including the theory of how the intervention is expected to work (setting out all the steps
+expected to be involved in achieving the desired outcomes), the assumptions made, the quality
+and strength of the evidence supporting them, and wider contextual factors.
+A key part of producing a Theory of Change is the synthesis of existing evidence. By bringing
+together and assessing the strength of existing evidence about the intervention, evaluators can
+begin to see where evidence is weaker. This can help to identify key questions the evaluation
+will need to answer.
+Review and synthesis of existing evidence
+Synthesis of evidence can be used throughout an evaluation but is fundamental to the scoping
+stage. Identifying what is already known can help reduce the scale of the planned evaluation
+and focus it on particular areas of uncertainty.
+Synthesis can be light touch or extensive. Where evidence synthesis has been conducted during
+the development of the appraisal and business case for the intervention, this should be where
+to start.
+An evidence synthesis can increase the value of an individual study’s findings by using meta-
+analysis (or meta-evaluation) to draw together findings from different studies and demonstrate
+replicability. Where studies appear to conflict, the evaluator should be alert to the possibility
+that the intervention may work for some groups in some circumstances, but not for others, and
+this might point to areas to explore further.
+Synthesis can evolve as the evaluation proceeds, to ensure that emerging findings are put into
+context as the evidence base develops. For a programme of evaluation activities, an over-
+arching framework of outcomes or questions can prepare for the later synthesis of the various
+streams of evidence / evaluation activities.
+
+
+                                               24
+Developing a Theory of Change typically involves considering the proposed inputs (what
+investment/regulation/actions will take place) and the causal chain that leads from these inputs
+through to the expected outputs and outcomes (see figure 2.2). It considers the causal
+mechanisms by which an intervention is expected to achieve its outcomes, basing this theory on
+the gathering and synthesis of evidence.
+
+Figure 2.2: Example of a linear Theory of Change (based on Mayne 2017 15)
+
+
+
+
+There are many mapping tools that can be used to help explore the intervention and how it is
+expected to work, often described as the ‘programme theory’. These include Theory of Change
+mapping, logic mapping, log frames, benefits mapping, and system mapping 16. The most
+appropriate tool to use will depend on the characteristics of the intervention, the complexity of
+the system it is applied to, and the type of evaluation that is being planned.
+Developing a Theory of Change will typically involve the stakeholders involved in designing and
+executing the intervention. This can be through workshops or consultations. Alongside this,
+research methods, including evidence synthesis, focus groups, and expert panels, can be used to
+gather and synthesise evidence to use in its development.
+Theories of Change can range from simple descriptions to more complex analyses. More
+sophisticated exercises produce a more detailed and rigorous assessment of the intervention
+and its underlying assumptions. They detail: the precise causal mechanisms that lead from one
+step to the next; alternative mechanisms to the same outcomes; the assumptions behind each
+
+
+
+
+15 Mayne, J. (2017). Theory of change analysis; Building robust theories of change. Canadian Journal of Program
+Evaluation / La Revue canadienne d’évaluation de programme 32.2 (Fall / automne ), 155–173 doi:
+10.3138/cjpe.31122
+16 All of these processes involve (but are not limited to) the mapping of causes and effects; often in a chain
+formation (for example, as depicted in the “input, output, outcome and impact” chain in Figure 2.2,
+Example_of_theory_of_change).
+
+
+                                                       25
+causal step; the evidence that supports these assumptions; and how different contextual,
+behavioural and organisational factors may affect how, or if, the outcomes come about. It can
+also be useful to explore the negative programme theory: all the reasons why the causal steps
+might not happen in practice and why the desired outcome is likely not to occur. This can help
+identify risks and issues to explore as part of the evaluation. In more complex interventions, the
+Theory of Change may capture interactions, feedback loops and an analysis of system
+boundaries.
+The best way to develop the Theory of Change is through extensive collaboration with a wide
+range of stakeholders, including designers, implementers, beneficiaries and/or interest groups to
+understand how the policy is likely to work from a range of perspectives. When this is not
+possible, at the very minimum it should be stress-tested with key stakeholders to test whether it
+reflects their view of how the intervention is likely to work. If the intervention is large with
+many elements, a series of models can be usefully developed, focusing on different aspects of
+the intervention.
+Crucially, the Theory of Change should continue to be developed over the lifetime of the
+evaluation as new evidence is developed.
+Sources of further information on developing a Theory of Change
+Better Evaluation. (2015). Theory of Change Thinking In Practice. Hivos theory of change
+Guidelines. COLOPHON. Available at:
+http://www.theoryofchange.nl/sites/default/files/resource/hivos_toc_guidelines_final_nov_2015.
+pdf [Accessed 5th November 2019]
+Mayne, J. (2017). Theory of change analysis; Building robust theories of change. Canadian
+Journal of Program Evaluation / La Revue canadienne d’évaluation de programme 32.2 (Fall /
+automne ), 155–173 doi: 10.3138/cjpe.31122
+Funnell, C. and Rogers, J. (2011). Purposeful program theory: effective use of theories of change
+and logic models. San Francisco: Jossey Bass Publishers.
+Davies, R. (2016). Evaluating the impact of flexible development interventions. [pdf]. Methods
+Lab. Available at: https://www.odi.org/sites/odi.org.uk/files/resource-documents/10361.pdf
+[Accessed 5th November 2019]
+Vogel, I. (undated). ESPA guide to working with theory of change for research projects. [pdf].
+Directorate of the Ecosystem Services for Poverty Alleviation (ESPA) Programme. Available at:
+https://www.espa.ac.uk/files/espa/ESPA-Theory-of-Change-Manual-FINAL.pdf [Accessed 5th
+November 2019]
+betterevaluation.org. (2017). Using logic models and theories of change better in evaluation.
+[blog]. Available at: https://www.betterevaluation.org/en/blog/Using-logic-models-and-theories-
+of-change-better-in-evaluation [Accessed 5th November 2019]
+Hills, D. (2010). Logic mapping hints and tips for better transport evaluations. [pdf] The
+Tavistock Institute. Available at:
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/fil
+e/3817/logicmapping.pdf [Accessed 5th November 2019]
+
+
+2.2.2. Understanding the evaluation purpose/questions
+Evaluations can be designed to answer a wide range of potential questions. It is important to be clear from
+the outset what these questions are and how the findings from them are expected to be used, by whom
+and when. This will inform the evaluation approach to be used, help focus the evaluation, and ensure the
+findings stand the strongest chance of having an impact on decision-making.
+
+
+                                                    26
+The questions to be answered by an evaluation will be informed by:
+    •    the stated purpose of the evaluation;
+    •    the questions identified by the Theory of Change, e.g.:
+              o    What are the areas of uncertainty?
+              o    Where are the important weaknesses in the evidence base?
+              o    What are intermediate outcomes that can measure progress towards the ultimate
+                   outcome?
+    •    the questions that stakeholders (e.g. those funding, designing, implementing or impacted by an
+         intervention. See section 1.10, Evaluation stakeholders) want to have answered;
+    •    the early decision points for the intervention (e.g. whether to continue its roll-out, whether to
+         modify its design or implementation, and expected or planned review points) and what evidence
+         will be needed to inform those decisions;
+    •    how findings are expected to be used, considering both the short-term needs (e.g. benefits-
+         realisation) and longer-term needs (e.g. answering ‘what works?’ and ‘why?’ questions to inform
+         similar policies).
+Table 2.1 below sets out some key evaluation uses.
+
+Table 2.1: Key evaluation uses
+
+   Evaluation use                                                 Description
+
+ Identification of risks   Evaluation activities, including the Theory of Change, can identify risks or dependencies
+                           and allow the intervention design and implementation to be modified in response.
+
+ Benefits                  Frequent monitoring and evaluation outputs allow an assessment and explanation of
+ management 17 and         progress towards realising the intended benefits. This enables corrective action to be
+ accountability            taken where necessary.
+
+ Informing key             Different decision points will have associated evidence requirements: the more explicit
+ decision points           these are, the better able the evaluation is to meet them. The timing pressure this brings
+                           might then influence the evaluation design, methods chosen or the robustness of the
+                           evidence that will be deemed acceptable.
+                           Example decision points include:
+                           •        Programme boards
+                           •        Legislative decision points
+                           •        Decisions on wider roll-out
+
+
+
+
+17 Implementation and Projects Authority. (2016). Guidance for Departments
+ and review teams: Assurance of benefits realisation in Major Projects. [pdf] Crown Copyright. Available at:
+ https://www.gov.uk/government/publications/assurance-of-benefits-realisation-in-major-projects [Accessed 5th
+ November 2019]
+
+
+                                                         27
+   Evaluation use                                                Description
+                          •        Regulatory policies subject to Post-Implementation Review (PIR)18,19
+                          •        Regulations containing a Sunset or a Duty to Review clause
+                          •        To meet the requirements of the International Development Assistance Act
+                                   2015.
+ To respond to            Government departments need evidence of policy effectiveness for Spending Reviews
+ external scrutiny        and in response to scrutiny and challenge from bodies such as:
+                          •        National Audit Office 20 / Public Accounts Committee
+                          •        Select Committees
+                          •        Infrastructure and Projects Authority (IPA)
+                          •        Better Regulation Executive / Regulatory Policy Committee
+                          •        International Development Committee.
+ Communicating            The evaluation findings can be used in both internal and external communications.
+ impact
+
+ Understanding            Interventions may have different impacts depending on the context within
+ context                  which they are used. Evaluations can help unpick the relative impact of
+                          different contextual factors and the intervention itself. This can suggest
+                          whether the policy can be expected to work in other contexts.
+
+ Stakeholder              Including stakeholders in the design and implementation of evaluations can help build
+ engagement and           stronger relations and a common understanding of the issues the intervention seeks to
+ empowerment              address. It also allows the evaluation to respond to specific issues as they arise, as well
+                          as increases the likelihood that stakeholders will use and value the evaluation findings.
+
+ Future policy            Monitoring and evaluation evidence contributes to the long-term evidence base, which is
+ decision making          called upon when making fast-paced policy decisions. It also informs resource allocation
+                          events, such as Spending Reviews and business planning.
+
+
+
+An evaluation is framed by the list of evaluation questions to be answered. In combination with
+the programme theory, they define the scope of an evaluation; it is essential to the success of
+the evaluation to get them right.
+Scoping the list of potential evaluation questions is likely to result in a long list. Few evaluations
+will be able to answer every question posed, typically because of the time and resources that
+would be required to answer them all, as well as methodological limits.
+In practice, a bottom-up generation of questions should be accompanied by a top-down
+approach to generate a small number of high-level questions (typically around 6 or 7) under
+
+
+
+18 The Better Regulation Framework outlines the Post Implementation Review process. Department for Business,
+ Energy and Industrial Strategy. (2018). Better Regulation Framework Guidance. [pdf]. Crown Copyright. Available
+ at:
+ https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/708066/better-
+ regulation-framework-interim-guidance-2018.pdf [Accessed 5th November 2019]
+19 Statutory guidance on reviews includes guidance on when to include a review clause. Department for Business,
+ Energy and Industrial Strategy. (2015). Small Business, Enterprise and Employment Act 2015. Statutory Guidance
+ under s.31 of the Small Business, Enterprise and Employment Act. [pdf]. Crown Copyright. Available at:
+ https://www.gov.uk/government/publications/small-business-enterprise-and-employment-act-statutory-review-
+ requirements [Accessed 5th November 2019]
+20 nao.org.uk. (undated). Assessing Value for Money. [online] Available at: https://www.nao.org.uk/successful-
+ commissioning/general-principles/value-for-money/assessing-value-for-money/# [Accessed 5th November 2018]
+
+
+                                                         28
+which the more detailed questions will sit. This keeps the evaluation manageable and helps the
+evaluators to remain focused on the key questions throughout their work.
+Evaluation questions typically evolve during evaluation design and implementation, depending
+on feasibility, data availability, practical issues during the evaluation’s execution, emerging
+findings and other considerations. For this reason, it is vital to maintain strong links with the
+users of evaluation, so that evaluation designs evolve with their needs in mind.
+
+2.2.3. Understanding the type of evaluation required
+The questions generated in the scoping exercise are likely to cover all three evaluation types:
+process, impact and value-for-money. The types of questions that relate to each are set out in
+Table 2.2: Table of evaluation questions. For a full understanding of an intervention, aspects of
+all the three types of evaluation are likely to be needed.
+Alone, there will be weaknesses in each of these evaluations: for example, knowing the extent
+of the impact of an intervention will rarely explain why this impact occurred. This is especially
+important when the expected outcomes are not achieved. In this case, process evaluation can
+provide essential evidence to understand whether the issue is the result of the intervention
+design or the intervention delivery and whether these identified issues can be overcome.
+
+
+
+
+                                                29
+Box 2: Evaluating a group of projects
+It is common to need to evaluate an intervention that consists of a group of related, but
+separate, projects. There are two main scenarios:
+1.   where an overall intervention has broad coverage, but the detailed implementation is
+     delegated to a lower level (within set parameters). This might be done geographically (such
+     as in the Well North programme) or by industry sector (e.g. the Industrial Strategy).
+2.   a scenario often described as an ‘innovation fund’, where competitive proposals are invited
+     to deliver an intervention, again within broad parameters, with an emphasis on innovation.
+Such scenarios give rise to some particular evaluation issues. An important question is to decide
+on the balance of importance between evaluation of the overall intervention, and of the specific
+projects.
+Typically, in the first scenario, there will be a strong interest in evaluating the overall net impact
+of the intervention, and the process of allowing a degree of autonomy. There is also likely to be
+interest in what can be learned from the individual implementations, but not necessarily in
+evaluating each one separately. Depending on the specific circumstances, techniques, such as
+Qualitative Comparative Analysis (see Annex A: Analytical evaluation methods, section 1.1),
+could be useful in understanding in broad terms how the more successful projects varied from
+those that were less so. It may be useful to select some more detailed case studies, based on an
+assessment of, for example, which ones are particularly successful, or which seem particularly
+innovative.
+In the second scenario, where the purpose of the overall intervention is likely to be to identify
+promising approaches, there will be a much stronger emphasis on evaluating individual
+projects. Typically, a net impact estimate for each will be desirable, and as far as possible, an
+assessment of the potential generalisability of the intervention. It must be kept in mind that this
+will only be a broad assessment. To estimate reliably what might happen if any particular
+intervention were delivered more widely would require further testing. At the overall level, a key
+question is likely to be the extent to which the intervention design encouraged useful
+innovation.
+Common to both scenarios is the need to agree and comply with common measures across all
+projects (as far as possible). (The qualification ‘as far as possible’ reflects the fact that different
+projects within the same programme might be seeking to influence different outcomes, and use
+different processes, in which case it will not be possible to have a single set of measures.) It can
+be particularly advantageous if some of these measures can be derived from administrative
+systems, ensuring comparability. If survey measures are needed, using a common research
+instrument across all projects is necessary. Particular care needs to be taken when requiring
+individual projects to collect specific data. As well as setting out clear and detailed instructions
+on what to collect, the importance of keeping to these instructions will need to be explained.
+Some degree of compliance checking may be advisable.
+In such programmes, it is likely that interventions will be evolving during the programme, and
+consideration should be given to a closer relationship between the projects and the evaluation
+team, such as in Developmental Evaluation (see Emerging_approaches section).
+
+
+
+
+                                                  30
+Table 2.2: Evaluation questions and types of evaluation 21
+
+ Process evaluation questions: What can be learned from         Impact evaluation questions: What difference did the               Value-for-money evaluation questions: Was this a
+ how the intervention was delivered?                            intervention make?                                                 good use of resources?
+ Was the intervention delivered as intended?                    Did the intervention achieve the expected outcomes?                How cost-effective was the intervention?
+     •    Were there enough resources?                              •    To what extent?                                               •    Cost per unit (outcome, participant, etc.)
+     •    Were there any unexpected or unintended issues        Did the intervention cause the difference?                             •    What were the costs of delivering the
+          in the delivery of the intervention?                                                                                              intervention?
+                                                                    •    To what extent can the outcomes be attributed to the
+     •    To what extent has the intervention reached all the                                                                          •    Has the intervention been cost-effective
+                                                                         intervention? How confident can we be that the
+          people that it was intended to?                                                                                                   (compared to alternatives and compared to
+                                                                         intervention caused the observed changes?
+ What worked well, or less well, for whom and why?                                                                                          doing nothing)?
+                                                                    •    What causal factors resulted in the observed impacts?
+                                                                                                                                       •    What is the most cost-effective option?
+ What could be improved?                                            •    How much can be attributed to external factors?
+                                                                    •    What would have happened anyway?                          What was the value-for-money of the intervention?
+ What can be learned from the delivery methods used?
+                                                                How has the context influenced outcomes?                               •    What are the benefits?
+     •    Could the intervention have been procured and
+                                                                                                                                       •    What are the costs?
+          delivered for less cost?                                  •   Has the intervention resulted in any unintended
+                                                                                                                                       •    Do the benefits outweigh the costs?
+                                                                        outcomes?
+ How has the context influenced delivery?                                                                                              •    What is the ratio of costs to benefits?
+                                                                    • Have the outcomes been influenced by any other
+     •    How did external factors influence the delivery and           external factors?                                          Is the intervention the best use of resources?
+          functioning of interventions?                                                                                                •    How does the ratio of costs to benefits
+                                                                To what extent have different groups been impacted in different
+     •    How did external factors influence the attitudes                                                                                  compare to that of alternative interventions?
+                                                                ways, how and why?
+          and behaviours of target groups?
+                                                                Can the intervention be reproduced?
+                                                                What generalisable lessons have we learned about impact?
+ Future Learning. The different types of evaluation can together help answer questions used for future learning:
+     • Are the intervention’s goals relevant, in different contexts?
+     • Can the policy be expected to work in other contexts?
+     • Is the intervention sustainable from financial, economic, social and environmental perspectives?
+     • What has been learned about how to intervene in this intervention space that can be transferred to other initiatives and future appraisals?
+
+
+
+
+21 Adapted from Stern, E. (2015). Impact evaluation: a guide for commissioners and managers. [pdf]. London. Bond. Available at
+ https://assets.publishing.service.gov.uk/media/57a0896de5274a31e000009c/60899_Impact_Evaluation_Guide_0515.pdf [Accessed 5th November 2019]
+
+
+
+
+31
+2.2.4. Understanding impact evaluation approaches
+In choosing the most suitable evaluation approach(es), an evaluator must consider the type of
+evaluation and question(s) to be answered, alongside an understanding of the intervention
+itself, the context in which it is being implemented and information/data available.
+Impact evaluations can be particularly challenging to design and implement. Impact
+evaluations aim to assess what changes have occurred and the scale of those changes. They also
+assess the extent to which the changes can be attributed to the intervention, over and above
+what would have happened had the intervention not taken place. This is complicated because
+there will be other influences that must be understood in order to claim that the intervention
+has had an effect (Figure 2.3 below).
+
+Figure 2.3: What influences the outcome? 22
+
+
+
+
+No one evaluation approach can appropriately evaluate all types of intervention – each design
+has its advantages and disadvantages – and often approaches may need to be combined.
+Selecting the impact evaluation approach is an early decision that will influence all subsequent
+steps. The remainder of this chapter will focus on this choice.
+
+Figure 2.4 below provides a decision-tree on the most appropriate impact evaluation approach.
+
+
+
+
+22 Stern, E., Stame, N., Mayne, J., Forss, K., Davies, R., Befani, B.(2012). Broadening The Range of Designs And
+ Methods For Impact Evaluations [pdf]. Department for International Development. Available at:
+ https://www.oecd.org/derec/50399683.pdf [Accessed 5th November 2019]
+
+
+32
+Figure 2.4. Selecting the approach for impact evaluation, based on the evaluation questions to be answered 1
+
+
+
+
+1 Reproduced from: Hills, D. and Junge, K. (2010). Guidance for transport impact evaluations: Choosing an evaluation approach to achieve better attribution. [pdf]. The Tavistock
+  Institute in consultation with AECOM. Available at: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/525806/transport-impact-
+  evaluations.pdf [Accessed 5th November 2019]
+
+
+
+
+   33
+     Experimental and quasi-experimental approaches to impact evaluation
+     Experimental and quasi-experimental approaches are designed to achieve a robust
+     estimate of the average impact of a policy. There are a number of experimental and
+     quasi-experimental methods, summarised in section
+     3.5,Experimental_quasiexperimental_methods, with further detail in Annex A.
+     Experimental and quasi-experimental approaches infer the impact of an intervention
+     through statistical comparison to a group or time period unaffected by the
+     intervention. This unaffected group acts as a proxy for what would have happened
+     to the affected group in the absence of the policy and is commonly called the
+     counterfactual.
+     When measuring the counterfactual it is essential that:
+        •   data is of sufficient quality and quantity to support the analysis;
+        •   the counterfactual is genuinely comparable to the intervention group;
+        •   the intervention effect is sufficiently large to be distinguished from expected
+            ‘noise’ in the data.
+
+     To meet these requirements often requires building the evaluation design into the
+     intervention design through creating control groups and ensuring data is collected
+     in both the intervention and the control group. Table 2.3 below shows where an
+     experimental approach is more feasible.
+
+
+
+
+34
+     Table 2.3: Choosing an experimental or quasi-experimental approach to impact
+     evaluation
+
+                                     MORE FEASIBLE IF:                                    LESS FEASIBLE IF:
+                               •    The intervention is discrete (can                 •   The intervention is difficult to
+                                    be disentangled from other                            define or disentangle from other
+                                    programme interventions) and is                       programme interventions or local
+                                    stable                                                context
+       Nature of
+                               •    The system the intervention is                    •   The intervention adapts over
+       interventi
+                                    being applied to is relatively                        time.
+       on
+                                    stable and unchanging                             •   The intervention is being applied
+                                                                                          to a complex and emergent
+                                                                                          system (see Supplementary
+                                                                                          Guidance on evaluating
+                                                                                          Complexity for more detail)
+                               •    There is a direct, linear                         •   There is a complex 1 or distant
+                                    relationship between the                              relationship between the
+                                    expected outcome and the                              expected outcome and the
+                                    intervention                                          intervention, with many potential
+       Nature of               •    A large effect relative to other                      confounding factors
+       impact                       changes is expected                               •   A small effect is expected
+                               •    The effect is realised within a                   •   The effect builds up gradually
+                                    short time period (and does not                       over an extended time period
+                                    vanish immediately thereafter)                    •   The exact nature of the impact is
+                                                                                          unknown
+                               •    The intervention involves a                       •   The intervention involves a
+                                    distinct change in practice with                      consolidation of existing good
+                                    respect to identifiable participants                  practice or is poorly differentiated
+                                    (individuals, groups, institutions                    between participants
+       Data                         or areas)                                         •   Data is only available as coarsely
+       availability:           •    Data is available on the                              aggregated totals
+       what was                     participants of the intervention                  •   There is uncertainty over timing
+       done
+                               •    Data is available on precise time                     of implementation (requires
+       where,
+                                    periods                                               aggregation over time)
+       when, to
+       whom                    •    Data to support the evaluation                    •   Data to support evaluation is not
+                                    collected before and during the                       sought until the policy is already
+                                    intervention                                          established, or is unavailable for
+                               •    Data can be collected from                            non-participants
+                                    samples of sufficient size                        •   Sample sizes are too small
+                               •    Intervention is built into policy                 •   Intervention is not built into
+                                    design, and so comparison                             policy design, or data is available
+                                    groups are allocated and data                         only for the pilot areas themselves
+                                    collected from both                               •   There is a simultaneous launch
+       Potential               •    There is a phased start                               nationwide
+       comparis                •    Random allocation is possible                     •   There is subjective allocation, so
+       on                                                                                 the comparison and target group
+       groups                  •    Other objective allocation is
+                                    possible, for example, using a                        are different from the outset
+                                    cut-off score
+
+
+
+
+     1 See Magenta Book Supplementary Guidance on Handling Complexity in Evaluation
+
+35
+                            •   ‘Natural’ comparison groups are           •   No equivalent comparison group
+                                available                                     is possible (e.g. for a major
+                                                                              infrastructure scheme)
+
+     Experimental and quasi-experimental approaches tend to be most suitable where:
+         •    there is a focus on accountability. These approaches typically produce the
+              most defendable quantitative evidence on impact;
+         •    the expected outcomes are known and measurable;
+         •    the intervention affects large numbers of people/groups, but not the whole
+              population;
+         •    the intervention does not involve a number of different activities or a varied
+              implementation;
+         •    the intervention is expected to work in the same way for different groups.
+              Typically, experimental approaches are not strong in identifying different
+              impacts on particular sub-groups.
+     Experimental and quasi-experimental approaches are selected with the primary aim
+     of assessing the net impact of an intervention. But this in itself will not produce
+     insights about how any measured change comes about, or whether the same
+     outcome would occur if the intervention is tried in another context or at a different
+     scale 2. Combining experimental/quasi-experimental approaches with theory-based
+     approaches or supplementing with process evaluation evidence can provide this
+     often essential insight.
+
+
+     Theory-based approach to impact evaluation
+     Theory-based impact evaluations draw conclusions about an intervention’s impact
+     through rigorous testing of whether the causal chains thought to bring about
+     change are supported by sufficiently strong evidence and that alternative
+     explanations can be ruled out. Theory-based evaluation is explicitly concerned with
+     both the extent of the change and why change occurs; it tries to get inside the
+     black-box of what happens between inputs and outcomes, and how that is affected
+     by wider contexts.
+     Theory-based evaluations are centred on a well-defined Theory of Change, which
+     includes theories about alternative explanations for the outcomes. Once a theory is
+     established, the theory is tested through multiple evidence sources.
+     When conducting a theory-based approach, it is important to keep an open mind
+     about what evidence can be used. External literature, expert opinions, public
+     statements, mixed-method research with a range of stakeholders and modelling
+     private cost/benefit trade-offs can all be used. There can be efficiency in data
+     collection, by focussing effort on collecting evidence that is impact-orientated.
+     Rigour in theory-based methods comes from:
+              •    coherence of the theories;
+
+
+
+
+     2Terms often used are: internal validity, which refers to the robustness of the estimate of the particular
+      policy evaluated; and external validity, which refers to whether the estimate is a valid representation
+      of what might happen under non-experimental conditions when the intervention is scaled up or
+      rolled out. External validity can be developed in two ways, through testing a broad number of
+      contexts in a pilot and/or understanding how something has worked and inferring if the evidence
+      would therefore suggest it could work elsewhere.
+36
+             •    evidence that is specific enough to test the theories;
+             •    triangulation of multiple sources;
+             •    ruling out of alternative causes in order to claim impact;
+             •    critical reflection and opening up to peer review and external scrutiny.
+     Figure 2.5: Process followed using a theory-based approach
+
+
+
+
+     Theory-based impact evaluation methods are particularly suited where one or more
+     of the characteristics below are true:
+         •   there is a complicated policy landscape with a combination of interventions;
+         •   the intervention is designed to make a change in a complex system or where
+             there is adaptive management/changing of an intervention3;
+         •   outcomes are emergent and cannot be predicted at the outset;
+         •   there is no ability to develop a suitable counterfactual;
+         •   there is a requirement to understand if the same results would be achieved
+             in a different place or context.
+     Typically, these approaches do not produce a single numeric estimate of impact,
+     although quantification of impact may be possible, given the appropriate methods
+     chosen (see Chapter 3).
+
+
+     Emerging approaches
+     Newer approaches to evaluation are being developed to provide more tools for use
+     in the evaluation of complexity, including participatory approaches. An increasingly
+
+
+
+
+     3 See Magenta Book Supplementary Guidance on Handling Complexity in Evaluation for further
+       information.
+37
+     common approach is developmental evaluation (Patton, 2006 4), which is premised
+     on dealing with uncertain or emerging outcomes and is intended to be part of a
+     continuous loop of programme development and iteration.
+     Developmental evaluation approaches are often applied to innovation contexts,
+     where it may help to frame thinking, surface issues, and provide rapid feedback on
+     the implementation of interventions.
+     There are a number of other emerging alternate approaches for handling
+     complexity. See the Magenta Book Supplementary Guidance on Evaluating
+     Complexity for further information.
+
+
+     Direct observation of impact
+     In some very simple cases, the way in which the intervention creates change may be
+     sufficiently transparent that the impact can be observed directly, or through a
+     process evaluation, without the need to take account of other influences. For
+     example, with a project to supply water to a village in a developing country, any
+     observed decreases in the average time household members spend collecting water
+     can be attributed to the project without the need for a comparison group 5. This
+     approach should only be used when there is confidence that if the intervention had
+     not taken place nothing else would have changed.
+
+
+     2.3. Designing an evaluation
+     Designing an evaluation involves taking the conclusions of the scoping stage and
+     agreeing the evaluation design and how the evaluation will be conducted. It
+     involves making pragmatic decisions on evidence priorities in light of timelines,
+     resources and feasibility of methods. An evaluation design should be guided by the
+     principles outlined in Chapter 1, i.e. usefulness, credibility, robustness and
+     proportionality.
+     Designing an evaluation is an iterative process; decisions on methods will impact on
+     earlier decisions on which questions can and cannot be answered. With each
+     iteration the design gets more detailed. An initial evaluation design should give
+     enough detail to make decisions about which evaluation questions are feasible to
+     answer and which methods would be needed to do this. A formal evaluation
+     feasibility assessment is a common interim design stage, sometimes called an
+     ‘evaluability assessment’.
+     A final evaluation design is specific about how the evaluation methods, research and
+     analysis will answer the evaluation questions, test the intervention logic and report
+     on a timeline to support the identified decision-points.
+     These details are usually set out in an evaluation ’plan’ or ’strategy’, which cover
+     information such as:
+
+
+
+
+     4
+      Patton, M.Q. (2006). Evaluation for the Way We Work. The Nonprofit Quarterly. Vol. 13 (1): 28-33.
+       Available at: https://nonprofitquarterly.org/evaluation-for-the-way-we-work/ [Accessed 5th November
+       2019]
+     5 White, H. (2009). Some Reflections on Current Debates in Impact Evaluation. [pdf]. New Delhi:
+       International Initiative for Impact Evaluation (3ie). Available at: https://www.3ieimpact.org/evidence-
+       hub/publications/working-papers/some-reflections-current-debates-impact-evaluation [Accessed 5th
+       November 2019]
+38
+        •   the objectives of the intervention;
+        •   the Theory of Change;
+        •   a plan for any literature review / synthesis required;
+        •   the evaluation questions and by when and from whom the evidence is
+            needed;
+        •   how outcomes of interest will be identified and measured;
+        •   how unintended outcomes will be detected;
+        •   how wider contextual factors will be accounted for;
+        •   detail on the methods to be used / how they answer the evaluation
+            questions;
+        •   detail on the data required, how it will be collected and by whom;
+        •   resource (funding, staff, skills) requirements;
+        •   an overview of how and when the evaluation evidence will be disseminated
+            and used to inform policy making.
+     As the evaluation plan develops, decisions will need to be made on the methods
+     and data collection required to answer the evaluation questions. Evaluation
+     methods are covered in Chapter 3, and data collection in Chapter 4.
+
+
+     Sources of further information
+     Stern, E., Stame, N., Mayne, J., Forss, K., Davies, R., Befani, B. (2012). Broadening
+     the Range of Designs and Methods for Impact Evaluations [pdf]. Department for
+     International Development. Available at: https://www.oecd.org/derec/50399683.pdf
+     [Accessed 5th November 2019]
+     White, H. (2009). Some Reflections on Current Debates in Impact Evaluation. [pdf].
+     New Delhi: International Initiative for Impact Evaluation (3ie). Available at:
+     https://www.3ieimpact.org/evidence-hub/publications/working-papers/some-
+     reflections-current-debates-impact-evaluation [Accessed 5th November 2019]
+
+
+
+
+39
+     Chapter 3
+     Evaluation methods
+     Summary
+     There are a wide range of evaluation methods. This chapter summarises the main
+     analytical methods used in government and their key pros and cons. Further details
+     are contained in Annex A.
+     First, generic quantitative and qualitative research methods that are commonly used
+     for both process and impact evaluations are summarised.
+     Next, evaluation methods are set out and are grouped into:
+     a.      Theory-based impact evaluation methods
+     b.      Experimental and quasi-experimental impact evaluation methods
+     c.      Value-for-money methods.
+     Some guidance on how to select appropriate methods for addressing causal
+     questions is provided. Selection of methods should always be considered carefully
+     and in context. Stakeholder involvement is strongly recommended as the choice of
+     method affects the questions that can be answered (choice of method may depend
+     on which assumptions are most plausible and stakeholders may have a better
+     perspective than government analysts on this).
+     Methods for the synthesis of evaluation evidence are also summarised. These
+     methods are used to combine findings from a range of studies into a common
+     understanding of the impact and/or delivery of an intervention.
+
+
+
+     3.1. Introduction
+     This chapter covers the considerations required to complete the evaluation design;
+     that is, the selection of the analytical evaluation methods that best answer the
+     evaluation questions (in contrast to the data collection evaluation methods
+     discussed in Chapter 4). Alongside the evaluation questions, three further
+     considerations are important: the proportionality of the effort and resources
+     required to answer them; the availability of data; and the timing of decision points.
+     As stated in the previous chapter, iteration will be required to refine what is possible
+     and practical. This might require a change to the scope, timing or resources, or
+     even modification of the evaluation questions. Different methods will have different
+     resource implications. Any deprioritising of evaluation questions should be
+     communicated clearly and the solution agreed with stakeholders.
+     Some methods will be able to answer more questions than others and some will be
+     more cost-effective and easier to implement; all have their pros and cons.
+     Detail on each of the methods summarised in this chapter can be found in Annex A.
+     Methods that are particularly appropriate for evaluations in complex situations can
+     be found in the Supplementary Guidance, ‘Evaluating Complexity’. Data collection
+     methods are covered in Chapter 4.
+
+
+
+40
+     3.2. Choosing the appropriate methods
+     The selection and implementation of analytical methods for evaluation should be
+     informed by the Theory of Change and the uncertainties and assumptions that it
+     identifies.
+     It is important to note that various stakeholders may have different needs and
+     prioritise different outcomes. These outcomes should be reflected in the Theory of
+     Change and stakeholders should be engaged in the selection of the evaluation
+     methods in order to agree priorities, manage expectations and accept the
+     implications.
+     There should be alignment between the evaluation questions, the evaluation
+     approach and the methods used. In practice, most evaluation designs involve mixed
+     methods, combining both qualitative and quantitative methods to answer the
+     impact, process and value-for-money questions (Chapter 2). No individual method
+     can provide answers to all evaluation questions. If time and resources are limited,
+     questions and methods will have to be prioritised and trade-offs between methods
+     will be needed 6. Iteration will be necessary.
+     It is important to consider both the feasibility and appropriateness of a proposed
+     method. The cost, timing, respondent burden, ethics, likely response rate, and the
+     potential effect the data collect itself might have on the intervention should all be
+     considered (see Chapter 4 on data collection).
+     The populations to be studied and the evaluation questions to be answered should
+     be clear from the scoping stage. Clear definitions should be developed around the
+     individuals/groups, places and time periods associated with the evaluation questions
+     to ensure the most appropriate methods are identified. Clear definitions can also
+     help clarify the extent to which the findings can be generalised.
+     The timing of data collection needs to be carefully considered in line with when
+     events are likely to occur and the decision points identified during the scoping phase
+     (see Table 2.1: Table_of_key_evaluation_uses).
+
+
+     3.3. Research methods used in both process and
+          impact evaluations
+     The research methods summarised in this section are commonly used in process and
+     impact evaluations (and are widely used in non-evaluative research). When used in
+     impact evaluation, consistent data must also be collected for any control /
+     comparison group.
+     Research methods commonly used for evaluation are outlined in Table 3.1 below,
+     with more detail in Annex A. The data collection aspects of these methods are
+     covered in Chapter 4. Detailed guidance on process evaluation and its methods can
+     be found elsewhere 7. Guidance on quality is provided in the Supplementary
+     Guidance, ‘Quality in Qualitative Evaluation’.
+
+
+
+
+     6 Bond.org.uk. (2016). Choosing appropriate evaluation methods tool. [online] Available at:
+       https://www.bond.org.uk/resources/evaluation-methods-tool [Accessed 13th November 2019]
+
+     7 For example: Moore, G., Audrey, S., Barker, M., Bond, L., Bonell, C., Hardeman, W., Moore, L.,
+     O’Cathain, A., Tinati, T.,Wight, D.and Baird, J. (undated). Process evaluation of complex interventions
+41
+     Table 3.1 Quick guide to research methods commonly used for evaluation
+
+       Evaluation
+                                     Description                                     Pros and Cons
+        Methods
+      Interviews        Interviews enable in-depth                 Can be used to elicit views of individuals
+      and focus         exploration of the intervention with       involved in an intervention.
+      groups            participants. Focus groups are             Can be used to collected in-depth insight about
+                        useful to elicit views from a group        an intervention and shed light on patterns
+                        of people rather than an individual.       emerging in other pieces of evidence collected
+                                                                   (such as quantitative monitoring data).
+                                                                   Can be resource intensive; requires time to
+                                                                   conduct and analyse; does not provide
+                                                                   numerical estimates; there may be risk of bias in
+                                                                   the views collected.
+      Case studies      In-depth investigation of a person,        Can capture real-life situations in depth and
+                        group or event within its real-world       detail and help understand complex
+                        context. Subjects are often                phenomena.
+                        purposively selected because they          Works well in combination with or
+                        are unusual and reveal information.        supplementing other methods, such as surveys.
+                        Often uses multiple sources of             Can be helpful for communicating to
+                        evidence and data collection               stakeholders what interventions have worked for
+                        methods. Can be descriptive,               particular organisations in certain contexts.
+                        exploratory or explanatory.                It is difficult to generalise findings to different
+                                                                   contexts, situations or phenomena.
+      Surveys           Commonly used to collect data              An effective method of obtaining information
+                        from a number of individuals, such         from a large number of participants. Provides
+                        as beneficiaries, or a large               data suitable for statistical analysis that, if
+                        organisation with numerous                 properly designed and conducted, can be
+                        members of staff. They can be              generalised to the whole population of interest.
+                        administered face-to-face, by post,        Less useful for providing in-depth insight into an
+                        online, by telephone or as a               intervention. There can be response-rate issues
+                        handout.                                   that decrease the quality of its findings.
+      Output or         Continuous measurement and                 Can provide a relatively low cost and rapid
+      performance       performance review of an                   method to identify if an intervention is being
+      monitoring        intervention. Monitoring plans are         delivered and creating outputs as intended.
+                        developed based on the Theory of           Links well to benefits management.
+                        Change to allow the tracking of the        Can feel onerous for both participants and the
+                        inputs, outputs and outcomes of            staff (usually delivering an intervention) who
+                        an intervention.                           collect it.
+                        To minimise errors in the data
+                        collection and burden on staff it is
+                        advisable to design monitoring in
+                        collaboration with those who will
+                        collect data.
+      Observational     These involve observing and noting         Can allow for a deeper understanding of
+      studies           behaviour of participants (including       individual experience of an intervention.
+      (including        intervention delivery staff). Often        Observation may help improve accuracy of other
+      ethnography)      supplemented with interviews of            data by reducing bias arising from self-reporting
+                        individuals within their usual             by participants. However, participants may still
+                        environments to determine the              act differently if they know they are being
+                        impact that an intervention has            observed (the ‘Hawthorn effect’), which can
+                        had on an individual’s day-to-day          affect the accuracy of the data.
+
+
+
+
+     [pdf]. Available at: https://mrc.ukri.org/documents/pdf/mrc-phsrn-process-evaluation-guidance-final/
+     [Accessed 13th November 2019]
+
+42
+                     life. Can support other methods by   Resource-intensive and may have ethical
+                     ensuring that other data collected   implications, practical barriers and issues with
+                     are understood within the same       generalisability.
+                     context and are used to build
+                     theories relevant to this context.
+
+
+
+
+     3.4. Theory-based impact evaluation methods
+     Theory-based methods can be used to investigate net impacts by exploring the
+     causal chains thought to bring about change by an intervention. However, they do
+     not provide precise estimates of effect sizes. Theory-based evaluation is explicitly
+     concerned with both the extent of the change and why the change occurs. In
+     addition, it often considers the context at the same time that the intervention is
+     being implemented.
+     Theory-based methods tend to be particularly suited for the evaluation of complex
+     interventions or simple interventions in complex environments. In these situations,
+     where determining the effect size can often be difficult, theory-based methods can
+     confirm whether an intervention had an effect in the desired direction. For many of
+     these methods, the aim is not to provide definitive evidence that the entirety of any
+     measured change can be attributed to the intervention. Rather, they aim to explore
+     whether the intervention definitively contributed to the measured change. They can
+     also explain why an intervention worked, or not, and inform translation to other
+     populations, places or time periods.
+     All evaluation methods can be considered and used as part of a theory-based
+     approach (particularly research methods that aim to answer process evaluation
+     questions), but those described below are particularly associated with this approach.
+     As an example, Realist Evaluation seeks to identify the, often psychological,
+     mechanisms that change human behaviour as a result of an intervention, taking into
+     account the context within which the intervention occurs. Realist Evaluation
+     typically asks: “what works, for whom, in what respects, how, and under what
+     circumstances?”. It develops and tests a set of hypotheses (or theories) about the
+     factors or processes that explain why an intervention has had a particular result
+     (called a mechanism), and what effect the context of an intervention has on these
+     mechanisms. A mechanism can be defined as capturing ”people’s reasoning and
+     their choices when faced with a policy measure”’. This method is described in detail
+     in the Supplementary Guidance, ’Realist Evaluation’.
+     Simulation modelling is not formally considered a theory-based method but is
+     included here as it can be used quantitatively to represent complex scenarios and
+     model the Theory of Change, the impact of an intervention and unobserved
+     outcomes. Types of simulation for dynamic systems include: discrete event
+     simulation, system dynamics, and agent-based modelling. Model strength depends
+     on quality of the inputs and simulation logic, which often have flaws. Simulation
+     modelling can also be used to generate virtual counterfactuals.
+     Theory-based methods are specialist and typically require expert advice to help
+     develop thinking and decide on the most appropriate method(s). Useful tools and
+
+
+
+
+43
+     guidance to inform thinking are available 8, 9, 10. Table 3.2 below provides an
+     overview and pros and cons of the most common theory-based methods. More
+     information can be found in Annex A.
+
+
+
+
+     8 Bond.org.uk. (2016). Choosing appropriate evaluation methods tool. [online] Available at:
+       https://www.bond.org.uk/resources/evaluation-methods-tool [Accessed 13th November 2019]
+     9 Befani, B. (2016). Choosing Appropriate Evaluation Methods. [pdf]. Bond. Available at:
+       https://www.bond.org.uk/sites/default/files/caem_narrative_final_14oct16.pdf [Accessed 13th
+       November 2019]
+     10 Stern, E. (2015). Impact Evaluation: A Guide for Commissioners and Managers [pdf]. Bond.
+       Available at: https://www.bond.org.uk/sites/default/files/resource-
+       documents/impact_evaluation_guide_0515.pdf [Accessed 13th November 2019]
+44
+     Table 3.2 Quick guide to common theory-based impact evaluation methods
+
+       Evaluation
+                                     Description                                   Pros and Cons
+        Method
+      Realist        Specific, hypothesised causal ‘mechanisms’      Refines theory can identify causal
+      evaluation     for an ‘outcome’ are articulated in ‘context’   mechanisms. Can inform impact if a
+                     and evidence gathered for each. The             counterfactual is not feasible.
+                     ‘mechanism’ explains why participants may       Time consuming, resource intensive and
+                     take advantage of an opportunity or not         needs subject-matter expertise. Often
+                     depending on the ‘context’, and their           difficult to communicate/interpret due to
+                     understanding is key to causal inference.       complexity. Does not often provide a
+                                                                     quantitative effect size.
+      Contribution   Step-by-step process used to examine if an      The contribution claim depends on the
+      analysis       intervention has contributed to an observed     quality of thinking about the attribution
+                     outcome by exploring a range of evidence        problem and Theory of Change.
+                     for the Theory of Change. It gives an           Works on average effects – not to be used
+                     evidenced line of reasoning rather than         if there is large variability in
+                     definitive proof.                               implementation or outcomes.
+      Process        A structured method examining a single          Can test causal hypotheses post-hoc.
+      tracing        case of change to test whether a                Must be used with rigour to prevent
+                     hypothesised causal mechanism, such as          inferential errors; alternative explanations
+                     that proposed by the Theory of Change,          must be carefully considered. Support for
+                     explains the outcome.                           one causal mechanism may not preclude
+                                                                     others.
+      Bayesian       Added to other theory-based methods to          Requires highly-skilled facilitation.
+      updating       more rigorously assess whether evidence
+                     supports contribution claims. Probabilities
+                     of a small number of contribution claims
+                     are estimated prior to observation then
+                     tested.
+      Contribution   Participatory mixed-method to establish the     Efficiently focuses on evidence that can
+      tracing        validity of contribution claims with explicit   increase confidence in a claim. Minimises
+                     criteria to guide evaluators in data            confirmation bias using ‘critical friends’ in
+                     collection and Bayesian updating to             a testing phase.
+                     quantify the

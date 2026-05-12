@@ -1,0 +1,2381 @@
+﻿
+
+
+
+
+         Cost
+    Estimating
+     Guidance
+          A best practice
+          approach for
+          infrastructure
+          projects and
+          programmes
+                            Reporting to
+                            Cabinet Office
+                            and HM Treasury
+  Cost Estimating Guidance
+
+
+
+
+  ﻿
+
+
+
+
+                         Contents
+
+                             Foreword1
+
+                             Introduction                                             2
+
+                             An overview of the cost estimating process               5
+
+                             Principles for best practice cost estimating             7
+
+                             Roles and responsibilities                              12
+
+                             Cost estimating process                                 16
+                             Step 1: Establish brief and engage the team              17
+                             Step 2: Gather data and evidence                         18
+                             Step 3: Select cost estimating methodology              20
+                             Step 4: Calculate base estimate, uncertainty,
+                             risk & opportunity                                      23
+                             Step 5: Produce cost estimate report                    28
+                             Step 6: Review and assure                                31
+                             Step 7: Project leadership sign-off                     32
+                             Step 8: Use the cost estimate to support decision-making 33
+
+                             Summary                                                 34
+
+                             Appendix                                                35
+                             Appendix A - Glossary                                   35
+                             Appendix B – Acknowledgements                           38
+                             Appendix C - Useful documents                           39
+
+
+
+
+Cover image courtesy
+of Kier Group plc
+                                                                                     Cost Estimating Guidance
+
+
+
+
+Foreword
+This government has an ambition to bring
+about a revolutionary step-change in how it
+delivers major projects. For this ambition to
+succeed, we need a sustained focus on the
+core principles of project delivery.
+Delivering major projects is always a challenge and    The cost estimate should be presented as a range
+even more so during these unprecedented times.         to account for the level of risk and uncertainty
+The Infrastructure and Projects Authority (IPA)        inherent in the project and this range should
+is determined to ensure projects are set up for        decrease as the project develops.
+success from the very start. These early decisions
+                                                       At the heart of developing a robust cost estimate
+often determine the success or failure of a project
+                                                       of the three ‘P’s:
+much further down the line and if done correctly
+will ensure that projects deliver real benefits for       Principles - of cost estimating to get the basics
+people and communities across the UK.                     right and address common pitfalls
+Central to project discipline is the use of expert,       People - roles, skills and behaviours needed
+evidence-based cost estimates. Establishing an            to deliver, assure and own the cost estimate
+early and accurate cost estimate is a key factor
+                                                          Performance - steps for improving the quality
+in selecting the right projects and delivering them
+                                                          and consistency of cost estimates and
+on time and on budget.
+                                                          surrounding processes
+However, a cost estimate is not a single figure that
+                                                       This document sets out, for the first time, a best
+is determined at the start of a project and fixed
+                                                       practice approach to cost estimating which should
+from therein. The cost estimate evolves over time
+                                                       be used by all major infrastructure projects and
+as the project matures and is inherently linked to
+                                                       programmes in the UK. This guidance document
+the development of the project scope and schedule.
+                                                       is for all project delivery team members including
+                                                       Senior Responsible Owners and Project Directors.
+                                                       Nothing less than world class delivery will do and
+                                                       this document is another step towards that vision,
+                                                       helping those involved in project delivery to thrive
+                                                       and deliver projects and programmes to the
+                                                       benefit of all the citizens in the United Kingdom.
+
+
+                                                       Nick Smallwood
+                                                       Chief Executive, Infrastructure
+                                                       and Projects Authority
+
+                                                                       Infrastructure and Projects Authority | 1
+Cost Estimating Guidance
+
+
+
+
+Introduction
+                                                                                                        PEOPLE
+
+
+
+The government is committed to transforming the way                                                     IPA
+                                                                                      PERFOR
+                                                                                                                              ES
+infrastructure projects are selected, procured and delivered.                                                         IP L
+This guidance document sets out an expert, evidence-based                                                            NC
+                                                                                        MA     NC                         I
+approach to cost estimating which is critical to underpin                                           E                PR
+successful project delivery.
+
+About this document
+This document sets out a best practice                            Cost estimating process that should be
+                                                                 	
+approach to the development of cost estimates                     followed to produce a robust, assured and
+for infrastructure projects and programmes.                       transparent cost estimates which can be used
+It is targeted at those involved in the sponsorship,              with confidence to support successful delivery.
+leadership and delivery of projects to support
+                                                            This guidance document is part of a suite of
+better quality project cost estimates and
+                                                            documents, including:
+improved decision making.
+                                                                  Cost estimating guidance – setting out a best
+                                                                 	
+Applying the IPA’s priorities of principles, people
+                                                                  practice approach to cost estimation for all
+and performance this document covers:
+                                                                  team members
+  Principles for best practice cost estimating
+ 	
+                                                                  Cost estimating requirements – a technical
+                                                                 	
+  outlining the fundamentals that underpin
+                                                                  guide setting out the detailed requirements
+  a good cost estimate to get the basics right
+                                                                  for cost estimating teams and professionals
+  and address common pitfalls
+                                                                  to produce and assure cost estimates
+  Roles and responsibilities in producing,
+ 	
+                                                                  Training – to support professional development
+                                                                 	
+  reviewing and owning the cost estimate
+                                                                  and promote the adoption of consistent methods
+  to make informed decisions
+
+Figure 1 – IPA’s Approach to improve cost estimating for government
+
+             APPROACH                                                  REQUIREMENTS                 EDUCATION
+
+              PRINCIPLES
+
+
+                                    HOW YOU        HOW WE WILL
+                                   WILL DO THE     ASSURE THE             ASSURANCE                     TRAINING
+                                    ESTIMATE         ESTIMATE               MANUAL                      MATERIAL
+             PERFORMANCE
+
+
+                                            HOW YOU WILL
+                                            EVIDENCE THE
+                                              ESTIMATE                   REQUIREMENTS                   SRO GUIDE
+                                                                             GUIDE                      (by CWEst)
+                PEOPLE
+
+
+
+
+2 | Infrastructure and Projects Authority
+                                                                                                                    Cost Estimating Guidance
+
+
+
+
+Introduction
+
+
+
+
+    “This guidance sets a precedent
+      for reliable cost estimating and
+      will further increase confidence
+      in decision making, at a time when
+                                                                              How are cost estimates used?
+      we are investing billions in the                                        Cost estimates have many different uses, including:
+      UK’s infrastructure.”                                                       Decision making – underpinning the business
+    	Catherine Little                                                             case at each stage gate (SG) in line with
+      Director General, Public Spending,
+      HM Treasury
+                                                                                   HM Treasury’s Green Book, supporting the
+                                                                                   calculation of Cost-Benefit Ratios as well as
+                                                                                   affordability and funding considerations
+                                                                                  Commercial – informing commercial strategies
+                                                                                   and enabling procurement of suppliers
+What is cost estimating?                                                         Control – a baselined, realistic cost estimate
+                                                                                	
+Cost estimating is the process of forecasting                                    sets a key element of performance monitoring
+the financial and other resources needed to                                      during execution
+complete a project within a defined scope and
+schedule. A cost estimate is not a single figure                              Setting up for success
+that is determined at the start of a project and                              IPA’s eight principles1 for project success illustrates
+fixed from therein. The cost estimate evolves                                 the importance of investing enough time at very early
+over time as the project matures and is                                       project stages, often referred to as front end loading.
+inherently linked to the development of the                                   This is because the ability to impact the value
+project scope and schedule. The cost estimate                                 a project will deliver is greatest in its early stages,
+should be presented as a range to account for                                 as illustrated in the graph below. The creation of
+the level of risk and uncertainty inherent in the                             a robust cost estimate linked to an agreed scope
+project. This range should decrease as the                                    and schedule is a key factor in choosing the right
+project develops.                                                             projects and delivering them to cost and value.
+
+Figure 2 - The importance of setting the project up for success
+
+                At this stage,   ...determines     ...supports     ...incorporates     ...supports earned   ...validates estimate
+                the cost         project viability option          the business case   value calculations   accuracy and improves
+                estimate...                        assessment      requirements                             future estimates
+
+   High level
+    of value/
+ expenditure        Value
+                    influence
+
+
+            £
+
+                    Cumulative
+                    project
+   Low level        expenditure
+    of value/
+ expenditure
+                   Project           SOC              OBC               FBC                          Full updated
+                    brief
+                                                                 Time
+1	Principles of Project Success www.gov.uk/government/publications/principles-for-project-success
+
+
+                                                                                                     Infrastructure and Projects Authority | 3
+Cost Estimating Guidance
+
+
+
+
+Introduction
+
+
+
+
+Approach to developing guidance
+The development of this best practice approach
+to cost estimating was informed by cost
+estimating guides, industry reports, public and
+private sector practice and academic papers.
+In addition, this guidance has been developed
+and tested collaboratively with over 50 industry
+professionals and representatives, including an
+IPA-chaired panel comprising cost estimating
+experts, senior industry professionals and
+academics, and the Cross-Whitehall Cost
+Estimating Group (CWEst). IPA is grateful to
+all of these contributors for their support.
+
+
+                                                   Scope
+                                                   This guidance is focused on developing capital
+                                                   cost estimates for government infrastructure
+                                                   projects and programmes. Whilst some of the
+                                                   concepts may be applicable more broadly,
+                                                   for example to non-infrastructure and non-
+                                                   construction projects, it has not been designed
+                                                   with those in mind. Additionally, it does not focus
+                                                   on whole life cost, wider environmental (carbon,
+                                                   water footprint) or social outcome calculations.
+                                                   Whole life cost and carbon should be considered
+                                                   at each stage of the life cycle along with the cost
+                                                   estimate to inform project decisions.
+
+
+
+
+   “As one of the critical elements of project delivery, this
+    guidance on the development of cost estimates will help
+    more projects to secure the right outcomes, particularly
+    when used in conjunction with other best practice on
+    setting up projects for successful delivery.”
+   	Rachel Skinner
+     President, Institution of Civil Engineers
+
+
+
+
+4 | Infrastructure and Projects Authority
+                                                                                             Cost Estimating Guidance
+
+
+
+
+An overview of the
+cost estimating process
+Cost estimating is the process of forecasting the financial and
+other resources needed to complete a project within a defined
+scope and schedule. Accurate and reliable cost estimates are
+crucial to policy development, decision making and enable
+effective delivery.
+
+
+                                                                               Figure 3 -
+                                     1                                         The 8 steps of the cost
+                               Establish brief
+                                and engage                                     estimating process
+                                 the team             2
+                                                  Gather data
+            8                                         and
+                                                   evidence
+       Use the cost
+       estimate to
+         support
+        decision-
+         making
+                                                                3
+                                                          Select cost
+                                                           estimating
+        7                                                 methodology
+       Project
+     leadership
+       sign-off
+                                                          4
+                                                   Calculate base
+                      6                            cost estimate,
+                                                    uncertainty,
+                   Review
+                  and assure             5              risk
+                                   Produce cost
+                                     estimate
+                                      report
+
+
+
+
+The Cost Estimating Process is built as a cycle
+of eight steps (see Figure 3), summarised below,
+with more detail set out later on.
+
+Step 1: Establish brief and engage the team                    Step 3:	
+                                                                        Select cost estimating methodology
+         Set out clear requirements and identify                        Give a clear justification for the
+         the right technical team to produce the                        chosen methodology and revisit
+         cost estimate.                                                 Step 2 if additional data is required.
+Step 2:	
+        Gather data and evidence
+        Build an evidence base and document
+        key assumptions.
+
+
+                                                                               Infrastructure and Projects Authority | 5
+Cost Estimating Guidance
+
+
+
+
+An overview of the cost estimating process
+
+
+
+
+Step 4:	
+        Calculate base estimate,                      Step 7:	
+                                                              Project leadership sign-off
+        uncertainty and risk                                  Ensure the Project Director and Senior
+        Prepare the Anticipated Final Cost and                Responsible Owner (SRO) understand the
+        a range of possible values reflecting the             maturity of the cost estimate and accept
+        level of risk and uncertainty inherent in             ownership in preparation for stage gate
+        the project.                                          (SG) review and approval.
+Step 5:	
+        Produce cost estimate report                  Step 8: Use the cost estimate to support
+        Document the methodology, assumptions                  decision-making
+        and evidence-base on which the cost                    Present the cost estimate as a range
+        estimate is built and recommend priority               to account for the level of risk and
+        areas to reduce uncertainty.                           uncertainty inherent in the project.
+Step 6:	Review and assure
+         Consider the appropriate type of review
+         and level of assurance based on the
+         impact the cost estimate will have in
+         decision-making and the risk of error
+         in the calculations. Revisit Step 4 if an
+         error is identified.
+
+
+At the centre of every cost estimate is the following equation:
+
+
+
+
+                        Base                  Uncertainty               Risk
+                      estimate
+
+
+
+
+                                Anticipated                 Variable
+                                 Final Cost                  range
+
+
+
+Delivering value
+When followed consistently and supported by the requirements and assurance,
+this approach will enable higher quality cost estimates to be produced consistently.
+
+
+
+6 | Infrastructure and Projects Authority
+                                                                                             Cost Estimating Guidance
+
+
+
+
+Principles for best practice
+cost estimating
+Get the basics of project cost
+estimating right
+These principles set out the fundamentals that
+underpin a best practice approach to cost
+estimating. Ensuring adherence to these principles
+throughout a project’s lifecycle will enable more
+successful delivery.
+Further detail on each principle is set out below.
+Project leadership should ensure the right people,
+processes and technology are in place to fulfil
+these principles.
+
+
+             Clear ownership                                                Risk-adjusted
+             There is clear ownership and                                   The estimates are risk-adjusted, presented
+             accountability for the estimate                                clearly and consistently, showing a range
+                                                                            of possible outcomes
+             Right skills                                                   Evidence-based
+             The estimate requires suitably qualified                       Estimates are transparent, robust and
+             and experienced personnel and                                  data-based evidence
+             a collaborative environment
+
+             Front-end loading                                              Reviewed and assured
+             Investment to develop the project early on                     Project teams use review and assurance
+             drives better outcomes and enables more                        to improve the quality of their estimate
+             accurate estimates at every stage
+
+             Appropriate method                                             Continuous improvement
+             The appropriate estimating method                              An approach to continuous improvement
+             evolves across project stages                                  is essential to increasing the quality of
+                                                                            estimating practices and more generally
+
+
+
+
+                                “Accurate cost estimating of rail investment projects is essential
+                                 in ensuring we develop and deliver good projects that best serve
+                                 our passengers whilst making good use of investment funds.
+                                 Setting a best practice standard for cost estimating will support
+                                 our teams provide guidance and ensure we take a consistent
+                                 approach on all our investment projects.”
+                                	Stuart Calvert
+                                  Capital Delivery Director, Network Rail
+
+
+
+                                                                              Infrastructure and Projects Authority | 7
+Cost Estimating Guidance
+
+
+
+
+Principles for best practice cost estimating
+
+
+
+
+Clear ownership                                       Right skills
+Clear ownership and accountability for the cost       Projects must have the right people involved
+estimate is fundamental to its reliability and        in the cost estimation process at the right time
+being trusted as an input to decision-making.         to deliver a robust cost estimate.
+ 	Project leaders rely on cost estimates              	All the team members interacting with the
+   to make informed decisions that have                  cost estimate from leadership, execution and
+   significant impact. The SRO must own the              assurance functions must understand the
+   cost estimate and be accountable for its use          maturity of the cost estimate and factor this
+   in decision-making.                                   into decision-making.
+ 	The cost estimate is not a supplementary            	The qualification, training and experience
+   exercise but a fundamental part of the project.       required depends on the complexity of the
+   It is intrinsically linked to project scope,          project and the cost estimating methodology.
+   schedule, commercial arrangements, risks
+                                                       	The tools and techniques used to produce
+   and mitigations and cannot be developed
+                                                         reliable cost estimates often require specialist
+   independently from those decisions.
+                                                         input and expertise.
+ 	As project definition builds over time, critical
+                                                       	A culture of challenge, trust and openness
+   assumptions will evolve. Scope and schedule
+                                                         unlocks collaboration, which improves
+   management discipline underpin the reliability
+                                                         decisions. A cost estimate produced in this
+   of the cost estimates.
+                                                         environment is likely to prove more accurate
+ 	All individuals involved in the cost estimating       as its assumptions will be appropriately
+   process must have clear responsibilities and          challenged and validated.
+   the accuracy of the cost estimate should be
+   monitored as a key performance metric for
+   the project.
+
+
+
+
+8 | Infrastructure and Projects Authority
+                                                                                    Cost Estimating Guidance
+
+
+
+
+Principles for best practice cost estimating
+
+
+
+
+Front-end loading                                     Appropriate method
+Robust planning, design and preparation in the        No single cost estimating method is appropriate
+early stages of a project’s lifecycle are essential   for the duration of a project’s development. The
+in driving successful delivery.                       method should reflect the quality of available
+                                                      data and the level of project definition.
+ 	The ability to impact the value a project will
+   deliver is greatest in its early stages through     	The scale and complexity of the project affects
+   setting clear objectives and translating these        the availability of high quality data. Repeatable
+   into option selection and project requirements.       assets should have access to mature cost data
+                                                         and benchmarks, whereas novel, one-of-a-kind
+ 	Whilst successful project initiation can take
+                                                         projects may find a lack of available data.
+   more time at the beginning, this will be repaid
+   many times over later on in delivery. Investment    	The cost estimating method used must reflect
+   to develop projects at an early stage has been        the maturity of available data and the level of
+   clearly linked to more accurate cost estimates        project definition. The cost estimating team
+   and improved outcomes.                                should select the method that is most suitable
+                                                         based on the information available.
+ 	An investment of 3% to 5% of the project’s
+   total cost is expected prior to construction        	At each stage the cost estimate informs
+   commencement.                                         different project decisions, the selected
+                                                         methods must cover the requirements of
+ 	Early involvement of external stakeholders
+                                                         the project stage.
+   (e.g. Early Contractor Involvement (ECI) both
+   supports and enables better cost estimates.         	Projects in earlier phases may be using a less
+                                                         mature method whilst more advanced phases
+                                                         may have progressed, thus a mixture of methods
+                                                         may be in play at any given point in time.
+                                                       	Early cost estimates should rely on top-down
+                                                         methods such as analogy or scenario models
+                                                         whilst later stages should build on the detail of
+                                                         the project bottom-up, for example using first
+                                                         principles or statistical modelling.
+
+
+
+
+                                                                      Infrastructure and Projects Authority | 9
+Cost Estimating Guidance
+
+
+
+
+Principles for best practice cost estimating
+
+
+
+
+Risk-adjusted                                           Evidence-based
+The cost estimate should be presented as                Cost estimating teams should report the data
+a range reflecting the level of risk and                sources and processes used to develop the cost
+uncertainty at each stage.                              estimate and ensure that the cost estimate
+                                                        covers the full scope of the project.
+ 	Decision makers need a clear understanding
+   of the cost estimate, to make informed                	Cost estimates are subject to scrutiny and
+   decisions aligned to the project strategy               demonstrating the source of data improves
+   and risk appetite. The cost estimate must               the trust, reliability and repeatability in the
+   articulate how it links to scope, design,               calculations and findings. The quality of the
+   schedule and risk.                                      cost estimate is reliant on the maturity of the
+                                                           input data and this must be communicated
+ 	As a realistic view of the Anticipated Final Cost,
+                                                           to decision-makers.
+   the cost estimate must include an allocation
+   for risk and uncertainty.                             	Critical assumptions and exclusions must
+                                                           be communicated and the working methods
+ 	The cost estimate must always document
+                                                           must be traceable to enable cost estimate
+   assumptions and exclusions. This enables the
+                                                           transparency.
+   team to understand the cost drivers and test
+   for sensitivity.                                      	Tools and techniques such as benchmarking
+                                                           and sensitivity analysis improve the robustness
+ 	A clear and consistent breakdown of the
+                                                           of the cost estimate. Cost estimates must apply
+   cost estimate supports comparisons across
+                                                           consistent units, baselines and adjustment for
+   projects. Projects must use a consistent
+                                                           inflation to ensure comparability throughout
+   categorisation of costs to contribute to
+                                                           project stages.
+   a shared body of knowledge.
+                                                         	The level of maturity of the information
+ 	Cost estimates must present ranges of possible
+                                                           underpinning a cost estimate must reach
+   outcomes to articulate the level of confidence
+                                                           adequate maturity for the project stage
+   in the underlying calculations. The ranges
+                                                           (SOC, OBC, FBC) and type. A cost estimate
+   should narrow as the project and data matures.
+                                                           reference class and attendant confidence
+                                                           level should be based upon the evidenced level
+                                                           of maturity of scope development achieved,
+                                                           rather than having reached the stage gate
+                                                           approval milestone.
+
+
+
+
+10 | Infrastructure and Projects Authority
+                                                                                   Cost Estimating Guidance
+
+
+
+
+Principles for best practice cost estimating
+
+
+
+
+Reviewed and assured                                  Continuous improvement
+Cost estimates that are reviewed and assured          Capturing lessons learned and cost data
+appropriately will be improved and become more        from previous projects will improve future
+reliable, further driving project discipline.         cost estimates.
+ 	Projects should set out their review and            	Lessons learned from previous projects and
+   assurance regime at the start of the project          retrospective evaluation of cost estimates
+   and validate it between stage gate approvals.         against actuals should be used to progressively
+                                                         refine methodologies and assumptions.
+ 	Effective review and assurance build rigour
+   around the cost estimating process and              	Checkpoints should be in place at each project
+   increase confidence in the cost estimate,             stage to identify differences and articulate
+   enabling project leadership to make decisions.        them in upcoming stage gate decisions.
+ 	Projects should seek validation against             	As projects apply a consistent approach and
+   standard methodologies and peer review to             a robust methodology, they generate data that
+   enhance the cost estimating communities               should inform evidence-based validation of
+   of practice.                                          assumptions, increasing the maturity of
+                                                         benchmark and input data for delivery bodies
+ 	Internal and external/independent assurance
+                                                         and across sectors.
+   progressively builds confidence, supporting
+   a culture where the cost estimate is relied on      	The cost and performance data used to compile
+   and trusted.                                          the cost estimate should be compared against
+                                                         actual data during delivery to improve cost
+ 	The cost estimate should be reviewed and
+                                                         intelligence in subsequent phases and projects.
+   validated in advance of each project stage gate;
+   with changes in the cost estimate between
+   gates explained.
+
+
+
+
+                                                                    Infrastructure and Projects Authority | 11
+Cost Estimating Guidance
+
+
+
+
+Roles and
+responsibilities
+EQUIP OUR PEOPLE WITH                                                                          Figure 4 -
+THE RIGHT KNOWLEDGE                                      LE                                    Cost estimating
+                                                           AD                Own the           roles and functions
+People are at the heart of project                           ER
+                                                                              estimate
+delivery. Without suitably qualified                           SH
+and experienced personnel at each                                IP
+step of the project, the project is not                                SRO
+likely to be successfully delivered.          PR
+                                                OJ
+This section outlines the key roles               EC                                           T
+and functions that interface with                   T                                        EC
+the cost estimate.                                                                         OJ
+                                                                                         PR
+                                                          Accounting         Project
+                                                            officer          Director
+
+                                                                                                     Y
+                                                                                                   ER
+                                                                                                LIV
+                                                                                              DE
+                                                                   PEOPLE
+
+
+                                       Assurers                                               Design and
+                                                                                               delivery
+
+
+                              Assure the                                                                Produce
+                               estimate                                                               the estimate
+
+                                                  Reviewers                        Estimating team
+
+                                                    ESTIMATING SPECIALISTS
+Roles and functions
+Roles and functions can be broadly split into three              Assure – Reviewers and assurers undertake
+categories: those who produce the cost estimate,                 a robust review and independent
+those who assure the cost estimate and those who                 assurance process.
+own the cost estimate:
+                                                                 Own – Once the cost estimate has been
+  Produce – Project design, delivery and cost
+ 	                                                              produced, reviewed and assured, project
+  estimating teams produce an effective cost                     leadership consisting of the SRO and the
+  estimate by working in collaboration. Any                      Project Director accept ownership of the
+  changes to the project scope or critical                       cost estimate to make significant decisions
+  assumptions should be effectively                              on the overall project. The SRO is ultimately
+  communicated and controlled between the                        accountable for project performance in line
+  functions, and the cost estimating process                     with the cost estimate.
+  should inform technical decisions.
+
+
+12 | Infrastructure and Projects Authority
+                                                                                            Cost Estimating Guidance
+
+
+
+
+Roles and responsibilities
+
+
+
+
+Role descriptions
+Project leadership
+
+
+             Accounting Officer
+
+ Role description          To assure Parliament and the public of high standards of probity in the
+                           management of public funds.
+ Responsibilities             Safeguarding the public funds for which they are in charge in charge
+                              Accounting Officer assessments as and when required
+                              (e.g. if the project departs from the agreed plan)
+                              Provide evidence to Parliament when called to account
+ Specific interface with      Accountable in front of sponsor and controlling bodies representing
+ the cost estimate            HMG for the financial performance of the project
+                              Challenge the SRO and Project Director on the project deliverables
+                              Mitigate the risk of management biases regarding the cost estimate
+
+
+
+
+             Senior Responsible Owner (SRO)
+
+ Role description          To ensure the project delivers the business case benefits and outcomes.
+                           The SRO has ultimate accountability for the project.
+ Responsibilities             Champion the project in the wider stakeholder environment
+                              Define outcomes and provide strategic direction
+                              Own the business case and track benefits realisation
+                              Manage the strategic risks and issues of the project
+ Specific interface with      Confirm Go/No-go project progression considering the cost estimate
+ the cost estimate            and any review or assurance recommendations
+                              Review, challenge and accept the cost estimate, understanding its
+                              components, uncertainty and risk at each stage gate
+                              Manage strategic risks to the project cost estimate
+ Example qualifications       SRO Fundamentals
+ and experience               Major Projects Leadership Academy
+                              Experience delivering major projects
+
+
+
+
+                                                                            Infrastructure and Projects Authority | 13
+Cost Estimating Guidance
+
+
+
+
+Roles and responsibilities
+
+
+
+
+Project delivery
+
+
+             Project Director
+
+ Role description            To ensure that the project is delivered and objectives are achieved within
+                             the agreed time, cost and quality constraints.
+ Responsibilities               Manage and lead the project on a day-to-day basis
+                                Develop the business case
+                                Track delivery within budget
+                                Work with the SRO to manage senior stakeholders (e.g. Project Executive)
+                                Create the project delivery culture and behaviours supporting
+                                successful delivery
+ Specific interface with        Challenge the cost estimate for robustness and understand sensitivities
+ the cost estimate              Ensure the cost estimate is produced in line with project requirements
+                                Review the critical assumptions periodically to ensure they align to the
+                                reality of the project
+                                Manage risks to the cost estimate and overall project
+ Example qualifications         Chartered Project Professional (ChPP)
+ and experience                 Major Projects Leadership Academy
+                                PRINCE2 Practitioner / Agile Project Management
+                                RICS Fellow
+
+
+
+
+                       Project Design and Delivery Team
+
+ Role description            To ensure that the objectives are clearly defined and achieved within
+                             the agreed time, cost and quality constraints.
+ Responsibilities               Delivery of the day-to-day project activities
+                                Raise and manage risks and issues
+                                Regular reporting and tracking of progress against plan
+                                Support the Project Director in meeting their obligations
+ Specific interface with        Provide a clear view of assumptions to cost estimators
+ the cost estimate              Establish a change control process to ensure changes, assumptions
+                                and scope additions are considered and reflected in the cost estimate
+                                Provide relevant cost-related information to estimators
+                                Seek and present appropriate benchmarking information
+ Example qualifications         APM Project Management Qualification/Practitioner Qualification
+ and experience                 Experience delivering a large project
+
+
+
+14 | Infrastructure and Projects Authority
+                                                                                                 Cost Estimating Guidance
+
+
+
+
+Roles and responsibilities
+
+
+
+
+Cost estimate specialists
+
+
+                           Cost Estimating Team
+
+ Role description             To produce a cost estimate based on the scope, assumptions and
+                              exclusions agreed with the project team.
+ Responsibilities                Report progress against the plan to the Project Director
+                                 Liaise with project delivery team on an ongoing basis
+                                 Engage Subject Matter Resources to provide guidance when required
+ Specific interface with         Propose and document the cost estimation methodology
+ the cost estimate               Produce the cost estimate as per the methodology
+                                 Collect evidence clearly and consistently aligned to the cost
+                                 breakdown structure
+                                 Prepare evidence material for reviewers and assurers
+                                 Capture data as input and output
+ Example qualifications          Experience using cost estimating tools
+ and experience                  Experience producing cost estimates
+                                 RICS
+                                 Incorporated Cost Engineer
+                                 Certified Professional Cost Engineer
+
+
+
+
+                                                Reviewers and Assurers
+
+ Role description             To review the cost estimate and provide assurance that the cost estimate
+                              is robust and accurate.
+ Responsibilities                Liaise with project reviewers and assurers to ensure alignment
+                                 Report risks and issues identified to the Project Delivery Team/
+                                 Project Director
+ Specific interface with         Conduct independent internal reviews of the cost estimate at each
+ the cost estimate               stage of the project
+                                 Conduct independent external reviews of the cost estimate at each
+                                 stage of the project
+                                 Produce a summary report of the risks and issues with the cost estimate
+ Example qualifications          Certified Professional Cost Engineer
+ and experience                  Experience developing cost estimates
+                                 Experience reviewing cost estimates
+                                 IPA Accredited Reviewer
+
+
+
+
+                                                                                Infrastructure and Projects Authority | 15
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+Producing robust, assured and transparent                                    1
+cost estimates is fundamental to driving                               Establish brief
+                                                                        and engage
+world class project delivery. The cost                                   the team             2
+estimating process is embedded in                                                         Gather data
+continuous improvement methodology                  8                                         and
+                                                                                           evidence
+                                               Use the cost
+and thus is not necessarily linear.            estimate to
+                                                 support
+                                                decision-
+This section outlines an approach
+framework to producing cost estimates
+                                                 making
+                                                                                                        3
+                                                                                                  Select cost
+which have improved accuracy, through                                                              estimating
+clear accountability and consistent data        7                                                 methodology
+                                               Project
+capture across sectors.                      leadership
+                                               sign-off
+The approach performance framework                                                                4
+is built as a cycle of eight steps. The                                                    Calculate base
+                                                              6                            cost estimate,
+requirements guide provides further detail                 Review                           uncertainty,
+on the expected process and checks that                   and assure             5              risk
+                                                                           Produce cost
+practitioners must perform at each step.                                     estimate
+                                                                              report
+
+
+
+                                                  Figure 5 - Cost estimating performance
+                                                  framework
+
+
+                                                  At the centre of the cost estimating process lies
+                                                  a shared conceptual understanding of the cost
+                                                  estimate presented as an anticipated final cost
+                                                  with a variable range to assert the confidence
+                                                  around it, built out of the component parts of
+                                                  every cost estimate:
+                                                      Base cost estimate – a position of the most
+                                                      likely cost of each component based on
+                                                      available data
+                                                     Uncertainty – the sensitivity around
+                                                    	
+                                                     assumptions, tied to the maturity of the
+                                                     project definition
+                                                     Risk – acknowledging the impact of probability
+                                                    	
+                                                     driven events
+
+
+
+
+16 | Infrastructure and Projects Authority
+                                                                                      Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+                                                                                                         1
+                                                                                                             2
+                                                                                                 8
+                                                                                                                 3
+                                                                                                 7
+                                                                                                     6       4
+                                                                                                         5
+Step 1: Establish brief and engage the team
+
+Understand project brief outcomes                       Driving behaviours
+Establishing a full project brief and setting           The right team environment will promote positive
+clear objectives at the outset of the project and       behaviours and clear communication channels
+at the start of each stage gate cycle is an important   that are critical to support open discussion
+step in producing a robust cost estimate. The           and challenge. The cost estimate should not
+project brief information should provide a clear        be developed as an isolated exercise, but
+understanding of the context and requirements of        a collaborative team effort where design and
+the cost estimate. This will inform the appropriate     delivery stakeholders provide timely input.
+resource considerations, support the production
+of a detailed plan of works and enable clear            Set up review points
+definition of accountabilities. A clear cost estimate   The project leadership should agree clear cost
+production strategy should be agreed, including the     estimate review and assurance points using
+overall cost estimate timeline, sign-off protocols,     a review panel, independent assurance or ‘critical
+ways of working, required assurance levels              friend’ approach comprising diverse views with
+and accountabilities.                                   expertise tailored to that required in the project.
+                                                        This should be documented in the project’s
+Get the right team                                      integrated assurance and approvals plan.
+Using the information gained from the project           The reviewers should have continuity across
+brief, the focus should turn to identifying the         the life cycle of the project to improve the
+right technical team to produce the cost estimate.      knowledge base and implement lessons learnt.
+For more complex projects, specific attention
+and additional investment should be considered
+to ensure the correct specialisms (e.g. tunnels,
+bridges, highspeed rail etc) and experience are
+available at the right time of the project. The team
+should engage the market to understand the
+capacity and current market climate.
+
+
+
+
+                                                                       Infrastructure and Projects Authority | 17
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                                                  1
+                                                                                                                                      2
+                                                                                                                          8
+                                                                                                                                          3
+                                                                                                                         7
+                                                                                                                              6       4
+                                                                                                                                  5
+Step 2: Gather data and evidence
+
+Establish a standard structure                                      Figure 6 - Level 0 Cost breakdown structure
+All cost estimates should adopt a consistent                                          Escalation   Costs relating to changes in market
+“Level 0” cost breakdown structure as shown                                                        prices during a project lifecycle,
+                                                                                                   such as inflation and market
+in the Figure 6. While different sectors and
+                                                                                                   factors, interest rates or
+different project types may adopt industry-                                                        applicable taxes.
+recognised cost classifications, a common
+                                                                                      Land and     Costs relating to acquisition of land
+high-level breakdown supports comparisons,                                                         and allocation of property for the
+                                                                                      Property
+benchmarking and consistent language at the                                                        project, including costs of
+lowest common denominator across projects.                                                         relocation and movement where
+                                                                                                   applicable.
+The recommended cost breakdown is consistent
+                                                                                      Admin.       Costs related to general business
+with the IPA Best Practice Benchmarking2                                                           overheads such as owner’s costs or
+guidance document.                                                                                 the sunk development costs during
+
+
+
+
+                                                                     Cost Breakdown
+                                                                                                   early development stages
+
+                                                                                      Indirect     Costs incurred that cannot be
+                                                                                      costs        attributed to any one section of the
+                                                                                                   works; they may be fixed or time-
+                                                                                                   related. This includes for example
+                                                                                                   design costs.
+
+                                                                                      Direct       Costs incurred on labour, material,
+                                                                                      costs        plant and equipment, etc., i.e. costs
+                                                                                                   that are directly accountable to the
+                                                                                                   project including overhead & profit,
+                                                                                                   temporary works. The direct costs
+                                                                                                   are likely further broken down in
+                                                                                                   discipline-specific and (preferably)
+                                                                                                   industry-standard and asset
+                                                                                                   specific Cost and Work
+                                                                                                   Breakdown Structures.
+                                                                                                   Direct cost elements should also
+                                                                                                   include embodied carbon costs.
+
+
+
+
+2	IPA Best practice benchmarking (2019) www.gov.uk/government/publications/best-practice-in-benchmarking
+
+
+18 | Infrastructure and Projects Authority
+                                                                                   Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+Data integrity                                        Whilst a cost estimate is often based on a design
+Building a credible and robust cost estimate is       freeze or a snapshot in the project development,
+reliant on a good foundation of evidence supported    the cost estimating team should record different
+by high quality data. The less robust the evidence    types of assumptions:
+and data available, the more uncertainty a cost         Engineering assumptions – The project design
+                                                       	
+estimate will have. Benchmarking should be              will include technical decisions around
+introduced and used to challenge the integrity of       constructability, scope options and alternative
+the data, with specific attention to areas of high      methods of construction, temporary works
+value within the cost estimate.                         and specifications. The cost estimating team
+The quality and maturity of the data should             should work closely with the designers to
+improve progressively. The cost estimating team         understand areas that may appear in design
+must review the underlying data throughout the          documentation but may not be mature.
+project lifecycle, incorporating new information        Cost estimating assumptions – in the
+                                                       	
+and any lessons learned as the project develops.        development of the cost estimate the team will
+                                                        assume market conditions, prices, efficiencies,
+Document assumptions
+                                                        production rates. These assumptions should be
+Documenting assumptions is a fundamental                validated against the basis of cost estimate,
+activity when building a cost estimate.                 benchmarks or expert opinion.
+Assumptions should be communicated clearly
+across the different project stakeholders (SRO,         Execution and commercial assumptions –
+                                                       	
+Project Director and Project team) as the cost          to address variance in procurement and
+estimate is developed. This ensures that the            contracting structures, approach to risk
+context which underpins the cost estimate is both       and delivery management.
+clear, agreed and correctly interpreted by the cost      Tolerances – depending on the quantification
+estimating team in line with the project direction.       or measurement techniques, bills of materials,
+                                                          quantity take-offs and drawings will have
+                                                          inherent levels of inaccuracy.
+                                                      Assumptions around risk should be captured
+                                                      within the risk register as minimum likelihood,
+                                                      impact, mitigation action, dependency, assumptions
+                                                      and justification of cost associated. These should
+                                                      be continuously reviewed throughout the project
+                                                      and estimate cycle.
+
+
+
+
+                                                                    Infrastructure and Projects Authority | 19
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                                       1
+                                                                                                                             2
+                                                                                                              8
+                                                                                                                                  3
+                                                                                                             7
+                                                                                                                  6           4
+                                                                                                                       5
+Step 3: Select cost estimating methodology
+
+There are many recognised methods for cost                           Deterministic vs Probabilistic
+estimation. Identifying the most appropriate one                     There are two common cost estimating
+based on the project’s maturity and the quality of                   approaches (both in cost estimating cost and risk):
+underpinning data is critical. It is important that
+the methodology selected is supported by a clear                      	Deterministic – this approach is based on
+evidence-based justification.                                           methods to establish a position based on
+                                                                        known data points. The methods can articulate
+The cost estimate methodology should be                                 specific uplift/correction for example assuming
+reviewed and reflected upon as the cost estimate                        material wastage efficiency or interpolating
+evolves and as the project progresses through the                       average values, or more complex methods that
+project stages. It is common to combine and use                         include subjective input like expert opinion.
+different methods to produce a cost estimate in
+situations where a sub-component of the project                       	Probabilistic - this approach is based on
+is mature whilst other areas do not have enough                         building mathematical models that produce
+definition or evidence data.                                            a probable distribution of expected costs.
+                                                                        These methods rely heavily on input data
+Once the methodology is selected, the project                           and assumptions of probability, distribution
+team may return to Step 2: Build/collect evidence                       and correlation. Whilst they provide very
+to revisit the cost estimate data requirements.                         sophisticated outputs, they may provide false
+                                                                        levels of confidence if applied on low maturity
+                                                                        data such as a low sample size.
+
+
+
+Figure 7 – Progression of cost estimating methodologies
+
+                     Project            Strategic        Outline             Full                                          Full
+                     brief              Outline          Business            Business                                      Updated
+                                        Case             Case                Case
+
+   HM Treasury
+ business cases
+
+
+
+
+                                                      Probabilistic                                         Actuals
+ Risk estimation                                          Establish a mathematical                  Extrapolation of
+                     Deterministic                                                                      project data
+   methodology       Establish a defined position                   probability-drive position
+                     based on available information
+
+
+
+
+20 | Infrastructure and Projects Authority
+                                                                                      Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+Deterministic methods should be favoured                Both these approaches contribute to the cost
+during the early life stages of the project, usually    estimate accuracy, so the cost estimating team
+providing faster and more reliable answers to           should choose between them or complement
+handle the volume of options. Whilst deterministic      them to improve the cost estimate quality.
+cost estimating methods such as analogy cost
+estimating or scenario-based modelling are more         Suggested methods
+appropriate at SOC for a high complexity project,       Project size, complexity, project stage and the
+they should not be considered for routine projects      objectives of the cost estimate should influence
+where available data and maturity support the use       the method for cost and risk estimation.
+of probabilistic methods, such as output based
+simulation and Monte Carlo.                             Cost estimating methods
+                                                         	Parametric cost estimating – Flexible to the
+Top-down vs Bottom-up                                      level of available information, this method serves
+Another key differentiation in the cost estimating         early calculations for repeatable projects and
+methodology is between an approach to treat                enables comparisons of complex/novel projects
+the entire project or the individual items as the          or sub-components using benchmark data.
+starting point:
+                                                         	First principles (bottom-up) cost estimating –
+ 	Top-down methods – Higher-level (such as                Is the preferred method for FBC stage gate.
+   benchmarking) methods start with a cost                 As it relies on complete data, this method is
+   estimated complete, or total, figure for a project      best suited to phases where design maturity
+   which is then broken down into smaller pieces.          is medium/high. The clarity in the link of the
+   A top-down approach can be used to fill gaps            variables makes it suitable for sensitivity
+   when detail is not available and to validate            analysis and identification of cost drivers.
+   bottom-up calculations. A top-down approach             It is laborious, so may not be ideal for projects
+   is better suited to strategic decision making           with several options. Repeatable projects may
+   from an encompassing view of the project.               benefit from reusable templates from more
+   These methods include, for example, analogy             developed precedents.
+   (comparison with similar projects).
+                                                         	Analogy cost estimating – It is very useful
+ 	Bottom-up methods – Articulating “first                 in repeatable projects and in calibration
+   principles” that underpin each cost estimate            or validation exercises for novel projects.
+   decision to address an accurate view of the             As the method is based on assumptions
+   individual cost item which is then aggregated           of comparability, it should only give wide
+   and grouped. This approach is heavily reliant           ranges so suitable at early stages.
+   on a complete understanding of the project as
+                                                         	Expert opinion– It is very adequate for novel
+   missing portions would not be accounted for,
+                                                           or complex projects, at early stages and in
+   therefore best for mature datasets.
+                                                           option comparison. Its subjective nature
+                                                           may be questioned at later stage decisions.
+
+
+
+
+                                                                       Infrastructure and Projects Authority | 21
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+Risk cost estimating methods                          Nuclear Decommissioning
+ 	Scenario Based Modelling – It provides             Use of Scenario Based Modelling (SBM)
+   rigorous and reliable cost estimates even under
+   limited data contexts. It makes it particularly    An organisation was in the process of planning the
+                                                      decommissioning of existing nuclear power reactors
+   appropriate for complex/novel projects at early
+                                                      across the UK.
+   stages. As it builds on explicit assumptions
+                                                      Initial risk analysis had been completed using the
+   it also serves option comparison analysis.         Monte Carlo methodology with a range of individual
+                                                      risks. Due to the limited data available on the
+ 	Method of moments – The calculation of the         correlation between these risks, it resulted in a much
+   combined probability of risks based on their       lower value than was expected.
+   statistical properties is useful when the data     Given this, the complexity of the project and lack of
+   is mature. This method is useful to provide        benchmarking information, the organisation decided
+   quick responses for repetitive projects or         to use SBM instead underpinned by a number of
+                                                      realistic downside and upside scenarios.
+   to articulate the combined probability
+   of scenarios.                                      The SBM consisted of three core steps:
+                                                      1	Identifying risks and assigning a high, mid and
+ 	Quantitative Risk Analysis/Input Based                low impact based on expert judgement. From
+   Simulation/Monte Carlo – It is the most               this a set of 10/15 anchor risks were established.
+   common method for late stages of a project.        2 Through workshops scenarios were created
+                                                         each based around an anchor risk, each describing
+   It relies on complete data sets and assumptions;      a mild, moderate or severe downside, or in some
+   is very sensitive to input data quality. Novel/       cases an upside.
+   complex projects may lack the required data        3	For each scenario, the cost models were updated
+   maturity at the very early stages, so this            to estimate the cost impact of the scenario taking
+                                                         into account dependencies in schedule risks.
+   method may provide false certainty and it is
+   not recommended.                                   The SBM approach had a number of benefits:
+                                                       	Achieved alignment of client executives on key
+                                                         risks and drivers of uncertainties which could
+                                                         then feed into wider decision making.
+                                                       	Resulted in more credible range of scenarios
+                                                         given the first-of-kind nature of project and
+                                                         timelines (30 year+).
+                                                       	Strategic risk log established which was used
+                                                         to manage and mitigate risks through both
+                                                         the programme and operational phase
+                                                         of decommissioning.
+
+
+
+
+22 | Infrastructure and Projects Authority
+                                                                                  Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                     1
+                                                                                                         2
+                                                                                             8
+                                                                                                             3
+                                                                                             7
+                                                                                                 6       4
+                                                                                                     5
+Step 4: Calculate base estimate, uncertainty, risk & opportunity
+
+This step is the core of the cost estimating         Cost estimating uncertainty
+practice, where the key components of the            Uncertainty is driven by three factors:
+cost are quantified.
+                                                      	Decisions – variability due to lack of design
+Base cost estimate                                      maturity; for example, the length of railings
+The base cost estimate is the calculation of the        in a highway project. Design divergence is
+expected cost, based on the available information,      encouraged at early stages and is healthy for
+the assumptions and the method selected.                project performance, as narrowing options too
+                                                        early may result in poor choices that condition
+It is critical to review and understand the             the project outcomes. The cost estimate should
+implications of information maturity. This              acknowledge and reflect such variability. If the
+will condition the selection of appropriate             variance across these alternatives triggers
+methodologies and establish the cost                    material differences, the design options should
+estimate dependencies.                                  be handled as separate cost estimate exercises.
+The base cost estimates of the overall project          The uncertainty is resolved by a complex and
+and sub-components should be consistent with            progressive decision process, either narrowing
+the Level 0 breakdown (refer to Step 2), and            the variance towards the preferred option or
+aligned to a subsequent cost breakdown structure.       ruling out entire segments deemed unviable.
+The granularity of the cost estimate depends on       	Lack of data maturity – based on information
+the design maturity available.                          that is generic or extrapolated from experience
+                                                        or assumptions. For example, geotechnical data
+Escalation (Inflation)
+                                                        for ground works. As they are known unknowns
+The base cost estimate must be base dated to            they can be corrected through research or
+a given point in time, which can either be past,        investigation (following the same example,
+current or future date. Common practice is to base      performing geotechnical analysis). This
+date the cost estimate to the current date. If the      investigation requires investment, so should be
+base is historical or future dated, then the cost       reserved for areas where the sensitivity of the
+estimate report must contain clear evidence on          uncertainty is material to the project (in this
+the mechanism (i.e. index name) and calculation         example, if the rock composition would affect
+that has been used to account for inflation             the performance of boring materially affecting
+between the current and historical/future date.         the assumed length of the project).
+If a project is base dated at the current date,
+inflation risk can be calculated and treated as
+a separate element as detailed within Level 0 of
+the breakdown.
+
+
+
+
+                                                                   Infrastructure and Projects Authority | 23
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+ 	Bias or error – conscious or unconscious            These individual outputs will be dependent on
+   assumptions that lean towards values that are       the availability, variability and maturity of the
+   not accurate. Choosing references may ignore        input data. As they are aggregated from sub-
+   specific conditions for the project under           components to form an overall position for the
+   evaluation (sampling bias), available information   project (in bottom-up calculations), the reasonable
+   may reflect only projects that were successfully    low, medium and high points are adjusted.
+   completed (survival bias), or assumptions may
+                                                       Evidence shows that projects are more likely to go
+   reflect a good-willed intent towards success
+                                                       above than below the most likely value. The three
+   (optimism bias). As unknown uncertainties,
+                                                       points are usually skewed towards the high end.
+   bias and error should be corrected through
+                                                       The cost estimating team should adjust the
+   systematic review (comparing against
+                                                       expected cost for each item to reflect the
+   benchmarks), thorough documentation of
+                                                       probability distribution. After such adjustment
+   assumptions (to elicit discrepancies), expert
+                                                       to account for probability distribution, the
+   opinion and cross-reference of calculations.
+                                                       Anticipated Final Cost for each item is different
+As the project matures, the uncertainty decreases      (usually higher) from the most likely value.
+and the resulting ranges shrink (see step 5). The
+underpinning information must be continuously          Accounting for risk
+reviewed to reduce the range of uncertainty as the     Risks are integral components that should be
+project progresses through stage gate approvals.       modelled to reflect external threats and prospects
+                                                       to project performance based on their probability.
+Upon completion of the base cost estimate,
+a sensitivity analysis should be performed             Projects must consider measures to manage
+to establish boundary conditions around each           the risk to avoid or reduce the impact and/or
+value as:                                              probability of disruption should the event
+                                                       materialise. This mitigated position should be
+ 	Reasonably pessimistic – a position that takes
+                                                       quantified, considering the post-mitigation
+   into consideration pessimistic assumptions on
+                                                       probability, residual impact and inclusion of the
+   rates, efficiency or quantities, and is therefore
+                                                       cost of mitigation activities. High probability
+   higher than expected.
+                                                       risks should be factored in as if they had
+ 	Most likely – a position based on the best-known    materialised (accounting for the full residual
+   data and judgement of the design, delivery          impact), and the opposite probability calculated
+   and cost estimating team (usually the base          as an upside opportunity.
+   cost estimate).
+ 	Reasonably optimistic – a position based on
+   assumptions of higher efficiency and therefore
+   lower than the most likely cost.
+
+
+
+
+24 | Infrastructure and Projects Authority
+                                                                                                                                                                                                                 Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+Figure 8 - Interpreting P-Values: Understanding P-Values
+
+                                   0.7
+
+                                   0.6                                                                                                                                                          ILLUSTRATIVE VALUES
+
+
+
+
+                                            Calculated optimistic value                                                                                                                                                        Calculated pessimistic value
+        Probability Distribution
+                                   0.5
+
+                                   0.4
+
+
+
+
+                                                                                                     Most likely value
+                                   0.3
+
+                                   0.2
+
+                                   0.1
+
+                                    0
+                                     0.75                                 1   1.25     1.5        1.75                   2   2.25         2.5        2.75    3             3.25                 3.5   3.75   4    4.25   4.5                             4.75   5
+                                                                                                                                                  Risk Range
+                                   100
+                                   90
+                                   80
+
+
+
+
+                                                                                                                                                                 Reasonably pessimistic value
+                                   70
+                                   60
+
+
+        P-Value %                                                                                                              Probability adjusted
+                                   50
+                                   40
+                                                                                     Reasonably
+                                                                                                                               value (median or P-50
+                                   30
+                                                                                     optimistic
+                                   20                                                value
+                                    10                                                                                         equivalent)
+                                    0
+                                     0.75                                 1   1.25     1.5        1.75                   2   2.25         2.5        2.75    3             3.25                 3.5   3.75   4    4.25   4.5                             4.75   5
+                                                                                                                                                  Risk Range
+Uncertainty and risk range
+                                                                                                                                                                            Probable range
+
+
+The types of risk that must be considered building                                                                                                      	Scope risks – risks that reflect uncertain events
+the cost estimate are:                                                                                                                                    or conditions related to the project scope.
+ 	Known risks – risks are known and captured in                                                                                                        	Schedule risks – risks that are a result of
+   the project risk register; the effects are largely                                                                                                     significant changes to the project programme/
+   known and can be quantified. These risks are                                                                                                           schedule. A poorly defined schedule must be
+   developed and detailed as the project maturity                                                                                                         considered as a cost driver with significant
+   increases. Assumptions around impact and                                                                                                               impact on the cost estimate (see Fig. 9).
+   probability should be documented and tested for                                                                                                        Project delays have disproportionate effects
+   sensitivity. Correlation between risks (the linked                                                                                                     on cost, so optimistic schedule assumptions
+   probability of one risk occurring subject to a                                                                                                         should be flagged in cost reviews.
+   different one materialising) is difficult to analyse
+                                                                                                                                                        	Behavioural risks – risks that arise as a result
+   and has an impact on probabilistic methods.
+                                                                                                                                                          of the human psychology in a work context and
+ 	Strategic risks - risks that have been influenced                                                                                                      the culture that drives these behaviours.
+   by business decisions which impact a project
+                                                                                                                                                       The risk management approach must be coordinated
+   (such as a change in policy affecting the
+                                                                                                                                                       with the cost estimate, so that the quantification
+   project development).
+                                                                                                                                                       of risks is consistent with the project execution.
+
+                                                                                                                                                                                                Infrastructure and Projects Authority | 25
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+Figure 9 - Schedule development
+
+ Cost increase
+
+                                   COST
+ to pay for                                            Cost increase due to
+ ‘acceleration’                                        increasing overheads
+                                                       and inefficiencies
+
+
+
+
+                                                                              Industry average
+                                                              SCHEDULE
+
+                                                                              Optimum Cost and
+                                                                              Schedule (TQ)
+
+
+           ‘Schedule drive’               ‘Normal project’
+
+
+
+
+Other aspects of risk to consider
+While they could be analysed with similar methods
+and tools, two types of probability-driven factors
+should be handled separately:
+ 	Opportunities – the upside probability that
+   some expected costs may not be incurred
+   or that some high-probability risks that were
+   factored as part of the expected project cost.
+ 	Material/critical risks – risks that, should they
+   realise, would impact the project in such a way
+   that would compromise its continuity. These
+   risks should be documented and handled
+   separately, regularly reported to the project
+   leadership and accounted for separately
+   (as allocating a contingency fund would not
+   prevent the need for reassessing the project).
+   Other terminology to address these risks are
+   “blowout risks”, “show-stopper risks”,
+   “tombstone risks” or “black swan events”.
+These two categories may distort the cost
+estimate and should be accounted for and
+reported separately to the overall cost estimate.
+
+
+
+26 | Infrastructure and Projects Authority
+                                                                                                                               Cost Estimating Guidance
+
+
+
+
+  Cost estimating process
+
+
+
+
+  Project contingency
+  The assessment of the different risk types and                                          Contingency should be used to address risks that
+  associated mitigation should inform an overall                                          materialise in the project. As a project becomes
+  project contingency which will be included to                                           more defined and scope and risks are further
+  form the Anticipated Final Cost (See Figure 10).                                        identified, the size and allocation of contingency
+                                                                                          must be revised. Projects should not reallocate or
+  The assessment of the different risk types and
+                                                                                          repurpose contingency even if it stays within the
+  associated mitigation and post mitigated cost
+                                                                                          same project cost envelope.
+  should inform an accurate representation of the
+  overall risk management costs. Projects should                                          The allocation of contingency could be driven by
+  reserve funding to address the impact of risks                                          the risk ownership of the project management
+  materialising. This funding should be proportional to                                   while sponsors, and ultimately HM Treasury may
+  the impact of the risk and adjusted to the probability                                  hold “unallocated contingency” across projects
+  of the risk materialising. The project contingency                                      and portfolios. Project teams, delivery bodies,
+  is therefore cost estimated at a probability value.                                     departments and ultimately HM Treasury should
+  The project team must evaluate an optimistic,                                           retain portions of the contingency proportional
+  median and pessimistic spend to face risks. The                                         to their ability to address the risks.
+  median (or P-50 equivalent) value of risk should be
+  allocated to the Anticipated Final Cost of the project.
+
+  Figure 10 – The components of a cost estimate
+                                                                                      Project Delivery Improvement Staircase
+                                                                         £210                                                             Project
+                Contingency                                                                                                               Target
+                                                                         £205
+                                                                         £200
+                                                                         £195
+                                                                         £190                                                             Best in
+                                                                         £185                                                             class target
+                                                                         £180                                                             PM owned
+                                                                          £175                                                            contingency
+                                                                         £170                                                             ‘old base’
+                Escalation
+
+
+
+
+Base estimate
+                                                                         £165
+
+
+
+                                                    Cost in £ millions
+                                                                         £160
+                Land and Property                                        £155
+                                                                         £150
+                Administration                                           £145
+
+
+
+
+                                    Base estimate
+                                                                         £140
+                Indirect costs                                           £135
+                                                                         £130
+                                                                         £125
+                Direct costs
+                                                                         £120
+                                                                                              ss ta  rget
+                                                                                    st     cla
+                                                                                        in cific
+                                                                                              e       #4 3
+                                                                                 Be t sp c #
+                                                                                    ojec ecifi
+                                                                                 Pr t sp c #             2
+                                                                                    ojec cifi
+                                                                                 Pr t sp c #
+                                                                                      ec      e  ifi     1
+                                                                                 Pr oj pec
+                                                                                      ec
+                                                                                    oj es t s
+                                                                                 Prlow      c
+                                                                                        an ea  w s   th er
+                                                                                 Al g on ice
+                                                                                 W     in
+                                                                                   ait f se      rv
+                                                                                    vie     o
+                                                                                         w size
+                                                                                 Re team ork ity
+                                                                                 Cl  nt
+                                                                                   ie of r duc
+                                                                                         nt     ew tiv
+                                                                                                   ro
+                                                                                     ou g p
+                                                                                 Am rin itye
+                                                                                       ne ctiv
+                                                                                    gi
+                                                                                 En rod p te  u
+                                                                                   eld
+                                                                                 Fi tim
+                                                                                    0E   s    a
+                                                                                 P5
+
+                                                                                                              Infrastructure and Projects Authority | 27
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                  1
+                                                                                                      2
+                                                                                          8
+                                                                                                          3
+                                                                                         7
+                                                                                              6       4
+                                                                                                  5
+Step 5: Produce cost estimate report
+
+After completing the calculations of the cost      Anticipated Final Cost (AFC)
+components, the cost estimating team must          The AFC is the value that the project should expect
+consolidate them into a clear and consistent       as the target out-turn, addressing the various cost
+report that will support project decisions.        components. It is the aggregate of the value of
+The cost estimate is not a single number but an    the base cost estimate, adjusted to address cost
+approximate value which must be understood         estimating uncertainty, plus an allowance for
+in context of:                                     project contingency to address expected risks.
+                                                   The cost estimate must present the “Median
+ 	
+  The rationale and methodology used               Scenario/P-50 equivalent” cost, meaning that the
+  in producing the cost estimate which             estimator believes that there are comparable
+  should include reference to the Work             probabilities of the actual outcome to be higher
+  breakdown structure                              or lower than this threshold.
+ 	
+  Evidence the information upon which it           Material changes to the AFC should be flagged
+  is based, including sources and maturity         and investigated, to understand the cause of the
+ 	
+  Assumptions upon which the cost estimate         variance. Common causes are changes in scope
+  is based, and exclusions from the cost           or identification of risks that were not accounted
+  estimate total                                   for. SROs should pay attention to value
+                                                   engineering, changes in contingency allocation
+ 	
+  The costs in aggregate (starting from            or optimistic “recovery strategies” to keep the
+  a common “Level 0”) and more granular            project within previous figures, as they often
+  breakdown depending on the design maturity       indicate wider challenges.
+ 	
+  Threats and opportunities for consideration by
+  the Project Director/SRO. Key risk information
+  should be summarised within a single page
+ 	
+  Prioritised recommendations of next steps,
+  including priority areas to further narrow
+  the uncertainty
+ 	
+  Evidence of review undertaken on the
+  cost estimate
+The cost estimate must clearly articulate
+the anticipated final cost and a range of
+possible values reflecting the confidence
+of the cost estimate.
+
+
+
+
+28 | Infrastructure and Projects Authority
+                                                                                                                                          Cost Estimating Guidance
+
+
+
+
+ Cost estimating process
+
+
+
+
+ Figure 11 – Build-up of Anticipated Final Cost and confidence range
+
+
+   Base                              Land and Property               -%                                            +%          Uncertainty
+   estimate
+
+
+
+
+                    Cost breakdown
+   Calculation                       Administration                                -%                        +%
+   based on best
+   available data                    Indirect costs                           -%                            +%                 Sensitive
+                                                                                                                               analysis of
+                                     Direct costs                                                                              unknowns and
+                                                                         -%                                       +%           assumptions
+
+
+
+                                     Point estimate
+                                                                              -%                                              +%
+
+   Risk                              Quantification of risk, allowance                                      Contingency            Residual risk      Contingency
+                                     for mitigation and probability of                                                                                is held at
+                                     some risks materialising                                                                                         different
+
+
+
+
+                                                                                          Mitigation cost
+                                                                                                            Contingency            Residual risk      levels based
+                                                                                                                                                      on risk
+                                                                                                                                                      ownership
+                                                                                                            Contingency            Residual risk
+
+                                                                                                            Contingency            Residual risk
+
+   Anticipated                       Anticipated Final Cost                                                                  The variable range is the realistic
+   final cost                                                                                                                variance in optimistic and
+                                     The Anticipated Final Cost                                                              pessimistic values
+                                     includes risk allowance
+   +/- variable                                                                         Optimistic                                                   Pessimistic
+   range
+
+
+
+
+ Range of possible values
+Uncertainty and risk range
+ As the AFC is based on probability, the cost estimate                                   At each Probable
+                                                                                                  projectrange
+                                                                                                           stage the cost estimate range
+ is calculated with an expected range defining the                                       must be evaluated against target thresholds.
+ reasonable envelope for the project out turn.                                           If the cost estimate falls outside of the expected
+                                                                                         range, the project leadership should question if
+ The confidence in the cost estimate, and therefore
+                                                                                         the project has achieved enough maturity to pass
+ the range associated to it, depends on the maturity
+                                                                                         the gate or if further development and definition
+ of the input data, including the definition of the
+                                                                                         would provide the necessary confidence to
+ project scope, schedule and risk.
+                                                                                         progress to the subsequent stage.
+ The cost estimate confidence range is determined
+                                                                                         Most projects will be required to fall within
+ by the evaluation of the cost drivers and their
+                                                                                         the acceptable ranges; however by exception
+ definition and the cost estimate class. The range
+                                                                                         projects may be able demonstrate that whilst
+ is expressed as a percentage of the AFC rather than
+                                                                                         at the expected maturity and complied with all
+ as a probability range. It should be noted that should
+                                                                                         requirements, the cost estimate retains a higher
+ scope significantly change post the application
+                                                                                         degree of uncertainty. IPA will evaluate these
+ of the confidence range on the AFC, then the cost
+                                                                                         projects on an individual, exceptions-only basis.
+ estimate should be re-baselined rather than rely
+ on the range envelope to capture every eventuality.
+
+                                                                                                                       Infrastructure and Projects Authority | 29
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+
+
+Figure 12 - Cost estimate range through the project stages
+
+                       Project          Strategic        Outline              Full                                     Full
+                       brief            Outline          Business             Business                                 Updated
+                                        Case             Case                 Case
+
+  HM Treasury
+business cases
+
+
+                 200
+
+                 180
+
+                 160
+
+                 140
+     Estimate
+     accuracy % 120
+                 100
+
+                  80
+
+                  60
+
+                  40
+
+                                     SOC               OBC               FBC                             Project end
+                                                                Time
+
+                                 Target band 1               Target band 2
+
+
+
+
+ Stage Gates                                     SOC                           OBC                 FBC
+ Ref. Classification                              5                            4-3                 3-2
+
+ Typical project maturity                        <5%                          30%                  >60%
+
+ Target range                          -20%            +50%            -15%          +30%   -10%          +10%
+
+ By exception                          -50%            +100%           -30%          +50%   -10%          +20%
+
+
+
+
+30 | Infrastructure and Projects Authority
+                                                                                  Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                     1
+                                                                                                         2
+                                                                                             8
+                                                                                                             3
+                                                                                             7
+                                                                                                 6       4
+                                                                                                     5
+Step 6: Review and assure
+
+Reviewing and assuring cost estimates is a leading   When the project complexity and size justify it,
+practice to improve the accuracy of and confidence   assurance should be undertaken by a completely
+in the cost estimate.                                independent team from that of the project’s
+                                                     estimators, designers, managers, executives,
+It is important to establish the aims, objectives
+                                                     sponsors and stakeholders.
+and expectations for reviews up front (see Step 1)
+to prevent any confusion or ambiguity once the       Assurance is particularly important leading up
+project is underway.                                 to leadership sign off and decision making on the
+                                                     cost estimate at key stage gates.
+The review and assurance plan should articulate
+the inputs, outputs and required project
+interactions to ensure clarity in communication
+and accountability.
+It should also identify the different types of
+reviews which will be sought on the cost estimate
+at various points. Continuity of the review team
+is preferred to build trust and foster better
+interaction with the project team.
+
+
+
+
+                                                                   Infrastructure and Projects Authority | 31
+Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                  1
+                                                                                                      2
+                                                                                          8
+                                                                                                          3
+                                                                                         7
+                                                                                              6       4
+                                                                                                  5
+Step 7: Project leadership sign-off
+
+The purpose of the sign-off process is to give     It is the role of the Project Director to ensure that
+project leadership an opportunity to clarify and   formal acceptance and completeness of the cost
+challenge the cost estimate data, understand it    estimate has been met and to communicate that
+and formally acknowledge their ownership to        they are satisfied with the cost estimate deliverable
+rely on its insights when governing the project.   to the SRO.
+The documents covered in the sign off              As the SRO has ultimate accountability for the
+process are:                                       project it is their responsibility to understand and
+                                                   accept ownership of the cost estimate and to
+ 	
+  Project cost estimate (range around an
+                                                   prepare for project decisions. This will include
+  Anticipated Final Cost, broken down to
+                                                   providing assurance to the Accounting Officer that
+  sufficient level of granularity)
+                                                   the cost estimate has been prepared in accordance
+ 	
+  Cost estimate report                             with this guidance and the HM Treasury Green Book,
+                                                   as part of seeking Accounting Officer approval for
+ 	
+  Risk register
+                                                   the Outline Business case.
+ 	
+  Assumptions register
+                                                   The formal sign off and satisfaction on the core
+ 	
+  Any observations and recommendations             requirements of the cost estimate must be
+  captured in the review and assurance             captured in a written statement that IPA will
+                                                   request from the SRO as part of formal stage
+When accepting the cost estimate, the project
+                                                   gate approval review.
+leadership must understand and validate the
+relationship of the cost estimate alongside the
+scope, schedule, options and commercial
+strategy of the project.
+
+
+
+
+32 | Infrastructure and Projects Authority
+                                                                                      Cost Estimating Guidance
+
+
+
+
+Cost estimating process
+
+
+                                                                                                         1
+                                                                                                             2
+                                                                                                 8
+                                                                                                                 3
+                                                                                                 7
+                                                                                                     6       4
+                                                                                                         5
+Step 8: Use the cost estimate to support decision-making
+
+The steps in this framework provide a consistent       Cost estimates are key inputs to the project
+approach to cost estimates which are robust and        stage gate milestones as defined by the Green
+therefore inform and support sound decisions           Book and stage gate requirements:
+regarding setting project direction.
+
+ SOC                                  OBC                                    FBC
+ A broad cost estimate range          A cost estimate is provided            The cost estimate should have
+ should be provided to support        with slightly smaller ranges           a narrow range and is a key
+ strategic decisions and unlock       for each option to support the         input to FBC, enabling a final
+ initial investment to develop        assessment and selection,              go/no-go decision.
+ the project.                         ruling out options based on
+                                      cost-benefit analysis.
+
+
+At early stages of the project, the cost estimate is   be considered at each stage gate and measured
+subject to changes driven by the project’s design,     against the affordability threshold, when setting
+scope and requirements. Project leadership needs       the budget for the project.
+to participate in budget and stage gate approval
+                                                        	
+                                                         If the reasonably pessimistic cost estimate falls
+decisions independently from, but with
+                                                         above the affordability threshold, it is reasonably
+consideration to the cost estimate.
+                                                         unrealistic that the solution will be affordable.
+At the later stages of the projects the cost
+                                                        	
+                                                         If the reasonable best case falls below the
+estimating process set out here, that delivers an
+                                                         affordability threshold, it is reasonably realistic
+AFC with a variable range, which should be used
+                                                         that the solution will be affordable.
+by decision makers to help set realistic budgets,
+considering affordability, value for money and          	
+                                                         Where the affordability threshold falls between
+wider considerations on the outcomes required            the upper and lower ranges of the envelope, the
+from the project.                                        project team will need to consider what actions
+                                                         are appropriate.
+The expected accuracy range as highlighted in
+step 5, presents the cost estimate as three values     Therefore the process should be used to lend weight
+which establish a probable cost envelope. They         to discussions held with decision makers, regarding
+present the most-likely out-turn cost, reasonably      the positioning of the project within a realistic
+optimistic and pessimistic out-turn costs based        cost range to ensure that successful delivery is
+on the level of scope definition and taking into       challenging but achievable. It is recommended that
+consideration some contingency for unknown             as the project progresses the methodology set out
+risks threats.                                         here is actively used and revisited to help set and
+                                                       challenge the appropriate budget and support key
+Depending on the organisational risk profile and
+                                                       decisions to keep successful delivery on track.
+strategic importance of the project the “reasonably
+optimistic/pessimistic” envelope of costs should
+
+                                                                       Infrastructure and Projects Authority | 33
+Cost Estimating Guidance
+
+
+
+
+Summary
+
+By setting out a standardised approach
+to cost estimating in this document, the
+government hopes to establish a foundation
+which will enable infrastructure projects
+and programmes to create more consistent,
+robust and ultimately more accurate cost
+estimates in the future.
+Cost estimating is only one of a number of             It is important to remember that a baselined,
+tools needed to ensure a project is delivered          realistic cost estimate is a key element of
+successfully. Establishing an accurate cost            performance monitoring during a project’s
+estimate early on in the project’s life cycle          execution. It is not a fixed single figure that is
+however, will go a long way in helping to inform       determined at the start of a project, but is a range
+important policy, procurement and investment           that evolves over time as the project matures and
+decisions later on. While this document sets out       which should narrow in scope as the level of risk
+a guide to cost estimating for experts in the field,   and uncertainty inherent in the project decreases.
+it should also emphasise to all project delivery
+                                                       There is clear demand from government and
+professionals that cost estimating has a profound
+                                                       beyond for more expert, evidence-based cost
+impact at every stage of a project’s development
+                                                       estimates to ensure projects are set up for
+and delivery.
+                                                       success at the very start of their inception.
+                                                       The IPA looks forward to supporting cost
+                                                       estimators, project delivery professionals
+                                                       and organisations outside of government in
+                                                       implementing these cost estimating methods
+                                                       going forward, so as to drive more effective
+                                                       project delivery outcomes in the future.
+
+
+
+
+34 | Infrastructure and Projects Authority
+                                                                                        Cost Estimating Guidance
+
+
+
+
+Appendix
+
+Appendix A - Glossary
+
+Term                 Definition
+
+3- Point cost        A cost estimate which gives three estimation figures: the reasonably optimistic case,
+estimate             the most likely and the reasonably pessimistic case.
+Analogy cost         Assumes that similar projects have similar costs and uses past projects to build the cost
+estimating           estimate. Useful for mature and repeatable projects.
+Anticipated Final    A cost estimate or forecast of the final cost which is compiled prior to the completion of
+Cost                 the project which considers the risk exposure at the time the cost estimate is made using
+                     risk analysis.
+Base cost estimate The building blocks of an estimate (see IPA Level 0). Does not include risk or contingency.
+Base date            The date at which costs contained in the cost estimate are deemed current such as
+                     Q1 2021.
+Basis of Cost        A collective term for the information upon which the cost estimate has been produced.
+Estimate
+Benchmarking         Market testing of outputs and costs to ensure parity and value.
+Bottom-up Cost       Otherwise known as first principles cost estimating, a detailed analytic cost estimate
+Estimating           produced by analysing the resources (e.g. labour, materials, equipment etc.) required in
+                     significant detail.
+Contingency          The part of a budget to deal with uncertainties and risks. It may be allocated at project
+                     or programme level, but this does not necessarily imply that expenditure of contingency
+                     is delegated to the relevant project or programme manager.
+Correlation          A measure of how two or more variables are related to one another (e.g. there may
+                     be a positive correlation between two risks; if one occurs the likelihood of the other
+                     occurring increases.).
+Cost Breakdown       CBS created and developed based on the WBS and can be used to create and allocate
+Structure            costs to each part of the building project.
+Cost Performance A measure of the cost efficiency of budgeted revenues, expressed as a ratio where
+Index            CPI = Earned Value/Actual cost. If CPI is less than one, the project is over budget.
+Escalation           An increase in costs from a baseline position.
+Expert Opinion       Quantification of risk models using the experience and knowledge of suitable people.
+                     Useful when addressing complex projects that require judgement for validation.
+                     Main criticism is the subjective nature (judgement of judgement) so cross-referencing
+                     independent appraisals is recommended.
+FBC                  Full Business Case.
+
+
+
+
+                                                                         Infrastructure and Projects Authority | 35
+Cost Estimating Guidance
+
+
+
+
+Appendix
+
+
+
+
+Term                   Definition
+
+First Principles       An cost estimating technique based on making cost estimates of every work package
+                       (or activity) in the work breakdown structure and summarising them to provide a total
+                       cost estimate of cost or effort required.
+Material/Critical      Risks that should they realise would impact the project in such a way that would
+Risk                   compromise its continuity. These risks should be documented and handled separately,
+                       regularly reported to the project leadership and accounted for separately. Other
+                       terminology to address these risks are “blowout risks”, “show-stopper risks”, “tombstone
+                       risks” or “black swan events”.
+Method of              The method of moments is a mathematical construct to derive the probability of two or
+Moments                more risks based on their separate distribution and correlation. Useful in simple models
+                       or to test boundary conditions in probabilistic scenario-based models; it is not sample-
+                       based but sensitive to distribution and correlation assumptions.
+MPRG                   The Major Projects Review Group (MPRG) Panels challenge projects on deliverability,
+                       affordability and value for money at key points in the HMT approvals process (SOC, OBC,
+                       FBC) and as required at other points during their lifecycle.
+OBC                    Outline Business Case.
+Opportunity            A risk event that could have a positive effect on objectives.
+Optimism Bias          Adjustment of Point cost estimate cost to address an uncertainty and risk allocation.
+                       Calculated by multiplying the cost by a tabulated factor derived from historical data of
+                       actual project out-turn.
+Output Based           Relies on historical data to cost estimate the overall uncertainty and risk allowance
+Simulation             at output levels of high-level break-down of the project. Is less sensitive to correlation
+                       mistakes.
+Out-turn               Cost Estimate of likely “should cost” at time of construction.
+P-Number               A measure of confidence constructed using probability. For example, the 80th percentile
+                       cost (also known as the P80) is such that the probability of the final cost being less than
+                       P80 is 80%. (P50 is also known as the median).
+Parametric Cost        A cost estimating technique that uses a statistical relationship between historic data
+Estimating             and other variables (for example square meterage in construction, lines of code in
+                       software development) to calculate a cost estimate.
+
+
+
+
+36 | Infrastructure and Projects Authority
+                                                                                       Cost Estimating Guidance
+
+
+
+
+Appendix
+
+
+
+
+Term                Definition
+
+Quantitative Risk Models the probability of different outcomes in a process that cannot easily be predicted
+Analysis / Input   due to the intervention of random variables. It gives a probability distribution, where
+Based Simulation / a P-number indicates the percentile of the cost estimates which fall below that
+Monte Carlo        given value.
+Method
+Risk                An event that may affect the schedule or delivery of the project, which may or may
+                    not occur.
+Risk Management     A systematic application of principles, approach and process to identifying, assessing
+                    and controlling risks to provide a disciplined environment for proactive decision-making.
+Risk Register       A comprehensive, up to date, structured database of identified risks including detail
+                    such as the impact, likelihood, mitigation.
+SOC                 Strategic Outline Case.
+Scenario Based      An assessment of the amount of cost reserve needed to protect a program from cost
+Modelling           overruns associated with cost estimating the impact of various scenarios, in which
+                    adverse events occur, against the program baseline. Generates scenarios which are
+                    realistic and reflect plausible events.
+Schedule            Normally referring to a Gantt style project or programme.
+Schedule of Works List of items to be costed with quantity, description and unit of measurement. Defined
+                  against an agreed methodology and work breakdown structure with granularity
+                  dependent on maturity of data.
+Uncertainty         The variability in the cost based on the variance in assumptions, or the lack of
+                    confidence in the data that informs the Point cost estimate calculation.
+Variable Range /    Probability distribution assigned to elements of base cost estimate and risk analysis
+Range cost          performed for each project. Monte Carlo based analysis to determine ‘most likely’
+estimate            outcome.
+Work Breakdown      A WBS deconstructs an end-product into successive levels with smaller specific
+Structure           elements until the work is subdivided to the lowest level WBS components, or work
+                    packages, for which the cost can then be cost estimated.
+
+
+
+
+                                                                        Infrastructure and Projects Authority | 37
+Cost Estimating Guidance
+
+
+
+
+Appendix
+
+
+
+
+Appendix B – Acknowledgements
+
+Costain
+Cross Whitehall Estimating Group (CWEst)
+EY
+Gardiner & Theobald
+Highways England
+Oxford University
+iCost
+Mott MacDonald
+Royal Institution of Chartered Surveyors (RICS)
+Steve Fox
+Tim Podesta Consulting
+Turner & Townsend
+
+
+
+
+38 | Infrastructure and Projects Authority
+                                                                                    Cost Estimating Guidance
+
+
+
+
+Appendix
+
+
+
+
+Appendix C - Useful documents
+
+Infrastructure and Projects Authority, Requirements Guide (2021):
+www.gov.uk/government/publications/cost-estimating-guidance
+Infrastructure Projects Authority, IPA Mandate (2021):
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/
+file/949868/IPA_Mandate_2021.pdf
+Infrastructure and Projects Authority: Setting up for success: The Importance of Front-End Loading (2020):
+https://ipa.blog.gov.uk/2020/09/09/setting-up-for-success-the-importance-of-front-end-loading/
+Infrastructure and Projects Authority: Principles of Project Success (2020):
+www.gov.uk/government/publications/principles-for-project-success
+HM Treasury: The Green Book: Appraisal and evaluation in central government (2020):
+www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-governent
+HM Treasury: The Magenta Book: Central government guidance on evaluation (2020):
+www.gov.uk/government/publications/the-magenta-book
+National Audit Office, Lessons learned from major programmes (2020):
+www.nao.org.uk/wp-content/uploads/2020/09/Lessons-learned-from-Major-Programmes.pdf
+Infrastructure and Projects Authority: Best practice in benchmarking (2019):
+www.gov.uk/government/publications/best-practice-in-benchmarking
+Infrastructure and Projects Authority: People, Performance and Principles: The IPA’s priorities for
+2020 (2019):
+https://ipa.blog.gov.uk/2019/09/24/people-performance-and-principles-the-ipas-priorities-for-2020/
+Infrastructure and Projects Authority: The role of the Senior Responsible Officer (2019):
+www.gov.uk/government/publications/the-role-of-the-senior-responsible-owner
+Infrastructure and Projects Authority: The art of brilliance (2019):
+www.gov.uk/government/publications/the-art-of-brilliance-a-handbook-for-leaders-of-transformation-
+programmes
+HM Treasury: Accounting officer assessments guidance (2017):
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/
+file/645068/Accounting_officer_assessments_guidance.pdf
+Ministry of Defence: Defined pricing structure guidance (2017):
+www.gov.uk/government/publications/defined-pricing-structure-guidance
+
+
+
+
+                                                                     Infrastructure and Projects Authority | 39
+Cost Estimating Guidance
+
+
+
+
+Appendix
+
+
+
+
+Infrastructure and Projects Authority and HMT: Project Initiation Routemap (2016):
+www.gov.uk/government/publications/improving-infrastructure-delivery-project-initiation-routemap
+HM Treasury, Treasury Approvals Process for Programmes and Projects (2016):
+www.gov.uk/government/publications/treasury-approvals-process-for-programmes-and-projects
+Infrastructure and Projects Authority: Assurance review toolkit (2011):
+www.gov.uk/government/collections/infrastructure-and-projects-authority-assurance-review-toolkit
+Infrastructure and Projects Authority: Delivery Confidence Assessment (2011):
+www.gov.uk/government/publications/guide-on-delivery-confidence-assessment
+
+Office of Government Commerce: OGC Gateway process (2007):
+Review 1: Business justification:
+www.gov.uk/government/publications/ogc-gateway-review-1-business-justification-guidance-and-templates
+Review 2: Delivery strategy:
+www.gov.uk/government/publications/ogc-gateway-review-2-delivery-strategy-guidance-and-templates
+Review 3: Investment decision:
+www.gov.uk/government/publications/ogc-gateway-review-3-investment-decision-guidance-and-templates
+
+
+
+
+40 | Infrastructure and Projects Authority
+Cost Estimating Guidance
+Contact IPA
+www.gov.uk/IPA
+IPA@ipa.gov.uk
+@ipagov
+
+
+
+Cabinet Office                                                      HM Treasury
+Correspondence team                                                 Correspondence team
+70 Whitehall                                                        1 Horse Guards Road
+London                                                              London
+SW1A 2AS                                                            SW1A 2HQ
+publiccorrespondence@cabinetoffice.gov.uk                           public.enquiries@hmtreasury.gsi.gov.uk
+General enquiries: 020 7276 1234                                    General enquiries: 020 7270 5000
+
+
+
+© Crown Copyright 2021
+Produced by the Infrastructure and Projects Authority
+You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government
+Licence. To view this licence, visit www.nationalarchives.gov.uk/doc/open-government-licence/
+or email: psi@nationalarchives.gsi.gov.uk
+Where we have identified any third party copyright material you will need to obtain permission from the copyright holders concerned.
+Alternative format versions of this report are available on request from ipa@ipa.gov.uk
+

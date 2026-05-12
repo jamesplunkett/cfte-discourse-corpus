@@ -1,0 +1,1981 @@
+024108                         PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+                Future of Flight Scenarios
+                 Futures Research Report
+                             March 2025
+
+
+
+
+                               024108
+                          56718R Issue: 3.0
+                Prepared for: Department for Transport
+
+
+
+
+            SYSTEMS ● ENGINEERING ● TECHNOLOGY
+
+                                                         Page 1 of 96
+                               PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+
+Future of Flight Scenarios
+Futures Research Report
+Client:                       Department for Transport
+
+Date:                         March 2025
+
+Classification:               PUBLIC
+
+
+
+Project No.:                  024108                          Compiled By:           Connor Richardson, Liam Parker,
+                                                                                     Harry Wilkinson-Roberts, Omar
+                                                                                     Arangath-Joseph, Charlie Thrush,
+                                                                                     Lauren Abbott and Lewis Baxter
+
+Document No.:                 56718R                          Verified By:           Adam Cox
+Issue No.:                    3.0                             Approved By:           Sam White
+
+                                                              Signed:
+
+
+
+
+Distribution
+Copy           Recipient                                 Organisation
+1              Luke Sharpin                              Department for Transport
+2              File                                      Frazer­Nash Consultancy Limited
+
+
+
+
+COPYRIGHT
+The Copyright in this work is vested in Frazer-Nash Consultancy Limited. Reproduction in whole or in part or use for
+tendering or manufacturing purposes is prohibited except under an agreement with or with the written consent of
+Frazer-Nash Consultancy Limited and then only on the condition that this notice is included in any such reproduction.
+
+DISCLAIMER
+This document (including any annexes, appendices and associated computer files) is issued in confidence solely for the
+purpose for which it is supplied. Frazer-Nash Consultancy Limited accepts no liability for loss or damage suffered by
+any party resulting from use of this document, other than as provided for by the contract under which this document
+has been produced.
+
+Originating Office: FRAZER-NASH CONSULTANCY LIMITED
+Hill Park South, KBR Campus, Springfield Drive, Leatherhead, Surrey, KT22 7LH
+Tel: +44 (0)1306 885050
+
+
+
+
+                                                                                                          Page 2 of 96
+                                                         PUBLIC
+024108                                                      PUBLIC
+56718R
+Issue 3.0
+
+
+
+Executive Summary
+The Department for Transport (DfT) future of flight policy team and Government Office for Science (GO-Science)
+commissioned Frazer-Nash Consultancy to create a series of scenarios which can be used to model alternative future
+developments in the UK future flight market. These scenarios quantify the potential impact of future flight technologies
+on the UK macroeconomy, the environment, businesses and passengers. The outputs of this report are designed to help
+inform policy development and present the feasible bounds of impact of the future flight sector in the UK.
+
+Technologies such as uncrewed air systems (UAS) and advanced air mobility (AAM) will play a key role in defining the
+future of flight. Given the relative infancy of these technologies and uncertainty surrounding user uptake and future
+developments there is a requirement for accelerated policy development to help guide the industry. This requires
+detailed understanding of the drivers and barriers that will affect AAM and UAS adoption in the UK. These include
+regulation, the wider UK and global economic situation, social acceptance and technological advancement.
+
+This report concludes that future growth in these markets relies heavily on the public perceptions of the new
+technologies developed, the speed of technological readiness and the relative strength of market development in the
+UK compared to global UAS and AAM markets. Therefore, this report recommends that policy and regulation in future
+flight focuses on facilitating the growth of the manufacturing base, developing key manufacturing and operational skills,
+enabling early use of the technologies and stronger public relations.
+
+Approach
+The approach to developing future scenarios included six-stages, incorporating guidance from the HM Treasury Green
+Book, transport appraisal guidance (TAG) and the GO-Science Futures Toolkit. 1 The stages were:
+1. Horizon scan: A review of existing evidence to analyse strategic, technological and economic trends in the UAS and
+   AAM markets. The data gathered through the horizon scan was used to define a set of quantitative scenarios.
+
+2. Market driver and barrier mapping: Identification of the political, economic, social, technological, legal and
+   environmental (PESTLE) factors likely to contribute to changes in UAS and AAM adoption.
+
+3. Axes of uncertainty analysis: The definition of diametrically opposed states for the key market drivers and barriers,
+   providing a binary framework to build potential scenarios.
+
+4. SWOT analysis: A strengths, weaknesses, opportunities and threats (SWOT) assessment providing the context
+   required to down select the feasible types of scenarios.
+
+5. Scenarios development: The building of the selected scenarios and their market characteristics to create evidenced
+   input parameters for the economic model.
+
+6. Economic modelling: Quantification of each scenario in terms of economic (market activity and contribution to the
+   economy) and environmental impact using the data and trends identified in the horizon scan.
+
+The analytical process incorporated the review of open-source documentation and outputs from stakeholder
+workshops. The stakeholder workshops included representatives from industry, academia and government, and
+informed stages two to four of the approach, known as the futures analysis. This provided additional evidence to
+validate the scenario development and economic model design.
+
+
+
+
+1The Green Book (2022) - GOV.UK (www.gov.uk); Transport analysis guidance - GOV.UK; Futures toolkit for policymakers and analysts
+
+- GOV.UK (www.gov.uk)
+
+
+                                                                                                                   Page 3 of 96
+                                                            PUBLIC
+024108                                                     PUBLIC
+56718R
+Issue 3.0
+
+
+Key Findings
+Future of flight scenarios
+This study developed four quantitative scenarios that each describe a potential future UK market for UAS and AAM from
+2025 to 2050.
+
+Scenario 1: Low sector growth: A lack of collective strategy and ambition between UK industry and government
+results in low growth in the domestic future flight sector. The global UAS and AAM market is highly competitive as other
+countries, and international regulators compete to attract future flight manufacturers. The UK has been left behind by
+the global markets. This scenario represents the worst-case scenario and the lower limit of the potential UK market size.
+Scenario 2: Acceptance by business, but not by the general public: The public has a negative view of the sector due to
+technology demonstration setbacks and privacy concerns. However certain businesses experience benefits from
+efficient UAS services, providing cost reductions to operations. This results in regulation becoming tailored towards
+industrial UAS operations such as infrastructure inspections.
+
+Scenario 3: Technology breakthrough in the AAM market in the UK: A technological breakthrough in the UK in batteries
+shortly after entry into service, increases the availability of AAM travel and reduces costs of travel for passengers.
+However, the adoption of beyond visual line of sight (BVLOS) and autonomous UAS is hindered with delayed regulation
+and entry into service due to the general public’s privacy concerns.
+Scenario 4: High sector growth: A collective strategy and ambition between industry and government results in high
+growth in the domestic future flight sector. There are no major blockers by regulators or the general public. This scenario
+represents the best-case scenario and the upper limit of the potential UK market size.
+
+These scenarios capture a range of market drivers and barriers, which were devised during a workshop with
+government, industry and academia stakeholders. The drivers and barriers were transformed into market elements
+which have been used to define an economic model quantifying the impact of future flight in the UK. The headline
+market elements are market activity, trade and the environment. Figure 1 shows the magnitude for each market
+element across the scenarios.
+                                                          Market activity
+
+
+
+
+                            Environment                                                   Trade
+                                          Scenario 1 - Low sector growth
+                                          Scenario 2 - Acceptance by business but not by passengers
+                                          Scenario 3 - Technology breakthrough in AAM in the UK
+                                          Scenario 4 - High sector growth
+
+                             Figure 1: Magnitude of the market elements for each scenario.
+
+
+
+
+                                                                                                              Page 4 of 96
+                                                           PUBLIC
+  024108                                                          PUBLIC
+  56718R
+  Issue 3.0
+
+
+  Potential market size
+  The results show that the combined UAS and AAM markets could generate up to £5.7 billion in annual revenue in 2050
+  (high sector growth scenario), equivalent to approximately 19% of the £30 billion in annual revenue generated by the
+  UK aerospace sector in 2023. 2
+
+  The estimated annual revenues of the UK UAS and AAM markets from 2025 to 2050, are shown in Figure 2 and Figure
+  3, all figures in the executive summary relate to the impact under current economic growth trends. Cumulative UAS
+  revenue is estimated to be between £20.3 billion and £66.2 billion across this time period. The results show that there
+  will be high UAS sector revenue growth under scenarios 2 and 4, and low revenue growth under scenarios 1 and 3. The
+  AAM market has substantially more variation between scenarios than the UAS market. In the AAM market the
+  cumulative revenue is as high as £5.7 billion in scenario 4, while for scenarios 1 and 2, it is just £300 million and £764
+  million respectively.
+
+
+                                    70,000
+                                                                                                                High sector
+                                                                                                                growth
+                                    60,000
+
+
+                                    50,000                                                                      Acceptance by
+
+
+
+
+   Cumulative revenue, £ millions
+                                                                                                                businesses but not
+                                                                                                                by passengers
+                                    40,000
+                                                                                                                 Technology
+                                                                                                                 breakthrough in
+                                    30,000                                                                       AAM
+
+
+
+                                    20,000                                                                      Low sector growth
+
+
+
+                                    10,000
+
+
+                                        0
+                                             2025   2030   2035            2040                 2045     2050
+
+
+
+
+Figure 2: The progression of cumulative revenue for the UAS market under each scenario. Cumulative UAS revenue ranges from
+                                                 £20.3 billion to £66.2 billion
+
+  Reflecting on the key differences in the assumed speed of technological readiness and the relative strength of market
+  development in the UK compared to global markets, the results from scenarios 1: Low sector growth and 4: High sector
+  growth represent the upper and lower bounds of the estimated potential market size by 2050.
+
+  The differences in potential market growth estimated for scenarios 2 and 3 reflect the nuances of varying levels of public
+  support for the new technologies. These scenarios highlight the importance of public perceptions in developing both
+  the markets and therefore indicates that policies and regulation should target facilitating positive public perceptions as
+  a key priority.
+
+
+
+  2 UK aerospace sector remains healthy in the first half of 2024, says ADS Group - ADS Group
+
+
+
+
+                                                                                                                 Page 5 of 96
+                                                                  PUBLIC
+024108                                                                                PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+                                     6,000                                                                                                 High sector
+                                                                                                                                           growth
+
+
+
+
+    Cumulative revenue, £ millions
+                                     5,000
+
+                                     4,000
+                                                                                                                                         Technology
+                                     3,000                                                                                               breakthrough in
+                                                                                                                                         AAM
+                                     2,000
+                                                                                                                                         Acceptance by
+                                                                                                                                         businesses but not by
+                                     1,000
+                                                                                                                                         passengers
+                                                                                                                                         Low sector growth
+                                        0
+                                             2025            2030              2035               2040           2045               2050
+
+
+
+
+   Figure 3: The progression of cumulative revenue for the AAM market under each scenario. This includes revenue
+from ticket sales, vehicle sales, and vertiport expenditure. Cumulative AAM revenues range from £300 million to £5.7
+                                                         billion
+
+
+Social and economic impact by 2050
+UAS and AAM are estimated to contibute £103 billion to the UK economy by 2050 in the high sector growth scenario.
+This includes the direct impact of AAM and UAS through manufacturing and commercial revenues, as well as the indirect
+and induced impact across the supply chain.
+
+Figure 4 shows the estimations of the accumulated direct, indirect and induced gross value added (GVA) of UAS and
+AAM markets by 2050 under each scenario. The cumulative GVA generated by UAS and AAM adoption ranges from £24
+billion in scenario 1 to £103.3 billion in scenario 4, or £1.5 billion to £8.3 billion annually by 2050. This estimated impact
+represents the gross contribution to the UK economy.
+                                     110,000
+                                                                                                                             High sector growth
+                                     100,000
+                                      90,000
+                                      80,000
+                                                                                                                             Acceptance by business
+
+
+
+    GVA, £ millions
+                                      70,000
+                                                                                                                             but not by passengers
+                                      60,000
+                                      50,000                                                                                 Technology breakthrough
+                                      40,000                                                                                 in the UK AAM market
+
+                                      30,000
+                                                                                                                                Low sector growth
+                                      20,000
+                                      10,000
+                                             0
+                                                 2025        2030           2035           2040           2045           2050
+
+
+                                                        Figure 4: Accumulated gross value added for all scenarios by 2050.
+
+
+                                                                                                                                           Page 6 of 96
+                                                                                      PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+Compared to traditional vehicle types, UAS and AAM use leads to a reduction in greenhouse gas emissions. The social
+benefits produced by this reduction is estimated to range from £10.2 million in scenario 1 to almost £124.3 million in
+scenario 4.
+
+The results of this study provide insight into the drivers and barriers that cause the variation in the potential growth of
+the UAS and AAM markets. Using the developed scenarios, this report shows that future growth in these markets relies
+heavily on the public perceptions of the new technologies developed, the speed of technological readiness and the
+relative strength of UK market compared to global UAS and AAM markets. Therefore, this report recommends that
+policy and regulation in this area focuses on:
+
+ enabling early use of the technologies, and
+
+ public relations to support end user use,
+
+ development of associated manufacturing and UAS operational skills,
+
+ facilitating the growth of the required manufacturing base.
+
+
+
+
+                                                                                                              Page 7 of 96
+                                                         PUBLIC
+024108                                                                           PUBLIC
+56718R
+Issue 3.0
+
+
+
+Contents
+Executive Summary ................................................................................................................................................. 3
+
+1         Introduction ................................................................................................................................................ 11
+
+2         Methodology .............................................................................................................................................. 13
+
+3         Scenario development ................................................................................................................................ 18
+
+4         Economic modelling development ............................................................................................................... 33
+
+5         Scenario-based economic analysis ............................................................................................................... 47
+
+6         Conclusions ................................................................................................................................................. 60
+
+Glossary ................................................................................................................................................................ 62
+
+ANNEX A - FUTURES WORKSHOP OUTPUTS ............................................................................................................ 63
+
+ANNEX B - SCENARIO NARRATIVES......................................................................................................................... 73
+
+ANNEX C - ECONOMIC MODEL LOGS ...................................................................................................................... 86
+
+
+Tables
+Table 1: Market drivers and barriers categories............................................................................................................... 19
+Table 2: Scenario use cases .............................................................................................................................................. 23
+Table 3: Overview of MDABs and model inputs ............................................................................................................... 27
+Table 4: Definition of UAS industry life cycle.................................................................................................................... 36
+Table 5: AAM industry lifecycle ........................................................................................................................................ 39
+Table 6: Split of market revenue by UK industry. ............................................................................................................. 43
+Table 7: Glossary of key terms .......................................................................................................................................... 62
+Table 8: Driver and barrier PESTLE analysis ...................................................................................................................... 65
+Table 9: SWOT analysis ..................................................................................................................................................... 72
+Table 10: Uncertainties relating to scenario 1. ................................................................................................................. 74
+Table 11: Uncertainties relating to scenario 2. ................................................................................................................. 77
+Table 12: Uncertainties related to scenario 3................................................................................................................... 80
+Table 13: Uncertainties included in the high UK supply-side growth scenario 4. ............................................................ 83
+Table 14: Economic model uncertainty log ...................................................................................................................... 87
+Table 15: Economic model assumptions log..................................................................................................................... 89
+Table 16: Economic model datasets log ........................................................................................................................... 91
+
+
+Figures
+Figure 1: Magnitude of the market elements for each scenario. ....................................................................................... 4
+
+
+                                                                                                                                                             Page 8 of 96
+                                                                                 PUBLIC
+024108                                                                                  PUBLIC
+56718R
+Issue 3.0
+
+
+Figure 2: The progression of cumulative revenue for the UAS market under each scenario. Cumulative UAS revenue
+ranges from £20.3 billion to £66.2 billion ........................................................................................................................... 5
+Figure 3: The progression of cumulative revenue for the AAM market under each scenario. This includes revenue from
+ticket sales, vehicle sales, and vertiport expenditure. Cumulative AAM revenues range from £300 million to £5.7 billion
+............................................................................................................................................................................................ 6
+Figure 4: Accumulated gross value added for all scenarios by 2050. ................................................................................. 6
+Figure 5: The approach integrates the GO-Science Futures Toolkit in a six-step process. ............................................... 13
+Figure 6: The state of each market driver and barrier for each scenario. ........................................................................ 19
+Figure 7 - Overview of the Future Flight Economic model ............................................................................................... 34
+Figure 8: Annual demand growth for UAS ........................................................................................................................ 36
+Figure 9: AAM annual demand growth............................................................................................................................. 40
+Figure 10: Cumulative UAS market revenues ................................................................................................................... 47
+Figure 11: Cumulative revenues of the AAM market ....................................................................................................... 47
+Figure 12: Annual UAS revenues ...................................................................................................................................... 48
+Figure 13: Annual AAM revenues ..................................................................................................................................... 49
+Figure 14: Cumulative GVA contribution of the UAS and AAM markets .......................................................................... 49
+Figure 15: Annual GVA contribution of UAS and AAM markets ....................................................................................... 50
+Figure 16: Cumulative employment in the UAS and AAM markets .................................................................................. 50
+Figure 17: Annual employment in the UAS and AAM markets......................................................................................... 51
+Figure 18: The cumulative environmental impact from reducing emission by using AAM and UAS across scenarios. ... 51
+Figure 19: Cumulative UAS revenue in scenario 1 (low sector growth) ........................................................................... 52
+Figure 20: Cumulative AAM revenue in scenario 1 (low sector growth) .......................................................................... 52
+Figure 21: Cumulative GVA contribution in scenario 1 (low sector growth) ................................................................... 53
+Figure 22: Cumulative job-years in scenario 1 (low sector growth) ................................................................................. 53
+Figure 23: Cumulative UAS revenues for scenario 2 (acceptance by business but not general public) ........................... 54
+Figure 24: Cumulative UAS revenues for scenario 2 (acceptance by business but not general public) ........................... 54
+Figure 25: Cumulative GVA contribution for scenario 2 (acceptance by business but not general public) ..................... 55
+Figure 26: Cumulative job-years for scenario 2 (acceptance by business but not general public)................................... 55
+Figure 27: Cumulative revenue for the UAS market in scenario 3 (technology breakthrough in AAM)........................... 56
+Figure 28: Cumulative revenues for the AAM market in scenario 3 (technology breakthrough in AAM)........................ 56
+Figure 29: Cumulative GVA contribution in scenario 3 (technology breakthrough in AAM)............................................ 57
+Figure 30 : Cumulative job years in scenario 3 (technology breakthrough in AAM) ........................................................ 57
+Figure 31: Cumulative UAS revenues for scenario 4 (high sector growth) ....................................................................... 58
+Figure 32: Cumulative AAM revenues for scenario 4 (high sector growth)...................................................................... 58
+Figure 33: Cumulative GVA contribution for scenario 4 (high sector growth) ................................................................. 59
+Figure 34: Cumulative job years for scenario 4 (high sector growth) ............................................................................... 59
+Figure 35: Futures workshop activities. ............................................................................................................................ 64
+Figure 36: PESTLE outputs for workshop group 1............................................................................................................. 69
+Figure 37: PESTLE outputs for workshop group 2............................................................................................................. 70
+Figure 38: PESTLE outputs for workshop group 3............................................................................................................. 71
+
+
+                                                                                                                                                                          Page 9 of 96
+                                                                                        PUBLIC
+024108                                                                     PUBLIC
+56718R
+Issue 3.0
+
+
+Figure 39: Qualitative assessment for scenario 1. ............................................................................................................ 76
+Figure 40: Qualitative assessment for scenario 2. ............................................................................................................ 79
+Figure 41: Qualitative assessment for scenario 3. ............................................................................................................ 82
+Figure 42: Qualitative assessment for scenario 4. ............................................................................................................ 85
+
+
+
+
+                                                                                                                                              Page 10 of 96
+                                                                           PUBLIC
+024108                                                            PUBLIC
+56718R
+Issue 3.0
+
+
+
+1 Introduction
+The Department for Transport (DfT) future of flight policy team and Government Office for Science (GO-Science) futures
+team have commissioned Frazer-Nash Consultancy (Frazer-Nash) to create a series of scenarios which can be used to
+model future developments in the UK future flight market.
+
+The UK government has set out how it intends to embrace innovation for a sustainable future, including new aircraft
+vehicles such as drones and electrical vertical take-off and landing aircraft (eVTOLs). 3 A Future of Flight Action Plan was
+developed with a vision that includes enabling the introduction and scaled adoption of the new aircraft. A clearly defined
+view of how the uncrewed air systems (UAS) and advanced air mobility (AAM) sectors might develop in the future is
+needed to ensure future of flight policy, regulation and public and private investment activities are well informed. This
+will help to ensure policy decisions are better suited to a range of plausible future scenarios in an emerging and
+uncertain policy area.
+
+The aim of this project is to produce a set of future of flight scenarios, covering potential future states of the UK electric
+UAS and AAM sectors, and quantifying the economic and environmental impact these technologies will have. The
+project makes explicit assumptions about key drivers and barriers in these scenarios and explores the UK’s strengths,
+weaknesses, opportunities and threats to identify gaps and competitive advantages to the global markets.
+
+The purpose of this report is to summarise the futures analysis process and explain how this has been used to build
+these scenarios for economic modelling as well as adding to the existing future of flight evidence base. This report
+combines the existing evidence surrounding UAS and AAM sectors with stakeholder insight. These scenarios are first
+described qualitatively and then mapped on to a range of quantitative market characteristic to allow the impact on the
+UK economy and environment to be estimated.
+
+This study focuses on the potential UK market, meaning that the global impact is not explicitly estimated. However, the
+global market context was used as a key driver to produce explanations of how UK-based AAM and UAS firms may react
+within different future global contexts. The forecast period in this study runs from 2024 until 2050 to align with DfT
+aviation forecasts and UK Government net zero targets.
+
+1.1 Electric uncrewed air systems (UAS) and electric advanced air mobility (AAM)
+    sectors
+We are accelerating towards significant potential changes in the aviation sector where technologies such as UAS and
+AAM could play a key role in delivering operational efficiency, national security and industrial resilience across the globe.
+This study focuses on the future of UAS and AAM sectors, defined as follows:
+
+Advanced air mobility (AAM) is the next generation of air transport systems intended for urban air mobility (UAM) and
+regional air mobility (RAM) solutions. This study considers small, electrically powered piloted and autonomous AAM
+aircraft (up to 20 passengers).
+
+Uncrewed air systems (UAS) are aircraft, and their associated elements, which are operated with no pilot on board. 4
+For this work, UAS platforms will include electrically powered, remotely piloted and autonomous drones.
+
+Sustainable aviation fuels (SAF) and hydrogen technologies were not in scope for this study. 5 In addition, the UAS
+estimates are solely for commercial UAS applications and not the leisure market. This is because the leisure market is
+close to maturity and will likely not experience the same levels of growth as the commercial market. In addition, there
+is a higher degree of uncertainty surrounding commercial use cases and future commercial UAS platforms and
+operations. Therefore, a scenario based approach must focus on the commercial market due to higher levels of
+uncertainty than the leisure drone market.
+
+
+
+
+3
+    Department for Transport. (2022). Flightpath to the Future.
+4 British Standards Institute. (2023). BSI Future Flight Systems – Vocabulary August 2023 Version 1
+5 Department for Transport. (2022). Jet Zero Modelling Framework.
+024108                                                        PUBLIC
+56718R
+Issue 3.0
+
+
+Evidence from the horizon scanning activities was used to bound a series of use cases to inform the likely applications
+of AAM and UAS vehicles in this study. This approach, advocated for by the civil aviation authority (CAA) 6 accounted for
+the different applications of AAM and UAS and allowed for variation in vehicle type within each scenario, capturing
+uncertainties surrounding future operations. This study focuses on the following use cases:
+
+ Regional air mobility (RAM): AAM – Moving passengers between cities and regions (journeys over 100km). 7
+ Urban air mobility (UAM): AAM – Transit within cities (journeys between 5km and 100km). 8
+ Last mile delivery: UAS – Delivery of parcels to their destination.
+ Commercial site operations: UAS – Infrastructure inspection over large distances or structures.
+ Emergency services immediate response: UAS – Support to emergency services.
+
+1.2 Contribution to the existing evidence on the future of UAS and AAM sectors
+There is significant variation in the existing evidence on the future size of the UAS market. Whilst high levels of
+uncertainty are a natural feature for forecasting over a medium- and long-term horizon, the uncertainties surrounding
+public perception, regulation and incentives for business investment are particularly acute in the fledgling UAS and
+nascent AAM markets. Previous work states that the growth in the UK UAS market is estimated to contribute up to £45
+billion to the UK economy by 2030, 9 and the socioeconomic impact of the UK AAM market could be between £1 and £2
+billion annually by 2040. 10 In addition, further estimates suggest £704 million could be earned by AAM operators
+through fares in the UK. 11 Beyond UK markets, Brycetech indicates that AAM could see between £1 billion and £100
+billion in service revenue globally in 2040. 12
+
+Building on existing research, this project contributes to the UAS and AAM sectors evidence base by explicitly
+considering AAM and UAS use cases within the same analysis and providing a range of estimates for the potential future
+market size driven by a series of plausible scenarios. This work considers the economic and environmental impacts of
+AAM and UAS in the UK, whilst also considering how changes in public acceptance, regulatory readiness and technical
+improvements influences the potential market activity for these technologies.
+
+1.3 Report structure
+The remainder of this report is structured as follows:
+
+ Section 2: Describes the methodological approach.
+ Section 3: Details the scenario development leading to the creation of four qualitative scenarios and a market
+  characteristics framework.
+ Section 4: Using the market characteristics, this section describes the development of economic modelling to
+  define a set of quantitative scenarios.
+ Section 5: Presents the estimates for UAS and AAM market size and impact on the UK economy and environment
+  by scenario.
+ Section 6: Conclusions and recommendations.
+
+
+
+
+6 Civil Aviation Authority. (2021). Advanced Air Mobility: Taking a use case approach to develop regulation.
+7
+  BryceTech. (2023). Advanced Air Mobility.
+8
+  BryceTech. (2023). Advanced Air Mobility.
+9
+  PWC. (2024). Skies without limits v2.0.
+10
+   PWC. (2023). Advanced Air Mobility – UK Economic Impact.
+11
+     IUK-02112022-Advanced-Air-Mobility-Demand-Assessment-Report.pdf (ukri.org)
+12
+     BryceTech. (2023). Advanced Air Mobility.
+024108                                                                                PUBLIC
+56718R
+Issue 3.0
+
+
+
+2 Methodology
+This study created a series of plausible scenarios of the future of flight ecosystem and evaluated their economic impact on the UK. It followed a six-step analytical process based on
+the GO-Science futures toolkit and transport appraisal guidance (TAG), as summarised in Figure 5.
+
+
+
+
+                                               Figure 5: The approach integrates the GO-Science Futures Toolkit in a six-step process.
+
+
+
+
+                                                                                                                                                                        Page 13 of 96
+                                                                                      PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+The approach followed the scenario creation framework laid out in the GO-Science Futures Toolkit pathway seven; a
+best practice approach to identify future opportunities and threats and prioritise the actions that must be taken to
+develop a policy area. 13 Pathway seven was well suited to the future flight market due to the high levels of uncertainty
+and the wide variety of potential use cases. The pathway also aligned with the goals of this study as it is often used to
+inform policymakers who can take actions to minimise threats and maximise opportunities.
+
+The following sections describe the methodology used for scenario development and economic modelling.
+
+2.1 Qualitative scenario development
+The scenarios and use cases were discussed at a high-level and in detail to capture industry context, trends and likely
+developments by 2050. The development of the qualitative scenarios followed the GO-Science Futures Toolkit process:
+
+1. Identification of the market drivers and barriers (MDABs).
+2. Definitions of the critical uncertainties for a policy area or market (Axes of uncertainty).
+3. Strengths, weaknesses, opportunities and threats (SWOT) analysis.
+
+Each stage of this process was created with key stakeholders and considered the perspectives of government, academia
+and industry. The result was a narrative description of each scenario, describing the market state in 2050.
+
+2.1.1 Mapping market drivers and barriers
+A PESTLE (political, economic, social, technological, legal and environmental) analysis identified the factors that are
+likely to be the most influential in driving or preventing change in future AAM and UAS markets. This exercise explored
+the perspectives of government, academia and industry to capture a wide range of factors. Throughout the process, the
+following definitions were adopted for drivers and barriers:
+
+ Driver: A factor that can accelerate the adoption of AAM and UAS in the UK.
+ Barrier: A factor that can hinder the adoption of AAM and UAS in the UK.
+
+Stakeholder responses were collated, combined and refined to generate a distinct set of market drivers and barriers
+(MDABs). Annex A reports all the identified MDABs that were mapped by stakeholders on an importance-uncertainty
+matrix, allowing the most relevant MDABs to be identified. The most relevant MDABs were classified as both highly
+important and highly uncertain; these MDABs were explored further through the axes of uncertainty.
+
+
+2.1.2 Axes of uncertainty
+Axes of uncertainty is a tool that uses the MDABs to define the critical uncertainties for a policy area or market. In this
+study, the tool was used to identify the key uncertainties behind the MDABs and define the realistic end states of those
+uncertainties. Each uncertainty was presented on an axis between two completely opposed states.
+
+For example, a key market driver identified in this study was the level of public acceptance to UAS/AAM. Two opposed
+states were identified to bound the uncertainty behind this market driver:
+
+ The extreme negative end state in 2050: Active public opposition to UAS/AAM.
+ The extreme positive end state in 2050: Everyone understands the benefits and accepts the UAS/AAM systems.
+
+An initial filter was applied to identify the combinations of MDABs (potential scenarios) that were:
+
+ Logical (no contradictions), and
+ Interesting and relevant (as identified in the horizon scanning activity and workshop).
+The most interesting, logical and relevant MDAB combinations were taken forward.
+
+
+
+13
+     Futures toolkit for policymakers and analysts - GOV.UK
+                                                                                                            Page 14 of 96
+                                                         PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+2.1.3 SWOT analysis
+The strengths, weaknesses, opportunities and threats (SWOT) analysis introduced the context from industry, to
+undertake further refinement of the draft scenarios. The analysis drew on the expertise of workshop participants to
+understand the future AAM and UAS ecosystem in detail. This provided the evidence to fully develop the surrounding
+narrative for the scenarios.
+
+The SWOT analysis focused on industry, supply chain, regulation and government policy. The outputs were used to
+assess the extent to which potential scenarios reflected a plausible set of future outcomes. The SWOT analysis served
+as a final filter to down select scenarios, enabling four high-level scenarios to be defined.
+
+2.2 Quantitative scenarios development
+This stage of the scenario development process defined the quantitative parameters that describe the size, shape and
+success of future UK AAM or UAS markets. The qualitative scenarios used the MDABs to develop a set of market
+characteristics which describe the shape and size of market activity, including parameters such as demand growth,
+prices, and imports. These formed the framework for the quantitative scenarios by the below process:
+
+ Horizon scan of existing forecasts, timelines and developments.
+ Identification of how the MDABs mapped to each scenario.
+ Quantification of market characteristics based on current or forecasted figures for the future AAM and UAS markets.
+  The values assigned to each market characteristic were informed by horizon scan and the qualitative scenarios.
+
+The result was a set of quantitative market characteristic values that described the qualitative narrative for each
+scenario. The values were developed during the horizon scan and refined throughout scenario development. These
+values served as inputs into the economic model.
+
+2.2.1 Horizon scanning
+To develop a set of comprehensive future flight scenarios, it was important to understand existing forecasts, timelines
+and developments for AAM and UAS. A future flight sector horizon scanning activity was undertaken, a range of open-
+source documentation was reviewed to capture key parameters, assumptions, uncertainties and use cases within the
+sector. Each data type is described below:
+
+ Parameter: A numeric or measurable value that can define a system (e.g. number of UAS by 2050). These parameters
+  were used to quantify the scenarios.
+ Assumption: A statement which is accepted as true to help define a system. These assumptions supported the
+  mathematical interactions within the model.
+ Uncertainty: A statement that implies more than one outcome is possible (e.g. future GDP growth). The key
+  uncertainties were investigated through the futures workshop to identify how these could vary across scenarios.
+ Use case: An application of a technology that meets the needs of an end user. The use cases were used to bound
+  the scope of the study.
+
+The horizon scan focused on data extraction beyond present-day activities. Specifically, the analysis explored medium-
+and long-term futures. This helped bound the study and provided alignment with horizons two and three from the GO-
+Science futures toolkit. 14
+
+Horizon two focused on evaluating existing market trends and strategies to help inform and adapt future policy in
+anticipation of the sector’s future needs. Horizon three aimed to understand the drivers for change and how these could
+affect future opportunities and threats. For the purposes of this activity, the medium-term was defined as 2035+, whilst
+the long-term was defined as 2050+.
+
+
+
+
+14
+     Futures toolkit for policymakers and analysts - GOV.UK
+                                                                                                          Page 15 of 96
+                                                         PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+The parameters gathered during the horizon scan were used to quantify the market characteristics, explained in
+upcoming section. These were varied across scenarios to translate the qualitative work into the quantitative model.
+
+2.2.2 Market characteristics
+To construct a realistic set of quantitative scenarios, evidence from the horizon scan was used to develop a framework
+of market characteristics and associated likely values. The framework described the factors that influence a future
+market size, shape and success by considering:
+
+ Technological advancements and development in services offered,
+ Costs of new technology,
+ Demand growth and uptake of the new services,
+ Consumer sentiment towards the new technologies,
+ Strength of global UAS and AAM markets, and
+ Strength of the wider UK economy.
+
+The detailed framework, discussed further in section 4, was populated with likely values for the initial (current) state of
+the market and values for the changes over time until 2050. These values were derived from mapping scenario MDABs
+(e.g. attitudes towards AAM) to market characteristics (e.g. demand for AAM products) as follows:
+
+1. Identification of the MDABs with the most influence on market characteristics. These MDABs were considered in
+   more detail, drawing on evidence from the SWOT analysis and stakeholder workshop.
+2. Construction of the future UK context, global context, UK AAM market and UK UAS market for each scenario from
+   the most relevant MDABs. This provided the evidence required to define and assess market characteristics for each
+   scenario. This process also enabled further development of each use case, allowing the relative market growth rates
+   of these use cases to be specified.
+3. Assessment of market characteristics for each scenario, on a scale from very low to very high.
+4. Quantification of the market characteristics based on current or forecasted figures for the future AAM and UAS
+   markets. The qualitative assessment impacted the quantitative value assigned to each market characteristic; for
+   example, if a characteristic was assigned a score of one (very low), then its value would be significantly below the
+   central forecast.
+
+In each case, values used are considered the most likely to occur in each scenario and are evidenced by existing research
+and/ or derived from the judgement of external stakeholders. The full set of values is presented in section 3.4.
+
+2.3 Economic modelling
+A bespoke economic model was developed to quantify the impact of each future flight scenario on the UK economy.
+The assumptions were defined by the market characteristic values and the workshop outputs, as set out in the previous
+section. The model was composed of multiple sub-models, each sub-model contained a set of market characteristics (as
+well as other inputs) for AAM and UAS. The function of each sub-model is as follows:
+
+ UAS users model: To forecast UAS users and their demand until 2050. The model analysed CAA drone and model
+  aircraft registration and education scheme (DMARES) statistics for drone registrations by using an elasticity-based
+  economic model to calculate drone demand for each year to 2050. Demand growth depended on the scenario
+  specific assumptions relating to end user buy-in, and the diversity of use cases.
+
+ UAS market revenues model: To forecast UAS market revenue until 2050. This model used UAS platform and
+  infrastructure prices to estimate the revenue generated from UAS technology sales. This model also uses UAS
+  contractor prices to estimate the commercial revenue generated from the provision of UAS services.
+
+ AAM demand model: To estimate annual AAM demand for passenger journeys until 2050. Demand for AAM was
+  modelled through an industry lifecycle (S-curve) approach. Demand depended on how the ability of AAM to capture
+  part of the taxi market was influenced by social acceptance of AAM and physical infrastructure readiness.
+
+
+
+                                                                                                            Page 16 of 96
+                                                         PUBLIC
+024108                                                 PUBLIC
+56718R
+Issue 3.0
+
+
+ AAM supply model: To forecast the number of AAM vehicles and infrastructure required to meet the demand of
+  AAM services. AAM supply depends on the regulatory readiness for AAM vehicles, as well as the supply of skills
+  which will affect changes in AAM production costs over time.
+
+ Economic impact model: To estimate the direct, indirect and induced economic impact of the UAS and AAM
+  markets. This model used Office for National Statistics multiplier analysis to calculate impacts on gross value added
+  (GVA) and employment generated as a result of UAS and AAM market activities.
+
+ Environmental impact model: To calculate the impact of UAS and AAM adoption on greenhouse gas emissions. The
+  model used forecasted vehicle efficiency and usage rates alongside Department for Transport Analysis Guidance
+  (TAG) factors to monetise the environmental impact of UAS and AAM take-up.
+
+Section 4 provides the detailed methodology used for each sub-model.
+
+
+
+
+                                                                                                         Page 17 of 96
+                                                       PUBLIC
+024108                                                     PUBLIC
+56718R
+Issue 3.0
+
+
+
+3 Scenario development
+This study developed four scenarios for the UK future flight market. This section provides the results of the scenario
+development exercise to construct qualitative descriptions for each scenario and a set of market characteristics that are
+used to define the economic model in Section 4. The scenario development process was:
+
+ Define the scope of the future flight use cases.
+ Summarise the qualitative scenario developed from stakeholder engagement.
+ Follow the market characteristics framework used to develop the economic model.
+ Determine the applicable modelling assumptions, developed from the scenario-specific identified market drivers
+  and barriers.
+
+
+3.1 Future flight use cases
+The horizon scan identified a longlist of eighty use cases which were combined and internally down selected to five
+broad case studies to reflect those with the largest potential impact. The use cases served three purposes:
+
+1. To identify specific applications for AAM and UAS in a future market, and to illustrate how these use cases could be
+   affected by the four scenarios.
+2. To provide a sense-check for the economic modelling calculations; if use cases are expected to be plentiful and high-
+   value, then modelling results should reflect this.
+3. To bound the scope of the scenarios as many of the impacts will be use case specific.
+
+The five case studies that were identified are:
+
+ Regional air mobility (RAM): AAM – Moving passengers between different cities and regions in the 100-1000 km
+  range. This includes electric vertical, short, and conventional take-off and landing (eVTOL/ eSTOL/ eCTOL). These
+  aircraft would use existing airport/airfield infrastructure; however, these sites would require significant investment
+  to enable the charging of electric aircraft.
+
+ Urban air mobility (UAM): AAM – Transit within cities, using eVTOLs, on journeys of less than 100km. The
+  development of purpose-built urban vertiports will be necessary to enable these operations. The first examples in
+  service of this use case are expected by 2026. 15 The two AAM use cases cover the entirety of the potential AAM
+  market as defined by the British Standards Institute.
+
+ Last mile delivery: UAS – Delivery of parcels to their destination. This could range from small UAS vehicles delivering
+  parcels directly to houses and shops inside cities, with delivery times as short as three minutes, to large UAS vehicles
+  delivering large 20kg parcels over a significant distance, such as medical supplies to hospitals.
+
+ Commercial site operations: UAS – UAS performing infrastructure inspection over large distances or structures
+  where beyond visual line of sight (BVLOS) or autonomous operations are required. This has many potential
+  applications such as surveying a water network to prevent leaks, or monitoring emissions in the oil and gas industry.
+
+ Emergency services immediate response: UAS – UAS operations to support emergency services. This consists of
+  long-range, high endurance systems being used to survey a large area to locate lost and potentially injured
+  individuals.
+
+
+
+
+15
+     Future of Flight Industry group. (2024). UK Future of Flight Action Plan
+                                                                                                            Page 18 of 96
+                                                           PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+3.2 Market drivers and barriers
+A workshop with government, industry and academia identified thirteen MDABs (Table 1) that are likely to have the
+largest influence on how the future flight market evolves. Collectively, they define the ways in which scenarios may vary
+and they integrate industry context to explain the plausible variations within the future flight market.
+
+                                     Table 1: Market drivers and barriers categories
+
+  Internal factors - Actions related to the activity of end users, general public, and      External economy - global
+                                  regulators in the UK.                                      and nationwide factors
+   End user buy-in        Future airspace        Diversity of use       Regulatory          State of the UK economy
+                           management                 cases             timeliness
+ Local planning laws       Public/social           Proactive           EV charging                 Global stability
+                           acceptance             regulation            readiness
+ Long term research        Political will        Future skills
+  and development
+
+
+The workshop also featured an axes of uncertainty exercise which involved assessing the extreme end states of each
+MDAB. These end states were used to bound the scenarios. For each scenario, an MDAB was either in the positive or
+negative state. The external economy assumptions were not varied across scenarios due to being external to the UK
+future flight sector, instead macroeconomic parameters have been used as sensitivity analysis for each scenario. Figure
+6 provides the MDAB states for each scenario.
+
+                        Figure 6: The state of each market driver and barrier for each scenario.
+
+
+
+
+                                                                                                            Page 19 of 96
+                                                         PUBLIC
+024108      PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+                     Page 20 of 96
+            PUBLIC
+024108      PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+                     Page 21 of 96
+            PUBLIC
+024108      PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+                     Page 22 of 96
+            PUBLIC
+ 024108                                                  PUBLIC
+ 56718R
+ Issue 3.0
+
+
+
+
+ 3.2.1 Scenarios per use case breakdown
+ The extent of the roll-out of each use case varies by scenario as producers of AAM and UAS technology make dynamic
+ choices that reflect the opportunity presented in the scenario they are in. Table 2 presents the application of each use
+ case and its success under each scenario.
+
+                                               Table 2: Scenario use cases
+
+                         Scenario 1                   Scenario 2                  Scenario 3              Scenario 4
+                 Luxury private hire           Luxury private hire        Regular services which    Integrated into local
+Urban Air
+                 services.                     services.                  provide convenience       transport networks.
+Mobility
+                                                                          for passengers.
+                 Luxury private hire           Luxury private hire        Regular services          Connection and use
+Rural Air        services.                     services, regional cargo   connecting nearby         exist between all UK
+Mobility                                       and emergency service      cities.                   cities, including more
+                                               aircraft.                                            longer journeys.
+
+                 Transition from               Developed network of       Commonly used.            Large-scale use.
+Infrastructure   demonstration to              BVLOS corridors allow
+inspections      capability is very slow.      long range inspections
+                                               and maintenance.
+
+Emergency        Some services carried out     Applications limited to    Applications limited to   Large-scale use.
+support          by UAS, but these are         less built-up areas due    less built-up areas due
+services         limited.                      to privacy concerns.       to privacy concerns.
+
+                 There is no drone delivery    Limited to rural areas     Limited to rural areas    Last-mile deliveries
+Drone
+                 in this scenario due to       due to airspace            due to airspace           commonplace by
+delivery
+                 privacy concerns.             management policies.       management policies.      2030.
+
+
+
+ 3.3 Infrastructure for scalable UAS and AAM operations
+ Significant infrastructure investment will be required to scale UAS and AAM operations in an integrated airspace. This
+ includes BVLOS corridors, low level ground radar systems and digital infrastructure to accommodate unmanned traffic
+ management (UTM). Physical infrastructure such as vertiports and UAS docking stations are included in the estimated
+ of potential future revenues presented in this report, though costings for digital infrastructure are not included.
+ Assumptions surrounding digital infrastructure and airspace competition are varied across scenarios to act as qualitative
+ demand constraints. The scenario narratives presented in Annex B feature a description of the background
+ infrastructure for AAM and UAS.
+
+
+                                                                                                            Page 23 of 96
+                                                         PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+3.4 Outline of scenarios
+This study developed four scenarios for the UK future flight market. This section summarises each scenario, developed
+from the narrative that emerged during the workshop process. The result of the scenario development is a description
+of market characteristics that were used to build the economic model in Section 4. The scenarios are:
+
+Scenario 1: Low sector growth.
+Scenario 2: Acceptance by business, but not by passengers.
+Scenario 3: Technology breakthrough in the AAM market in the UK.
+Scenario 4: High sector growth.
+
+Sections 3.4.1 to 3.4.4 describe each scenario using extracts from the scenario narratives (presented in full in Annex B).
+
+3.4.1 Scenario 1 summary: Low sector growth
+Scenario 1 describes a lack of collective strategy and ambition between industry and government which results in low
+growth in the domestic future flight sector.
+
+    The UK context: The UK government does not have a strong ambition to promote future flight. Future flight
+     funding is dramatically reduced with funding being allocated to other sectors. In addition, regulators do not
+     proactively develop new regulation that supports UAS and AAM operations, instead they react to international
+     regulation changes at a slow pace.
+
+    The global context: The global UAS and AAM markets are highly competitive with technology developments
+     occurring at a faster pace than in the UK. Countries and regulators are competing to attract future flight
+     manufacturers. This leaves the UK highly dependent on imports to support its future flight sector.
+
+    The UK’s AAM market: There is limited investment in AAM infrastructure. The only successful public use case is
+     the movement of people between nearby major airports. Due to low levels of demand these services are expensive
+     and irregular, creating an unaffordable and inconvenient service for passengers. Limited investment and
+     unresponsive regulation forces AAM firms to leave the UK and set up business in countries with more favourable
+     environments.
+
+    The UK’s UAS market: There is some public procurement of drones by Government, though little work has been
+     done to establish a legal and regulatory framework for autonomy or reduce the public concerns around UAS.
+     Drones are not widely used for deliveries, whilst they are used for some infrequent site inspections. The UK is
+     heavily reliant on imported drones for the UAS activity that is occurring.
+
+3.4.2 Scenario 2 summary: Acceptance by business, but not by passengers
+In scenario 2, there exists a negative public view of the future flight sector due to setbacks in technology demonstrations.
+However, businesses do experience the benefits as efficient UAS services provide operational cost reductions. This
+results in regulation becoming tailored towards industrial operations.
+
+    The UK context: The sector experiences demand from large businesses and some public sector procurement.
+     Competition between businesses sparks an increase in demand for commercial UAS platforms. The public remain
+     sceptical of UAS and AAM, resulting in low demand for use cases such as passenger transport and UAS deliveries.
+
+    The global context: Across the world major businesses invest in UAS technologies and receive the benefit of
+     integrating these systems into their day-to-day operations. In some other countries a more optimistic view on AAM
+     prevails and they establish AAM for passenger use.
+
+    The UK’s AAM market: There is pessimism amongst the UK public for AAM. This translates to a limited number of
+     passengers being willing to travel on an eVTOL. As a result, there are limited AAM routes with only a couple of
+     scheduled passenger services in major cities and some logistics businesses make use of AAM for transporting cargo.
+     This results in UK AAM manufactures relocating to access larger markets.
+
+
+                                                                                                             Page 24 of 96
+                                                         PUBLIC
+024108                                                     PUBLIC
+56718R
+Issue 3.0
+
+
+    The UK’s UAS market: Industrial applications of UAS (e.g. site inspections, and emergency services support)
+     increase as drone operations are integrated to become standard practice. This is supported by regulatory
+     frameworks for BVLOS and autonomous drones. Despite this, last mile drone deliveries to consumers are limited
+     due to privacy concerns. In general drone use cases which have a greater degree of interaction with the general
+     public see slower demand growth than purely industrial applications.
+
+3.4.3 Scenario 3 summary: Technology breakthrough in the AAM market in the UK
+Scenario 3 is driven by a technological breakthrough in battery technology in the UK shortly after entry into service,
+increasing AAM availability and reducing costs. Whilst UAS is hindered with delayed regulation and entry into service
+due to public privacy concerns.
+
+ The UK context: The UK government’s appetite to future flight continues at its 2024 level, with the future flight
+  challenge being renewed to provide the same level of funding. The UK government and regulators are reactive to
+  public perceptions surrounding future flight. In this scenario the public are positive surrounding eVTOLs and AAM
+  but have some concerns over privacy relating to UAS.
+
+ The global context: Other countries do not experience the same technology breakthrough as the UK. To keep up
+  with the UK, other countries begin to import battery technology from the UK to support their own AAM sectors. The
+  global UAS sector continues to grow quickly with other countries regulating for different UAS capabilities earlier than
+  the UK. The public trust in UAS in much higher in other countries allowing for less regulatory and legal debate.
+
+ The UK’s AAM market: The UK AAM market experiences a step change following the breakthrough in battery
+  capabilities. Prior to the change passengers were willing to use AAM services but supply was constrained due to
+  charging times and eVTOL range. Following the technology breakthrough supply constraints are reduced and allow
+  for more regular flights over larger distances at a lower cost.
+
+ The UK’s UAS market: The public have some concerns over privacy relating to UAS use near their homes, though
+  they do not actively oppose UAS use. This results in steady demand growth through the period for both drone
+  deliveries and public sector drone use. Concerns over privacy delay the regulation and use of BVLOS UAS as the
+  public feel more comfortable when the UAS operator is nearby.
+
+3.4.4 Scenario 4 summary: High sector growth
+In scenario 4, there exists a collective strategy and ambition between industry and government, which results in high
+growth in the domestic future flight sector. There are no major blockers by regulators or the general public.
+
+   The UK context: The public and private sectors pursue ambitious growth strategies, making the UK a global leader
+    in the future flight sector. The UK’s leadership drives increased exports and industry growth, breaking down the
+    industry’s threats and barriers. The UK fully integrates AAM and UAS into the transport network. Regulators work
+    proactively with industry, and government acts as both a source of investment and a facilitator of private investment.
+
+   The global context: The global UAS and AAM market is highly competitive. Countries across the world are attempting
+    to build an attractive ecosystem in order to attract future flight organisations. Companies are willing to be mobile
+    and relocate to where the best combination of skill base, supply chain, and market exists to gain a competitive
+    advantage.
+
+   The UK’s AAM market: AAM has become an integrated part of the UK transport network. The physical and digital
+    infrastructure required for large scale AAM services has been developed, including vertiports and technology
+    enabling integrated air traffic management. Major cities have multiple vertiports to connect outer city areas to inner
+    city areas. It is also possible for passengers to travel between cities via eVTOL, as well as use eVTOLs to get to airports.
+
+   The UK’s UAS market: By 2050 there is a large-scale use of drones for a wide range of use cases. These include
+    inspections of national infrastructure, emergency services initial response, surveillance and search and rescue
+    operations. The national emergency response unit is supported by drone stations at multiple locations to improve
+    search and response times. For the public it is normal to see drones flying in an integrated airspace.
+
+
+                                                                                                                 Page 25 of 96
+                                                           PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+3.5 Market characteristics
+The market characteristics were designed to capture the size, shape and growth of future UK AAM or UAS markets.
+Whilst not an exhaustive list of influencing factors, these characteristics provide sufficient coverage of market activities
+to give reasonable estimates for the potential future market size and impact on the economy.
+
+The market characteristics included factors that varied within scenarios (i.e. the economic factors associated with
+different MDAB states) and those that were modelled explicitly. The groups of market characteristics were:
+
+ Market definition: The establishment of market segments to bound the market and create the initial conditions
+  within each scenario prior to modelling. This detailed how the use cases were defined in each scenario.
+
+ Market activity: The activity of future flight end users and regulators within the wider UK economy.
+
+ Trade: The import of AAM and UAS components to facilitate UK market activity which reflected the strength of the
+  global UAS and AAM markets relative to UK’s.
+
+ Environment: Environmental costs and benefits of UAS and AAM.
+
+Table 3 defines each market characteristic in detail, as well as how the MDABs map across to the market characteristics.
+Each market characteristic was assigned a qualitative rating for each scenario, which set the basis for differentiation
+between scenarios in the economic modelling.
+
+This table includes the model input values that are discussed in turn in Section 4. The next section describes how the
+qualitative ratings were used to inform the quantitative and scenario-specific differences in the modelling inputs.
+
+
+
+
+                                                                                                             Page 26 of 96
+                                                         PUBLIC
+024108                                                                                 PUBLIC
+56718R
+Issue 3.0
+
+
+                                                                     Table 3: Overview of MDABs and model inputs
+
+             MDAB                     Parameter                       Definition                                          Assessment of market definition by scenario
+ Market definition - This is used to create the initial conditions of the economic model.        Scenario 1                 Scenario 2              Scenario 3             Scenario 4
+ Diversity of use cases               Use case split      The split of the business UAS market         Very Low                      High                    Low                 Very high
+ - Scenarios with higher use                              between the use cases outlined in      Use cases are limited      Industrial              AAM is adopted but     Adoption into
+   case diversity will have a                             section 3.2.1.                         due to demand and          applications for UAS    public interactions    relevant industry and
+   greater percentage of                                                                         regulations.               become widespread.      with UAS are           public use cases.
+   market activity directed to                            This is derived from drone user                                                           limited.
+   ‘other’ use cases as there                             reports and public consultations for        Model input                 Model input           Model input              Model input
+   are more commercially                                  drone use.                             - Infrastructure          - Infrastructure         - Infrastructure       - Infrastructure
+   viable UAS applications.                                                                        inspections: 30%          inspections: 22%         inspections: 30%       inspections: 11%
+                                                                                                 - Emergency               - Emergency services:    - Emergency            - Emergency services:
+                                                                                                   services: 30%             25%                      services: 22%          19%
+                                                                                                 - Final-mile delivery:    - Final-mile delivery:   - Final-mile           - Final-mile delivery:
+                                                                                                   0%                        2%                       delivery: 5%           10%
+                                                                                                 - Other: 40%              - Other: 51%             - Other: 43%           - Other: 60%
+ Social/public acceptance              Take up          The proportion of                               Very low                      Low                    High                 Very high
+ - A higher level of social           coefficient       initial taxi distance                    AAM is viewed as a         The general public      AAM is viewed as a     AAM use is widely
+    acceptance means more                               substituted for         AAM social       transport option for       are unsure of AAM       benefit to society.    accepted and
+    users are willing to use                            AAM.                    acceptance       the wealthy.               vehicles.                                      strongly endorsed.
+    AAM.                                                                                             Model input                Model input             Model input             Model input
+ Local planning laws                                    The take up                                      12%                        16%                    22%                      28%
+  - Higher assessment of local                          coefficient is
+                                                                                                       Very low                     Low                    High                  Very high
+    planning laws leads to                              calculated by
+                                                                                Route            Strong opposition to       Opposition from         Planning laws begin    Planning laws are
+    higher initial route coverage                       multiplying social
+                                                                                coverage         AAM infrastructure.        planners and local      to support AAM.        clear and support
+    due to favourable planning                          acceptance by
+                                                                                                                            communities.                                   AAM.
+    for AAM.                                            route coverage.
+                                                                                                     Model input                Model input            Model input             Model input
+                                                                                                        1%                         1.59%                 2.27%                      3%
+                                                                                Take up              Model input                Model input            Model input              Model input
+                                                                                coefficient            0.12%                       0.25%                 0.50%                     0.84%
+
+
+
+
+                                                                                                                                                                          Page 27 of 96
+                                                                                       PUBLIC
+024108                                                                                PUBLIC
+56718R
+Issue 3.0
+
+
+             MDAB                     Parameter                    Definition                                    Assessment of UAS market characteristics by scenario
+ UAS market activity - The activity of the end users of UAS platforms.                           Scenario 1              Scenario 2                Scenario 3                Scenario 4
+ End user buy in                  UAS demand The number of potential consumers                          Very low                  High                      Low                   Very high
+ - Scenarios with a higher level growth (%)          who are willing and able to use UAS.        Low buy in from end     Businesses are            Demand for UAS is         End users have high
+   of end user buy-in will see                       Expressed as percentage increase in         users.                  interested in UAS.        limited.                  demand for UAS.
+   higher demand.                                    demand pear year. Scenarios 1 and 3 do          Model input:             Model input:              Model input:             Model input:
+ Social/public acceptance                            not reach saturation due to later entry        1.1% - 3.5% PA           2.59% - 5% PA              2.4% - 4% PA            2.59% - 7% PA
+ - Scenarios with a higher                           into service of BVLOS operations.
+   level of social acceptance     Autonomous         The proportion of new UAS sales that            Model input:            Model input:              Model input:             Model input:
+   will see a greater number of UAS % of new are allocated to autonomous UAS.                    2% - 4% of new sales    5% - 10% of new           4% - 7% of new sales       10% - 35% of new
+   UAS platforms.                 sales                                                                                  sales                                                      sales
+ Future skills supply and            UAS platform    The retail price for a UAS platform. This    This is fixed as a real 2024 price and does vary across time in the scenarios according to the
+ demand                              prices          acts as the price paid by the end user.                                               learning rate.
+ - Scenarios with stronger                                                                                       Model inputs: Piloted UAS – £9500. Autonomous UAS – £19,997
+    supply of relevant skills will
+                                     UAS             This represents the learning benefit             Very low                    High                       Low                   Very high
+    see a faster learning rate.
+                                     production      from repeated UAS manufacturing. It          Demand for skilled     Demand for skilled        Workforce is              UK AAM and UAS
+ Long term R&D funding
+                                     learning rate   follows Wrights learning curve law and      manufacturing           manufacturing             prioritised on            manufacturing
+ - Scenarios with positive
+                                                     results in lower production costs as        workforce for UAS is    workforce is driven       manufacturing AAM         workforce is highly
+    assumptions about R&D
+                                                     more units are produced.                    low.                    by certain UAS use        vehicles.                 skilled.
+    funding will experience
+                                                                                                                         cases.
+    innovative manufacturing
+                                                                                                     Model input:            Model input:              Model input:              Model input:
+    which will increase the
+                                                                                                        0%                         2%                     1%                        3%
+    learning rate.
+ Future airspace management          Capability      The entry into service year for BVLOS             Very low                   Low                       High                   Very high
+  - A positive assessment of         entry into      UAS and autonomous UAS capabilities.        Future airspace         Regulations relating      Regulators respond        An integrated
+    airspace management              service                                                     management and          to high demand use        to public perception.     airspace system
+    means new capabilities can                                                                   regulation does not     cases are developed.                                with regulations
+    be integrated due to digital                                                                 favour UAS.                                                                 developed
+    infrastructure.                                                                                                                                                          alongside industry.
+ Regulatory proactivity                              BVLOS operations                                Model Input              Model Input              Model Input               Model Input
+ - A higher level of proactivity                                                                       2032                     2029                     2030                        2026
+    means regulations are
+    developed with industry
+
+
+
+                                                                                                                                                                           Page 28 of 96
+                                                                                      PUBLIC
+024108                                                                             PUBLIC
+56718R
+Issue 3.0
+
+
+            MDAB                   Parameter                     Definition                                  Assessment of UAS market characteristics by scenario
+ UAS market activity - The activity of the end users of UAS platforms.                       Scenario 1              Scenario 2               Scenario 3               Scenario 4
+   buy-in.      This      allows                     Autonomous UAS operations                   Model Input             Model Input              Model Input              Model Input
+   capabilities to enter service                                                                     2045                    2040                     2045                    2035
+   earlier.
+ Regulatory timeliness
+ - Greater           regulatory
+   timeliness means that
+   regulators respond quickly
+   to changes in demand. This
+   means capabilities can enter
+   into service quicker.
+ Diversity of use cases           UAS                The money Infrastructure inspections          Very high                   Low                     High                  Very low
+ - Scenarios with a diverse set commercial           paid to       (£/hour)                      Model input              Model input              Model input             Model input
+   of use cases are more revenues                    UAS                                              £150                     £60                     £125                    £50
+   competitive. This leads to                        contractors Emergency services          This is assumed as a fully public sector use case and therefore has no price attached. This is
+   lower UAS contractor prices.                      and service (£/hour)                                                        fixed across scenarios.
+ End user buy-in                                     providers                                                                      Model inputs: £0
+ - Scenarios     with     higher                     to deliver    Drone delivery                  Very high                Medium                   Medium                  Very low
+   demand will see a more                            the use       (£/delivery)                  Model input              Model input              Model input             Model input
+   competitive and dynamics                          cases.                                         £10.65                      £8                       £8                   £3.15
+   UAS sector. This keeps                                          Other use cases (£/day)         Very high                   Low                     High                  Very low
+   prices low as firms compete                                                                   Model input              Model input              Model input             Model input
+   to retain market share.                                                                            £550                    £300                     £450                    £275
+
+
+
+
+                                                                                                                                                                    Page 29 of 96
+                                                                                   PUBLIC
+024108                                                                                PUBLIC
+56718R
+Issue 3.0
+
+
+ MDAB                                                  Parameter    Definition                             Assessment of AAM market characteristics by scenario
+
+ AAM Market activity - The activity of the end users of AAM                                                Scenario 1           Scenario 2            Scenario 3              Scenario 4
+ End users buy in                                  Demand           The annual percentage increase in           Very low              Low                     High                Very high
+ - Scenarios with a higher level of end user buy- growth (%)        AAM passenger km travelled for          AAM is seen as a        Public are           Passengers are         End users have
+   in will see higher demand for AAM journeys.                      each use case.                          transport option      unconvinced           positive towards       high demand for
+ Social/public acceptance                                                                                    for the wealthy    about AAM safety              AAM                    AAM
+ - Scenarios with a higher level of social                                                                    Model input:        Model input:            Model input:           Model input:
+   acceptance will see a greater number of                                                                     0% - 1% PA          0%-2.5% PA              0% - 6% PA             0%-8% PA
+   passengers willing to use AAM transport.
+                                                   Autonomous       The proportion of demand                 Model input:          Model input:           Model input:           Model input:
+                                                   AAM share        delivered by autonomous AAM.                0%                  0% - 3%                0% - 10%               0% - 15%
+
+ Future skills supply and demand                       AAM prices   The rough order of magnitude cost        This is fixed as a real 2024 price and does vary across scenarios. This is used to
+ - Scenarios with stronger future skills supply                     to build AAM vehicles.                   represent current trends. The price will change according to the learning rate.
+   will see a faster learning rate.                                                                                         Model inputs: RAM – £1,100,000; UAM – £220,000
+ Long term R&D funding
+ - Scenarios with positive assumptions on R&D          AAM          This represents the learning benefit       Very low                 Low                  High                 Very High
+   funding will have a higher learning rate. This is   Learning     from repeated AAM manufacturing.                            Skilled    workers    AAM attracts skilled    AAM workforce is
+                                                       rate         The follows Wrights learning curve     Low skills demand    prioritise UAS        workers                 highly skilled.
+   due to innovate manufacturing.
+                                                                    law and results in lower production      Model input:          Model input:          Model input:            Model input:
+                                                                    costs as more units are produced.              3%                    6%                  12%                     15%
+                                                                    Resulting in lower AAM costs.
+
+ Local planning laws                                   Vertiport    The      proportion  of    AAM              Very low              Low                    High                 Very high
+ - Positive planning laws will result in a greater     capacity     infrastructure made up different       Strong opposition     Opposition from      Planning laws           Planning laws are
+   proportion of AAM infrastructure being made                      vertiport sizes.                       to AAM                  planners.          support AAM but         clear and support
+   up of larger vertihubs. This is due to less local                                                       infrastructure.                            vary.                   AAM.
+   opposition to large infrastructure
+                                                                    Urban air mobility                       Model Inputs         Model Inputs           Model Inputs           Model Inputs
+                                                                                                           Vertipad: 60%        Vertipad: 50%         Vertipad: 35%           Vertipad: 15%
+                                                                                                           Vertibase: 40%       Vertibase: 50%        Vertibase: 60%          Vertibase: 75%
+                                                                                                           Vertihub: 0%         Vertihub: 0%          Vertihub: 5%            Vertihub: 10%
+                                                                    Regional air mobility                    Model Inputs         Model Inputs           Model Inputs           Model Inputs
+                                                                                                           Vertipad: 30%        Vertipad: 25%         Vertipad: 10%           Vertipad: 0%
+                                                                                                           Vertibase: 10%       Vertibase: 15%        Vertibase: 20%          Vertibase: 5%
+                                                                                                           Vertihub: 60%        Vertihub: 60%         Vertihub: 70%           Vertihub: 95%
+
+
+                                                                                                                                                                         Page 30 of 96
+                                                                                      PUBLIC
+024108                                                                              PUBLIC
+56718R
+Issue 3.0
+
+
+ MDAB                                              Parameter       Definition                              Assessment of AAM market characteristics by scenario
+
+ AAM Market activity - The activity of the end users of AAM                                                Scenario 1         Scenario 2            Scenario 3           Scenario 4
+ Future airspace management                        Capability      The entry into service year for             Very low               Low                  High               Very high
+  - A positive assessment of airspace              entry    into   standard AAM and autonomous              Regulations are         No fully        Regulators respond     An integrated
+    management means new capabilities are          service         AAM capabilities.                        unclear and not    integrated traffic        to public        airspace system
+    integrated due to improvements in digital                                                                favourable to       management             perception.        and regulatory
+    infrastructure.                                                                                         AAM adoption.        system due to                            approach meets
+ Regulatory proactivity                                                                                                       low AAM uptake.                               the needs of
+ - A higher level of regulatory proactivity means                                                                                                                              AAM.
+    regulations are developed with industry buy-                   AAM entry into service                    Model Input         Model Input           Model Input          Model Input
+    in. This allows new capabilities to enter into                                                             2035                2032                  2028                   2027
+    service earlier.
+ Regulatory timeliness
+ - Greater regulatory timeliness means that
+    regulators respond to demand. This means                       Autonomous     AAM       entry   into     Model Input         Model Input           Model Input          Model Input
+    capabilities can enter into service quicker.                   service                                     2060                2045                  2039                 2035
+ EV Charging readiness.
+  - Scenarios with a higher electric charging
+    capacity will be able to support AAM transport
+    at scale at an earlier stage.
+
+
+
+
+                                                                                                                                                                     Page 31 of 96
+                                                                                    PUBLIC
+024108                                                                                  PUBLIC
+56718R
+Issue 3.0
+
+
+                      MDAB                            Parameter                   Definition                                    Assessment of trade characteristics by scenario
+
+ Trade – Proportion of UAS and AAM market activity that is supplied by imports.                                 Scenario 1              Scenario 2          Scenario 3            Scenario 4
+
+ Strength of domestic IP through R&D funding         Percentage      The percentage of       AAM                Very high               Medium                Low                  Very low
+ - Scenarios with a higher level of R&D funding      of market       AAM and UAS             imports           Model input             Model input         Model input            Model input
+   will have a stronger UK manufacturing             activity that   market activity that                         50%                    30%                 20%                     10%
+   capability. This means less market activity is    is imported     is supplied by          UAS                Very high                High                High                  Medium
+   supplied by imports.                                              imported vehicles       platform          Model input             Model input         Model input            Model input
+                                                                     and components.         imports              90%                    75%                 80%                     60%
+
+                                                                                             UAS                Very high               Medium               High                    Low
+                                                                                             commercial        Model input             Model input         Model input            Model input
+                                                                                             imports              30%                    20%                 25%                    15%
+
+
+
+ MDAB                                                Parameter       Definition                                        Assessment of environmental characteristics by scenario
+
+ Environment - Environmental costs and benefits of UAS and AAM in the UK.                                      Scenario 1              Scenario 2           Scenario 3            Scenario 4
+
+ EV charging readiness                               Change in       The amount of energy required to            Very low                  Low                  High                 Very high
+ - Scenarios with high charging readiness will be    energy          fly a given distance for AAM or UAS.    There is limited       There is minimal        R&D in AAM          Clear, extensive,
+   able to scale up electric vehicle operations at   efficiency      This represents the change in           R&D funding for       public EV charging        leads to a        co-leveraged R&D
+   pace. This results in greater vehicle energy      (%)             energy efficiency throughout the         AAM and UAS,         infrastructure but      technological           funding until
+   efficiency.                                                       forecasting period.                          and no           there is a number     breakthrough in         2050. There is
+ Future skills supply and demand                                                                            investment in EV        of UAS ports for     batteries. There         investment in
+ - A high skilled workforce will result in greater                                                               charging               industrial       is investment in            required
+   levels of innovation, resulting in technology                                                              infrastructure.          operations.            required           infrastructure.
+   breakthroughs that can improve energy                                                                                                                  infrastructure.
+   efficiency.                                                       UAS energy efficiency                    Model input             Model input           Model input           Model input
+ R&D Funding                                                         improvements                                0%                      5%                     7.5%                15%
+ - Scenarios with strong R&D funding will
+   commit more resources to developing more                          AAM energy efficiency                    Model input             Model input          Model input            Model input
+   efficient vehicles.                                               improvements                                0%                      2%                  7.5%                   10%
+
+
+
+
+                                                                                                                                                                            Page 32 of 96
+                                                                                        PUBLIC
+024108                                                 PUBLIC
+56718R
+Issue 3.0
+
+
+
+4 Economic modelling development
+The future of flight economic model was developed using the market characteristics to produce a set of quantitative
+scenarios that were used to quantify the impact of each future flight scenario by 2050. This section outlines the model
+framework and provides justification for the values used to set the initial model conditions. Results and analysis are
+presented in section 5.
+
+The model estimated the potential UAS and AAM market turnover along with the associated impact on the UK economy
+in terms of gross value added (GVA) and the employment supported by the market activities. Overarching key features
+of the model include:
+
+ Gross estimates of economic activity: The model estimated potential market size by considering users switching
+  vehicles or modes of transport to UAS and AAM. The revenues associated with switching were displaced from other
+  areas of the economy and were not considered additional to the national economy. The model provides gross
+  estimates of economic activity from UAS and AAM. This is due to a high degree of substitution from existing transport
+  modes for AAM, whilst UAS use cases will be displace existing vehicles.
+
+ Uncertainty of future macroeconomic performance: Sensitivity analysis was conducted on the results to reflect the
+  uncertainty around macroeconomic performance. Three states of the future economy were used to reflect Office of
+  budgetary responsibility (OBR) GDP projections (central), 0.5% growth per annum above (high economy) and 0.5%
+  growth per annum below (low economy).
+
+The model was split into sub-models for AAM and UAS to account for the different demand and supply factors for each
+future flight market. The key inputs within each model component are shown in figure 7 and discussed in turn. Based
+on the sources identified in each element description, the range of assigned values for the initial model conditions are
+presented in section 4.5.
+
+
+
+
+                                                                                                          Page 33 of 96
+                                                       PUBLIC
+024108                                 PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+            Figure 7 - Overview of the Future Flight Economic model
+
+
+
+
+                                                                      Page 34 of 96
+                                       PUBLIC
+024108                                                           PUBLIC
+56718R
+Issue 3.0
+
+
+
+
+4.1 Uncrewed Air Systems (UAS)
+Each scenario was defined by a set of demand assumptions based on social perception and willingness to use for UAS.
+These assumptions were combined with macroeconomic indicators and bespoke income and price elasticities to
+forecast UAS demand until 2050. The supply side of the market was constrained by the entry into service of BVLOS and
+autonomous UAS operations. The UAS model can be split into the following steps:
+
+     1.     Define the market baseline
+     2.     Estimate the number of UAS users
+     3.     Calculate operational stock
+     4.     Split by use case
+     5.     Revenue calculations
+
+4.1.1 Market definition
+The key input to the demand model was the number of businesses with drone IDs. This study focused solely on the
+commercial part of the drone market with three specific commercial use cases. This was because the leisure market was
+assessed as close to maturity and was not expected to grow at the same high rates as the commercial market.
+
+Information on the number of organisations with an operator ID was taken from the drone and model aircraft
+registration and education scheme database (DMARES). This represents the number of businesses who are able to use
+drones to deliver their services. From the commercial IDs, the scenario specific market splits were used to produce the
+number of IDs for the commercial use cases used to bound this study. The number of drones was calculated using the
+number of commercial IDs and the number of drones per business.
+
+                 Number of businesses with operator IDs x drones per business = Today number of drones
+
+This provided the baseline for the number of commercial drones in the UK. It was assumed in the model that
+autonomous drones replaced 2% - 25% of BVLOS drones during the introduction phase of the autonomous UAS lifecycle
+and 5% - 50% during the growth stage. The reason for the replacement of BVLOS and conventional UAS with
+autonomous UAS was due to cost and time savings for users.
+
+4.1.2 UAS Users
+The number of UAS users was forecast using the annual demand assumptions outlined in Table 4. The entry into service
+dates of key capabilities was a key parameter for regulatory and operational readiness and varied between the
+scenarios. Using the Future of Flight (FFIG) Action Plan, 16 the range of UAS capabilities into service was:
+
+ Beyond visual line of sight operations: 2026 - 2031
+
+ Autonomous UAS operations: 2030 - 2045
+
+The entry into service year started the industry lifecycle with demand growing at the rate defined for each stage of the
+industry lifecycle. Each stage (introduction, growth, maturity, saturation) carried a different demand growth
+assumption. The model forecasted how the number of people with a drone ID will change over time. The industry
+lifecycle is used to define the demand growth at the end of each stage, with a linear growth curve fitted between each
+stage.
+
+
+
+
+16 UK Future of Flight Action Plan (publishing.service.gov.uk)
+
+
+
+
+                                                                                                          Page 35 of 96
+                                                                 PUBLIC
+024108                                                                           PUBLIC
+56718R
+Issue 3.0
+
+
+                                                            Table 4: Definition of UAS industry life cycle
+
+     Stage                             Time period                UAS logic
+
+ Current                               2024 – entry into          Current growth trends will continue as a pre-introduction phase.
+ trends                                service  year    for
+                                       BVLOS operations
+
+ Introduction                          Entry into service + 3     FFIG action plan has 3 years between initial BVLOS operations and routine
+                                       years                      operations.
+
+ Growth                                End of introduction +      The growth period in other studies of the UAS industry ranges from 8 to 12
+                                       10 years                   years, with a significant compound annual growth rate at least until 2035.
+                                                                  For this study we will assume the midpoint of 10 years.
+
+ Maturity                              End of growth + 5          DfT drone forecasting model takes 5 years for commercial drone demand
+                                       years                      growth to fall from 0.5% to 0%. This reflects a period of slow growth
+                                                                  maturity.
+
+ Saturation                            End of maturity until      This study ends in 2050. Scenarios 1 and 3 do not reach saturation due to
+                                       2050                       later entry into service of BVLOS operations.
+
+
+                             8.00%
+
+                             7.00%
+
+
+
+
+      Annual Demand growth
+                             6.00%
+
+                             5.00%
+
+                             4.00%
+
+                             3.00%
+
+                             2.00%
+
+                             1.00%
+
+                             0.00%
+                                     2025              2030                   2035            2040              2045                 2050
+                                               Scenario 1               Scenario 2             Scenario 3              Scenario 4
+
+
+                                                                Figure 8: Annual demand growth for UAS
+
+The annual demand growth, determined by the demand lifecycle, were input into the demand formula alongside GDP
+per capita growth, income elasticity of demand (YED), changes in platform prices and price elasticity of demand (PED).
+The elasticities were estimated through comparing the change in the number of drone IDs to GDP and income. This
+approach compared the percentage change in all DMARES IDs from before the end of COVID-19 lockdown. This is
+because there were many new registrations and delayed renewals following the end of lockdown. The in-year elasticity
+figures were averaged out over the period between 2019 and 2022 to establish a YED figure.
+
+UAS platforms were assumed to have an asset life of three years, 17 which requires a UAS platform to be replaced every
+three years. For simplicity it is assumed that that there is a 100% retention in UAS users throughout the period. This
+means that the annual sales of drones is calculated as below:
+
+                                                   Annual UAS sales = Replaced UAS platforms + New UAS sales
+
+
+17
+     FAA Remote ID final rule
+
+
+
+                                                                                                                                    Page 36 of 96
+                                                                                 PUBLIC
+024108                                                      PUBLIC
+56718R
+Issue 3.0
+
+
+
+The operational stock of drones was calculated by adding the new UAS sales to the operational stock in the previous
+year. This represents the total number of operational business drones in the UK.
+
+The output from the UAS users model was the number of BVLOS and autonomous UAS for the commercial use cases in
+the UK each year until 2050. New UAS sales and operation stock was split by UAS use case:
+
+The proportion of drone demand by use case varied between scenarios and covered the following range:
+
+ Infrastructure inspections: 11% - 30%
+
+ Emergency services support: 19% - 30%
+
+ Drone delivery: 0% - 10%
+
+ Other use cases: 40% - 60%
+
+4.1.3 UAS platform and infrastructure revenue
+Drone prices are highly uncertain, for this study they were baselined using a Monte Carlo simulation of 30 different
+drone prices as evidenced in Annex C dataset log 8. The most likely price value (50th percentile) was taken as the starting
+price estimate for a BVLOS platform, whereas the high price estimate (95th percentile) was used for the starting price
+for the autonomous UAS platform. Platform prices fall due to the learning effect which varied across scenarios. The
+learning effect was an application of Wrights learning curve, in which the production cost per unit falls as more units
+are produced. 18 The impact of the learning effect varied to reflect assumptions surrounding skills and R&D. The learning
+curve was applied from the baseline number of business drones and reflected the total number of sales made during
+the forecasting period. This reflected the production of drones up to 2050. The UAS learning curve was applied every
+1000th unit for non-autonomous UAS, and for every 100th unit of autonomous UAS. This replicated a batched learning
+effect to capture the lagged implementation of process improvements in factories.
+The UAS learning rate was varied to account for differences in the maturity of autonomous and non-autonomous
+platforms. The learning rate for non-autonomous UAS was halved to account for the maturity of the market. This
+reduces the learning effect in the early years of the forecast to represent that the non-autonomous UAS market has
+already experienced significant gains from learning.
+Revenue from platform sales was calculated by the price of the drone multiplied by the number of drones. The
+infrastructure costs were based on the price for a drone dock and charger, assuming one dock is required for each UAS
+drone, with a more expensive dock required for an autonomous UAS. This price data was taken from manufacturer sales
+portals and expressed in 2024 prices. The total infrastructure costs were the price for the dock multiplied by the number
+of drones requiring docking. The initial prices for drones and docking ports used:
+ Standardised drone price (piloted): £9,500
+ Autonomous drone price: £19,997
+ Piloted drone docking port: £5,776
+ Autonomous drone docking port: £21,000
+
+Overall, the UAS platform and infrastructure revenue model took the number of drones and multiplied these by the
+platform and infrastructure price to arrive at the revenue for each year.
+
+
+
+
+18 A review on learning effects in prospective technology assessment (uantwerpen.be)
+
+
+
+
+                                                                                                            Page 37 of 96
+                                                            PUBLIC
+024108                                                     PUBLIC
+56718R
+Issue 3.0
+
+
+4.1.4 UAS commercial revenue
+This refers to the money received by UAS contractors to deliver their services. This was estimated for infrastructure
+inspections, final mile delivery and other use cases. Emergency services support was assumed to be a fully public use
+case and therefore will not attract commercial revenue.
+
+Commercial revenue for infrastructure inspections was calculated by multiplying the hourly rate for infrastructure
+inspections by the number of hours flying. This was capped as there is a limited amount of UK infrastructure that can
+be inspected. Drone delivery revenues were calculated from the number of packages that could be delivered by UAS
+multiplied by a price per package. The revenue from other use cases was calculated by multiplying the number of
+operating days, based on the scenario demand assumptions, with a UAS contractor day rate.
+
+The prices for all the use cases vary by scenario. In scenarios with low demand there is less competition meaning
+contractors can charge higher prices. Whilst scenarios with higher levels of demand will see lower prices due to
+increased competition. The price ranges are as follows:
+
+ Infrastructure inspections: £50 - £150 per hour
+ Emergency services support: Not monetised as this was assumed to be a fully public sector use case.
+ Drone delivery: £3.15 - £10.65 per package
+ Other use cases: £255 - £550 per day
+
+
+4.1.5 UAS market outputs
+The UAS market presented the number of UAS platforms operating across the UAS use cases until 2050, as well as
+forecasted revenues from platform sales, infrastructure sales and commercial revenue. The total value of platform and
+infrastructure sales revenue were carried into the economic impact model, whilst the number of drones per use case
+was input into the environmental impact model.
+
+4.2 Advanced air mobility (AAM)
+The AAM passenger market is currently non-existent due to low vehicle technology readiness levels (TRL), regulatory
+barriers, and insufficient infrastructure. To bypass the complications created from an absent market, the private hire
+taxi market was used a proxy to generate demand and supply forecasts. The taxi market was chosen because if AAM
+passenger services are introduced and grow to become a significant service, the two will become competitors. However,
+we acknowledge the taxi market does not fully capture the nuances of all AAM services. The AAM model is based on
+the following steps:
+
+4.2.1       Define market baseline
+4.2.2       Estimate passenger demand
+4.2.3       Calculate vehicle and vertiport requirements
+4.2.4       Calculate market revenue
+
+4.2.1 Establishing initial market conditions
+For this study the initial market conditions for AAM were derived from the demand for private hire taxis. The mean
+annual taxi passenger distance between 2002 and 2022 was used to capture overall taxi demand, excluding 2020 and
+2021 data due the external impacts from COVID-19. 19
+
+As AAM is a new market and the substitution effect between AAM and taxis is unknown, an AAM take-up coefficient
+was generated for both rural air mobility (RAM) and urban air mobility (UAM). The take-up coefficient provided an initial
+estimation of how many taxi journey kilometres will be completed by RAM and UAM in the entry into service year. The
+take-up coefficient for the scenarios were the product of:
+
+
+
+
+19
+     Average number of trips, stages, miles and time spent travelling by mode: England, 2002 onwards
+                                                                                                           Page 38 of 96
+                                                           PUBLIC
+024108                                                   PUBLIC
+56718R
+Issue 3.0
+
+
+ Willingness to use: This represented the social acceptance level of AAM vehicles and passenger services. In 2022,
+  22% of the population held a positive view on AAM technology. 20 This was varied across scenarios to reflect
+  differences in social acceptance.
+
+ Route coverage: The estimated percentage of route coverage which will be completed prior to the introduction of
+  piloted AAM capabilities. This was varied by scenario to reflect the qualitative assessment from the scenario
+  narratives. Scenarios with a positive assessment of local planning laws had a higher degree of initial route coverage
+  due to the ease of constructing vertiports locally.
+
+To split the market by RAM and UAM use case, the unconstrained taxi demand was multiplied by the vehicle journey
+distribution of taxi journeys that could be replaced by RAM or UAM. The proportion of taxi journeys completed over
+100km was adopted for RAM and the proportion of taxi journeys between 5 and 100 km was adopted for UAM. These
+definitions of UAM and RAM were based on the Brycetech AAM evidence review. 21
+
+This was used with the take-up coefficient to calculate the kilometres of taxi journeys that were substituted by RAM or
+UAM in the first year, the annual distance demanded for RAM and UAM.
+
+4.2.2 AAM demand model
+The AAM passenger distance demanded was forecasted using the annual distance demanded for RAM and UAM and
+various growth rates for the market as set out by the demand formula. The demand formula can be expressed as:
+
+Passenger demandyear = Passenger demand year-1 x (1+ (Demand growthyear + (GDP per capita growthyear x YED)))
+
+AAM passenger demand followed an industry lifecycle in four stages to create an S-shaped curve. The current trend of
+no passenger demand for AAM continued until the entry into service year. Once AAM capabilities entered into service,
+the initial substitution away from taxi journeys occurred and then grew at the growth rate outlined in the introduction
+phase.
+
+AAM demand growth peaked at the end of the growth period. Demand growth then slowed as the market matured and
+saturated up to 2050. The demand parameters were based on the wider AAM literature as well as assumptions made
+about the scale of market activity in each scenario. A linear forecast between the four stages of the lifecycle was used
+to determine the demand growth rate in each year. The AAM industry lifecycle is expressed in Table 5.
+
+                                              Table 5: AAM industry lifecycle
+       Stage            Time period                                          AAM logic
+
+ Current           2024 – entry into        This represents the current trend as eVTOLs are not yet in service.
+ trends            service year for eVTOL
+ Introduction      Entry into service + 3   FFIG action plan has 2 years between the initial passenger carrying piloted
+                   years                    eVTOL operations and routine eVTOL operations. Plus, an additional year for
+                                            the service to be sufficiently integrated.
+
+ Growth            End of introduction +    The growth period of the market in other studies of the AAM industry range
+                   10 years                 from 8 to 12 years. For this study we will assume the midpoint of 10 years.
+
+ Maturity          End of growth + 5        PWC socio-economic study of AAM assumes slower growth in the period
+                   years                    2035 to 2040, which represents the end of their study.
+
+ Saturation        End of maturity until    This study ends in 2050.
+                   2050
+
+
+
+
+20
+     Ipsos report (publishing.service.gov.uk)
+21
+     Advanced air mobility evidence review (publishing.service.gov.uk)
+                                                                                                            Page 39 of 96
+                                                         PUBLIC
+024108                                                       PUBLIC
+56718R
+Issue 3.0
+
+
+                          8%
+
+                          7%
+
+
+
+
+   Annual Demand growth
+                          6%
+
+                          5%
+
+                          4%
+
+                          3%
+
+                          2%
+
+                          1%
+
+                          0%
+                               2025   2030                2035              2040               2045                 2050
+
+                                      Scenario 1       Scenario 2      Scenario 3      Scenario 4
+
+
+                                              Figure 9: AAM annual demand growth
+
+To estimate the potential size of the AAM market, the 2023 unconstrained taxi demand was calculated using the annual
+kilometres travelled by taxi per person in the UK from the DfT National Survey and ONS population statics. It is assumed
+that unconstrained taxi demand will grow with the estimated population growth rates.
+
+The final stage split the demand for AAM between autonomous and piloted services. It was assumed that autonomous
+AAM replaces between 0% - 5% of piloted AAM journeys during the introduction phase of the autonomous AAM lifecycle
+and 0% - 15% during the growth stage. It was assumed that autonomous AAM replaces piloted AAM due to cost savings
+in the journey price because there is no need for a pilot.
+
+4.2.3 AAM passenger revenues
+The price per passenger per kilometre of £1.79 (2024 prices) was generated by taking the mean of seven price per
+passenger kilometre estimates of AAM travel. 22 The real price per passenger kilometre is assumed to remain fixed over
+the period. Real prices were kept constant because there was limited evidence to quantify how AAM firms will pass on
+manufacturing cost reductions to passengers. There was a high level of uncertainty relating to future market structures
+and market power as well as limited evidence on how consumers would react to price changes in AAM. It can be argued
+that as an industry matures, a lower price point will be realised. However, there was no reasonable evidence to support
+the magnitude of these price changes. Therefore, the real price per passenger kilometre remained fixed over the period.
+
+By combining the passenger price per kilometre of travel with the RAM and UAM distance demand, annual passenger
+revenues were forecast up to 2050.
+
+To capture additional passenger demand, the AAM distance travelled in the entry service year is seen as substituted as
+it related to initial take up. All remaining passenger distance is viewed as additional due to the establishment of an AAM
+transport modes.
+
+4.2.4 Required AAM vehicles
+The AAM supply model estimated the required number of RAM and UAM vehicles needed to meet the forecasted
+demand. The annual distance an AAM vehicle was calculated by multiplying the annual flight time, assumed as 6 hours
+
+
+
+
+22 Advanced air mobility evidence review (publishing.service.gov.uk)
+
+                                                                                                            Page 40 of 96
+                                                             PUBLIC
+024108                                                        PUBLIC
+56718R
+Issue 3.0
+
+
+per day, 23 and average AAM speed. 24 The number of RAM and UAM vehicles was calculated by dividing the annual
+passenger distance demanded by the annual distance each vehicle can travel.
+
+4.2.5 AAM vehicle revenue
+In order to estimate the real price of UAM vehicles, the mean of four UAM vehicle prices was used, prices were
+expressed in 2024 terms. 25 As no examples of RAM prices could be sourced, a multiplier of five was placed upon the
+UAM nominal price to represent the anticipated differences in UAM and RAM vehicle prices, as an RAM vehicle has a
+capacity five times greater than a UAM vehicle. By multiplying the annual required RAM and UAM vehicles with their
+respected prices the model forecasted vehicle revenue, the spending by industry on AAM vehicles.
+
+There was also no data available for the price of an autonomous AAM vehicle, therefore the ratio of BVLOS UAS and
+autonomous UAS was used to provide an estimate on the price difference between piloted and autonomous AAM
+vehicles. The cost of AAM vehicles fell over the period because Wrights learning curve was applied to the prices. This
+occurred as production costs per unit falls as more units are produced. 26 The impact of the learning effect varied
+according to each scenario to reflect assumptions surrounding AAM skills. The impact of the learning curve is expressed
+through the below formula (the same formula applies for the UAS learning curve):
+
+                                                              C = aXb
+
+Where:
+
+C = Cost to produce additional unit
+
+a = Cost of the first unit
+
+X = cumulative units of production
+
+b = Learning rate – this was varied by scenario based on assumptions around R&D and the skills of the UK future flight
+sector.
+
+4.2.6 Required AAM vertiports.
+The model defined three types of vertiports which were based on the McKinsey report on AAM infrastructure: 27
+
+ Vertipad: the smallest type and typically located in suburban or rural locations. A vertipad has one landing/ take-off
+  pad and two parking spaces.
+
+ Vertibase: medium-sized vertiports likely located in suburbs or major commercial areas. A vertibase has three
+  landing / take-off pad and six parking spaces.
+
+ Vertihubs: the largest structure located within core urban areas. A vertihub has ten landing/ take-off pad and twenty
+  parking spaces.
+
+All three vertiport types had an associated number of pads used for landing and take-off and an additional number of
+spaces used for parking, charging and maintenance. The model assumed that the total number of parking, charging and
+maintenance spaces must be equal to the total number of AAM vehicles, to accommodate all vehicles. The model made
+assumptions on the type of vertiports that RAM and UAM vehicles are likely to need.
+
+The weighted average number of RAM and UAM spaces per vertiport and the number of vehicles required to fulfil
+annual distance demanded were used to calculate the number of vertiports needed each year between 2024 and 2050.
+This is varied by scenario. Scenarios with a positive assumption on local planning laws will have a larger proportion of
+
+
+
+23 'The first eVTOLs will form a beachhead industry’ and there is nothing wrong with that | Revolution.aero
+24 Advanced air mobility evidence review (publishing.service.gov.uk)
+25 Order | Pivotal
+26 Insert the title here (uantwerpen.be)
+27
+     To take off, flying vehicles first need places to land
+                                                                                                              Page 41 of 96
+                                                              PUBLIC
+024108                                                          PUBLIC
+56718R
+Issue 3.0
+
+
+the AAM network covered by vertihubs and a smaller proportion of vertibases. This is because there is less opposition
+to large AAM infrastructure from local planners and communities.
+
+4.2.7 AAM vertiport capital and operational expenditure
+The weighted average of capital and operational expenditure costs associated with each type of vertiport were
+multiplied by the RAM and UAM breakdowns to formulate a weighted average capital expenditure for RAM and UAM
+vertiports in 2024 prices. 28 This was multiplied by the annual required vertiports for RAM and UAM vehicles to forecast
+capital expenditure for AAM services. The capital expenditure only applies to the year in which the vertiport is built,
+whereas operational expenditure applies to all vertiports operating each year. These cost estimates exclude
+replacement CAPEX due to the scale of costs and the complexity of the estimation.
+
+4.2.8 AAM market revenues
+AAM market revenues was the sum of passenger revenues, vehicle revenue, vertiport capital expenditure and vertiport
+operational expenditure. This represented the spending associated with delivering an AAM transport service in the UK.
+This market revenue was an input into the economic multiplier analysis.
+
+4.3 Contribution to the UK economy (GVA and employment)
+The UK wide impacts arising from forecasted AAM and UAS revenues were estimated by multiplier analysis using the
+Office for National Statistic (ONS) input-output analysis, which gives a snapshot of an economy at a given point in time.
+The market revenue forecasts, provided by the economic model, estimated the potentiation future market transactions
+that include:
+
+ UAS platform, infrastructure and commercial revenues.
+
+ AAM vertiport capital expenditures, vehicle expenditures and passenger service revenues.
+
+The estimated total impact on UK gross value added (GVA) and job-years created from these market transactions was
+derived from the component flow of transactions throughout the economy: the direct, indirect and induced impacts.
+The key assumptions made during this estimation which are not mentioned elsewhere in the report include:
+
+ Leakage: While a significant proportion of AAM vehicles will be satisfied by firms in the UK, there is a significant
+  proportion of UAS demand satisfied

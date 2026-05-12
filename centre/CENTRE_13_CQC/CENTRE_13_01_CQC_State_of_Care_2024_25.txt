@@ -1,0 +1,1863 @@
+          The state of health care and
+          adult social care in England
+          2024/25
+
+                                 State of Care
+HC 1367
+Care Quality Commission
+
+
+The state of health care and
+adult social care in
+England 2024/25
+
+
+
+
+Presented to Parliament pursuant to section 83(4)(a) of the
+Health and Social Care Act 2008.
+
+
+Ordered by the House of Commons to be printed on
+23 October 2025.
+
+
+HC 1367
+© Care Quality Commission copyright 2025
+This publication is licensed under the terms of the Open Government
+Licence v3.0 except where otherwise stated. To view this licence, visit
+nationalarchives.gov.uk/doc/open-government-licence/version/3.
+Where we have identified any third party copyright information you will
+need to obtain permission from the copyright holders concerned.
+This publication is available at www.gov.uk/official-documents.
+Any enquiries about this publication should be sent to us at
+enquiries@cqc.org.uk
+ISBN 978-1-5286-5993-2
+E03451258 10/25
+Printed on paper containing 40% recycled fibre content minimum.
+Printed in the UK by HH Associates Ltd. on behalf of the Controller of
+His Majesty’s Stationery Office.
+Contents
+Foreword                                                              4
+
+Summary                                                               8
+
+Evidence used in this report                                         15
+
+Access and quality in health and
+social care services                                                 23
+
+  Primary and community care                                         24
+
+  Adult social care                                                  44
+
+  Mental health                                                      62
+
+  Secondary care                                                     82
+
+Inequalities and concerns for specific
+groups of people                                                    119
+
+  Health and care for frail and older people                        121
+
+  People with dementia                                              127
+
+  Maternity care                                                    129
+
+  Health and care for autistic people and
+  people with a learning disability                                 134
+
+  Black men’s mental health                                         145
+
+  Health and care services for children
+  and young people                                                  148
+
+  Deprivation of Liberty Safeguards                                 151
+
+Local systems                                                       160
+
+  Integrated care systems                                           162
+
+  Local authority assessments                                       174
+
+References                                                          182
+
+Appendix: CQC ratings charts                                        186
+
+
+
+
+The state of health care and adult social care in England 2024/25     3
+Foreword
+The health and social care system is fragmented and under
+severe strain as it prepares for a major shift from hospital to
+neighbourhood care.
+There is some encouraging evidence of innovation, but community
+services need significant investment in both capacity and capability to
+deliver the transformative shift called for in the government’s 10 Year
+Health Plan for England.
+Without increased support to help community services deliver the
+vision of the plan, there is a real risk of erosion of the quality of care,
+with the most vulnerable groups of people bearing the greatest burden
+through longer waits, reduced access to care, and poorer outcomes.
+Demand for services continues to rise across the health and care
+system and many people are waiting too long to get the help they
+need. Our 2024 Community mental health survey found a third of
+respondents reported waiting 3 months or more and 14% reported
+waiting more than 6 months between their assessment and first
+appointment for treatment. The longer people waited, the more people
+reported that their mental health got worse.
+After identifying concerns about systemic issues across community
+mental health care, including a shortage of staff and a lack of
+integration between services, we have started a comprehensive
+inspection programme of community mental health services for
+working-age adults, crisis services and health-based places of safety.
+As part of this programme we have engaged with providers, who told us
+that a lack of investment in community mental health services made
+it difficult to attract and retain staff with the right skills and to deliver
+good, person-centred care. People who used community mental health
+services described the negative impact of moving between different
+services – sometimes with different criteria about who could access
+care – and of having many different care co-ordinators.
+We have previously voiced concern that if people don’t get the care they
+need when they need it, they can end up in crisis. Over the last year,
+the number of urgent and very urgent referrals to mental health crisis
+services has risen steeply.
+Issues with getting access to care persist across the system.
+Although work is underway to increase capacity and improve people’s
+access to a GP, around 1 in 3 (35%) of the respondents to the 2025 GP
+Patient Survey who had tried to contact their GP by phone described
+it as difficult. The survey also found that access to GP services can be
+harder for some groups, including those living in the most deprived
+areas, autistic people and people with a learning disability, those with a
+mental health condition, a neurological condition or another long-term
+condition or illness.
+
+
+
+
+The state of health care and adult social care in England 2024/25             4
+If people can’t get an appointment it leads to pressure on other parts
+of the health and care system. For example, 1 in 15 respondents in
+the survey said they went to A&E if they could not contact their GP or
+did not know what the next step would be. This number was higher for
+people living in deprived areas.
+We are especially concerned about the impact of this on certain groups
+of people – particularly older people. However, our inspectors have
+seen examples of GP practices working collaboratively with other
+services to improve people’s access to and experience of care.
+In adult social care, the demand for support funded by a local authority
+continued to rise in 2023/24. Although staff vacancies in adult social
+care have fallen to pre-pandemic levels, they are still 3 times higher
+than in the wider job market – and vacancy rates in homecare services
+are more than double the rates in care homes. The ending of new
+care worker visas will likely put further pressure on recruitment,
+making it more important than ever that a sector-wide workforce
+strategy is agreed and that the recently announced fair pay agreement
+has an impact.
+Through our local authority assurance work, we have seen the effects of
+a shortage of staff – both homecare staff and in the workforce delivering
+reablement packages. This results in people having to wait too long for a
+homecare service to enable them to live at home. Capacity within bed-
+based rehabilitation, reablement or recovery services is consistently
+the biggest cause of delayed hospital discharges nationally.
+To help people stay in their own homes for longer, there is an urgent
+need to commission more community services – but we have identified
+factors that could limit the growth of the homecare sector. More
+providers are telling us that they are handing back contracts to local
+authorities due to rising costs – and an increasing proportion of the
+homecare market is made up of very small providers that may be less
+financially resilient.
+For some years, we have been calling for a long-term sustainable
+funding solution for adult social care, with clear career development
+pathways and better pay, terms and conditions for staff. The Casey
+Commission will be an important milestone in reforming social care
+and the early focus on productivity, quality, digital services, workforce
+development and integration are all important. But this will not improve
+the core sustainability of adult social care, which will be looked at later
+in this parliament and will be crucial to the delivery of the 10-year plan.
+In a previous State of Care report, we described the health and social
+care system as being ‘gridlocked’. While there have been some areas of
+improvement, there has been little improvement in the flow of patients
+out of hospitals to more appropriate care settings. On any given day in
+March 2025, nearly 6 in 10 patients who were ready to be discharged
+experienced a delay. This maintains pressure across the system, as
+hospital beds remain occupied, limiting capacity for incoming patients
+and creating knock-on effects in people’s care across the whole
+
+
+
+The state of health care and adult social care in England 2024/25         5
+system, from how quickly they get seen in A&E to the length of time they
+wait for planned medical procedures.
+Once people are discharged from hospital, the whole system needs
+to work together to keep them well or they risk being readmitted. Over
+the last 10 years, there has been a steady increase in the percentage of
+emergency readmissions – with older people and people living in more
+deprived areas more likely to be readmitted within 30 days of being
+discharged from hospital.
+We commissioned research from National Voices into people’s
+experience of the discharge process. This found that while the majority
+were happy with their discharge process, for others the negative impact
+was significant and could result in readmission. The research found one
+woman whose poor experience during her hospital stay and discharge
+process left her feeling dehumanised.
+Once again, we are highlighting inequalities that risk increasing without
+targeted action. People living in the most deprived areas in England
+experience significantly poorer outcomes across multiple measures,
+with deprivation creating a cascade of disadvantage in access to
+healthcare. For example, children and young people in the most
+deprived communities are nearly 3.5 times more likely to need to have
+their teeth extracted in hospital because of decay, and the latest data
+from MBRRACE-UK shows that, compared with women from white
+ethnic groups, Black women were more than twice as likely to die
+during or up to 6 weeks after pregnancy, and Asian women were 1.3
+times more likely to die during the same period.
+The fragmented nature of the current system also means that more
+vulnerable groups of people are falling through gaps in care. For
+example, older people, people with dementia, autistic people and
+people with a learning disability, and people with complex mental
+health needs can struggle to navigate services, while their families
+and unpaid carers carry increasing burdens. Work on our dementia
+strategy highlights how badly a clear, accessible, easy-to-navigate
+pathway of care between social care, community care and other health
+services is needed.
+In this year’s report, we highlight examples of services working
+together to deliver person-centred, co-ordinated care. This includes
+neighbourhood health services receiving good results from patient
+satisfaction surveys and attendance rates, advances in artificial
+intelligence helping reduce administrative burdens for GPs, and
+examples such as a new integrated urgent community response service
+that’s improved ambulance response times and is helping to keep
+people out of hospital if they can get the care they need nearer home.
+However, we have also seen too many instances where poor co-
+ordination between health and social care, inadequate information
+sharing, and a lack of digital integration is creating barriers to good care.
+The government’s plan to rebalance the delivery of care from hospitals
+into communities is a crucial opportunity to act on making care less
+
+
+
+The state of health care and adult social care in England 2024/25          6
+fragmented and halting the erosion of quality, but community services
+must be robust enough to support this shift.
+Despite delivering comparative value for money compared with acute
+hospital alternatives, community services report struggling with funding
+and commissioning arrangements that prioritise hospital providers.
+These services also have fewer consistent national standards, targets
+or data to show evidence of their impact. In research we commissioned
+from the Nuffield Trust, integrated care system (ICS) leaders said that
+the concentration of limited resources in acute trusts and a national
+focus on acute sector metrics conflicted with attempts to move to
+community-focused, preventative approaches.
+We are calling for more focus on community care and the necessary
+investment to make the shift away from hospital care successful – with
+particular attention to neighbourhoods in deprived areas – to avoid
+worsening existing inequalities.
+We will play our part through our renewed focus and commitments,
+including listening to and acting on information from the public and
+taking action to protect people from poor care. This goes hand-in-hand
+with our work with providers and systems to drive improvement by
+identifying and promoting examples of innovation and person-centred
+care, and working with partners to develop solutions where we see
+barriers to delivering good care.
+
+
+
+
+Professor Sir Mike Richards        Sir Julian Hartley
+Chair                              Chief Executive
+
+
+
+
+The state of health care and adult social care in England 2024/25       7
+Summary
+Demand for services is increasing across a health and social care
+system that is already under severe pressure – affecting how easily
+people can access care and the quality of care they receive. There is
+also unwarranted variation in people’s experience of services across
+the country and inequality is particularly affecting people in the most
+deprived areas.
+In some places, there are promising signs. We see examples of
+innovation, excellent care and improvements in quality that are making
+a difference for people. Although there are many challenges in shifting
+the focus and resources to deliver services in the community, we have
+seen positive examples of pilot schemes and new initiatives that appear
+to support this change.
+But our work also exposes issues about the readiness of the system for
+a shift to delivering neighbourhood care, as well as concerns for how
+some people experience care – such as for older people, people with
+dementia and people using maternity services.
+
+Access and demand for care
+Demand for services is growing. People cannot always access the
+care and treatment they need when they need it, and the system
+often fails to deliver effective, joined-up care, resulting in long waits
+and unmet needs.
+Demand for GP services is still growing, resulting in more pressure
+on services. Over 700,000 more patients were registered with a GP
+on average in 2024/25 compared with 2023/24, and the number of
+appointments has risen by nearly 10% over the last 2 years. In the 2025
+GP Patient Survey, only half (53%) of the respondents who had tried to
+contact their GP by phone reported that it was easy.
+Access to NHS dental care remains a challenge. The number of units of
+dental activity completed in England increased marginally in 2024/25,
+but still remains 8% lower than pre-pandemic levels. And there is
+variation in how much contracted dental activity is delivered: data from
+2023/24 shows that dental practices in the top-performing integrated
+care system (ICS) area completed 97% of their contracted dental
+activity, compared with 48% in the lowest-performing ICS area.
+In community health services, there has been a 26% increase in the
+number of children and young people waiting to access care between
+January 2023 and December 2024, compared with a 19% increase for
+adult services. But most notably, the number of children and young
+people waiting for over a year for these services increased almost
+threefold in this period.
+
+
+
+
+The state of health care and adult social care in England 2024/25           8
+In adult social care, the demand for support funded by a local authority
+continued to rise – new requests for care were 4% higher in 2023/24
+than in the previous year, and 8% higher than in 2019/20. For adults
+of working age, there has been a large growth in demand for support,
+with requests per 100,000 people 14% higher than 4 years earlier. But,
+over the last 20 years, the proportion of older people who receive local
+authority-funded long-term social care has fallen from 8.2% to 3.6%.
+Pressures in one part of the system affect other parts. This is true
+for hospitals, which are affected when there is a lack of access to
+preventative and community-based support.
+For example, delays in access to rehabilitation, reablement or recovery
+services were the biggest cause of delayed discharge for people who
+had been in an acute hospital for 14 days or longer (26%). And the 2025
+GP Patient Survey found that 6.6% of people went to A&E when they
+could not contact their GP practice or did not know what the next step
+would be – this was 4 percentage points higher for people in the most
+deprived areas.
+In 2024/25, people were still waiting too long for mental health care and
+were unable to access the care they need when they needed it. During
+the year, there was an average of 453,930 new referrals to secondary
+mental health services every month – an increase of 15% from 2022/23.
+Furthermore, a third of the respondents (33%) to our Community
+mental health survey reported waiting 3 months or more.
+Demand for urgent and emergency care services remains high, but
+the way in which people are accessing this care is changing. While
+there was a drop in the volume of calls to NHS 111 in 2024/25, calls to
+ambulance services have continued to increase, with the volume of
+‘hear and treat’ responses also rising. The number of attendances at
+all types of urgent and emergency care services has also risen, with the
+biggest increases at single service facilities for specific conditions (type
+2 services) and minor injury units (type 3 services).
+And patients are still waiting too long in A&E: in 2024/25, 1,809,000
+people waited over 12 hours from the time of their arrival until they
+were either admitted, transferred or discharged, which is 169,000 (10%)
+more people than in 2023/24.
+
+Workforce and capacity
+Issues with recruitment, retention and understaffing in some areas
+are affecting people’s care.
+Vacancy and turnover rates in adult social care have continued to fall
+but, at the same time, international recruitment has declined rapidly,
+and ending new work visas for care workers is a cause for concern.
+Vacancy levels for adult social care staff are currently 3 times higher
+than those of the wider job market.
+Rising financial pressures continue to be a risk for the sustainability
+of some adult social care services, including in the homecare
+
+
+
+The state of health care and adult social care in England 2024/25          9
+sector. Despite an 11% growth in the sector during the last year, we
+are concerned that some homecare providers have said they are
+handing back local authority contracts due to rising costs. We are also
+concerned about the burden on unpaid carers.
+District nursing services are an important part of shifting care from
+hospital settings into the community, but the number of qualified
+district nurses per 10,000 people aged 65 and over has dropped by
+50% in the last 14 years. A shortage of qualified staff in district nursing
+is contributing to a shift away from providing holistic care to delivering
+services in a task-based way.
+Regardless of changes in the way GP appointments are being delivered,
+we still hear that people struggle to get appointments. While there are
+more full-time equivalent (FTE) GPs in training per 100,000 patients, the
+number of FTE fully-qualified GPs per 100,000 patients has reduced.
+Mental health services continue to face systemic recruitment and
+retention challenges as staff feel burnt out and overworked. Hospitals
+are also facing workforce challenges. We continue to hear how
+persistent understaffing and a poor mix of skills, along with pressure
+to admit patients to hospital despite a lack of capacity, affects the
+wellbeing of staff and therefore the care that people receive.
+
+People’s experiences
+The health and care system remains fragmented and pressure in the
+system has an impact on people’s experiences of care.
+We analysed a wide range of experiences for this report, which
+consistently shows a need for more person-centred care, with an
+emphasis on better communication, co-ordination, and collaboration
+with other services.
+Holistic care that addresses both physical and mental health needs is
+essential – especially for people with multiple conditions. But too often,
+information is not shared properly, and services are not joined up.
+There are significant challenges around funding and system working,
+as poor communication and collaboration between services, and
+problems with shared care protocols can have a negative impact
+on people’s experience of care, the co-ordination of their care and
+transitions between care pathways.
+While there has been some improvement, people are still facing long
+waits for elective care, and the length of time people must wait varies
+across the country. This has an impact on the quality of care people
+receive – our 2024 Adult inpatient survey found that 43% of elective
+patients said their health deteriorated while waiting to be admitted
+to hospital. Findings from the community mental health survey also
+highlighted the impact of long waits for people with mental health
+needs, with results showing that the longer people waited, the more
+people said their mental health got worse.
+
+
+
+
+The state of health care and adult social care in England 2024/25         10
+Navigating the care system remains challenging, especially for people
+with needs that are more complex to meet or who have limited advocacy
+– this includes people living with dementia, autistic people and people
+with a learning disability and people living in more deprived areas.
+The 2025 GP Patient Survey found that people aged 85 and over were
+most likely to not do anything when unable to contact their GP or when
+they were unsure what the next step would be. This is particularly
+worrying because of the risk of poor outcomes for this population
+group, such as falls or being admitted to hospital as an emergency.
+
+Inequalities and concerns for specific groups
+of people
+We continue to see significant unwarranted variation and
+inequalities in care. This persists in how people access and
+experience care, and their outcomes from it.
+In the report, we have highlighted how deprivation affects people’s
+access to, and experience of, health and social care. For example,
+the 2025 GP Patient Survey highlights that people living in the most
+deprived areas can find it harder to access GP appointments.
+Furthermore, older people and people living in more deprived areas
+are more likely to be readmitted within 30 days of being discharged
+from hospital.
+Variation at both a regional and ICS level is leading to inconsistent
+quality across the country. For example, in 2024/25, the average
+ambulance handover time at the ICS level ranged from 16 minutes 8
+seconds to 1 hour 50 minutes 39 seconds. And in 2023/24, the rate
+of children and young people who were admitted to hospital for tooth
+extractions due to decay ranged from 994 per 100,000 young people
+under 19 years in one ICS to 17 per 100,000 young people in another ICS.
+In this 2024/25 report, we focus on some specific concerns for
+particular groups of people. The concerns involve issues around safety,
+quality, workforce, and inequalities:
+ Our research with people aged over 65 showed that most had a
+  positive experience when it came to being discharged from hospital
+  and receiving follow-up care in the community. However, some said
+  they didn’t feel ready to be discharged, and follow-up care didn’t
+  meet their emotional needs. Others did not receive the care they
+  felt they needed, leading to a deterioration in their health or mental
+  wellbeing. Some family and friends also took on unpaid caring
+  responsibilities due to these gaps in care.
+ Some systems are using data to proactively identify older and frail
+  people who are at risk of falls and hospitalisation, and are providing
+  targeted interventions to reduce this risk. However, system leaders
+  report that workforce challenges are limiting their ability to increase
+  support of older and frail people.
+
+
+
+
+The state of health care and adult social care in England 2024/25       11
+ Although more people in England are being diagnosed with
+  dementia, staff in health and social care do not always understand
+  the specific care needs of these people and providers do not always
+  have the necessary knowledge of person-centred approaches and
+  dementia-friendly environments.
+ Despite the same issues being reported over the last 10 years,
+  efforts to address the underlying causes of poor maternity care have
+  continued to fall short. Too many women are still not receiving the
+  high-quality maternity care they deserve, and some women with
+  protected characteristics under the Equality Act 2010 remain at
+  greater risk of harm. The national maternity review, announced in the
+  government’s 10 year plan, presents a real opportunity for change.
+ Autistic people and people with a learning disability can find it
+  challenging to get an appointment with their GP, because booking
+  systems may not offer the flexibility and choice that they need. Our
+  research also suggests that there are not always the right reasonable
+  adjustments to make primary care a positive experience.
+ In 2024/25, we delivered a series of Independent Care (Education)
+  and Treatment Reviews (IC(E)TRs) into the care and treatment of
+  autistic people and people with a learning disability who are in
+  long-term segregation. Reviews for some people noted there was no
+  discharge plan in place, or even that they had not had discussions
+  about being discharged or leaving long-term segregation.
+ Longstanding inequalities in mental health care for Black men
+  continue. Staff must be properly trained to fight racism and support
+  Black men with respect and understanding, and services need to be
+  held accountable when they fail to do the right thing.
+ Our joint targeted area inspections with Ofsted, His Majesty’s
+  Inspectorate of Constabulary, Fire and Rescue Services, and
+  His Majesty’s Inspectorate of Probation looked at serious youth
+  violence. They showed that children with special educational needs
+  or disabilities are waiting too long to have their needs assessed,
+  which makes them more vulnerable to the consequences of serious
+  youth violence.
+
+Signs of improvement and innovation
+Although the system is under serious pressure, we have seen evidence
+of innovation and improvement making a difference for people. In our
+assessments, we continue to see how good leadership can promote a
+culture of openness and learning.
+The government’s 10 Year Health Plan aspires to a new model of care
+where a neighbourhood health service is designed around the individual
+– and science and technology will be key players. This year, we have
+seen examples of neighbourhood health services receiving good results
+in patient satisfaction surveys and attendance rates, and there is
+evidence of technological advancement.
+
+
+
+
+The state of health care and adult social care in England 2024/25     12
+Harnessing the advances in artificial intelligence (AI) is seen as one
+of the core elements of shifting care from analogue to digital in the
+government’s plan. We know some GPs are using AI, mainly to reduce
+administrative burden. And in our work, we support initiatives to drive
+positive change by using technology.
+
+Deprivation of Liberty Safeguards
+The number of applications to authorise the deprivation of a person’s
+liberty have continued to increase significantly over the last decade –
+far beyond the levels expected when the safeguards were designed,
+which often results in lengthy delays.
+Issues with the Deprivation of Liberty Safeguards (DoLS) system
+continue to disproportionately affect certain groups of people. Our
+survey of Mental Capacity Act leads in hospitals highlighted particular
+concerns around older people, including those with dementia.
+We are still seeing wide variation in how local authorities are managing
+DoLS applications – while some report not having any backlogs, others
+are still struggling to meet demand.
+The wider policy landscape in health and social care is changing
+- the introduction of the Mental Health Bill in Parliament and the
+government’s recent announcement that it intends to take forward
+the consultation on Liberty Protection Safeguards are likely to have
+implications for the DoLS system.
+
+Health and social care systems
+It’s vital that the health and adult social care sectors work effectively as
+a system and that they prioritise improvements in areas of concern.
+This year’s State of care report draws on findings from our assessments
+of how local authorities are meeting their duties under the Care Act and
+new research that we commissioned Nuffield Trust to carry out with
+ICSs on the progress made against inequalities and their readiness for
+the 3 shifts set out in the government’s 10 Year Health Plan for England.
+While systems demonstrate strong leadership foundations and are
+piloting innovative approaches, they report systemic barriers to large-
+scale and enduring change.
+Efforts are hampered by the concentration of limited resources in
+acute hospital trusts and a national focus on acute sector metrics,
+which is in conflict with attempts to move towards community-
+focused, equity-centred, preventative approaches. There is some
+progress on moving hospital-based expertise into the community, but
+systems report disagreements on how to shift resources to prioritise
+community services.
+Systems report good progress on using data-driven approaches
+to understanding the needs of local populations and targeting
+interventions. However, data-sharing across organisations remains
+
+
+
+The state of health care and adult social care in England 2024/25         13
+a problem, and the quality and completeness of data is variable.
+Systems are making most progress in supporting older and frail
+people in activities focused on prevention, assessment and planning,
+and multi-disciplinary working – but workforce challenges are
+hampering these efforts.
+Local authorities are working to provide targeted interventions,
+often using public health data, to prevent future care needs and
+avoid hospital admissions. We have seen proactive approaches,
+often involving community and voluntary sectors, and examples of
+community-based early intervention and other work to help keep
+people well in their own homes.
+Partnership working is evident in efforts to make sure people are safely
+discharged from hospital and back home. Reablement services were
+working well when there were strong partnership working networks
+between hospital staff and local authority social work teams. But again,
+barriers to success included staff shortages and recruitment problems.
+Although local authorities have worked to increase and improve
+their homecare capacity through reviews and new approaches to
+commissioning, insufficient homecare capacity often affects the ability
+of hospitals to discharge people safely, which affects the flow of the
+system and leads to long delays for care and waiting lists, and then
+affects people’s health and wellbeing.
+
+
+
+
+The state of health care and adult social care in England 2024/25      14
+Evidence used in this report
+This report sets out the Care Quality Commission’s (CQC’s) assessment
+of the state of health care and adult social care in England in 2024/25.
+To inform our view of the quality of care in this report, we use evidence
+from our inspection and registration activities and the experiences of
+people who use services, their families and carers, as well as evidence
+from our regulatory and strategic projects.
+This report is also based on our wider horizon scanning and analytical
+activity. We have reviewed reports published by our stakeholders,
+drawn on findings from national surveys, and analysed publicly
+available datasets to inform our understanding of the challenges facing
+health and social care today and the experiences of people using
+services. We also analyse unpublished cuts of health and care datasets
+to allow further interrogation of key issues and trends. Where we have
+used data from other sources, these are referenced within the report.
+For better readability we have rounded many of these figures, so they
+may not match exactly with the published source.
+To ensure that the report represents what we are seeing in our
+regulatory activity, analytical findings have been corroborated, and
+in some cases supplemented, with expert input from our Chief
+Inspectors, colleagues in our Regulatory Leadership directorate,
+specialist advisors, analysts and subject matter experts. Our analysis
+is also supplemented with expert input from our Clinical Fellows and
+National Professional Advisors.
+Here, we provide further detail relating to the evidence used
+in this report.
+
+People’s experiences and what they have
+told us
+Our view of quality and safety has been informed by information that
+people have shared with us through our online Give feedback on care
+service (GFOC). People’s experiences and comments submitted in this
+way were analysed to inform our understanding of the following areas:
+ Secondary and specialist care services: a thematic analysis of
+  866 comments from April 2024, July 2024, and January 2025. We
+  extracted a total sample of 2,185 comments and analysed the data
+  until no new and significant information emerged.
+ GP services: a thematic analysis of a sample of 293 comments
+  from 1 April 2024 to 31 March 2025. We initially analysed a sample
+  of 240 comments to update our view of themes identified in previous
+  analyses (such as those conducted for State of Care 2023/24) and
+  then extracted a further sample of 53 comments based on keywords
+  to focus on experiences of frail and/or older people.
+
+
+
+
+The state of health care and adult social care in England 2024/25        15
+ Dental services: a thematic analysis of comments from 1 April
+  2024 to 31 March 2025. We initially analysed a sample of 216
+  comments and extracted a further sample of 133 comments based
+  on keywords to focus on experiences of those entitled to free NHS
+  dental care. We used the analysis of the keyword sample to provide
+  an updated view of themes identified in analyses conducted for our
+  previous State of Care report.
+We also conducted 3 focus groups with 28 Experts by Experience to
+understand people’s experiences of community adult social care
+services for older people. These Experts by Experience had recent
+experience of supporting our homecare inspections as well as lived
+experience of using or caring for someone using these services.
+As in previous years, we have also used findings from our published
+surveys to understand what people think about the NHS services they
+use. This includes the:
+ Adult inpatient survey 2024
+ Community mental health survey 2024
+ Children and young people’s survey 2024
+ Urgent and emergency care survey 2024.
+As well as using published findings, we conducted a thematic analysis
+of free text responses to the 2024 NHS Urgent and emergency care
+survey. This analysis was based on a sample of 651 respondents of
+people aged 66 and older who were also classified as being frail.
+
+Providers of health and care services
+We conducted targeted analyses of:
+ information collected through our surveys
+ data from statutory notifications received
+ information from adult social care provider information returns.
+We have also drawn on findings from our published inspection reports
+of registered providers during 2024/25 and used the data and insight
+gained through our routine engagement with them. This included 28
+maternity inspection reports published between January 2024 and
+June 2025 and 21 inspection reports for hospice services for adults
+published in 2024/25.
+This report also provides an analysis of data submitted to us by
+providers in our Market Oversight scheme, as well as information and
+insight gained from our engagement with providers that participate in
+the scheme. The scheme covers providers with a large local or regional
+presence which, if they were to fail, could disrupt continuity of care in a
+local authority area.
+Aggregated ratings for the main sectors and services we regulate are
+provided in the data appendix of this report. The ratings data are from
+inspection reports published under our single assessment framework,
+
+
+
+The state of health care and adult social care in England 2024/25        16
+as at 1 August 2025. We began implementing the single assessment
+framework in January 2024 so these ratings, comprising more than
+3,900 services and providers, are our growing picture of the quality of
+care under this new framework from that point in time.
+The rating charts presented in this report are not directly comparable to
+previous years because:
+ Our assessment activity during this time has been based on risk
+  to people using these services so it is unlikely to be representative
+  of all services in a sector. This means that we have prioritised
+  assessing services where our data indicated there may be greater
+  risk to quality and safety for people.
+ For some services, the numbers of assessments completed
+  using the single assessment framework are still too low to be
+  representative of all services in that sector.
+ Alongside the introduction of the single assessment framework,
+  we also made changes to some aspects of our assessment
+  methodology. One of these changes was differences in the levels at
+  which we rate providers. Read the full detail of the different levels of
+  ratings on our website.
+
+Statutory responsibilities for Deprivation of
+Liberty Safeguards
+Evidence in this report, alongside our annual report and accounts,
+enables us to fulfil our legal duties to report on equality issues and on
+the operation of Deprivation of Liberty Safeguards (DoLS). Our DoLS
+monitoring activity is also an important part of our role as a National
+Preventive Mechanism.
+We report on our data from notifications received between 1 April
+2024 and 31 March 2025 on the outcome of an application to deprive
+a person of their liberty under DoLS. This excludes applications
+through the Court of Protection and notifications from primary medical
+services, but due to changes in our systems, we cannot exclude
+Court of Protection from other DoLS notifications. This number may
+include duplicate submissions from providers for an individual DoLS
+application or where the DoLS applies to a dual registered care home.
+To supplement this evidence, in May 2025, we conducted a qualitative
+analysis of 30 notifications to explore people’s experiences of DoLS.
+We also conducted 2 surveys of CQC inspectors in October 2024 and
+May 2025, which received 20 responses. We asked inspectors what
+they considered to be the main challenges affecting providers when
+managing DoLS and to provide examples of how DoLS (including a lack
+of a DoLS authorisation) has changed people’s experiences of care.
+In addition, we asked inspectors to comment on how some groups of
+people may be disproportionately affected by the DoLS system, based
+on what they had seen during inspection activity.
+
+
+
+
+The state of health care and adult social care in England 2024/25           17
+As well as the 2 surveys, we conducted a small online internal focus
+group with 3 adult social care and secondary and specialist care
+inspectors in June 2025. Topics included the outcomes of delays for
+DoLS assessments, staff understanding of DoLS and the outcomes for
+people who use services.
+In May and June 2025, we ran a survey among Mental Capacity Act
+(MCA) leads working in hospitals. We worked with national NHS leads
+to share the survey with MCA leads in NHS and independent hospitals
+and members of the independent provider safeguarding network. We
+conducted a thematic analysis of comments from 45 respondents to
+understand their experiences of managing DoLS and the challenges
+they face. We also reviewed 30 reports from our local authority
+assurance assessments, focusing on findings on how local authorities
+managed safeguarding risks in their local area in relation to DoLS.
+To help illustrate the impact of DoLS on people, their family members
+and/or carers, we include 2 case studies from interviews with
+members of the public, which reflect their personal experiences and
+perspectives. They were collected to understand how people can
+experience a DoLS, rather than as part of our assessments of services
+and of what constitutes good practice.
+
+
+Regulatory and strategic projects
+During 2024/25, we conducted focused regulatory work on:
+ urgent and emergency care services
+ adult community mental health services
+ dementia care
+ Independent Care (Education) and Treatment Reviews (IC(E)TRs)
+ Black men’s experiences of mental health services.
+We also published our National review of maternity services in England
+2022 to 2024. We have undertaken strategic projects, including work
+on inequalities in health for autistic people and people with a learning
+disability, and the use of artificial intelligence in general practice. For
+this State of Care 2024/2025 report, we also specifically commissioned
+primary research with National Voices and Nuffield Trust. Over the
+year, we have also continued our programme of assessing all 153 local
+authorities in England. Insight gathered through these projects has
+informed our reporting in 2024/25.
+
+Local authority assurance
+In 2022, CQC was given new responsibilities to assess how local
+authorities meet their duties under the Care Act (2014). In December
+2023, we started an assessment programme for all 153 local authorities
+in England with adult social care responsibilities, to be assessed within
+a 2-year period.
+
+
+
+
+The state of health care and adult social care in England 2024/25        18
+This year, we have analysed 32 reports from our programme of local
+authority assurance assessments with a focus on how local authorities
+are working with partners on prevention, hospital discharges and
+reablement services. We wanted to understand how reablement and
+homecare services are being used to support avoidable admission to
+hospital and support people to live independently for longer.
+
+Urgent and emergency care
+During the winter of 2024/25 we carried out inspections in 8 hospitals
+looking at the emergency departments and medical wards within
+these providers. This was to gather information to understand the
+performance of systems across the urgent and emergency care
+pathways for the population they serve, share innovative practices,
+and identify blockers and barriers facing providers and systems. We
+analysed patient pathway tracking records from these providers as well
+as 7 of the 8 inspection reports. We also conducted 3 focus groups with
+inspectors involved in this work. From these, we were able to draw out
+themes about the quality and safety of care in these providers.
+
+Community mental health care
+Last year, our rapid review of Nottinghamshire Healthcare NHS
+Foundation Trust (NHFT) highlighted particular concerns about the
+systemic issues within community mental health care. This year, we
+started a comprehensive programme of inspections of community
+mental health services for working-age adults, crisis services, and
+health-based places of safety (HBPoS). We have gathered a range of
+evidence to support us in shaping this programme of work, including:
+ An information request sent to all 51 NHS providers of community
+  mental health services to ask trusts about their self-assessments of
+  issues raised in our rapid review of NHFT and their actions following
+  the publication of the review (August 2024). Analysis completed on
+  responses from 45 trusts.
+ A literature review commissioned from the University of
+  Birmingham focusing on what is currently known about community
+  mental health services, which was developed with peer reviewers
+  with lived experience and clinical expertise (December 2024).
+ 3 provider engagement sessions about our inspection programme
+  and what good care looks like in the community mental health
+  sector. Representatives from 45 providers of community mental
+  health services and crisis care (including health-based places
+  of safety) for adults of working age participated (November and
+  December 2024).
+ Focus groups with Experts by Experience including 17 Experts by
+  Experience with a range of experiences of using and/or supporting
+  those they cared for to use community mental health and/or crisis
+  services. The sessions focused on the challenges for people using
+  these services and improvements that could be made (January 2025).
+
+
+The state of health care and adult social care in England 2024/25      19
+ Research on optimisation of psychotropic medicines in the
+  community. We commissioned Ipsos to explore what good care
+  looks like in this area from the perspective of a range of professions
+  and organisations that support prescribing in the community.
+  The research combined 314 survey responses with 13 in-depth
+  interviews (January to April 2025).
+ Two focus groups with inspectors involved in the first 4
+  inspections of adult community mental health trusts. These
+  focused on testing our insights around community mental health
+  services for this report (June 2025). We have continued to work
+  closely with these inspectors as we develop this report.
+
+Black men’s mental health
+In last year’s State of Care report, we highlighted the longstanding
+health inequalities faced by Black or Black British people, and our
+specific concerns around Black men’s mental health. To develop our
+understanding of how Black men experience mental health care, we
+commissioned Queen Mary University (QMU) and University College
+London (UCL) to carry out a rapid review of what ‘good’ looks like in
+relation to access, experience and outcomes for Black men. The work
+included a rapid evidence review and semi-structured interviews with
+23 participants, including Black men who use mental health services
+and their carers and family, providers, mental health advocates and
+people working in charities. The interviews explored Black men’s
+experiences of accessing and receiving mental health services, as well
+as the experiences of participants delivering and/or planning care. In
+addition, the research team worked with a community engagement
+group – the Black Men’s Health Taskforce – throughout.
+
+Independent Care (Education) and Treatment
+Reviews (IC(E)TRs) programme
+CQC was commissioned by the Department of Health and Social Care
+to undertake a series of Independent Care (Education) and Treatment
+Reviews (IC(E)TRs). The IC(E)TR programme undertakes reviews for
+autistic people and people with a learning disability who have been
+detained in long-term segregation in hospital. To inform early findings
+around the programme, we undertook thematic analysis of:
+ A sample of 16 early reports of reviews dated May to November
+  2024. These reports look at different areas of people’s care in
+  long-term segregation such as quality of life, future planning, and
+  recommendations for providers and stakeholders involved in a
+  person’s care to improve their care and help them to move out of
+  long-term segregation.
+ A focus group with 5 IC(E)TR Panel Chairs (May 2025). Panel chairs are
+  responsible for reviewing people’s care through the IC(E)TR process.
+  This was undertaken to increase understanding and confidence
+
+
+
+The state of health care and adult social care in England 2024/25          20
+  in themes identified in the analysis of the reports and included
+  discussion points such as drivers and barriers to leaving long-term
+  segregation, and adjustments and adaptations for people.
+
+Inequalities in health for autistic people and
+people with a learning disability
+In last year’s State of Care report, following compelling feedback from
+our expert advisory group, we introduced our priority area of exploring
+the challenges and barriers experienced by autistic people and people
+with a learning disability when accessing their GP practice. We held
+4 online focus groups with 12 people with a learning disability and
+autistic people (recruited by Choice Support) between September
+and November 2024 to hear about their experiences of accessing and
+receiving primary care.
+To understand the wider context of the barriers to accessing primary
+care for these people, we analysed 552 provider information returns
+from adult social care services from a 6-month period (December
+2023 to May 2024). The analysis focused on 2 questions: barriers to
+providing good quality care and working in partnership with other
+specialist services.
+
+Experiences of follow-up care after discharge
+from hospital
+To understand people’s experience of care following their discharge
+from hospital we commissioned research from National Voices. This
+centred on 4 key areas:
+ transitions from hospital to the community
+ support mechanisms for staying well at home
+ barriers to accessing quality health and social care
+  in the community
+ the impacts of unmet care needs.
+A questionnaire was sent to 704 people who had responded to the
+2023 Adult inpatient survey and who had agreed to be re-contacted. In
+total, 144 people responded and 17 people were identified for follow-up
+interviews to gain a more in-depth understanding of their experiences,
+including 8 people at risk of experiencing health inequalities.
+
+Integrated care systems
+For the second year running, we worked with the Nuffield Trust to survey
+integrated care systems (ICSs) to understand how they are trying to
+help people who need care, and the barriers and enablers to this work.
+In 2025 we asked systems for their own views of their progress against
+3 priority areas: reducing health inequalities, shifting services into the
+community, and supporting older and frail populations.
+
+
+
+The state of health care and adult social care in England 2024/25       21
+The Nuffield Trust survey was for people with a strategic role in
+developing community-based care or in leading health inequalities
+work in an ICS or local partnership. Specific groups invited to respond
+included staff with a responsibility for population or public health,
+transformation or strategy, adult social services, place-based
+partnerships, primary care or community care, and patient and public
+involvement. Analysis was based on 49 responses from 30 unique ICSs
+(71% of all 42 ICSs in England). In some cases, multiple people from
+the same ICS submitted responses, which will have skewed results. All
+NHS regions were represented in the responses, although some were
+more represented than others – partly due to differences in response
+rates and the number of ICSs within a region.
+While more than two-thirds of ICSs are represented, not all ICSs are
+included, and a small number of responses were received overall, so
+the results may not represent the whole picture and small changes in
+the answers will have significantly changed the proportions. It should
+also be noted that response rates varied across questions (denominator
+range: 34 to 49 respondents) as some respondents indicated that
+certain questions were not applicable to their role or system.
+The Nuffield Trust also carried out 8 semi-structured qualitative
+interviews with director-level roles across integrated care boards (ICBs).
+Interviews examined how strategic decisions were made, detailed
+descriptions of activities and initiatives in the 3 key areas, and enablers
+and barriers to progress in last 12 months. Interviewees represented 6
+of the 7 NHS regions.
+
+Use of artificial intelligence (AI) in general practice
+We have drawn on work that was carried out to inform our regulatory
+approach to the use of AI in general practice. In April 2025, we surveyed
+GPs to find out their views and experiences of using AI, which received
+156 responses. This sample provides some indicative insights but
+due to the small numbers involved, it is difficult to tell whether these
+answers represent a broader picture. As such, the results should be
+interpreted with caution.
+To understand people’s views on the use of AI in GP practices, we
+commissioned an online survey by the market research company
+OnePoll of 2,000 people in March 2025. Analysis of responses focused
+on key themes around people’s knowledge of and feelings towards
+AI, confidence in the use of AI by GPs and perceptions around the
+potential benefits.
+
+
+
+
+The state of health care and adult social care in England 2024/25       22
+Chapter 1
+Access and quality
+in health and social
+care services
+Primary and community care
+Key findings
+ The demand for GP services is still growing, resulting in more pressure
+  on services. Over 700,000 more patients were registered with a GP,
+  on average, in 2024/25 compared with 2023/24, and the number of
+  appointments has risen by nearly 10% over the last 2 years.
+ The number of full-time equivalent fully-qualified GPs per 100,000
+  patients dropped by 0.7%, on average, in 2024/25 compared with
+  2022/23. In the same period, the number of full-time equivalent GPs in
+  training grade per 100,000 patients rose by 10%.
+ In the 2025 GP Patient Survey, 75% of respondents stated that their
+  overall experience was ‘good’ or ‘fairly good’. However, the survey also
+  found that only around half (53%) of people who had tried to contact
+  their GP by phone said it was easy. It also found that access to GP
+  services can be harder for some groups than others, including those
+  living in the most deprived areas, autistic people and people with a
+  learning disability, those with a mental health condition, a neurological
+  condition and/or another long-term condition or illness.
+ When a GP service is unable to meet people’s needs, it can lead to
+  pressure on other parts of the health and care system. For example,
+  the 2025 GP Patient Survey found that 6.6% of people went to A&E
+  when they could not contact their GP practice, or did not know what
+  the next step would be. This proportion was higher for people living
+  in the most deprived areas (8%), compared with people in the least
+  deprived areas (4%).
+ Access to NHS dental care remains a challenge, and the amount
+  of NHS dental activity completed in 2024/25 was 8% lower than in
+  2019/20. In 2023/24, dental practices in the top-performing integrated
+  care system (ICS) area completed 97% of their contracted units of
+  dental activity compared with 48% in the lowest-performing ICS area.
+ There is geographical variation in the rate of children and young people
+  being admitted to hospital for decay-related tooth extractions. This
+  rate was nearly 3.5 times higher in the most deprived communities
+  compared with the least deprived communities.
+ Although district nursing services are an important part of shifting care
+  from hospital settings into the community, the number of qualified
+  district nurses per 10,000 people aged 65 and over has dropped by
+  50% in the last 14 years. A shortage of qualified district nursing staff
+  is contributing to a shift away from providing holistic care to delivering
+  services in a task-based way.
+ Although over four-fifths of GPs we surveyed thought that artificial
+  intelligence (AI) will have a positive impact on general practice in the
+  next 5 years, less than half (42%) were using it. Although the public
+  thought it could improve access to a GP, just over a quarter (27%)
+  thought the use of AI by GPs could make their care better.
+
+
+The state of health care and adult social care in England 2024/25         24
+Demand and capacity in GP services
+Demand for GP services is continuing to grow, which in turn increases
+pressure on services.
+NHS England figures show that the number of patients registered with
+GP practices continues to increase, with over 700,000 more patients on
+average in 2024/25 compared with 2023/24. This has resulted in bigger
+GP list sizes, with the average number of patients per practice reaching
+10,172 in 2024/25 – an increase of 2.6% on the previous year, and
+5.7% over 2 years.1
+An increase in the number of appointments recorded in GP systems
+also reflects this growing pressure, with figures for 2024/25 up by 9.8%
+over 2 years. The number of appointments attended also increased by
+8% over the same period.
+At the same time, our analysis of NHS England’s General Practice
+Workforce data shows that between 2022/23 and 2024/25, the average
+number of full-time equivalent (FTE) fully qualified GPs per 100,000
+patients in England dropped by 0.7%.
+There is still variation across integrated care system (ICS) areas, with
+an uneven distribution of fully qualified GPs – as at March 2025, figures
+ranged from 34 to 54 FTE fully qualified GPs per 100,000 patients.
+ Nevertheless, it is encouraging that the number of full-time equivalent
+ (FTE) GPs in training per 100,000 patients in England has risen between
+ 2022/23 and 2024/25 by 10%, and the government has committed to
+“training thousands more GPs” in its 10 Year Health Plan.2
+NHS England data suggests that the way GP appointments are being
+delivered in response to demand is changing. There has been a fall in
+the proportion of appointments carried out by GPs (down 3 percentage
+points to 44% in 2024/25 compared with 2022/23) and an increase in
+the proportion delivered by other direct patient care staff (to 25%, up 4
+percentage points over the same period).
+While most appointments continue to be carried out face-to-face (65%
+in 2024/25), the proportion of video and online appointments has grown
+(5.5% in 2024/25 compared with 0.6% in 2022/23). Such initiatives to
+improve access to appointments are positive, but it is important to
+ensure that systems to do this are accessible for all people. As outlined
+in our section on health and care for autistic people and people with a
+learning disability, these groups of people, as well as others, can face
+difficulties in using the technology to book appointments, therefore
+choice and flexibility is key. And, in a survey commissioned by the
+Royal National Institute for Deaf People, many people commented
+on the fact that they cannot use the phone because they are deaf or
+have hearing loss, which leads to difficulties, particularly for accessing
+GP appointments.3
+
+
+
+
+The state of health care and adult social care in England 2024/25      25
+Access to GP services
+While most patients report good experiences at their local GP practice,
+there are enduring access issues at the ‘front door of the NHS’.
+The 2025 GP Patient Survey received responses in the first 3 months of
+2025 from just over 700,000 people about their experience of local NHS
+GP practice services. The survey found that, of those who had tried,
+just over half of respondents reported that it was easy to contact their
+GP practice by phone (53%) in 2025. While this is a 3 percentage point
+improvement on last year (50%), around 1 in 3 (35%) respondents said
+it was difficult, and 1 in 7 (14%) said it was ‘very difficult’.
+In 2025, more respondents had used online methods the last time
+they contacted their GP practice, including the practice website
+and the NHS App, than in 2024 (up 3.1 percentage points and 2.2
+percentage points respectively). Of those who said that they had tried
+these methods, there was a small increase in the proportion saying
+they found it easy:
+ 51% said that it was easy to contact their GP practice using the
+  practice website, compared with 48% in 2024
+ a slightly lower proportion (49%) said that it was easy to contact
+  their GP practice using the NHS App (45% in 2024).
+However, significant numbers of people continue to report challenges,
+with just over 1 in 3 saying that contacting their GP using the NHS App
+(36%) and using the practice website (34%) is difficult.
+These survey findings are echoed in the feedback we have received
+from people using services through our Give feedback on care service.
+People told us about early morning calls, long waits in call queues and
+for call backs, and frustrating policies and procedures that make them
+feel like there are not enough appointments available to meet demand.
+Getting an appointment can be particularly difficult in the morning if
+the booking period clashes with commitments such as commuting or
+the school run:
+
+
+“Working people are unable to get an appointment unless calling at
+ 8am. Can’t call at that time as that is the time for getting ready for
+ work and school.”
+
+
+
+
+The state of health care and adult social care in England 2024/25         26
+Access issues highlighted on inspection – examples of
+practices rated as inadequate and good
+Practice rated as inadequate
+In October 2024, we rated a GP service as inadequate overall and
+placed it in special measures. We found that patients could not always
+access appointments soon enough. Patient feedback continued to
+highlight difficulties in accessing services and this was reflected in the
+results of the GP Patient Survey. People we spoke with during our on-
+site inspection also talked about difficulties in getting an appointment.
+Staff told us that, during holidays and sickness leave, they struggled to
+cope with the demand for appointments, and this was the case on the
+day of our visit.
+People could book appointments by telephone and online. On the day
+of our visit, the telephone monitoring system showed that people were
+waiting 30 minutes or more for a call to be answered.
+The practice leadership team told us that people could also book if
+they visited the practice in person. However, when we visited, we found
+people who had tried to do this but were told it was no longer available,
+and they would need to book appointments by telephone.
+We re-inspected this practice in April 2025 and found improvements
+to enable people to access services when they needed to, without
+physical or digital barriers, including out of normal hours and in
+an emergency. As a result of these improvements, the average call
+wait time had dropped to just over 2 minutes. The rating improved at
+this inspection.
+(Taken from CQC inspection report)
+
+Practice rated as good
+ By contrast, we rated a GP practice as good overall and outstanding
+ for being caring in January 2025. We found that the service was
+ exceptional at responding to people’s immediate needs. Patients
+ reported a very quick turnaround when contacting the service, and said
+ how quickly their needs were met, with one person saying there was,
+“a very rapid response to triage online requests and also telephone
+ communications”. The vast majority of people were seen on the day of
+ contact with the service. The remaining patients were booked in for a
+ more routine appointment in line with their needs.
+(Taken from CQC inspection report)
+
+
+
+
+The state of health care and adult social care in England 2024/25       27
+We know that experiences of seeking care can also be shaped,
+positively or negatively, by interactions with non-clinical staff, as the
+following highlights:
+
+
+“Went to see the doctor but could not get an appointment. Been
+ aggressively turned away from the [receptionist]. Had to almost insist
+ we need to see the GP as it’s an emergency.”
+
+
+
+“[The receptionists] are very helpful and welcoming, they can help
+ you sort out any problems with my doctor and get any problems you
+ have sorted out.”
+
+Where online booking systems have been implemented well, we
+hear that this can support access. But practices must ensure that,
+as in NHS England’s guidance, the “introduction of these systems is
+balanced against the nature of the local population to avoid introducing
+additional inequalities”.
+Feedback from autistic people and people with concerns about
+their mental health show that GP practices do not always offer
+the reasonable adjustments needed to support them to make
+appointments online or by telephone. These barriers can also affect
+other groups, such as older or frail people:
+
+
+“Telephone appointments are completely inaccessible to me … It often
+ takes 1-2 months of near-daily emails to make an appointment … or
+ receive an answer to a question. This does not feel like equal access
+ to healthcare.”
+
+As the government commits to going ‘digital by default’ in attempts
+to end the 8am scramble, practices will need to consider how to
+implement change in ways that minimise digital exclusion and
+consider the impact of health inequalities. (See more on this in our
+section on Health and care for autistic people and people with a
+learning disability.)
+The 2025 GP Patient Survey also points to some marked inequalities in
+people’s experiences of accessing a GP. Among the groups least likely
+to describe their experiences of contacting their GP practice by phone
+as easy were autistic people, those reporting a mental health condition,
+a neurological condition or a learning disability, or another long-term
+condition or illness.
+
+
+
+
+The state of health care and adult social care in England 2024/25           28
+The 2025 survey also found that the ease of contacting a GP practice by
+phone varied by:
+ socio-economic characteristics of the area where respondents
+  lived – with those in the most deprived areas less likely to describe
+  their experience as easy (50% compared with 54% from the least
+  deprived areas)
+ ethnicity – Black and Black British people were most likely to say it
+  was easy to contact their GP by phone (63%), whereas Asian and
+  Asian British people were least likely to find it easy to do this (48%).
+It can be particularly difficult for prisoners to access GP appointments,
+as we have found through our joint inspections with His Majesty’s
+Inspectorate of Prisons. For example, at one prison, there was a wait
+of up to 2 months for a nurse triage appointment, with a further 10
+days’ waiting time to see the GP, which was too long. The report for this
+inspection cited “insufficient capacity in GP clinics”, and also noted
+that “Primary care and GP provision was under pressure because
+of the high number of arrivals.” We report on these issues in prisons
+and can take enforcement action to support better outcomes for
+prisoner healthcare.
+
+
+Improving equity of access to primary care for people
+experiencing homelessness
+NHS England’s Core20PLUS5 approach to reducing health inequalities
+identifies people in inclusion health groups, who are often socially
+excluded and face barriers in access to healthcare, and have extremely
+poor health outcomes. North Central London ICS has taken action to
+improve access to primary care for people experiencing homelessness
+through establishing 2 community-based hub clinics. These clinics
+provide flexible access to appointments, including drop-ins, pop-
+up clinics, and outreach into hostels, as well as pre-bookable
+appointments that key workers and professionals can access.
+In 2024/25, 178 people were seen at these clinics. Appointments
+resulted in 32 care plans being established and 80% of patients in
+the area were offered a seasonal vaccination. Through this work it is
+estimated that 8 admissions to hospital were avoided.
+Source: Nuffield Trust
+
+
+
+
+The state of health care and adult social care in England 2024/25            29
+People’s experience of GP services
+Most people who responded to the 2025 GP Patient Survey reported
+a positive experience, as 75% of respondents stated that their overall
+experience was ‘very good’ or ‘fairly good’, compared with 74% in 2024.
+But there is a substantial minority who did not have a good experience
+of GP services, with almost 12% reporting a ‘fairly’ or ‘very’ poor
+experience (13% in 2024).
+Through our Give feedback on care service, we hear of positive
+experiences of GP services. Care and treatment by clinical staff is
+perceived as kind, and people tell us that they show a willingness to
+listen and offer excellent advice and help.
+When people have negative things to report on their experiences of
+staff, these concerns are often around interactions between the doctor
+and patient and communication. People report not feeling listened to,
+or say that the GP is being dismissive of their concerns.
+As recognised by the Royal College of General Practitioners, “Continuity
+of care is a critical element of general practice, particularly, continuity
+of the personal relationship between patients and their general
+practitioner.”4 ‘Bringing back the family doctor’ is also part of the
+government’s GP reforms.
+
+Continuity of care
+Unfortunately, continuity of care is not yet widely reflected in people’s
+experiences. In the 2025 GP Patient Survey, of the people who said
+they had a preferred healthcare professional, 43% said they only got
+to speak with them ‘sometimes’. Nearly a fifth of respondents (18%)
+said that they ‘never’ or ‘almost never’ got to speak with their preferred
+healthcare professional.
+ Access to a preferred healthcare professional is unevenly distributed.
+ According to the GP Patient Survey, only 34% of respondents from
+ Black/African/Caribbean/Black British, and 35% of Asian/Asian British
+ respondents got to see their preferred healthcare professional ‘always’,
+‘almost always’, or ‘a lot of the time’, compared with 42% of White
+ respondents (figure 1). There is also a socio-economic difference, with
+ 43% of those living in the least deprived areas being able to see their
+ preferred professional ‘always’, ‘almost always’, or ‘a lot of the time’,
+ compared with 36% of respondents in the most deprived areas.
+
+
+
+
+The state of health care and adult social care in England 2024/25        30
+               Figure 1: How often do you get to see or speak to your
+               preferred healthcare professional when you ask to?
+               (by ethnic group)
+                                              Always, almost always                Sometimes, never or
+                                              or A lot of the time                       almost never
+                                    White     42%
+
+
+          Mixed / multiple ethnic groups      40%
+
+
+                      Asian / Asian British   35%
+
+
+                      Other ethnic group      35%
+
+
+Black / African / Caribbean / Black British   34%
+
+
+                 I would prefer not to say    29%
+
+
+               Source: 2025 GP Patient Survey
+
+              These discrepancies are more concerning given the results of a survey
+              carried out by the NHS Race and Health Observatory. This found “a
+              worrying lack of trust amongst people of certain ethnic minority groups
+              of the service or care that they receive”, with 51% of participants
+              reporting some form of discrimination. This included alarming rates of
+              racial or ethnic discrimination, with 38% of Asian participants and 49%
+              of Black participants reporting that primary care providers treat them
+              differently due to their ethnicity. The report also showed that, compared
+              with White British patients, people in ethnic minority groups reported
+              worse experiences in their communication with their GP practice and
+              felt they were taken less seriously.5
+
+               Communication
+              There are also issues in the co-ordination between GP practices and
+              other healthcare services. People have shared their experiences of
+              problems when accessing other health and care services through
+              their local GP, for example issues with referrals, incomplete or
+              inaccurate information, or delays in actioning recommendations.
+              This disconnection may represent a particular risk for some people,
+              as those who are most vulnerable may fall between the cracks or
+              experience additional delays in getting the care they need.
+
+               Managing conditions and assessing needs
+               We have seen through our inspections that GP practices do not always
+               manage long-term conditions in line with guidance. For example, we
+               served a Warning Notice to a practice in 2024, as we were not assured
+               that the service was operating an effective system to ensure that
+               patients received necessary and timely monitoring, blood tests, and
+               medication reviews across a range of medical conditions.
+
+
+               The state of health care and adult social care in England 2024/25           31
+Assessing needs – a good GP practice
+We rated a GP practice as good overall and outstanding for our
+assessment of the caring aspect of its service. Staff worked with other
+healthcare professionals to assess people’s needs and deliver co-
+ordinated packages of care. The practice also worked with specialist
+services to review patients with long-term conditions, to improve their
+care and treatment and increase learning among the clinical team.
+Staff and leaders in the practice were aware of the needs of the local
+community. They used registers to identify people with specific needs
+(for example, people with a learning disability, mental health condition,
+long-term condition, palliative care needs, and carers), enabling them
+to assess and manage people’s care requirements appropriately. For
+example, to support patients with a learning disability, small group
+sessions were held to provide tailored information about breast
+screening. The service also worked with the LGBTQ+ community,
+asylum seekers, travellers, carers and young carers to identify and meet
+their individual needs.
+By working both collaboratively with other services and independently,
+the practice set up and ran a heart failure clinic, and in 2023/24, 602
+patients were assessed. This localised service helped to reduce the
+impact on secondary care.
+(Taken from CQC inspection report)
+
+
+
+
+How does access to a GP affect other parts of
+the system?
+Primary care is a vital element of the government’s 10-year plan to
+transform the NHS, which includes shifting care from hospital to the
+community. But rising demand and access challenges, together with
+pressure on the workforce, raises questions as to whether the sector is
+sufficiently equipped to support the delivery of care closer to home.
+When people’s needs are not being met by their GP practice (such as
+those who face barriers to accessing GP services, as outlined above) it
+can lead to pressure on other parts of the health and care system, as
+people might seek care or treatment elsewhere.
+Findings from the 2025 GP Patient Survey show that around 1 in 5
+patients (22%) said they could not contact their GP practice or did not
+know what the next step would be at their last GP contact. While most
+of these patients went on to seek further care or treatment from primary
+care, just over 1 in 15 went to A&E (6.6%) and just under 1 in 20 (4%)
+went to an urgent treatment centre (figure 2).
+
+
+
+
+The state of health care and adult social care in England 2024/25     32
+           Looking at this from a socio-economic perspective, the proportion of
+           people who went to A&E because they could not contact their GP or did
+           not know what the next step would be was 4 percentage points higher
+           for people living in deprived areas (8%), compared with people in the
+           least deprived areas (4%).
+
+           Figure 2: A breakdown of the 22% of patients who
+           couldn’t contact their GP practice or did not
+           know what the next step would be after contact,
+           showing their actions
+
+
+
+    22%
+patients                                                    Tried to contact them again (51.2%)
+
+
+
+
+                                                            Went to a pha rmacy (10.9%)
+
+                                                            Phoned NHS 111 (9.9%)
+                                                            Tried a different NHS service (2.9%)
+                                                            Used NHS 111 online (2.7%)
+                                                            Went to A&E (6.6%)
+                                                            Went to an urgent treatment centre (4.3%)
+                                                            Looked online for information (11.9%)
+
+                                                            Tried to treat myself or the person I was
+                                                            contacting the practice for (11.6%)
+                                                            Tried to get information or advice from
+                                                            somewhere else (11.1%)
+                                                            Asked a f riend or family member for advice
+                                                            (7.1%)
+                                                            Didn’t do anything (17.3%)
+
+
+  Primary care     Secondary care     Self care   No care
+
+
+           Source: 2025 GP Patient Survey. Please note this is a multiple choice question so
+           percentages may not add up to 100.
+
+           Variation in patterns of access and demand reinforces the need for
+           local systems to understand and engage with local communities
+           to develop solutions that deliver proactive and person-centred
+           community-based care. This could help local systems ensure that
+           people receive appropriate advice and support on where to go and how
+           to navigate access to primary and secondary services. It could also
+           reduce the risk that some people might simply stop trying to get the
+           care they need, which would therefore reduce health inequalities.
+
+
+
+
+           The state of health care and adult social care in England 2024/25                   33
+Community-focused health and wellbeing services with a focus
+on prevention
+In line with the aim of the NHS 10 Year Health Plan to expand
+neighbourhood health services, a community hub has been established
+in the Cambridgeshire & Peterborough Integrated Care System. The hub
+aims to provide community-focused health and wellbeing services with a
+focus on prevention, enabling GP practices to deliver more appointments
+and new services in an accessible, less clinical setting. Medical services
+include blood tests, physiotherapy, pharmacy consultations, asthma
+checks, cervical screening, and psychiatric assessments.
+Non-clinical services include dementia support, sexual violence
+counselling and relationship breakdown support. The hub also provides
+financial advice and social events, as well as a community library and
+café. The service has received a high level of patient satisfaction, with
+85% of respondents rating services as ‘very good’. The service also has
+a 1% ‘did not attend’ rate, which is considerably lower than the national
+average (4.5%).
+Source: Nuffield Trust
+
+
+
+
+Dental care – access and experiences
+Adults
+In last year’s State of Care report, we highlighted how people were
+struggling to access NHS dentistry. These struggles appear to have
+persisted, and we continue to see variation in people’s access to
+services and their experience of dental care.
+The 2025 GP Patient Survey also asks questions about dental care. It
+found that just under half (49%) of respondents had not tried to get an
+NHS dental appointment in the last 2 years or had never tried to get an
+NHS dental appointment. When asked why, of those that had tried to get
+an appointment, just over a quarter (26%) said that they did not think they
+could get an NHS dental appointment, suggesting a lack of confidence in
+accessing these services.
+Similarly, a Healthwatch England poll from September 2024 found that,
+of those unable to get an NHS dental appointment in the last 2 years,
+just under a quarter (24%) said this was because they were not on an
+NHS dentist list and could not find an NHS dentist that was accepting
+new patients.6
+When we consider data on NHS dental provision we see that, as at
+November 2024, only 2 in 5 (39%) adults had seen an NHS dentist in the
+last 24 months and, in some integrated care system (ICS) areas, figures
+were as low as 1 in 3 (27%).
+
+
+
+
+The state of health care and adult social care in England 2024/25        34
+The dental activity delivery rate is a key measure of performance and
+delivery of NHS dental services. This shows more notable geographic
+variation – varying by more than double when we look at extremes
+of performance. This indicator enables us to see how much of the
+commissioned NHS dental work that dentists in a geographic area
+have delivered.
+Dental practices in the top-performing ICS delivered 97% of their
+contracted units of dental activity in 2023/24, compared with 48% in
+the lowest-performing ICS.
+At a national level, NHS Dental Statistics published August 2025 show
+that there was a 4% increase in courses of dental treatment delivered in
+2024/25 (compared with 2023/24). Additionally, the total units of dental
+activity completed in 2024/25 showed a marginal increase (up 1%
+compared with the previous year). However, this still remains 8% lower
+than the total units completed in 2019/20, which shows that the dental
+sector has not recovered to pre-COVID pandemic rates of completed
+dental activity.
+Our analysis of data on dental provision and activity also indicated
+a link between performance and whether an area can be classified
+as urban or rural. We saw that ICS areas with the highest proportion
+of contracted units of dental activity completed and those with the
+highest proportion of adults who have seen an NHS dentist tended
+to have a more urban composition than those with the lowest, which
+tended to be more rural.
+Efforts to improve equity in dental access for those in rural areas were
+reflected in the NHS dentistry recovery plan, which was introduced
+in 2024 and ended in March 2025. As well as initiatives to address
+workforce issues, the plan introduced incentives to dentists to practise
+in areas where NHS dental provision was particularly low (often referred
+to as ‘dental deserts’).7
+Inequalities in access to dental care are reflected in people’s
+experiences, as shared with us through our Give feedback on care
+service. When looking specifically at feedback from people who are
+entitled to free NHS dental care, we see people reporting difficulties in
+registering for NHS care in their local area and being unable to access
+timely appointments for routine NHS care. For example:
+
+
+“I am currently pregnant and now left without a dentist. There are
+ no dentists in my region or even the next which are taking on new
+ NHS patients.”
+
+Access to NHS emergency care also emerged as a concern. People told
+us about issues they experienced when contacting NHS 111 for dental
+problems. This included being directed to dental practices with no
+available NHS appointments.
+
+
+
+
+The state of health care and adult social care in England 2024/25       35
+“I am living daily in pain, as NHS 111 service gives you numbers
+ to dentists who don’t have appointments or don’t have NHS
+ dentists either.”
+
+We also saw descriptions of appointment ‘gatekeeping’ when accessing
+emergency care. For example, being told they could access urgent care
+sooner on a private basis than through the NHS.
+
+
+A personal story – difficulties in finding the right dentist
+Richard looks after his uncle Ray who has chronic anxiety about visiting
+a dentist. Richard books the appointment and attends with Ray.
+Ray has been in discomfort and pain, has had difficulty eating and has
+not wanted to smile. This means he wants to be seen quickly, as waiting
+is “traumatic” and “frustrating”.
+Richard has struggled to find a good dentist with short waiting times,
+which has left Ray in pain for months. Richard has tried lots of different
+NHS dentists and has considered using private dentists. He feels that
+there’s a lack of information on dental provision, which means he’s had
+to rely on user reviews and word of mouth to find dentists. Then when
+they arrive at the service, they are often disappointed. There is nothing
+there to make Ray feel relaxed, staff show no empathy or make an effort
+to help him with his fear. This makes him feel judged and not cared for.
+(Interview with a member of the public)
+
+
+ICS areas are tackling healthcare inequalities in response to issues
+with access to dental care. For example, Suffolk and North East Essex
+Integrated Care Board has shared how it has approached making
+routine and urgent NHS dental care available to all through its dental
+commissioning strategy. This included establishing recruitment and
+retention packages to improve workforce availability, establishing a
+mobile dental clinic to target areas of greatest need, prioritising access
+for groups of people who are more vulnerable (including those in the
+Core20PLUS5 groups), and commissioning additional services to allow
+more NHS appointments to be made in the evenings, at weekends and
+on bank holidays.8
+Once they can access dental care, many people are positive about their
+experience of dental services.
+The 2025 GP Patient Survey found that almost 3 in 4 people had a good
+experience of NHS dental services (71%). Similarly, Healthwatch data
+for September 2024 suggests that over 4 in 5 people seen by an NHS
+dentist felt that their dentist put them at ease (82%) and treated them
+with respect (85%).
+This satisfaction is also reflected in much of what we hear about
+dental services from people sharing positive experiences of care and
+
+
+
+The state of health care and adult social care in England 2024/25       36
+treatment through Give feedback on care. Our analysis of a sample of
+feedback highlighted some key characteristics of good patient-reported
+experience, such as:
+ ease of booking appointments, particularly timely access to
+  emergency care and flexibility around appointment times
+ positive interactions with kind, professional and reassuring staff,
+  with a focus on the patient feeling informed and at ease
+ clear and concise communication around treatment options,
+  including information about costs, the risks and benefits of
+  treatment and the nature of the procedure
+ adequate time to ask questions and interact with clinical staff
+ good pain management when undergoing treatment, including good
+  communication and an empathetic approach from staff.
+Feeling informed and at ease was highlighted as particularly important
+for those with complex needs, older or frail people, and children and
+young people. There was evidence to suggest that positive interactions
+with welcoming and empathetic staff can support people to overcome
+anxieties around dental treatment.
+
+
+“I am so lucky to have found a fantastic practice that is so caring. My
+ dentist and staff make me feel so comfortable and are very welcoming.
+ They discuss everything with me. I was so nervous when I first came, but
+ the reassurance has truly helped me. They are always there to help.”
+
+But we know that this isn’t the case for everyone, and we see evidence
+of inequalities beyond issues of access to dentistry. The 2025 GP
+Patient Survey found that people living in the most deprived areas were
+less likely to describe their experience as good (67% compared with
+75% in the least deprived areas). We also see variation in experience by
+ethnicity. For example, of the people who described their experience of
+access to an NHS dental service as good:
+ 72% of people were from a White ethnic background
+ 69% of people were from a Black African/Caribbean or a Black
+  British background
+ 65% of people were from an Asian/Asian British background.
+
+Children and young people
+Mirroring the adult population, the issues facing children and young
+people in accessing NHS dentistry have persisted. Dentistry data
+in England show that the overall proportion of children accessing
+NHS dentists has improved marginally, from 55% in 2023/24 to
+57% in 2024/25.
+
+
+
+
+The state of health care and adult social care in England 2024/25      37
+However, again, performance varies across ICS areas. As at November
+2024, in the poorest performing ICS area, as few as 40% of children
+(aged under 18) saw an NHS dentist in the last 12 months. Whereas in
+the highest performing ICS area, this figure was 65%. These findings
+point to persistent challenges with access to NHS dentistry for children
+and young people, as well as inequalities in access to NHS dentists
+across the country.
+Through our Give feedback on care service, we hear from parents and
+carers that getting an NHS appointment for their child or young person
+can be challenging, and this can be compounded by the practice of de-
+registration, where a patient is removed from the practice list following
+gaps in attendance and/or missed or cancelled appointments due to
+factors including illness. When they have been de-registered, patients
+reported struggling to access alternative NHS dental services. A lack of
+communication between practices and patients about de-registration
+was also prevalent in feedback shared:
+
+
+“They de-registered my children before COVID! I’ve requested
+ numerous times for my children to be registered and got nothing but
+ excuses! My children have waited years to see a dentist. It’s appalling.”
+
+This concern speaks to an overall confusion about people’s rights to
+registration. For example, according to research from Healthwatch
+England, over two-thirds (68%) of respondents mistakenly believe they
+have the right to register with an NHS dentist in the same way they do
+with an NHS GP.9
+In the context of concerns around access to routine and preventative
+dental services for children, data shows geographical variation in the
+rate of children and young people who are admitted to hospital for tooth
+extractions due to tooth decay per 100,000 young people under 19
+years, as measured by finished consultant episodes. At the extremes,
+one ICS had a rate of 994 per 100,000 young people under 19 years,
+compared with another ICS at 17 per 100,000 young people under 19
+years in 2023/24 (figure 3).
+
+
+
+
+The state of health care and adult social care in England 2024/25       38
+Figure 3: The rate of decay-related tooth extraction
+episodes per 100,000 young people aged 0 to 19, by
+integrated care system in 2023/24
+
+
+
+
+Source: UK Gov HES
+
+Analysis undertaken by the Office for Health Improvement & Disparities
+also highlights that in 2023/24, the decay-related tooth extraction
+rate for children and young people living in the most deprived
+communities was nearly 3.5 times more than for those living in the least
+deprived communities.10
+It is good to see this recognised in NHS England’s 10 Year Health
+Plan for England, which states, “Children will be our urgent priority.
+Tooth extraction is the leading cause of hospital admission among
+children aged 5 to 9 years old, yet it is almost entirely preventable.”11
+Addressing the backlog of tooth extractions in hospital for children is
+also one of the 5 areas of focus in NHS England’s Core20PLUS5, which
+aims to support the reduction of health inequalities at both national
+and system level.
+
+District nursing
+District nursing services deliver a wide range of nursing care to people
+in their own homes, support people to live more independently, and
+prevent and treat acute illnesses. Disabled adults, people who are
+near the end of their life, and older people living with frailty and long-
+
+
+
+The state of health care and adult social care in England 2024/25        39
+          term conditions often need these services.12 These services can take
+          pressure off secondary care services by preventing admissions to
+          an acute hospital and facilitating earlier hospital discharges. District
+          nursing services are delivered by multi-disciplinary teams, with their
+          core role being the qualified district nurse.
+          Effective district nursing services are an important part of delivering the
+          government’s 10-year plan to transform the NHS – specifically, its aim
+          to shift care from hospital settings into the community.13
+          Data from NHS England shows that the monthly average of full-time
+          equivalent (FTE) level 1 qualified district nurses has fallen from 6,745
+          in 2010/11 to 3,871 in 2024/25, which is a 43% drop overall (figure 4).
+          Some of this early decline may be influenced by the transfer of some
+          staff to Community Interest Companies (CICs) following the Health
+          and Social Care Act 2012, but there continues to be significant decline
+          since 2012/13.
+          In the context of an ageing population that relies on this service, this
+          reduction presents a 50% drop in qualified district nurses per 10,000
+          people aged 65 and over (from 7 in 2011/12 to 3.5 in 2024/25).
+
+          Figure 4: Monthly average FTE level 1 qualified district
+          nurses in England, April 2010 to March 2025
+8K
+     6,745
+7K
+
+6K
+
+5K
+                                                                                                   3,871
+4K
+
+3K
+
+2K
+
+1K
+
+0K
+      20
+      20
+      20 11
+         12
+         13  11
+            /1
+            /1 2
+               3
+            /14
+20
+      20
+      20
+      20 14
+         15 /1
+            /165
+   10 20
+      20 16
+         17 /1
+            /1 7
+               8
+      /
+     20
+     20  18
+        19
+        20
+     20 1   /1
+           /2
+            /290
+        21
+     20 2
+       22
+     20 3
+       23
+     20 4  /2
+           /2
+           /2
+       24  /2  5
+
+          Source: NHS workforce statistics
+
+          Note: this analysis is based on the NHS England officially published workforce
+          statistics and excludes non-level 1 practitioners and staff from non-NHS providers
+          (particularly CICs). The decline from 2011/12 to 2012/13 is influenced by the transfer
+          of some staff to CICs following the Health and Social Care Act 2012.
+
+
+
+
+          The state of health care and adult social care in England 2024/25                   40
+In addition, the demand for district nursing services is rising. Based on
+our analysis of a bespoke extract of NHS England Community Services
+Dataset, the volume of new referrals to district nursing services for
+people aged 65 and over has risen by 28% between 2021/22 and
+2024/25 (from nearly 2.7 million to just over 3.4 million). If we also
+include the growth in closely associated Crisis Response Intermediate
+Care services (which include other professions but rely on district
+nursing staff for short-term reactive care), the volume of new referrals
+has increased by 50%. The monthly average of FTE qualified district
+nurses has reduced slightly in this period, falling by 3%.
+This increase in demand is reflected in the results of a 2023 national
+survey of District Nurse Team Leaders from the Queen’s Institute of
+Community Nursing, with over 1,500 UK staff responding. The number
+of team leaders who reported a team caseload of over 600 cases
+increased from 12% in 2019 to 16% in 2023, while those reporting a
+team caseload of under 200 cases decreased from 32% to 28%.14
+Findings from the 2024 NHS Staff Survey reflect the impact of the
+increased demand for district nursing services on workloads, with only
+40% of district and community nursing staff reporting that they could
+meet all the conflicting demands on their time at work, compared with
+47% of all respondents. Also, 71% of district and community nurses
+reported doing unpaid overtime compared with 58% for registered
+nursing overall and 50% for all respondents.
+The survey from the Queen’s Institute of Community Nursing also
+showed that the district nursing workforce was struggling to meet all
+the demands placed on it, with 32% of respondents saying they delay or
+defer visits every day, and 90% saying they do this at least once a week.
+Clearly, this is having an impact on the people who use these services.
+When the survey asked district nurse team leaders which aspects of
+patient care were not undertaken to a satisfactory professional standard:
+ 43% said psychological care and support
+ 39% said assessments
+ 31% said continence care.
+Team leaders commented that the lack of time and resources were
+driving their services to focus on task-orientated care rather than
+holistic care for their patients – especially regarding their emotional and
+social needs. This sentiment is also fed back from nurses contributing
+to a 2025 report by the Commission on Palliative and End-of-Life Care,
+another service largely delivered by district nursing.15
+Exploratory analysis has shown that there is a relationship between
+the year-on-year decline in provision of qualified district nursing and

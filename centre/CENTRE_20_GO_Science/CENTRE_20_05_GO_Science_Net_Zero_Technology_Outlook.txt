@@ -1,0 +1,1468 @@
+Net Zero
+Technology
+Outlook
+© Crown copyright 2025
+This publication is licensed under the terms of the Open Government
+Licence v3.0 except where otherwise stated. To view this licence, visit
+nationalarchives.gov.uk/doc/open-government-licence/version/3
+This publication is available at www.gov.uk/official-documents
+Any enquiries regarding this publication should be sent to us at
+Government Office for Science, 100 Parliament Street, London, SW1A 2BQ.
+Email: climate@go-science.gov.uk
+
+This is not a statement of government policy
+Contents
+
+Introduction                                   4
+
+Industry                                       6
+
+Heat and buildings                            11
+
+Agriculture, land use and waste               15
+
+Power                                         21
+
+Transport                                     26
+
+Cross-cutting solutions                       31
+
+Non-RD&D technology enablers                  38
+
+Acronym glossary                              39
+
+Acknowledgements                              40
+
+
+
+
+This is not a statement of government policy
+Introduction
+The Net Zero Technology Outlook is a                    For each sub-sector, we assessed the
+futures exercise that sets out a ‘best                  current technology and market readiness
+estimate’ of the technology mix needed                  level (TMRL) of technologies that might be
+in key emitting sectors to reach net zero               part of the mix in 2050.1 We also assessed
+by 2050, and identifies the research,                   the technology certainty level (TCL), which
+development and demonstration (RD&D)                    reflects the current confidence that the
+needed to get there. The Outlook provides               technology solutions will be part of the
+a strategic overview to help orient                     final mix. In some sub-sectors, we included
+decision-making across government and                   ‘wildcard’ technologies: novel and nascent
+the research community in support of the                technologies that are highly uncertain but
+Clean Energy Superpower Mission. The                    potentially important. In some cases, the
+Outlook does not reflect UK government                  technology may be established in other
+policy or official positions.                           countries’ decarbonisation pathways, but
+To inform our analysis, we conducted                    not the UK’s.
+over 20 interviews and a peer review                    Technology certainty and readiness for
+exercise involving approximately                        each sector were evaluated using the
+45 experts from the research community,                 framework in Table 1. The report also sets
+as well as policy leads from relevant                   out RD&D challenges for three cross-
+government departments, during                          cutting areas: greenhouse gas (GHG)
+the second half of 2024. We also                        removals and Carbon Capture and
+incorporated relevant material from                     Storage (CCS), hydrogen, and biomass.
+established scenario modelling, policy
+documents, industry reports and
+peer-reviewed literature.
+This report covers five major emitting
+sectors, comprising a total of 18 sub-sectors:
+• Industry: steel, cement, chemicals, glass
+  and ceramics, and food and drink
+• Transport: surface transport, maritime
+  and aviation
+• Heat and buildings: heating and cooling,
+  energy efficiency and building design
+• Agriculture, land use and waste:
+  agriculture, land use and nature-based
+  solutions, and waste
+• Power: variable renewables, clean
+  firm power, clean dispatchable power,
+  energy storage and system flexibility,
+  and transmission and distribution
+
+
+
+
+1       US Department of Energy, Technology-to-market, available at: www.energy.gov/eere/buildings/
+        technology-market
+
+
+    4       Net Zero Technology Outlook                        This is not a statement of government policy
+Table 1. Technology certainty and readiness assessment framework
+
+  Rating                      Low                Medium                   High
+
+  Technology                  Significant        Some optionality         Clear
+  certainty                   optionality in     in technology            technology
+  level (TCL)                 the technology     pathway                  pathway
+  Confidence that             pathway            Some uncertainty         High consensus
+  the technology              Uncertainty over   over final               over final
+  solutions will be           final technology   technology mix           technology mix
+  part of final mix           mix
+
+  Technology and              Technologies are   Technologies             Technologies
+  market readiness            in the research    are between              have entered the
+  level (TMRL)                and development    demonstration            market and are in
+  Extent to which             phase              to early-stage           the deployment
+  these technologies          TMRL 1 to 4        scale-up                 phase
+  are close to full                              TMRL 5 to 9              TMRL 10 to 15
+  adoption or scale
+  for the level                                                           There may still
+  needed in 2050                                                          be barriers to
+                                                                          market scale-up
+                                                                          and technology
+                                                                          adoption
+
+
+RD&D needs for each sector are                   This Outlook is our best estimate of
+categorised as follows:                          the future, but we recognise that not
+                                                 everything will unfold exactly as expected.
+• RD&D for technology development:
+                                                 Some technologies will progress better
+  RD&D to develop and innovate
+                                                 than expected, some slower, and some
+  earlier-stage technologies to support
+                                                 new technologies, challenges and
+  their scale-up and commercialisation
+                                                 opportunities will emerge.
+• RD&D for decision support: research and
+                                                 The report emphasises RD&D measures
+  development to support government
+  decisions on technology choice or              to support the development of critical
+  policy approach as part of the net             technologies for net zero. However,
+  zero pathway                                   we recognise that other enablers play
+                                                 an important (and in some cases,
+• RD&D for delivery: research and                more important) role in technology
+  development to support the delivery            development. These include infrastructure,
+  and implementation of more mature              the availability of a skilled workforce,
+  technologies, as well as infrastructure        public engagement, supply chains and
+  and practices                                  global market conditions, and policy
+Emissions data for each sector come              levers. Broader policy considerations
+from the UK government’s 2023 territorial        regarding net zero technologies are
+greenhouse gas emissions data. 2050              touched on briefly in the ‘non-RD&D
+residual emissions data projections come         enablers’ section.
+from the 2021 Net Zero Strategy.
+
+
+
+
+This is not a statement of government policy                  Net Zero Technology Outlook   5
+Industry
+
+Sector overview
+Foundation industries (steel, cement, chemicals,
+and glass and ceramics) and the food and drink
+industry are strategically important to the UK,
+supporting economic growth and national security.
+
+Sources and drivers of emission levels
+• Emissions from fuel combustion for
+  heat and electricity supply
+• Industrial process emissions, such as iron ore reduction to make steel
+  and calcium carbonate decomposition to make cement
+• Efficient use of resources and energy
+• Demand for low-carbon alternative materials
+
+Expected residual emissions in 2050: 3.2-10.2 MtCO2e
+
+
+                    Main solutions                                             TCL
+     Steel          Decarbonise high-temperature heat (over 1,000°C)
+                    and process emissions through renewable                    Medium/High
+                    alternatives to coking coal
+                    • Hydrogen direct reduced iron                             TMRL
+
+                    • Electrochemical methods of iron production
+                      (such as electrowinning and molten oxide                 Medium
+                      electrolysis)
+
+                    Increase and decarbonise recycled steel
+                    production
+                    • Recycle steel in renewably powered electric
+                      arc furnaces
+                    • Advanced sorting technologies to improve
+                      quality of scrap steel supply
+
+                    Energy and resource efficiency
+                    • Improving waste heat recovery processes
+
+                    Wildcards
+                    • Biochar as coke replacement
+
+
+
+
+ 6     Net Zero Technology Outlook                    This is not a statement of government policy
+                      Main solutions                                               TCL
+     Cement
+                      Decarbonise high-temperature heat (over 1,000°C)
+                      for clinker production                                       Medium/High
+                      • Low-carbon fuels: hydrogen, biomass and
+                        municipal waste                                            TMRL
+
+                      • Electrification: direct (resistive), indirect (heat
+                        pumps) and plasma technologies                             Low/Medium
+
+                      Reducing process emissions from cement
+                      production
+                      • Carbon Capture, Utilisation and Storage (CCUS)
+
+                      Low-carbon cement and concrete production
+                      • Low-carbon mixes in concrete production (such
+                        as supplementary cementitious materials and
+                        silicates, fly ash, blast furnace slag or natural
+                        minerals), reducing the clinker-to-binder ratio
+
+                      Negative emissions potential
+                      • Carbonation (concrete absorption of CO2 from
+                        atmosphere)
+                      • Carbon curing (putting CO2 into cement which
+                        mineralises)
+                      • Adding biochar to concrete
+
+                      Energy and resource efficiency
+                      • Build design optimisation to reduce concrete
+                        and cement demand
+
+                      Develop concrete alternatives
+                      • Wood
+                      • Alternative composites
+
+                      Wildcards
+                      • Advanced modular reactors (AMR) for heat
+                        (for processes under 1,000°C)
+                      • Electrochemical cement production (purifies
+                        flue gas for higher carbon capture rates)
+                      • Electric arc calciners
+
+
+
+
+This is not a statement of government policy                     Net Zero Technology Outlook    7
+                    Main solutions
+                                                                               TCL
+    Chemicals
+                    Decarbonise medium-temperature (under 1,000°C)
+                    heat needed for chemical manufacturing processes
+                    • Electrification                                          Medium
+
+                    • Biomass or low-carbon hydrogen                           TMRL
+
+                    Decarbonising chemical pathways that use
+                    hydrogen (such as ammonia, methanol and e-fuels)           Medium
+                    • Low-carbon hydrogen
+
+                    Energy and resource efficiency  
+                    • Waste heat recovery
+                    • Reaction optimisation
+                    • Better catalysts for improved process efficiency
+
+                    Defossilise chemical manufacturing (including
+                    synthetic fuels) through drop-in replacements that
+                    use alternative renewable feedstocks
+                    • Biomass
+                    • Plastic waste
+                    • Captured CO2
+
+                    Wildcards
+                    • Engineering biology solutions
+                    • Other heat sources: deep geothermal, and AMRs for heat
+                      (both for processes over 1,000°C)
+
+
+
+
+8      Net Zero Technology Outlook                    This is not a statement of government policy
+                      Main solutions
+    Glass and                                                                    TCL
+    ceramics          Decarbonising high-temperature (over 1,000°C) heat
+                      • Electrification using electric furnaces
+                                                                                 Medium
+                      • Low-carbon hydrogen, including hybrid melters
+                        (such as natural gas, hydrogen and electrodes)           TMRL
+                      • Biomass and biofuels
+
+                      Energy and resource efficiency                             Low/Medium
+                      • Increased use of cullets (recycled glass) via
+                        closed-loop glass recycling
+                      • New ceramic product formulations for firing to
+                        reduce heat requirements
+                      • Improved automation and process control,
+                        efficient drying technologies and heat recovery
+                        in product drying stages
+
+                      Capture process emissions from glass and
+                      ceramic manufacturing
+                      • CCUS
+
+
+
+                      Main solutions                                             TCL
+ Food and drink
+ manufacturing        Decarbonising low-temperature (under 500°C)
+                      heat – direct and indirect (such as steam, hot             Medium/High
+                      water and hot oil)
+                      • Electrification                                          TMRL
+
+                      • Biomass
+                                                                                 Medium/High
+                      Energy and resource efficiency
+                      • Improved automation and process control
+                      • Insulation improvements
+                      • Heat recovery and storage
+                      • Sustainable packaging
+                      • Novel heating, pasteurisation and refrigeration
+                        technologies
+
+                      Reduce demand for fossil CO2 as an input
+                      • Captured CO2 from other industries and
+                        biogenic sources for food and drink products
+                        (such as carbonated drinks)
+
+                      (See the agriculture section for alternative proteins)
+
+                      Wildcard
+                      • Other heat sources: deep geothermal
+
+
+
+This is not a statement of government policy                   Net Zero Technology Outlook    9
+RD&D areas identified
+
+                      • Electrification of high-temperature processes (such as
+                        synthetic e-fuel production for chemicals and electric kilns
+                        for cement, glass and ceramics)
+                      • Hydrogen, biomass, plasma and AMR heat for
+                        high-temperature heating across sub-sectors
+                      • Advanced separation, sorting and processing of waste
+                        (advanced steel scrap sorting technologies)
+   Technology         • Lower-emission clinker content, alternative binders and
+  development           cement formulations
+                      • Techniques to optimise and accelerate cement carbonation
+                      • Alternative feedstocks for the chemicals industry (such
+                        as processing of lignocellulose, chemical recycling and
+                        electrocatalysis of CO2)
+                      • New product formulations, material substitution and
+                        efficiency measures for glass and ceramics
+
+
+
+
+                      • Demonstrating and comparing feasibility of different
+ Decision support       high-temperature heating solutions
+                      • Emissions accounting to support policy on embodied carbon
+
+
+
+
+                      • UK and global standards, particularly on measuring
+                        hydrogen and CO2 in pipes
+     Delivery         • Resource efficiency measures, including light-weighting,
+                        product redesign and advanced manufacturing
+                      • Efficiency measures for food and drink manufacturing
+
+
+
+
+10    Net Zero Technology Outlook                   This is not a statement of government policy
+Heat and buildings
+
+Sector overview
+The majority of emissions in this sector (67%)
+come from residential buildings.2 Most of the
+UK’s current (old and poorly insulated) housing
+stock will likely remain in 2050. Household
+demand for space heating may decrease at
+a national level (assuming improved insulation
+and energy efficiency of housing stock), while
+cooling will likely increase towards 2050.
+
+Sources and drivers of emission levels
+• Heating (natural gas and other fossil fuel-based technologies)
+• Lighting and electric appliances (including battery charging and refrigerants)
+• Air conditioning
+• Embodied carbon in construction, maintenance and demolition of buildings
+
+For more information on demand side response and flexibility, see
+‘energy storage and system flexibility’ in the power section.
+Expected residual emissions in 2050: 0-1.7 MtCO2e
+
+
+
+
+2   For emissions accounting purposes, building emissions relating to embodied carbon and electricity
+    consumption are accounted by industry and power sectors respectively.
+
+
+This is not a statement of government policy                       Net Zero Technology Outlook     11
+                  Main solutions                                             TCL
+ Heating and
+   cooling        Low or zero-carbon heating solutions
+                  • Heat pumps for space heating in residential              Medium/High
+                    and commercial buildings: mostly air-water, but
+                    also ground-water and air-air (the latter offering       TMRL
+                    cooling potential)
+                  • District heating: large heat pumps or                    High
+                    exchangers sourcing heat from shallow ground,
+                    water (including mine water) and waste heat
+                    for densely populated areas and large buildings
+                  • Resistive electric heating technologies and
+                    hybrid heat pump systems may play a
+                    niche role
+
+                  Low or zero-carbon cooling solutions
+                  (anticipating increased demand)
+                  • Air-to-air heat pumps and energy-efficient air
+                    conditioners
+                  • Passive cooling technologies (passive
+                    ventilation, shading and heat-reflective
+                    materials)
+                  • Refrigerants with low greenhouse-warming
+                    potential (gases that maintain cooling efficiency
+                    without significantly contributing to global
+                    warming): hydrofluoroolefins, CO2, ammonia
+                    and propane
+
+                  Wildcards
+                  • Deep geothermal solutions
+                  • Solid state heat pumps
+
+
+
+
+12   Net Zero Technology Outlook                    This is not a statement of government policy
+    Energy            Main solutions                                             TCL
+efficiency and        Thermal efficiency and ventilation of
+building design       building stock                                             Medium/High
+                      • External and internal insulation materials (such
+                        as expanded polystyrene, foam boards, wool,              TMRL
+                        aerogels, phase change materials and vacuum
+                        insulated panels)
+                                                                                 High
+                      • Ventilation solutions (such as passive solutions,
+                        mechanical ventilation and heat recovery for
+                        airtight new builds)
+                      • Building design and materials of new homes
+                        (such as passive house design)
+                      • Innovative services for effective retrofit
+                        (such as data-driven tools to identify optimal
+                        retrofit solutions)
+                      • Smart building management systems (see
+                        the power section: energy storage and
+                        system flexibility for demand side response
+                        technologies)
+
+                      Reduce embodied carbon from construction
+                      and deconstruction
+                      • Low-carbon building materials (such as
+                        recycled steel, low-carbon concrete,
+                        sustainable timber and engineered wood)
+                      • Optimise building design (such as using fewer
+                        materials and extending lifespan)
+                      • Improve construction efficiency (such as
+                        prefabrication and modular design)
+                      • Circular deconstruction techniques
+                      • Digital design and construction tools
+                      • Capturing CO2 in construction materials (see
+                        the cement section)
+
+                      Wildcards
+                      • Recycled and bio-based composite
+                        construction materials (such as mycelium)
+                      • Solar windows
+
+
+
+
+This is not a statement of government policy                   Net Zero Technology Outlook    13
+RD&D areas identified
+
+                        • Testing and demonstrating emerging low-carbon
+      Technology          construction and insulation materials (such as aerogels,
+     development          phase change materials, vacuum insulated panels and
+                          recycled materials like wool)
+
+
+
+
+                        • Understanding drivers of and barriers to technology
+                          adoption in buildings: demand side response, heat pumps
+ Decision support         and insulation
+                        • Measuring and assessing embodied carbon across the
+                          building lifecycle
+
+
+
+
+                        • Efficiency gains and cost reductions in heat pump
+                          manufacturing (such as advanced manufacturing processes
+                          and improving component quality)
+                        • Heat pump installation improvements (such as integration
+                          of hardware and software, and modelling tools)
+                        • Reducing role (and risk of leakage) of high-global-warming-
+                          potential fluorinated GHG (F-gases) refrigerants in heat
+       Delivery           pumps and refrigerators
+                        • Reducing the cost of retrofit materials and services to
+                          make energy upgrades more accessible, especially for
+                          older homes
+                        • Reducing the cost of heat network infrastructure
+                          (such as innovations in heat interface unit and thermal
+                          energy storage)
+
+
+
+
+14      Net Zero Technology Outlook                   This is not a statement of government policy
+Agriculture, land
+use and waste
+
+Sector overview
+The sector is made up of both GHG emission
+sources (such as fossil fuel use, degraded
+peatland, ruminant livestock and fertilisers)
+and sinks (forestry), but is overall a net emitter.
+Non-CO2 emissions form the largest proportion
+of GHG emissions in this sector (mostly
+methane, but also nitrous oxide). Technological
+solutions, alongside system-based and knowledge-based solutions (such as
+land use change, sustainable farming practices and behaviour change in
+waste management), will be necessary to reduce emissions in this sector.
+
+Sources and drivers of emission levels
+• Methane (CH4) from livestock (enteric fermentation and slurry) and
+  anaerobic decomposition of organic waste and landfill
+• Nitrous oxide (N2O) from fertiliser breakdown in soil
+• Fossil-fuel combustion to power farm machinery and for heating and cooling
+• Land use changes affected by competing land use priorities (such as
+  biomass production vs. food vs. nature and nature-based solutions)
+  and economic, social and cultural barriers (such as beliefs and
+  farming traditions) inhibiting emission-reduction potential
+• Dietary choices, especially red meat consumption
+• Waste management behaviours and processes (such as food waste)
+
+Expected residual emissions in 2050: 27-34 MtCO2e (also includes F-gas emissions)
+
+
+
+
+This is not a statement of government policy             Net Zero Technology Outlook   15
+Land use and      Main solutions                                            TCL
+nature-based      Increasing carbon sequestration through nature-
+  solutions       based solutions                                           Medium/High
+                  • Optimal methods for afforestation, peatland
+                    restoration and soil carbon capacity                    TMRL
+
+                  • Data infrastructure and modelling tools for
+                    insights into carbon storage capacities,                Medium/High
+                    monitoring changes over time, and optimising
+                    land use strategies (such as ground-based and
+                    remote sensing technologies, and modelling of
+                    carbon sequestration potential)
+                  • Lignocellulosic biomass for energy crop
+                    production (such as miscanthus and
+                    short-rotation coppice) for negative emissions,
+                    such as Bioenergy with Carbon Capture and
+                    Storage (BECCS) or biochar
+                  • Innovation in business models and policies
+                    to establish natural capital markets
+                    and bioeconomy
+
+                  Managing competing demands for land use
+                  • Decision-making optimisation using systems
+                    modelling, machine learning and enhanced
+                    emissions monitoring
+                  • Improve sustainability and energy
+                    efficiency of lignocellulosic crops (such as
+                    advanced breeding techniques and genetic
+                    improvements)
+
+                 Wildcards
+                 • Nature-based carbon sequestration solutions
+                   (such as enhanced rock weathering, marine
+                   carbon solutions including seaweed farming
+                   and saltmarshes)
+                 • Other Biomass with Carbon Removal and
+                   Storage (BiCRS) solutions (such as bio-oil
+                   injection, biomass burying, sinking and slurry
+                   fracture injection)
+                 • Engineering biology solutions
+
+
+
+
+16   Net Zero Technology Outlook                   This is not a statement of government policy
+                      Main solutions                                              TCL
+   Agriculture        Reducing methane emissions from enteric
+                      fermentation and slurry                                     Medium
+                      • Methane-suppressing feed additives and
+                         vaccines for cattle                                      TMRL
+
+                      • Selective livestock breeding
+                      • Forage crops with improved quality and                    Medium/High
+                        digestibility
+                      • Adopting low-carbon slurry application and
+                        management practices: slurry acidification
+                        and nutrient budgeting
+
+                      Decarbonising farm machinery and operations
+                      • Electrification, and in some cases alternative
+                        renewable fuels (such as hydrogen and
+                        biomethane)
+                      • Precision agriculture technologies that
+                        optimise resource use and have the potential
+                        to lower fertiliser application, such as artificial
+                        intelligence (AI) for diagnosing and correcting
+                        plant, animal and soil health
+
+                      Cutting nitrous oxide (N2O) emissions
+                      from fertilisers
+                      • Bio-fertilisers (such as fungal and bacterial
+                         microbes) and enhanced efficiency fertilisers
+                      • Precision breeding techniques (such as crop
+                        genome editing)
+                      • Improved techniques (such as AI and precision
+                        agriculture) for soil management, irrigation and
+                        fertiliser application
+                      • Practices to protect soil health (see ‘sustainable
+                        farming practices’)
+
+                      Decarbonise fertiliser production
+                      • Renewable feedstocks for synthetic fertilisers
+                        (such as green ammonia – see ‘chemicals’ in
+                        the industry section)
+                      • Switch to bio-based and organic fertilisers
+
+                      Improved options for lower-carbon diet
+                      • Alternative proteins (plant-based meat,
+                        cultivated meat and precision fermentation)
+
+
+
+
+This is not a statement of government policy                    Net Zero Technology Outlook    17
+                  Sustainable farming practices
+                  • Use of anaerobic digestion (AD) technologies
+                    for waste management and biogas production
+                    for heat and electricity
+                  • Improve soil health via regenerative agriculture
+                    practices (such as crop rotation and reduced
+                    tillage) and novel agricultural systems
+                    (such as paludiculture, permaculture and
+                    vertical farming)
+                  • Low-carbon animal feed (including alternative
+                    proteins and waste utilisation)
+                  • Captured biogenic and atmospheric CO2 used
+                    in greenhouses to increase photosynthesis
+                  • Biochar in pig and poultry housing
+
+                  Wildcards
+                  • Mycelium-based farming
+                  • Electrochemical fertiliser technology
+                  • Methane capture from cattle sheds
+
+
+
+
+18   Net Zero Technology Outlook                   This is not a statement of government policy
+                      Main solutions                                            TCL
+      Waste           Increase landfill and wastewater emission
+                      capture rates                                             Medium
+                      • Advanced AD and methane oxidation
+                        technologies (such as biocovers and                     TMRL
+                        biowindows)
+                      • Leachate (liquid that drains from a landfill)           Medium/High
+                        treatment technologies
+                      • Novel wastewater treatment processes (such
+                        as membrane aerated biofilm reactors and
+                        alternative ammonia removal processes)
+                      • Energy efficiency improvements of wastewater
+                        treatment plants
+                      • Improved data and monitoring infrastructure,
+                        enabling better detection and management
+                        of emissions
+
+                      Energy recovery from waste
+                      • Composting facilities and AD plants (organic
+                        waste converted into biogas for injection into
+                        the grid or combusted for heat and power)
+                      • AD with CCUS to capture biogenic CO2
+                      • Retrofitting CCUS to energy-from-waste (EfW)
+                        incineration plants
+                      • Gasification, pyrolysis and hydrothermal
+                        liquefaction technologies for different end uses
+                        (electricity, heat, fuel, chemicals and biochar)
+
+                      To note, this section focuses on ‘downstream’
+                      solutions to reducing waste emissions, as well as
+                      recovering waste once waste is produced. Broader
+                      changes will be needed ‘upstream’ to prevent
+                      waste in the first place and increase circularity in
+                      the economy. Some of these considerations are
+                      reflected in the other sector sections.
+
+                      Wildcards
+                      • Advanced thermo-chemical and biological
+                        processes (such as plasma gasification and
+                        dark fermentation) to convert waste into
+                        hydrogen, biofuels and biochar
+
+
+
+
+This is not a statement of government policy                  Net Zero Technology Outlook    19
+RD&D areas identified
+
+                      • Low-carbon farming practices, including alternative,
+                        low-carbon fertilisers and integrating precision
+                        farming techniques
+   Technology         • Cost-efficient flexible gasification systems and
+  development           fully integrated, scaled-up, advanced gasification
+                        demonstration plants
+                      • Emerging AD and thermo-chemical processes (such as
+                        plasma pyrolysis and biohydrogen production)
+
+
+
+
+                      • Assessing behavioural approaches to reduce food waste
+                        and developing new approaches to increase lifespan of
+                        food products
+                      • Assessing impacts of AD technologies on air, water and
+                        soil quality
+                      • Understanding food choices and drivers of and barriers
+ Decision support       to alternative protein consumption
+                      • Analysis to support monitoring, reporting and verification
+                        of carbon sequestration technologies
+                      • Understanding drivers of and barriers to technology
+                        adoption on farms
+                      • Measuring landfill emissions
+
+
+
+
+                      • Improved methods for management and restoration of
+                        natural carbon sinks (such as peatland and woodland)
+                      • Business model innovation for nature-based solutions
+                      • Data and monitoring improvements for wastewater
+                        emissions
+     Delivery
+                      • Improving existing landfill gas capture technology
+                      • Scaling EfW CCUS plants (incineration and AD)
+                      • Scaling soil additives, including biochar and soil health
+                        improvement methods (such as cover cropping and
+                        crop rotation)
+
+
+
+
+20    Net Zero Technology Outlook                     This is not a statement of government policy
+Power
+
+Sector overview
+Emissions originate from combustion of fuel for
+electricity generation and from the production
+and supply of fuels. The power sector is central to
+achieving net zero and the UK government’s clean
+power by 2030 target, supporting decarbonisation
+and electrification in other sectors. UK demand
+for electricity is forecast to double by 2050.3
+
+Sources and drivers of emission levels
+• Combustion of fossil fuels (such as gas) to generate electricity
+• Combustion of biomass to generate electricity
+• Economy-wide electrification and electricity demand
+• Managing supply and demand to optimise use of low-carbon
+  electricity sources and minimise fossil fuel use
+
+Expected residual emissions in 2050: 1.2-3 MtCO2e
+
+
+                      Main solutions                                              TCL
+      Variable
+    renewables        Increased solar and wind capacity:
+                      • Onshore and offshore wind, including floating             High
+                        offshore wind
+                                                                                  TMRL
+                      • Ground-mounted and rooftop solar
+                        photovoltaics
+                      • Co-production of renewable power and                      Medium/High
+                        green hydrogen
+
+                      Other renewables:
+                      • Tidal stream (has a smaller role, but offers
+                        greater predictability than solar and wind)
+
+                      Wildcards
+                      • Novel photovoltaics
+                      • Novel wind turbine designs
+
+
+
+
+3   Climate Change Committee, The Sixth Carbon Budget: Electricity generation, available at:
+    https://www.theccc.org.uk/wp-content/uploads/2020/12/Sector-summary-Electricity-generation.pdf
+
+
+This is not a statement of government policy                    Net Zero Technology Outlook    21
+                  Main solutions                                            TCL
+ Clean firm
+   power          Baseload nuclear capacity
+                  • Gigawatt-size nuclear plants (existing designs)         Medium
+                  • Small modular reactors (SMRs)                           TMRL
+                  Sustainably sourced biomass and waste power
+                  generation
+                                                                            Medium/High
+                  • BECCS
+                  • EfW combustion with CCS
+                  • Biogas from AD (including with CCS)
+
+                  Firm renewables
+                  • Pumped or reservoir hydro
+                  • Solar and wind with energy storage
+
+                  Wildcards
+                  • Enhanced deep geothermal
+                  • Biomass gasification
+                  • Allam cycle for BECCS
+                  • AMRs
+                  • Space-based solar power
+
+
+
+Dispatchable      Main solutions                                            TCL
+   power
+                  • Low-carbon peaking plants
+                  • Natural gas and CCS                                     Medium
+                  • Hydrogen to power (H2P)                                 TMRL
+                  • BECCS
+                  • EfW combustion with CCS
+                                                                            Medium
+                  Renewables
+                  • Pumped or reservoir hydro
+
+                  Wildcards
+                  • Ammonia-to-power
+                  • Enhanced geothermal
+                  • Biomass gasification
+
+
+
+
+22   Net Zero Technology Outlook                   This is not a statement of government policy
+                      Main solutions                                            TCL
+Energy storage
+ and systems          Short-term storage (seconds to hours)
+  flexibility         • Batteries (lithium but also sodium-ion, flow            Medium
+                        and solid-state batteries)
+                                                                                TMRL
+                      • Pumped hydro
+                      • Interconnectors for low-carbon electricity
+                        imports and exports                                     Medium/High
+
+                      Long-term energy storage (hours to weeks)
+                      • Mature solutions: pumped hydro storage
+                      • Emerging solutions: compressed air, liquid air,
+                        thermal batteries (for heat storage), iron-air
+                        battery and flow batteries
+
+                      Very long-duration energy storage to balance
+                      seasonable variability
+                      • Hydrogen (from electrolysis with renewable
+                        or nuclear electricity) stored in salt caverns or
+                        other geological formations
+
+                      Peak-shaving and load-shifting of electricity
+                      demand through demand side response solutions
+                      • Energy management systems (analyse and
+                        predict consumption patterns, and smart
+                        controlling capabilities of cooling, lighting and
+                        industrial processes)
+                      • Advanced smart meters
+                      • Vehicle-to-grid
+                      • Energy smart appliances
+                      • Dynamic time-of-use electricity tariffs
+
+                      Wildcards
+                      • Virtual power plants
+                      • Enhanced geothermal
+
+
+
+
+This is not a statement of government policy                  Net Zero Technology Outlook    23
+Transmission      Main solutions                                              TCL
+     and          Increased transmission efficiency
+ distribution
+                  • High-voltage direct current cables (including for         Medium/High
+                    sub-sea cabling) and converter hubs
+                                                                              TMRL
+                  • Grid-enhancing technologies, such as dynamic
+                    line rating, advanced power flow control and
+                    reconductoring                                            Medium/High
+
+                  Increasing grid flexibility and managing
+                  intermittency
+                  • Advanced digital and computing technologies
+                    – such as AI, the internet of things (IoT) and
+                    digital twinning – to provide real-time grid
+                    monitoring, better demand response and
+                    predictive maintenance systems
+                  • Grid-forming technologies
+                  • Distributed feeder technologies
+
+                  Grid resilience
+                  • Microgrids
+                  • Islanded architecture of critical infrastructure
+
+                  Wildcards
+                  • Second-generation cables (such as use
+                    of ultra-high voltage or high-temperature
+                    superconducting cables on main
+                    transmission lines)
+                  • Wireless power transmission technologies
+                  • Quantum encryption technologies
+
+
+
+
+24   Net Zero Technology Outlook                     This is not a statement of government policy
+RD&D areas identified
+
+                          • Increase sustainability of batteries (such as advancements
+                            in cell chemistry, manufacturing techniques and recycling)
+                          • Floating offshore wind (designs, mooring lines and
+                            dynamic cables)
+                          • Advanced nuclear reactors (underpinning design, new fuels
+                            and increased flexibility)
+    Technology
+                          • Data and digitalisation technologies for the grid (including AI
+   development
+                            and the IoT to increase optimisation and flexibility)
+                          • Advancing earlier-stage and smaller-scale renewables (tidal
+                            and geothermal)
+                          • Developing next-generation transmission and infrastructure
+                            upgrades (such as improved cabling, high-voltage direct
+                            current converter hubs and advanced cybersecurity)
+
+
+
+
+                          • Cost-benefit analysis and comparison of well-established
+ Decision support           and emerging technology
+                          • Scenario planning for deployment of long-duration storage
+
+
+
+
+                          • Full-scale, first-of-a-kind for power: CCUS technologies,
+                            SMRs, certain forms of geological hydrogen storage, H2P,
+                            and offshore wind-generated green hydrogen production
+                          • Demonstrating at scale, reducing costs and increasing
+                            efficiency of long-duration energy storage solutions and
+                            vehicle-to-grid technologies
+                          • New processes and materials to reduce costs of renewable
+                            energy sources (such as automating turbine production and
+                            advanced monitoring)
+                          • Increasing sustainability of wind turbine materials (such as
+                            life extension solutions, recyclability and decreasing costs
+      Delivery              of decommissioning)
+                          • Mitigating environmental impacts of offshore wind
+                          • Reducing the cost of solar technologies, improving
+                            efficiency and lifetime
+                          • Scale-up of grid-enhancing technologies (such as dynamic
+                            line rating, advanced power flow control and reconductoring)
+                          • Interoperability between demand side response
+                            technologies, the grid and other appliances at a system
+                            level and at scale
+                          • Standardised and integrated energy management system
+                            services for consumers
+
+
+
+This is not a statement of government policy                  Net Zero Technology Outlook    25
+Transport
+
+Sector overview
+Over the past 30 years, domestic transport
+emissions have decreased by 12%, although
+emissions have increased from international
+aviation (84%) and light commercial vehicles
+(62%).4 Future transport demand is difficult
+to predict. Increased, decreased or flat
+demand scenarios are all plausible.
+
+Sources and drivers of emission levels
+• CO2, N2O and CH4 emissions from combustion (all modes)
+• Contrails (aviation)
+• Congestion (road and air)
+• Demand (car ownership, e-commerce, holiday flights and international trade)
+• Transport vehicle manufacturing (embedded carbon)
+
+Expected residual emissions in 2050: 26-39 MtCO2e (mainly in aviation and shipping)
+
+
+
+
+4   Department for Transport (2023), Transport and environment statistics
+
+
+ 26     Net Zero Technology Outlook                           This is not a statement of government policy
+Main solutions
+
+                      Main solutions                                           TCL
+     Surface
+    transport         Heavy goods vehicles (HGVs), buses and coaches
+                      • Battery electrification, with niche use of             Medium/High
+                        hydrogen fuel cells possible
+                                                                               TMRL
+                      Cars, vans and motorcycles
+                      • Advanced battery technologies, supported
+                                                                               Medium/High
+                        by fast charging infrastructure
+                      • Electrified micromobility, reducing car miles
+
+                      Rail
+                      • Overhead electrification, and battery electric
+                        (and possibly hydrogen) on thin routes and
+                        branch lines
+
+                      Modal shifts
+                      • Greater use of public transport, car sharing
+                        and active travel
+                      • Potential shifts between road, rail and
+                        waterborne freight (domestic)
+
+                      Reduce embodied carbon
+                      • Improved vehicle design and manufacturing
+                        using sustainable and recyclable materials and
+                        considering the vehicle’s end-of-life, such as
+                        electric vehicle (EV) battery recycling and reuse
+
+                      Wildcards
+                      • EV battery swapping
+                      • Electric road systems
+
+
+
+
+This is not a statement of government policy                 Net Zero Technology Outlook    27
+                    Main solutions                                             TCL
+     Maritime       Long-range shipping fuels
+                    • Ammonia made from green hydrogen                         Medium
+                    • Methanol made from green hydrogen and CO2                TMRL
+                      from CCS or biomass
+                    • Optionality between fuel cell and combustion
+                      technologies for ammonia and methanol (fuel              Medium
+                      cells are more efficient)
+
+                    Short-range shipping
+                    • Battery electric, hydrogen and ammonia
+                      (combustion or fuel cell)
+
+                    Port operations
+                    • Electrification of operations and for cold ironing
+                      (providing the ship power while it is docked
+                      at port)
+                    • Automation and digital for multi-modal logistics
+                      of seaside and landside operations
+
+                    Wildcards
+                    • Biofuel from algae as a drop-in replacement for
+                      bunker fuel
+
+
+
+
+28     Net Zero Technology Outlook                    This is not a statement of government policy
+                      Main solutions                                           TCL
+     Aviation         Short-haul
+                      • Battery-electric                                       Medium
+
+                      Long-haul                                                TMRL
+                      • First generation sustainable aviation fuels (SAFs)
+                        – from waste fats and oils
+                                                                               Low/Medium
+                      • Second generation SAFs – from non-food
+                        biomass and waste
+                      • Third generation SAFs – from green hydrogen
+                        and captured CO2 (power-to-liquid)
+                      • Hybrid SAFs – combining bio-based and
+                        power-to-liquid processes
+
+                      Airport operations
+                      • Infrastructure for integration of new fuels
+                         at airports
+                      • Electrification or SAFs for taxiing, ground support
+                        equipment and vehicles
+
+                      Efficiency gains
+                      • Route optimisation on ground and in airspace
+                      • Energy efficiency and lighter airframes
+                      • Contrail management by optimising flight path
+                        by weather and time of day
+
+                      Wildcard
+                      • Hydrogen-fuelled aircraft, but requires
+                        extensive engine and airframe redesign
+
+
+
+
+This is not a statement of government policy                 Net Zero Technology Outlook   29
+RD&D areas identified
+
+                      • Improvement to energy efficiency in ships
+                      • Vessel engine technology that can use low-carbon fuels
+                        (such as hydrogen and biofuel)
+                      • N2O reduction technology in maritime (nitrogen oxide
+   Technology
+                        emissions are produced from the combustion of fossil fuels
+  development
+                        and, to a lesser extent, from non-abated emissions from
+                        methanol and ammonia fuel)
+                      • Improved SAF production, including e-fuels, gasification and
+                        waste lipids
+
+
+
+
+                      • Understanding consumer behaviour and choice to support
+                        policy decisions to incentivise low-emission travel
+                      • Assessing viability of hydrogen-based fuels (including
+ Decision support       methanol and ammonia)
+                      • Safety analysis of new shipping and aviation fuels
+                      • Non-CO2 effects produced by aviation (such as contrails and
+                        N2O emissions)
+
+
+
+
+                      • Demonstration and testing of zero-emission HGVs to support
+                        adoption
+                      • Lower-cost vehicle charging technology (especially
+                        bidirectional EV charging)
+                      • Electrification standards, including charging point standards
+     Delivery           and battery swapping
+                      • New infrastructure at ports and airports for ships and
+                        aircraft powered by electricity, hydrogen, ammonia and SAF
+                      • Increased efficiency of aircraft, airspace and airport
+                        operations
+
+
+
+
+30    Net Zero Technology Outlook                   This is not a statement of government policy
+                                                Cross-cutting solutions
+
+
+
+
+This is not a statement of government policy
+                                                This section explores three cross-cutting solutions that play a role across the five sectors: hydrogen, biomass, and greenhouse
+                                                gas removals (GGR) and CCUS. The two tables below set out the role these solutions play in each of the five sectors, as
+                                                well as RD&D needs for each. These lists are not exhaustive but reflect what has emerged from the Outlook exercise.
+
+                                                Table 1: Cross-cutting technology strands overview
+
+                                                                  GGRs & CCUS                         Hydrogen                               Biomass
+
+                                                                  A number of sectors are             The primary roles for hydrogen         Biomass covers a wide range
+                                                   Overview       not expected to be fully            are likely to include:                 of feedstocks from forestry,
+                                                                  decarbonised by 2050 –                                                     agriculture and waste. It can be
+                                                                  agriculture, transport (most        • chemicals, as a feedstock and        used directly as a fuel, where
+                                                                  noticeably aviation and               a reducing agent (especially         it can offer negative emission
+                                                                  maritime), heavy industry and         to make ammonia for fertiliser)      potential if applied with carbon
+                                                                  waste management. Direct            • an input into alternative fuels      capture technology, or as an
+                                                                  air capture and point-source          where electrification is difficult   input into chemical processes
+                                                                  CCUS technologies are                 (ammonia and methanol for            (including for the production of
+                                                                  therefore necessary in most           shipping, e-fuels for aviation)      hydrogen). However, potential
+                                                                  reasonable decarbonisation          • high-temperature heat for            uses for biomass are likely to
+                                                                  pathways to meet net zero.            industrial processes where           exceed available sustainable
+
+
+
+
+Net Zero Technology Outlook
+                                                                                                        electrification is particularly      sources in the UK. Prioritisation
+                                                                                                        difficult                            will be needed according to
+                                                                                                                                             the merit order of possible
+                                                                                                      • long-duration energy storage
+                                                                                                                                             uses and the availability of
+                                                                                                        (effectively a source of low-
+                                                                                                                                             alternative pathways for the
+                                                                                                        carbon dispatchable energy)
+                                                                                                                                             purpose in question (such as
+                                                                                                      Significant reduction of high          power-to-liquid e-fuels vs.
+                                                                                                      costs of production, transport,        biomass-to-liquid biofuels).
+                                                                                                      distribution and storage could
+                                                                                                      expand uses.
+31
+32
+                                                           GGRs and CCUS                      Hydrogen                          Biomass
+
+
+
+
+Net Zero Technology Outlook
+                                                           • Cement, glass and ceramics,      • Steel: hydrogen used in         • Industry: feedstock for
+                                               Industry      and other industries:              steelmaking by direct             industrial heating by
+                                                             point-source CCUS is one           reduced iron                      direct combustion or use
+                                                             option for decarbonising         • Chemicals: using green or         in combined heating and
+                                                             these industries                   blue hydrogen for ammonia         power systems
+                                                           • Chemicals: CCUS for blue           production                      • Chemicals: feedstock for
+                                                             hydrogen or ammonia              • Steel, chemicals, glass and       bio-based chemicals
+                                                             production                         ceramics, cement: hydrogen      • Steel: biochar used as a
+                                                           • Cement: carbonation and            as a high-temperature             partial replacement for
+                                                             carbon-curing processes can        heat source                       coke (wildcard)
+                                                             use captured CO2                 • Cross-cutting: fuel-switching   • Cement: biochar added
+                                                           • Food and drink: captured CO2       option for off-road mobile        to concrete
+                                                             used in place of fossil CO2 in     machinery alongside battery
+                                                             manufacturing                      electrification
+
+
+
+
+This is not a statement of government policy
+                                                           • Building design and energy       • Hydrogen is limited to a very   • Building design and energy
+                                               Heat and
+                                                             efficiency: CO2 use and            niche role in non-industrial      efficiency: sustainable
+                                               buildings
+                                                             storage by embodying CO2           heating                           alternative construction
+                                                             in construction materials                                            materials, insulation, panels
+                                                             (wood and wood composites,                                           and flooring
+                                                             and cement)
+This is not a statement of government policy
+                                                                GGRs and CCUS                      Hydrogen                        Biomass
+
+                                                 Agriculture,   • Land use and nature-based        • Agriculture: potential role   • Land use and nature-
+                                                land use and      solutions: afforestation,          as a low-carbon fuel for        based solutions: energy
+                                                   waste          peatland restoration and           agricultural machinery          crop production for BECCS,
+                                                                  soil carbon                                                        biochar application and
+                                                                • Land use and nature-                                               BiCRS solutions (wildcard)
+                                                                  based solutions (wildcards):                                     • Agriculture: biochar
+                                                                  marine seawater CO2                                                application, biofertilisers, and
+                                                                  removal, ex-situ and surficial                                     on-farm EfW solutions.
+                                                                  mineralisation (such as                                          • Waste: EfW recovery in
+                                                                  enhanced rock weathering)                                          different applications
+                                                                • Agriculture: captured CO2
+                                                                  used in greenhouses, and
+                                                                  on-farm methane capture
+                                                                  technologies
+                                                                • Waste: retrofitting CCUS to
+                                                                  EfW incineration plant, and
+                                                                  AD with CCS technologies
+                                                                • See also the biomass section
+
+
+
+
+Net Zero Technology Outlook
+
+
+
+
+33
+34
+                                                           GGRs and CCUS                     Hydrogen                            Biomass
+
+
+
+
+Net Zero Technology Outlook
+                                                           • Firm and dispatchable power:    • Energy storage, flexibility       • Firm and dispatchable
+                                                Power        uses of CCUS include BECCS,       and dispatchable power:             power: electricity generation
+                                                             and EfW with CCUS                 hydrogen used to generate           by BECCS, biomass
+                                                           • Dispatchable power: natural       electricity with gas turbines       gasification or of biogas
+                                                             gas-powered plants with           or fuel cells                       (methane) produced by AD
+                                                             retrofit CCUS systems                                                 (including from landfill)
+
+
+
+
+                                                           • Maritime and aviation:          • Maritime and aviation:            • Maritime and aviation:
+                                               Transport     captured CO2 used for             hydrogen as an input into           gasification and pyrolysis
+                                                             production of synthetic fuels     alternative fuel production         to produce syngas for fuel
+                                                             (such as methanol or e-fuels)     (such as methanol, ammonia,         production (such as biofuel
+                                                                                               e-fuels and SAF) or as a            SAF, hydrogen, methanol
+                                                                                               fuel itself                         and ammonia)
+
+
+
+
+This is not a statement of government policy
+                                                                                             • Surface transport: hydrogen       • Surface transport:
+                                                                                               fuel cells are an option where      bioethanol as a gasoline
+                                                                                               electrification is not possible     additive, and other biofuels
+                                                                                               (some heavy vehicles or             limited to niche roles in road
+                                                                                               rail routes)                        and rail transport (such
+                                                                                                                                   as vintage cars) where
+                                                                                                                                   electrification is not viable
+                                                Table 2: RD&D areas of focus
+
+
+
+
+This is not a statement of government policy
+                                                                GGRs and CCUS                     Hydrogen                         Biomass
+
+                                                                • Direct Air Carbon Capture       • Production: explore emerging   • Biomass supply: RD&D to
+                                                                  and Storage development:          small-scale, low-TMRL            deliver improved biomass
+                                                                  novel technologies                production of green or           productivity and address
+                                                                  to improve capture                blue hydrogen (biogenic,         environmental and other
+                                                                  performance, modular              solid oxides, nuclear and        impacts of aggregating
+                                                                  point-source CCS systems,         alternative reforming            biomass supply chains.
+                                                                  reduce the energy needed          technologies). Researching     • Emerging conversion
+                                                                  to separate and regenerate        white (naturally occurring)      technologies: develop
+                                                  Technology      CO2, and integration of large     hydrogen production              advanced AD and
+                                                 development      renewable heat sources.           technologies.                    thermo-chemical
+                                                                • Testing and demonstration:      • Storage: demonstrate             processes (such as plasma
+                                                                  continue to develop, test         alternative, cost-effective,     pyrolysis and biohydrogen
+                                                                  and advance novel GGR             large-scale hydrogen storage     production), to expand
+                                                                  technology solutions through      solutions that are quicker       sustainable biomass
+                                                                  demonstration projects and        to deploy and likely to be       utilisation options.
+                                                                  field sites                       more widely deployable than
+                                                                                                    salt caverns (such as lined
+                                                                                                    rock caverns).
+
+
+
+
+Net Zero Technology Outlook
+
+
+
+
+35
+36
+                                                          GGRs and CCUS                    Hydrogen                           Biomass
+
+
+
+
+Net Zero Technology Outlook
+                                                          • Whole-system analysis:         • Whole-system analysis: to        • Whole-system analysis:
+                                                            explore the integration of       understand interfaces with         identify the most
+                                                            GGR technologies with            the broader energy system,         cost-effective and
+                                                            industrial, energy, land and     utilisation of waste, and RD&D     GHG-optimal methods
+                                                            food systems to understand       to align hydrogen production       of utilising sustainable
+                                                            systemic impact.                 and demand, enable supply          biomass, including biochar,
+                                                          • Environmental and societal       chain development and              and the development of
+                                                            impact: assess potential         improve safe integration into      BECCS technologies for
+                                                            environmental effects            wider energy system.               industrial use.
+                                                            and social implications        • Environmental and                • Environmental and societal
+                                                            of large-scale GGR               societal impact: assess            impact: investigate
+                                                            deployment, including            environmental impacts              sustainability concerns
+                                               Decision
+                                                            land use, biodiversity and       of a hydrogen economy              related to biomass sourcing,
+                                               support
+                                                            public acceptance.               and develop mitigation             land use and lifecycle
+                                                                                             measures, and ongoing              emissions, alongside public
+                                                                                             research into consumer             perceptions.
+                                                                                             attitudes to understand and      • Resource prioritisation:
+                                                                                             manage risks.                      evaluate and prioritise
+
+
+
+
+This is not a statement of government policy
+                                                                                           • Resource prioritisation            biomass use across sectors
+                                                                                             and viability: assessing           (such as bio-based chemical
+                                                                                             performance and                    production and low-carbon
+                                                                                             cost-effectiveness of              fertiliser production).
+                                                                                             hydrogen-based systems
+                                                                                             compared to alternative
+                                                                                             low-carbon technologies.
+This is not a statement of government policy
+                                                           GGRs and CCUS                        Hydrogen                            Biomass
+
+                                                           • Capture technologies               • Production: demonstrate           • Gasification technologies:
+                                                             performance: demonstration           large-scale deployment              improve the performance
+                                                             of advanced solvents, novel          of blue and green                   and commercial viability
+                                                             capture methods, and flexible        hydrogen. Identify cost             of gasification conversion
+                                                             post-carbon capture to match         reduction opportunities             through development of
+                                                             dispatchable power plants.           (improved electrode design,         cost-beneficial flexible
+                                                           • Storage: identify and assess         materials innovation and            systems. Advance research
+                                                             CO2 storage locations,               modularisation), while              to improve efficiency
+                                                             including geological                 expanding the scale and             of existing systems, and
+                                                             formations, aquifers and             efficiency of hydrogen              support innovation to enable
+                                                             unexplored potential sites.          production technologies.            a fully integrated, scaled-up,
+                                                                                                • Transport and storage:              advanced gasification
+                                                           • Monitoring, reporting                                                    demonstration plant.
+                                                             and verification: Develop            demonstrate low-cost,
+                                                Delivery                                          effective methods of bulk
+                                                             technology-specific monitoring,
+                                                             reporting and verification           hydrogen transport. Validate
+                                                             frameworks for engineered            end-to-end applications
+                                                             GGRs, nature-based solutions         (such as co-location of
+                                                             and CCUS to enable robust            production, storage and
+                                                             carbon accounting and                usage) to reduce the need
+                                                             support carbon credit systems.       for distribution infrastructure
+
+
+
+
+Net Zero Technology Outlook
+                                                           • Carbon utilisation and lifecycle
+                                                             assessment: advance the use
+                                                             of captured CO2 in long-life
+                                                             products, and improve lifecycle
+                                                             assessments to maximise
+                                                             value and reduce costs.
+
+
+
+
+37
+Non-RD&D technology enablers
+While this report focuses on RD&D needs for the development and scaling of critical
+technologies to meet net zero, we recognise there are other enablers that also play
+an important (and in some cases, more important) role than RD&D. These enablers
+came up during our interview and peer review process and are summarised below.
+
+
+
+
+38    Net Zero Technology Outlook                  This is not a statement of government policy
+Acronym glossary
+
+ AD                Anaerobic digestion
+ AI                Artificial intelligence
+ AMR               Advanced modular reactor
+ BECCS             Bioenergy with Carbon Capture and Storage
+ BiCRS             Biomass with Carbon Removal and Storage
+ CCS               Carbon Capture and Storage
+ CCUS              Carbon Capture, Utilisation and Storage
+ EfW               Energy-from-waste
+ EV                Electric vehicle
+ GGR               Greenhouse gas removals
+ GHG               Greenhouse gas
+ HGV               Heavy goods vehicle
+ H2P               Hydrogen to power
+ IoT               Internet of things
+ MtCO2e            Megatons (or million metric tons) of carbon dioxide equivalent
+ RD&D              Research, development and demonstration
+ SAF               Sustainable aviation fuels
+ SMR               Small modular reactor
+ TCL               Technology certainty level
+ TMRL              Technology and market readiness level
+
+
+
+
+This is not a statement of government policy                Net Zero Technology Outlook   39
+Acknowledgements
+This report was prepared by Kapil Vijh
+(Government Office for Science),
+Oliver Johnson (Government Office for
+Science), Manpreet Bhangal (Government
+Office for Science), Jonathan Keating
+(Government Office for Science), and
+Aadam Jeewa (Government Office for
+Science). We also acknowledge the time
+dedicated by a number of academics
+and Government Departments to review
+and feed into its development.
+
+
+
+
+40    Net Zero Technology Outlook       This is not a statement of government policy
+

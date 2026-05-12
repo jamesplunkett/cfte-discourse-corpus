@@ -1,0 +1,1666 @@
+IMPROVING MATHEMATICS IN
+KEY STAGES 2 AND 3
+Guidance Report
+Guidance report authors: This guidance report was written by Peter Henderson (EEF), Prof Jeremy Hodgen (University College
+London Institute of Education), Dr Colin Foster (University of Nottingham) and Dietmar Kuchemann (University of Nottingham). The
+authors were supported by an Advisory Panel, which consisted of Clare Christie (Ashley Down Schools Federation), Sally Freeman
+(Prestbury St. Mary’s school), Prof Jeremy Hodgen (University College London Institute of Education), Nikki Jones (Shireland
+Collegiate Academy), and Prof Anne Watson (University of Oxford).
+
+The guidance was based on a review of the research evidence conducted by Prof Jeremy Hodgen (University College London
+Institute of Education), Dr Colin Foster (University of Nottingham), Dr Rachel Marks (University of Brighton), and Prof Margaret Brown
+(King’s College London). The EEF would like to thank the many other researchers and practitioners who provided support and
+feedback on drafts of this guidance.
+
+
+
+
+Guidance report design updated November 2022
+
+
+
+About the Education Endowment Foundation
+
+The Education Endowment Foundation (EEF) is an independent charity supporting teachers and school leaders to use evidence
+of what works—and what doesn’t—to improve educational outcomes, especially for disadvantaged children and young people.
+
+
+
+
+                                              Education Endowment Foundation
+                                                                             CONTENTS
+
+Foreword                                                                            2
+Introduction                                                                        3
+Summary of recommendations                                                          6
+
+
+ Recommendation 1     Use assessment to build upon pupils’ existing                 8
+                      knowledge and understanding
+
+ Recommendation 2     Use manipulatives and representations                        10
+
+ Recommendation 3     Teach strategies for solving problems                        14
+
+ Recommendation 4     Enable pupils to develop a rich network of                   16
+                      mathematical knowledge
+
+ Recommendation 5     Develop pupils’ independence and motivation                  18
+
+ Recommendation 6     Use tasks and resources to challenge and support             20
+                      pupils’ mathematics
+
+ Recommendation 7     Use structured interventions to provide additional support   26
+
+ Recommendation 8     Support pupils to make a successful transition between       28
+                      primary and secondary school
+
+
+
+Glossary                                                                           30
+References                                                                         31
+
+
+
+
+                        Improving mathematics in Key Stages 2 and 3                     1
+    FOREWORD
+
+
+                Leaving school with a good GCSE in maths is           How can anyone know which findings are the most
+                a prerequisite for progressing into quality jobs,     secure, reliable, and relevant to their school and pupils?
+                apprenticeships, and further education. The
+                skills we learn at school help us with everyday       This is why we’ve produced this guidance
+                life too. Yet too many of our young people do         report. It offers eight practical, evidence-based
+                not make the grade and, as a result, risk social      recommendations that are relevant to all pupils—but
+                and economic exclusion. These pupils are              particularly to those struggling with their mathematics.
+                disproportionately drawn from disadvantaged           To develop the recommendations, we reviewed the
+                homes. Last year, over half of those eligible         best available international research and consulted
+                for free school meals had not achieved the            experts, teachers, and academics to arrive at key
+                expected level in English and maths by age            principles for effective teaching.
+                16. That’s one in two young people from low-
+         income households who are automatically denied               I hope this report will help to support consistently
+         access to secure and well-paid careers, as well as to        excellent, evidence-informed maths teaching in
+         further study. This is not just a personal tragedy for the   England that creates great opportunities for all
+         individual; it’s a waste of talent on a national scale and   children, regardless of their family background. It is a
+         a huge barrier to improving social mobility.                 starting point for a more evidence-informed approach
+                                                                      to teaching maths and the EEF and its partners,
+         To truly break this link between family income and           particularly our network of Research Schools, will be
+         educational attainment, we have to start early and           producing a range of supporting resources, tools, and
+         make sure that all young people—regardless of                training to help you implement the recommendations in
+         background—have access to great maths teaching in            your classrooms.
+         primary and secondary school.
+
+         At the Education Endowment Foundation, we believe
+         the best way to do this is through better use of evidence:
+         looking at what has—and has not—worked in the past
+         can put us in a much better place to judge what is likely
+         to work in the future. But it can be difficult to know
+         where to start. There are thousands of studies of maths
+         teaching out there, most of which are presented in           Sir Kevan Collins
+         academic papers and journals. Teachers are inundated
+         with information about programmes and training               Chief Executive
+         courses too, all of which make claims about impact.          Education Endowment Foundation
+
+
+
+
+2                                   Education Endowment Foundation
+                                                                                                    INTRODUCTION
+
+
+What does this guidance cover?                              Who is this guidance for?
+
+This guidance report focuses on the teaching of             This guidance is aimed primarily at subject leaders,
+mathematics to pupils in Key Stages 2 and 3. The            headteachers, and other staff with responsibility for
+decision to focus on these Key Stages was made after        leading improvements in mathematics teaching in
+an initial consultation period with teachers, academics,    primary and secondary schools. Classroom teachers
+and other stakeholders. The consultation suggested          and teaching assistants will also find this guidance
+that these were areas where guidance could make a           useful as a resource to aid their day-to-day teaching.
+big impact as not only are schools seeking advice on
+adjusting to a new curriculum, there is also concern        It may also be used by:
+about pupils making a transition between the stages.
+                                                            • governors and parents to support and challenge
+This report is not intended to provide a comprehensive        school staff;
+guide to mathematics teaching. We have made
+recommendations where there are research findings           • programme developers to inform their development
+that schools can use to make a significant difference         of both professional development for teachers and
+to pupils’ learning, and have focused on the questions        interventions for pupils; and
+that appear to be most salient to practitioners. There
+are aspects of mathematics teaching not covered             • educational researchers to conduct further testing
+by this guidance. In these situations, teachers must          of the recommendations in this guidance, and fill in
+draw on their knowledge of mathematics, professional          gaps in the evidence.
+experience and judgement, and assessment of their
+pupils’ knowledge and understanding.
+
+The focus is on improving the quality of teaching.
+Excellent maths teaching requires good content
+knowledge, but this is not sufficient. Excellent teachers
+also know the ways in which pupils learn mathematics
+and the difficulties they are likely to encounter, and
+how mathematics can be most effectively taught.1
+The guidance draws on a review of the evidence on
+effective maths teaching conducted by Prof Jeremy
+Hodgen, Dr Colin Foster, and Dr Rachel Marks.
+As such, it is not a new study in itself, but rather is
+intended as an accessible overview of existing research
+with clear, actionable guidance. More information
+about how this guidance was created is available at the
+end of the report.
+
+
+
+
+                                        Improving mathematics in Key Stages 2 and 3                                  3
+    INTRODUCTION
+
+
+          Acting on the guidance
+
+          We recognise that the effective implementation of these                          3. It is important to consider the precise detail
+          recommendations—such that they make a real impact                                   provided beneath the headline recommendations.
+          on children—is both critical and challenging. There are                             For example, schools should not use
+          several key principles to consider when acting on                                   Recommendation 7 to justify the purchase of lots
+          this guidance.                                                                      of interventions. Rather, it should provoke thought
+                                                                                              about the most appropriate interventions to buy.
+          1. Continuing Professional Development (CPD) will
+             be an important component of implementation                                   4. Inevitably, change takes time, and we recommend
+             and is key to raising the quality of teaching and                                taking at least two terms to plan, develop, and pilot
+             teacher knowledge. A summary of the best available                               strategies on a small scale before rolling out new
+             evidence regarding CPD is available from the                                     practices across the school. Gather support for
+             Teacher Development Trust.*                                                      change across the school and set aside regular time
+                                                                                              throughout the year to focus on this project and
+          2. These recommendations do not provide a ‘one                                      review progress.
+             size fits all’ solution. It is important to consider
+             the delicate balance between implementing the
+             recommendations faithfully and applying them
+             appropriately in a school’s particular context.
+             Implementing the recommendations effectively will
+             therefore require careful consideration of context as
+             well as sound professional judgement.
+
+
+
+           Figure 1: An evidence-informed school improvement cycle
+
+
+                                                                                STEP 1
+                                                              Decide what you want to achieve
+                                                                  Identify school priorites using internal
+                                                                    data and professional judegment.
+
+
+
+
+                                STEP 5                                                                                          STEP 2
+                 Securing and spreading change                                                                       Identify possible solutions
+                    Mobilise the knowledge and use the
+                                                                                                                External evidence from this guidance and
+                 findings to inform the work of the school
+                                                                                                                elsewhere can be used to inform choices
+                      to grow or stop the intervention
+
+
+
+
+                                          STEP 4                                                                      STEP 3
+                                       Did it work?                                                          Giving the idea the best
+                                Evaluate the impact of your                                                    chance of success
+                               decisions and identify potential                                               Applying the ingredients of
+                                improvements for the future                                                    effective implementation
+
+
+
+             * https://tdtrust.org/about/dgt
+
+
+
+
+4                                          Education Endowment Foundation
+                                                                                                  INTRODUCTION
+
+
+What support is available for using this guidance?
+
+• The EEF has partnered with the Institute for Effective   It will draw on the best available evidence regarding
+  Education to launch a national network of Research       implementation and examine the role of leadership,
+  Schools. Research Schools will become a focal            CPD, and evaluation. This report will be made available
+  point for evidence-based practice in their region,       at: eef.li/guidance
+  building affiliations with large numbers of schools,
+  and supporting the use of evidence at scale. More
+  information about the Research Schools Network,
+  and how it supports the use of EEF guidance
+  reports, can be found at:
+  https://researchschool.org.uk
+
+• A number of resources will be produced by the EEF
+  and its partners to support the implementation of
+  the guidance report, such as audit and observation
+  tools and further examples.
+
+• An upcoming guidance report will make
+  recommendations regarding effective
+  implementation of evidence-based approaches.
+
+
+
+
+                                        Improving mathematics in Key Stages 2 and 3                                  5
+    SUMMARY OF RECOMMENDATIONS
+
+
+    1                             2                            3                          4
+    Use assessment to             Use manipulatives            Teach strategies for       Enable pupils
+    build upon pupils’            and representations          solving problems           to develop a
+    existing knowledge                                                                    rich network of
+    and understanding                                                                     mathematical
+                                                                                          knowledge
+
+    • Assessment should be        • Manipulatives (physical    • If pupils lack a         • Emphasise the many
+      used not only to track        objects used to              well-rehearsed and         connections between
+      pupils’ learning but also     teach maths) and             readily available          mathematical facts,
+      to provide teachers           representations (such        method to solve a          procedures, and
+      with information about        as number lines and          problem they need          concepts.
+      what pupils do and do         graphs) can help             to draw on problem
+                                                                                          • Ensure that pupils
+      not know.                     pupils engage with           solving strategies to
+                                                                                            develop fluent recall
+                                    mathematical ideas.          make sense of the
+    • This should inform                                                                    of facts.
+                                                                 unfamiliar situation.
+      the planning of future      • However, manipulatives
+                                                                                          • Teach pupils
+      lessons and the focus         and representations are    • Select problem solving
+                                                                                            to understand
+      of targeted support.          just tools: how they are     tasks for which pupils
+                                                                                            procedures.
+                                    used is essential.           do not have ready-
+    • Effective feedback will
+                                                                 made solutions.          • Teach pupils to
+      be an important element     • They need to be used
+                                                                                            consciously choose
+      of teachers’ response         purposefully and           • Teach them to
+                                                                                            between mathematical
+      to assessment.                appropriately to have        use and compare
+                                                                                            strategies.
+                                    an impact.                   different approaches.
+    • Feedback should be
+                                                                                          • Build on pupils’
+      specific and clear,         • There must be a clear      • Show them how
+                                                                                            informal understanding
+      encourage and support         rationale for using a        to interrogate and
+                                                                                            of sharing and
+      further effort, and be        particular manipulative      use their existing
+                                                                                            proportionality to
+      given sparingly.              or representation            knowledge to
+                                                                                            introduce procedures.
+                                    to teach a specific          solve problems.
+    • Teachers not only
+                                    mathematical concept.                                 • Teach pupils that
+      have to address                                          • Use worked examples
+                                                                                            fractions and decimals
+      misconceptions but          • Manipulatives should be      to enable them to
+                                                                                            extend the number
+      also understand why           temporary; they should       analyse the use of
+                                                                                            system beyond
+      pupils may persist            act as a ‘scaffold’ that     different strategies.
+                                                                                            whole numbers.
+      with errors.                  can be removed
+                                                               • Require pupils to
+                                    once independence                                     • Teach pupils to
+    • Knowledge of common                                        monitor, reflect on,
+                                    is achieved.                                            recognise and use
+      misconceptions can be                                      and communicate their
+                                                                                            mathematical structure.
+      invaluable in planning                                     problem solving.
+      lessons to address
+      errors before they arise.
+
+
+
+
+                                  Page XX                      Page XX
+
+
+6                                          Education Endowment Foundation
+5                             6                             7                              8
+Develop pupils’               Use tasks and                 Use structured                 Support pupils to
+independence and              resources to                  interventions to               make a successful
+motivation                    challenge and                 provide additional             transition between
+                              support pupils’               support                        primary and
+                              mathematics                                                  secondary school
+
+• Encourage pupils to         • Tasks and resources         • Selection should             • There is a large dip
+  take responsibility for,      are just tools—they           be guided by                   in mathematical
+  and play an active role       will not be effective         pupil assessment.              attainment and
+  in, their own learning        if they are used                                             attitudes towards
+                                                            • Interventions should
+                                inappropriately by                                           maths as children
+• This requires                                               start early, be
+                                the teacher.                                                 move from primary to
+  pupils to develop                                           evidence-based and
+                                                                                             secondary school.
+  metacognition—the           • Use assessment of             be carefully planned.
+  ability to independently      pupils’ strengths and                                      • Primary and secondary
+                                                            • Interventions should
+  plan, monitor and             weaknesses to inform                                         schools should develop
+                                                              include explicit and
+  evaluate their thinking       your choice of task.                                         shared understandings
+                                                              systematic instruction.
+  and learning                                                                               of curriculum, teaching
+                              • Use tasks to address
+                                                            • Even the best designed         and learning.
+• Initially, teachers           pupil misconceptions.
+                                                              intervention will not work
+  may have to model                                                                        • When pupils arrive in
+                              • Provide examples              if implementation is poor.
+  metacognition by                                                                           Year 7, quickly attain
+                                and non-examples
+  describing their                                          • Support pupils to              a good understanding
+                                of concepts.
+  own thinking.                                               understand how                 of their strengths
+                              • Use stories and               interventions are              and weaknesses.
+• Provide regular
+                                problems to help              connected to whole-
+  opportunities for                                                                        • Structured intervention
+                                pupils understand             class instruction.
+  pupils to develop                                                                          support may be
+                                mathematics.
+  metacognition by                                          • Interventions should           required for Year
+  encouraging them to         • Use tasks to build            motivate pupils—not            7 pupils who are
+  explain their thinking to     conceptual knowledge          bore them or cause             struggling to
+  themselves and others.        in tandem with                them to be anxious.            make progress.
+                                procedural knowledge.
+• Avoid doing too much                                      • If interventions cause       • Carefully consider how
+  too early.                  • Technology is not a           pupils to miss activities      pupils are allocated to
+                                silver bullet—it has to       they enjoy, or content         maths classes.
+• Positive attitudes are
+                                be used judiciously and       they need to learn,
+  important, but there is                                                                  • Setting is likely to
+                                less costly resources         teachers should ask if
+  scant evidence on the                                                                      lead to a widening of
+                                may be just as effective.     the interventions are
+  most effective ways to                                                                     the attainment gap
+                                                              really necessary.
+  foster them.                                                                               between disadvantaged
+                                                            • Avoid ‘intervention            pupils and their peers,
+• School leaders should
+                                                              fatigue’. Interventions        because the former
+  ensure that all staff,
+                                                              do not always need to          are more likely to be
+  including non-teaching
+                                                              be time-consuming or           assigned to lower group.
+  staff, encourage
+                                                              intensive to be effective.
+  enjoyment in maths for
+  all children.
+
+
+
+
+                                Improving mathematics in Key Stages 2 and 3                                             7
+    1   Use assessment to build upon pupils’
+        existing knowledge and understanding
+
+
+
+
+              Mathematical knowledge and understanding can be thought of as consisting of several components and it
+              is quite possible for pupils to have strengths in one component and weaknesses in another.2 It is therefore
+              important that assessment is not just used to track pupils’ learning but also provides teachers with up-to
+              date and accurate information about the specifics of what pupils do and do not know. This information allows
+              teachers to adapt their teaching so it builds on pupils’ existing knowledge, addresses their weaknesses, and
+              focuses on the next steps that they need in order to make progress. Formal tests can be useful here, although
+              assessment can also be based on evidence from low-stakes class assessments, informal observation of
+              pupils, or discussions with them about mathematics. More guidance on how to conduct useful and accurate
+              assessment is available in the EEF’s guidance on Assessing and Monitoring Pupil Progress, available online.
+
+
+
+
+            Responding to Assessment
+
+            Teachers’ knowledge of pupils’ strengths and               • encourage and support further effort by helping
+            weaknesses should inform the planning of future              pupils identify things that are hard and require extra
+            lessons and the focus of targeted support (see               attention (for example, ‘You need to put extra effort
+            Recommendation 7). Teachers may also need to                 into checking that your final answer makes sense
+            try a different approach if it appears that what they        and is a reasonable size’);
+            tried the first time did not work. Effective feedback
+            will be an important element of teachers’ responses        • provide guidance to pupils on how to respond
+            to assessment information. Consider the following            to teachers’ comments, and give them time to do
+            characteristics of effective feedback:3                      so; and
+
+            • be specific, accurate, and clear (for example, ‘You      • provide specific guidance on how to improve
+              are now factorising numbers efficiently, by taking out     rather than just telling pupils when they are incorrect
+              larger factors earlier on’, rather than,                   (for example, ‘When you are unsure about adding
+              ‘Your factorising is getting better’);                     and subtracting numbers, try placing them on a
+                                                                         number line’, rather than ‘Your answer should be -3
+            • give feedback sparingly so that it is meaningful           not 3’).
+              (for example, ‘One of the angles you calculated in
+              this problem is incorrect—can you find which one         Feedback needs to be efficient. Schools should be
+              and correct it?’;                                        careful that their desire to provide effective feedback
+                                                                       does not lead to onerous marking policies and a
+            • compare what a pupil is doing right now with             heavy teacher workload.4 Effective feedback can be
+              what they have done wrong before (for example,           given orally; it doesn’t have to be in the form of written
+              ‘Your rounding of your final answers is much more        marking. A summary of the evidence regarding different
+              accurate than it used to be’);                           marking approaches and their impact on workload (‘A
+                                                                       Marked Improvement’) is available on the EEF website.
+
+
+
+
+8                                      Education Endowment Foundation
+Addressing misconceptions
+
+A misconception is an understanding that leads to a              the difficulties learners are likely to encounter in
+‘systematic pattern of errors’.5 Often misconceptions            advance.7 Teachers with knowledge of the common
+are formed when knowledge has been applied outside               misconceptions can plan lessons to address potential
+of the context in which it is useful. For example, the           misconceptions before they arise, for example, by
+‘multiplication makes bigger, division makes smaller’            comparing examples to non-examples when teaching
+conception applies to positive, whole numbers greater            new concepts. A non-example is something that is not
+than 1. However, when subsequent mathematical                    an example of the concept.
+concepts appear (for example, numbers less than or
+equal to 1), this conception, extended beyond its
+useful context, becomes a mis-conception.*
+
+It is important that misconceptions are uncovered
+and addressed rather than side-stepped or ignored.                Evidence summary
+Pupils will often defend their misconceptions,
+                                                                   • Feedback is generally found to have large
+especially if they are based on sound, albeit limited,
+ideas. In this situation, teachers could think about                  effects on learning. The review identified two
+how a misconception might have arisen and explore                     meta-analyses indicating that the effects of
+with pupils the ‘partial truth’ that it is built on and               feedback in mathematics are similar to other
+the circumstances where it no longer applies.6                        subjects. There is considerable variability in
+Counterexamples can be effective in challenging pupils’               reported effects, and, feedback can have
+belief in a misconception. However, pupils may need
+                                                                      powerful negative as well as positive impacts
+time and teacher support to develop richer and more
+robust conceptions.                                                   on learning.
+
+                                                                   • There is a detailed literature on the misconceptions
+Knowledge of the common errors and misconceptions
+in mathematics can be invaluable when designing and                   that pupils often develop when learning maths.
+responding to assessment, as well as for predicting
+
+
+
+
+* More information about the common misconceptions and misunderstandings which students develop in different mathematical
+topics can be found in the following texts.
+
+
+— Hansen, A. (ed.) (2017). Children’s Errors in Mathematics (4th edn). London: Sage.
+
+
+— Ryan, J., and Williams, J. (2007). Children’s mathematics 4-15: Learning from errors and misconceptions. McGraw-Hill Education.
+
+
+— Hart, K. M., Brown, M. L., Kuchemann, D. E., Kerslake, D., Ruddock, G., and McCartney, M. (1981). Children’s understanding of
+  mathematics: 11-16. London: John Murray.
+
+
+
+
+                                            Improving mathematics in Key Stages 2 and 3                                             9
+ 2   Use manipulatives
+     and representations
+
+
+
+
+          Manipulatives and representations can be powerful tools for supporting pupils to engage with mathematical
+          ideas. However, manipulatives and representations are just tools: how they are used is important. They need
+          to be used purposefully and appropriately in order to have an impact.8 Teachers should ensure that there is a
+          clear rationale for using a particular manipulative or representation to teach a specific mathematical concept.
+          The aim is to use manipulatives and representations to reveal mathematical structures and enable pupils to
+          understand and use mathematics independently.
+
+
+
+
+          Box A: What are manipulatives and representations?
+
+          A manipulative is a physical object that pupils or teachers can touch and move which is used to support the
+          teaching and learning of mathematics. Common manipulatives include Cuisenaire rods and Dienes blocks.
+
+          The term ‘representation’ refers to a particular form in which mathematics is presented.9 Examples of different
+          representations include:
+
+          • two fractions represented on a number line;
+
+          • a quadratic function expressed algebraically or presented visually as a graph; and
+
+          • a probability distribution presented in a table or represented as a histogram.
+
+
+
+
+         What does effective use of manipulatives look like?
+
+         Manipulatives can be used across both Key Stages.            • Try to avoid pupils becoming reliant on
+         The evidence suggests some key considerations:                 manipulatives to do a type of task or question. A
+                                                                        manipulative should enable a pupil to understand
+         • Ensure that there is a clear rationale for using a           mathematics by illuminating the underlying general
+           particular manipulative or representation to teach           relationships, not just ‘getting them to the right
+           a specific mathematical concept. Manipulatives               answer’ to a specific problem.12
+           should be used to provide insights into increasingly
+           sophisticated mathematics.                                 • Manipulatives should act as a ‘scaffold’, which can
+                                                                        be removed once independence is achieved. Before
+         • Enable pupils to understand the links between the            using a manipulative, it is important to consider
+           manipulatives and the mathematical ideas they                how it can enable pupils to eventually do the maths
+           represent.10 This requires teachers to encourage             without it. When moving away from manipulatives,
+           pupils to link the materials (and the actions                pupils may find it helpful to draw diagrams or
+           performed on or with them) to the mathematics of             imagine using the manipulatives.
+           the situation, to appreciate the limitations of concrete
+           materials, and to develop related mathematical             • Manipulatives can be used to support pupils of
+           images, representations and symbols.11                       all ages. The decision to remove a manipulative
+                                                                        should be made in response to the pupils’ improved
+                                                                        knowledge and understanding, not their age.
+
+
+
+
+10                                   Education Endowment Foundation
+Box B: Using manipulatives—an example
+
+A teacher said, ‘Give me a two-digit number ending in 0’. A pupil said, ‘Forty’.
+
+The teacher said, ‘I’m going to subtract the tens digit from the number: 40 - 4 gives me 36.’
+
+The pupils tried this with other two-digit numbers ending in 0 and discovered that the result
+was always a multiple of 9.
+
+The teacher said, ‘I’m going to use multilink cubes to see whether this will help us see why
+we always get a multiple of 9.’
+
+The teacher made four sticks of 10 cubes each.
+
+
+‘So here is 40. What does it look like if we remove 4 cubes?’ (a)
+
+A pupil came to the front of the classroom and removed 4 cubes. (b)
+
+‘How else could you do it?’ asked the teacher.
+
+Another pupil removed 4 cubes in a different way. (c)
+
+
+
+
+                       (a)                       (b)                           (c)
+
+
+A pupil said, ‘Ah yes! If we take away one from each 10 then we are left with four 9s.’
+Another pupil said, ‘And if we started with 70 we’d have 10 sevens take away 1 seven is 9 sevens.’
+
+The teacher wrote:
+
+40 - 4 = 10x4 – 1x4 = 9x4
+
+70 - 7 = 10x7 – 1x7 = 9x7
+
+and the pupils discussed what is going on here, before the teacher concluded with the generalisation:
+
+10t – t = (10 – 1)t = 9t
+
+
+
+
+                                      Improving mathematics in Key Stages 2 and 3                       11
+     What about other types of representation?
+
+     The evidence indicates that number lines are a               regarding the use of representations more generally
+     particularly effective representation for teaching           is weaker. However, it is likely that the points above
+     across both Key Stages 2 and 3, and that there is            regarding effective use of manipulatives apply to all
+     strong evidence to support the use of diagrams as            other representations.
+     a problem-solving strategy. The specific evidence
+
+
+
+     Box C: Using a number line
+      The teacher noticed that some pupils were incorrectly adding fractions by adding the numerators and the
+      denominators. She gave the class this task:
+
+      ‘Is this true?’
+
+
+
+
+                  1   1   2
+                    +   -
+                  2   8   10
+
+      Some pupils noticed that 2/10 is less than 1/2. With the teacher’s help, the pupils represented the three
+      fractions using a number line.
+
+
+
+                        2
+                        10
+
+
+             0 18                   1
+                                    2                    1
+
+      This helped pupils to see that 1/2 is equivalent to 4/8, and then to work out that the answer is 5/8. The pupils then
+      invented their own examples of incorrect and correct fraction additions using number lines to make sense of it.
+
+
+
+
+12                              Education Endowment Foundation
+While in general the use of multiple representations
+appears to have a positive impact on attainment,
+                                                          Evidence summary
+more research is needed to inform teachers’ choices
+                                                          • The review identified five relevant
+about which, and how many, representations to use
+when.13 There is promising evidence that comparison         meta-analyses concerned with the use of
+and discussion of different representations can help        concrete manipulatives and representations.
+pupils develop conceptual understanding. Teachers           The evidence was stronger in support of
+should purposefully select different representations of     concrete manipulatives.
+key mathematical ideas to discuss and compare, with
+the aim of supporting pupils to develop more abstract,    • Two systematic reviews by the US What Works
+diagrammatic representations. However, while using          Clearinghouse provide evidence to support
+multiple representations can aid understanding,
+                                                            the use of visual representations, particularly in
+teachers should be aware that using too many
+                                                            problem solving and to support pupils who are
+representations at one time may cause confusion
+and hinder learning.14                                      struggling with mathematics.
+
+
+
+
+                                       Improving mathematics in Key Stages 2 and 3                               13
+ 3   Teach strategies for
+     solving problems
+
+
+
+
+           Problem solving generally refers to situations in which pupils do not have a readily-available method that
+           they can use. Instead, they have to approach the problem flexibly and work out a solution for themselves. To
+           succeed in this, pupils need to draw on a variety of problem-solving strategies (see Box D) which enable them
+           to make sense of unfamiliar situations and tackle them intelligently.
+
+
+
+
+         The evidence suggests that teachers should consider the following when developing
+         these skills.15
+         • Select genuine problem-solving tasks that pupils          • Encourage pupils to use visual representations. Help
+           do not have well-rehearsed, ready-made methods              students to make use of appropriate diagrams and
+           to solve. Sometimes problem-solving is taken to             representations that provide insight into the structure
+           mean routine questions set in context, or ‘word             of a problem and into its mathematical formulation.
+           problems’, designed to illustrate the use of a
+           specific method. But if students are only required        • Use worked examples to enable pupils to analyse
+           to carry out a given procedure or algorithm to arrive       the use of different strategies. Worked examples, or
+           at the solution, it is not really problem solving;          ‘solved problems’, present the problem and a correct
+           rather, it is just practising the procedure.                solution together, they remove the need to carry out
+                                                                       the procedures required to reach the solution and
+         • Consider organising teaching so that problems               enable pupils to focus on the reasoning and strategies
+           with similar structures and different contexts are          involved. Worked examples may be complete,
+           presented together, and, likewise, that problems            incomplete, or incorrect, deliberately containing
+           with the same context but different structures are          common errors and misconceptions for learners to
+           presented together. Pupils need to experience               uncover. Analysing and discussing worked examples
+           identifying similar mathematics that underlies              helps students develop a deeper understanding of the
+           different situations, and also to identify and              logical processes used to solve problems.
+           interrogate multiple relationships between
+           variables in one situation.                               • Require pupils to monitor, reflect on, and
+                                                                       communicate their reasoning and choice of strategy.
+         • Teach pupils to use and compare different                   While working on a problem, encourage pupils to
+           approaches. There are often multiple ways to                ask questions like, ‘What am I trying to work out?’,
+           approach a problem. Much can be learned by                  ‘How am I going about it?’, ‘Is the approach that I’m
+           examining different solutions to the same problem           taking working?’, and ‘What other approaches could
+           and looking for similarities in solution approaches         I try?’ When the problem is completed, encourage
+           to different problems. Pupils will need to distinguish      pupils to ask questions like, ‘What worked well when
+           between superficial similarity (for example,                solving this problem?’, ‘What didn’t work well?’,
+           two problems both about carrots) and deeper                 ‘What other problems could be solved by a similar
+           similarities, relating to mathematical structure,           approach?’, ‘What similar problems to this one have
+           which make similar strategies effective (such as two        I solved in the past?’ Pupils should communicate
+           problems in different contexts that are both about          their thinking verbally and in writing—using
+           enlargement). Teach pupils to interrogate and use           representations, expressions, and equations—to
+           their existing mathematical knowledge to solve              both teachers and other pupils.
+           problems. Pupils should be encouraged to search
+           their knowledge of similar problems they have
+           encountered for strategies that were successful,
+           and for facts and concepts that might be relevant.
+
+
+
+
+14                                  Education Endowment Foundation
+                                                                                                                             APPLES
+                                                                                                                             Special
+                                                                                                                              Offer
+                                                                                                                             4 for £2
+                                                                                                                             or 60p each
+
+
+
+
+Box D: What is a problem-solving strategy?                Box E: Using the bar model to compare strategies
+ A problem-solving strategy is a general approach          A class was working on this problem:
+ to solving a problem. The same general strategy
+ can be applied to solving a variety of different          ‘A sister is 4 years older than her brother.
+ problems. For example, a useful problem-solving           The total of their ages is 26.
+ strategy is to identify a simpler but related problem.    How old are they?’
+ Discussing the solution to the simpler problem
+ can give insight into how the original, harder            One pupil used the bar model to solve the problem:
+ problem may be tackled and the underlying
+                                                           So the brother is 11 years old and the sister is 15 years old.
+ mathematical structure.
+
+                                                                             brother’s age         sister’s age
+ A strategy is different from an algorithm, which is a
+ well-established sequence of predetermined steps
+ that are executed in a particular order to carry out
+                                                                                   b                b             4
+ a commonly-required procedure.
+                                                                                              26
+
+                                                                                       b + b + 4 = 26
+                                                                                       so b + 4 = 22
+
+                                                           Another pupil said, ‘Couldn’t we just halve 26 and then add and take
+                                                           away 4? So their ages are 13 + 4 and 13 - 4, which is 17 and 9.’
+
+                                                           Another pupil said, ‘No, you don’t add and take away 4, you add and
+Evidence summary                                           take away 2’. The teacher drew this revised bar model diagram:
+
+ • The review identified three relevant meta-              ‘How does this help us to see whether it’s 4 or 2 that you add and
+    analyses concerned with the teaching of                subtract?’
+    problem-solving. These provide some evidence
+    for the use of problem-solving, although the
+    effects were varied.
+
+ • A systematic review by the US What Works
+                                                                                  b           4             b
+    Clearinghouse provides evidence for specific
+                                                                                   13                     13
+    teaching approaches. The evidence strength is
+    judged to be strongest in support of the use of
+    visual representations and worked examples,
+    and encouraging pupils to monitor and reflect          A pupil said, ‘There are two lots of b in the 26, there is only one 4, so it
+    on the problem-solving process.                        was correct to add and subtract 2, not 4.’
+
+
+
+
+                                        Improving mathematics in Key Stages 2 and 3                                                        15
+ 4   Enable pupils to develop a rich
+     network of mathematical knowledge
+
+
+
+
+          This recommendation presents the evidence regarding teaching specific topics in mathematics. Although
+          this recommendation concerns particular topics, teaching should emphasize the many connections between
+          different mathematical facts, procedures, and concepts to create a rich network.
+
+          Currently, the evidence about effective teaching approaches is stronger regarding number (including fractions,
+          ratio and proportion) and algebra than for other areas such as geometry. However, it is likely that some of
+          the approaches below (particularly choosing between strategies, paying attention to mathematical structure,
+          and building on pupils’ informal knowledge) apply across mathematical topics. Teachers should adopt such
+          approaches while drawing on their knowledge of maths, their own professional experience and the other
+          recommendations in this guidance.
+
+
+
+         Ensure that pupils develop fluent recall                  problems in algebra, number, and elsewhere. Pupils
+         of number facts                                           should be taught a range of mental, calculator, and
+                                                                   pencil-and-paper methods, and encouraged to consider
+         Quick retrieval of number facts is important for          when different methods are appropriate and efficient.
+         success in mathematics.16 It is likely that pupils who
+         have problems retrieving addition, subtraction,           The evidence suggests that using a calculator does not
+         multiplication, and division facts, including number      generally harm students’ mental or pencil-and-paper
+         bonds and multiples, will have difficulty understanding   calculation skills. In fact, studies have shown using
+         and using mathematical concepts they encounter later      a calculator can have positive impacts, not only on
+         on in their studies.                                      mental calculation skills, but also on problem-solving
+                                                                   and attitudes towards maths.19 Calculators should
+                                                                   be integrated into the teaching of mental and other
+         Teach pupils to understand procedures                     calculation approaches, and pupils should be taught
+                                                                   to make considered decisions about when, where,
+         Pupils are able to apply procedures most effectively      and why to use particular methods. The aim is to
+         when they understand how the procedures work              enable pupils to self-regulate their use of calculators,
+         and in what circumstances they are useful.17 Fluent       consequently making less (but better) use of them.20
+         recall of a procedure is important, but teachers
+         should ensure that appropriate time is spent on
+         developing understanding.                                 Build on pupils’ informal understanding
+                                                                   of multiplicative reasoning to
+         One reason for encouraging understanding is to
+                                                                   introduce procedures
+         enable pupils to reconstruct steps in a procedure that
+         they may have forgotten.18 The recommendations            Multiplicative reasoning is the ability to understand and
+         in this guidance on visual representations,               think about multiplication and division. It is an important
+         misconceptions, and setting problems in real-world        skill which is required for tasks that involve ratios,
+         contexts are useful here.                                 rates, and proportions, and is often required in real-life
+                                                                   contexts such as “best buy’ problems. For example,
+                                                                   a common misconception—when asked to work out
+         Teach pupils to choose between                            the quantities required for 10 people from a recipe for
+         mathematical strategies                                   4 people—involves many pupils adding 6 (because
+                                                                   the difference in the number of people is 6) rather than
+         Teachers should help pupils to compare and choose         multiplying by 2., or doubling and adding half as much
+         between different methods and strategies for solving      again (because the ratio is 4:10, 2:5, or 1:2.).
+
+
+
+
+16                                 Education Endowment Foundation
+There is some evidence to suggest that delaying            Teach pupils to recognise and use
+the teaching of formal methods in order to focus           mathematical structure
+on developing pupils’ multiplicative reasoning is
+beneficial.21 Teachers should consider using a series      Paying attention to underlying mathematical structure
+of contexts and tasks which progressively build on         helps pupils make connections between problems,
+pupils’ informal understanding. After introducing formal   solution strategies, and representations that may,
+procedures and algorithms, teachers should return to       on the surface, appear different, but are actually
+pupils’ initial informal strategies and show when they     mathematically equivalent. Teachers should support
+lead to the same answers, as well as when and why          pupils to use language that reflects mathematical
+they may be less effective.                                structure, for example by rephrasing pupils’ responses
+                                                           that use vague, non-mathematical language
+                                                           with appropriate mathematical language. Some
+Teach pupils that fractions and decimals                   examples of teachers supporting pupils to recognise
+extend the number system beyond                            mathematical structure are:
+whole numbers
+                                                           • encouraging pupils to read numerical and algebraic
+Fractions are often introduced to pupils with the idea       expressions as descriptions of relationships, rather
+that they represent parts of a whole—for example,            than simply as instructions to calculate 23 (for
+one half is one part of a whole that has two equal           example, pupils often regard the equals sign as an
+parts. This is an important concept, but does not            instruction to calculate rather than an indication of
+extend easily to mixed fractions that are greater than       an equivalence,24 understanding a relationship as
+1. Another important concept is often overlooked:            an equivalence would mean thinking of ‘17 x 25 =
+fractions are numbers which can be represented               10 x 25 + 7 x 25’ as ’17 x 25 is the same as 10 x 25
+on the number line. They have magnitudes or values,          + 7 x 25’); and
+and they can be used to refer to numbers in-between
+whole numbers.22                                           • enabling pupils to understand the inverse relations
+                                                             between addition and subtraction, and between
+Understanding that fractions are numbers, and                multiplication and division.25
+being able to estimate where they would occur on a
+number line, can help pupils to estimate the result of
+adding two fractions and so recognise, and address,         Evidence summary
+misconceptions such as the common error of adding
+                                                            • The review identified two relevant meta-analyses concerning
+fractions by adding the numerators and then adding
+the denominators.                                              the teaching of algebra. However, these meta-analyses are at
+                                                               a general level and do not provide evidence about specific
+Number lines are a useful tool for teaching these              teaching approaches.
+concepts. They can be used to:
+                                                            • Four systematic reviews by the US What Works Clearinghouse
+• represent the magnitude, or value, of fractions,             provide evidence for specific teaching approaches in number
+  decimals, and rational numbers generally; and                and algebra. The evidence strength is judged to be stronger in
+                                                               support of focusing on fluent recall, encouraging the deliberate
+• compare the magnitudes of fractions, decimals,
+  and whole numbers.                                           choice of strategies and using number lines to represent fractions
+                                                               and decimals.
+
+
+
+
+                                        Improving mathematics in Key Stages 2 and 3                                                 17
+ 5   Develop pupils’ independence
+     and motivation
+                                                                                                                 abc
+
+
+
+           Teachers should encourage pupils to take responsibility for, and play an active role in, their own learning.26
+           This will require pupils to develop metacognition (the ability to independently plan, monitor, and evaluate their
+           thinking and learning) and motivation towards learning maths.
+
+
+
+
+         Develop pupils’ metacognition through                         Box F: Modelling metacognition during
+         structured reflection on their learning                       problem solving
+
+         Developing pupils’ metacognition can help them                 While demonstrating the solving of a problem, a
+         to become more effective and independent                       teacher could model how to plan, monitor, and
+         mathematicians. It is often thought of as pupils’ ability      evaluate their thinking by reflecting aloud on a
+         to think about their own thinking and learning.                series of questions. These could include:
+
+         Examples of pupils demonstrating this ability include:         — What is this problem asking?
+
+         • examining existing knowledge to inform the selection of      — Have I ever seen a mathematical problem like
+           a particular approach to solving a mathematical task;           this before? What approaches to solving it did
+                                                                           I try and were they successful?
+         • monitoring whether the chosen approach has been
+           successful; and then                                         — Could I represent the problem with a diagram
+                                                                           or graph?
+         • deliberately changing or continuing the approach
+           based on that evidence.                                      — Does my answer make sense when I re-read
+                                                                           the problem?
+         Ultimately the aim is for pupils to be able to do this
+                                                                        — Do I need help or more information to solve
+         automatically and independently, without needing
+                                                                           this problem? Where could I find this?
+         support from the teacher or their peers, however,
+         these are complex skills which will initially require
+         explicit teaching and support. Teachers should
+         model metacognition (see example in Box F) by
+         simultaneously describing their own thinking or asking        Evidence summary
+         questions of their pupils as they complete a task.27           • The review identified three relevant
+         Worked examples could be usefully employed by the
+                                                                           meta-analyses concerned with the teaching of
+         teacher to make their thinking explicit.28 Teachers
+         should carefully increase their expectations regarding            problem-solving. These provide some evidence
+         pupils’ independence as the pupils gain competence                for the use of problem-solving, although the
+         and fluency. Teachers can provide regular opportunities           effects were varied.
+         for pupils to develop independent metacognition
+         through:                                                       • A systematic review by the US What Works
+                                                                           Clearinghouse provides evidence for specific
+         • encouraging self-explanation—pupils explaining                  teaching approaches. The evidence strength is
+           to themselves how they planned, monitored, and                  judged to be strongest in support of the use of
+           evaluated their completion of a task; and
+                                                                           visual representations and worked examples,
+         • encouraging pupils to explain their metacognitive               and encouraging pupils to monitor and reflect
+           thinking to the teacher and other pupils.29                     on the problem-solving process.
+
+
+
+
+18                                   Education Endowment Foundation
+Developing metacognition is not straightforward and              used repeatedly across many maths lessons.31 It is
+there are some important challenges to consider.                 likely that the time required to develop metacognition
+                                                                 is much greater than for other skills and knowledge.
+• Teachers need to ensure that pupils’ metacognition
+  does not detract from concentration on the                   • Discussion and dialogue can be useful tools for
+  mathematical task itself.30 This might happen if               developing metacognition, but pupils may need to
+  pupils are expected to do too much, too early,                 be taught how to engage in discussion.32 Teachers
+  without effective scaffolding from their teacher.              should model effective discussion and ‘what to do
+                                                                 as a listener’.33 Orchestrating productive discussions
+• Regardless of the strategy being taught, pupils                requires considerable skill and so may require
+  need significant time to imitate, internalise, and             targeted professional development.
+  independently apply strategies, with strategies
+
+
+
+Build pupils’ long-term motivation towards learning and doing mathematics
+
+The development of positive attitudes and motivation           Although positive attitudes are important, there is a
+is, of course, itself an important goal for teaching. It can   lack of evidence regarding effective approaches to
+also support the development of self-regulation and            developing them. It is likely to be important to model
+metacognition, as these capabilities require deliberate        positive attitudes towards mathematics throughout
+and sustained effort, which can require motivation over        the whole school. School leaders should ensure that
+a long period of time. Motivation is complex and may           all staff, including non-teaching staff, encourage and
+be influenced by a like or dislike of maths, beliefs about     model motivation, confidence, and enjoyment in maths
+whether one is good or bad at maths, and beliefs about         for all children.
+whether mathematics is useful or not.34
+                                                               Teachers should engage parents to encourage
+Unfortunately, many pupils hold negative attitudes             their children to value, and develop confidence in,
+about mathematics, and pupils’ attitudes tend to               mathematics.36 However, teachers should exercise
+worsen as they get older. In a recent survey, the              caution when engaging parents directly in pupils’
+proportion of pupils who reported that they do not like        mathematics learning, for example by helping with
+learning maths was 17% at Year 5 and 48% at Year 9.35          homework, as interventions designed to do this have
+                                                               often not been linked to increased attainment.37
+
+
+
+ Box G: Modelling metacognition during problem solving
+
+  Maths anxiety is a type of anxiety that specifically interferes with mathematics, and is not the same as general
+  anxiety. It can have a large detrimental impact on pupils’ learning by overloading their working memory or
+  causing them to avoid mathematics. Mathematics anxiety tends to increase with age, but there are signs of it
+  appearing even in children in Key Stage 1.38 Unfortunately, while there is some promising research, there is a
+  limited understanding of how to reduce it.39 Gaining an awareness of, and ability to recognise, the problem is
+  the first step.
+
+  Teachers should look out for pupils avoiding maths or displaying signs of anxiety (‘freezing’, sweating,
+  fidgeting) when using maths, and use their knowledge of their pupils, and professional judgement, to support
+  them to overcome their anxiety.
+
+
+
+
+                                          Improving mathematics in Key Stages 2 and 3                                     19
+ 6   Use tasks and resources to challenge and
+     support pupils’ mathematics
+
+
+
+
+          Tasks are critical to the learning of mathematics because the tasks used in the classroom largely define
+          what happens there. However, the evidence suggests that the choice of one particular task or resource over
+          another is less important than the way that teachers set about using them in the classroom.40 Tasks and
+          resources are tools which need to be deployed effectively to have a positive impact on learning.
+
+          Effective use of tasks and resources requires a considerable level of skill: many teachers will require focused
+          support to achieve this. School leaders should make this a priority for CPD.
+
+
+
+
+          Evidence summary
+          • The review was not able to identify meta-analyses on the use of tasks, although there is a great deal
+             of literature on the use and design of tasks. One large-scale and robust study indicated that teacher
+             knowledge is key to realising the learning potential of a task.
+
+          • The review identified two relevant meta-analyses concerned with the effects of different textbooks. These
+             provide moderate evidence indicating that the effects of one textbook scheme over another is at best small.
+
+          • The review identified 11 meta-analyses addressing aspects of technology.
+
+          • Despite the large number of reviews, the evidence regarding technology is limited.
+
+
+
+
+          Use of assessment of pupils’ strengths and weaknesses to inform and use of tasks
+          A teacher asked pupils which of the following were equations of straight lines passing through the point (1, 2):
+
+          x = 1 5x = 3 + y x = y – 1 y = 2x2
+
+          Some pupils checked to see whether (1, 2) satisfied these equations, but did not check that the equations were
+          straight lines. Others dismissed all of the equations as they were not written in the form y = mx + c. This allowed
+          the teacher to identify what students knew and did not know, about the equations of straight-line graphs.
+
+          After discussing the answers and using graphical software to show the graphs, the teacher asked the pupils
+          to create some examples and non-examples of their own for straight lines passing through the point (2, –3).
+          They now produced correct examples written in various forms, such as 3x + 2y = 0, and their non-examples
+          included both lines that did not pass through (2, –3) as well as curves.
+
+
+
+
+20                                 Education Endowment Foundation
+Use tasks to address pupils’ misconceptions
+
+                                                                          a        b               a    b
+
+
+The teacher noticed that some pupils seemed to assume that          a                      a
+a2 + b2 = (a + b)2.
+
+She drew two identical diagrams on the board.                       b                      b
+
+
+
+                                                                                       a       b
+She asked the pupils to represent a2 + b2 on one diagram
+and (a + b)2 on the other.                                                     a
+
+By drawing two additional lines, as shown here, pupils could
+                                                                               b
+see that in general a2 + b2 + 2ab = (a + b)2.
+
+
+
+
+Provide examples and non-examples of concepts
+A teacher asked for some definitions
+of ‘rhombus’, which she noted on the board.
+
+She then revealed these shapes on the board, one at a time, each time asking, “Put your hand up if you think
+it’s a rhombus”.
+
+
+
+She wrote the number of votes underneath each shape.
+She then told the class that the first shape was not a
+rhombus but the second was. She asked for new votes
+for the remaining shapes, which she again recorded.
+
+
+
+She then gave the answer for the third and fourth shapes and asked for new votes for the remaining two shapes, which
+she again recorded.
+
+She then gave the answer for the last two shapes and asked once more for some definitions of a rhombus, which the
+class then discussed.
+
+Here, the examples and non-examples were carefully chosen, in terms of both shape and orientation, in order to highlight
+common misunderstandings, such as that a square is not a rhombus.
+
+
+
+
+                                       Improving mathematics in Key Stages 2 and 3                                         21
+     Using tasks effectively
+
+     What does the effective use of a task look like? The         often need preparation and adaptation to serve these
+     boxes that follow provide some key considerations            purposes. It is likely that many tasks, even seemingly
+     with examples of what they mean in practice. There           routine ones, can be used by a skilful teacher to
+     are many potential sources for useful tasks. Tasks will      support pupils to learn.
+
+
+
+       Discuss and compare different solution approaches
+       A teacher asked a class to come up with different ways of calculating 5 x 18.
+
+       Here are some of their approaches:
+
+
+
+
+       • ‘I can multiply 5 by 20, then take two 5s away’:
+          5 x 18 = 5 x 20 – 5 x 2 = 100 – 10 = 90
+
+
+
+
+       • ‘To multiply by 5, it’s easy. I can multiply by 10 then halve the answer.’
+          10 x 18 = 180, 180 ÷ 2 = 90
+
+
+
+
+       • ‘18 is 9 times 2, so I can multiply 5 by 9, then multiply the answer by 2.’;
+          5 x 9 = 45, 45 x 2 = 90
+
+
+
+
+       The class discussed what similarities there were, how easy each method was to understand, and how
+       efficient it was to execute mentally. The teacher asked the class to try to find similar ways to calculate 12 x 15.
+
+
+
+
+22                              Education Endowment Foundation
+Use tasks to build conceptual knowledge in tandem with procedural knowledge
+A teacher asked a class to perform this calculation using long multiplication:
+  34
+x 52
+
+The teacher then asked the pupils to move the digits around to produce a new 2-digit by 2-digit multiplication,
+for example 53 x 24. She asked them to find the arrangement that gives the largest answer.
+
+This task provided opportunities for pupils to rehearse the long multiplication algorithm (procedural
+knowledge) while at the same time developing conceptual understanding of place value.
+
+
+
+
+Use stories and problems to help pupils understand mathematics
+A teacher presented a class with this task:
+
+‘1,127 divided by 23 is equal to 49.
+
+What number divided by 24 is equal to 49?’
+
+Some pupils noticed that 24 is 1 more than 23, and so gave the answer 1,128.
+
+Some used trial and improvement.
+
+Some calculated 24 x 49, which gave the correct answer, but not everyone understood why.
+
+
+
+
+To help provide some insight into the structure of the task, the teacher read out the story below and then
+asked, ‘How could we use this to help us solve the task?’
+
+A class of 23 children earns £1,127 for clearing litter from a beach.
+
+They share the money equally and find that they get £49 each.
+
+Pupils realised that they needed to pose a question like: ‘How much money would a class of 24 children need
+to earn, so that when they shared it out equally, they also each got £49?’
+
+
+
+
+In this context, the pupils found it easier to see that an additional £49 would be needed for the 24th child,
+meaning that the answer would be 1,127 + 49 = 1,176. Here the context illuminated the mathematical structure.
+
+
+
+
+                                       Improving mathematics in Key Stages 2 and 3                                23
+     Provide opportunities for pupils to investigate mathematical structure and make
+     generalisations
+     A teacher used the diagram below to show how a ‘dot-triangle’ with a base of 5 dots could be changed into a
+     square array of 3 x 3 dots, just by moving 3 of the dots.
+
+
+
+
+     She then asked pupils how they could calculate (not count) the number of dots in a ‘dot-triangle’ with a base
+     of 21 dots.
+
+
+
+
+     Some pupils just counted all of the dots.
+
+     Some thought that the triangle could be changed into a 19 x 19 array (as 3 = 5 – 2 and 19 = 21 – 2).
+
+     Others noticed that the dots could be rearranged into an 11 x 11 array (or, more generally, an (n + 1) x (n + 1)
+     array for a base of 2n + 1 dots).
+
+     These ‘dot triangles’ were used by the teacher to help pupils see that the sum of the odd numbers is a
+     square number.
+
+
+
+
+24                            Education Endowment Foundation
+Using resources effectively
+
+It is unlikely that introducing a resource on its own,        1. Identify a clear role for the technology in your pupils’
+whether it is a textbook or a new technology, will (on           learning. Ask questions such as: What teaching
+its own) have a positive impact on teaching or learning.         strategies and tasks will help pupils explore the
+Resources must support, or at least be accompanied               relationship between equations and graphs using
+by, an improvement in the quality of teaching to make a          dynamic geometry software? Will spreadsheets
+real difference.                                                 allow pupils to view and transform data more
+                                                                 effectively? How can tasks be designed to harness
+Technology is a resource that appears to hold great              the power of the technology itself to provide
+promise for maths teaching, but the reality of its impact        feedback to pupils?
+in the classroom has not always matched expectations.
+A great range of technological hardware and software          2. Training for teachers should not just focus on the
+is used in mathematics classrooms, including mobile              technological skills involved in using new equipment.
+devices, dynamic geometry software, exploratory                  Ongoing professional development on how the
+computer environments, and educational games.                    technology can be used to improve teaching is likely
+Whatever the type of technology used, the evidence               to be needed if it is going to make a difference.
+suggests a set of core principles for using it effectively.
+Detailed guidance can be found in the EEF’s Digital           3. Before adopting a technology, consider the potential
+Technology Literature Review, available online. Here are         costs, including the impact on teachers’ workload.
+three key considerations:41                                      Added up, these costs can be greater than for
+                                                                 similarly effective approaches which do not involve
+                                                                 technology.
+
+
+
+
+                                          Improving mathematics in Key Stages 2 and 3                                       25
+ 7   Use structured interventions to
+     provide additional support
+
+
+
+
+             Schools should focus on improvements to core classroom teaching that support all children in the class. With
+             this in place, the need for catch up intervention should decrease. Nevertheless, some high-quality, structured
+             intervention may still be required for some pupils to make progress. Selection of the intervention should be
+             guided by effective assessment of pupils’ individual strengths and weaknesses.
+
+
+
+
+            Evidence summary                                              • Interventions should include explicit and systematic
+                                                                            teaching. This should include providing models of
+             • The guidance in this section draws on an EEF-                proficient problem solving, verbalization of thought
+                                                                            processes, guided practice, corrective feedback,
+                funded review of maths interventions conducted
+                                                                            and frequent cumulative review.43
+                by Ann Dowker.
+                                                                          • Effective implementation is essential to success.
+                                                                            Interventions require careful planning and use
+          The easiest way to identify high-quality interventions is         of school resources, including staff. The best
+          to look for those that have been rigorously evaluated             designed programme will not work if teaching staff
+          and have had a positive impact on pupil outcomes.*                are unavailable, excessively overburdened, or not
+                                                                            adequately trained to deliver the programme. The
+          However, few evaluations of maths catch-up                        EEF’s ‘Making Best Use of Teaching Assistants’
+          interventions have been conducted, and an intervention            provides guidance on the effective deployment of
+          with a rigorous and positive evaluation might not be              Teaching Assistants.
+          available. The EEF is prioritising evaluation of these
+          programmes. In the meantime, schools may want to                • Ensure that connections are made between
+          adopt and implement an intervention with the features             intervention and whole-class instruction.
+          common to successful interventions:42                             Interventions are often quite separate from classroom
+                                                                            activities. The key is to ensure that learning in
+          • Interventions should happen early, both because                 interventions is consistent with, and extends, work
+            mathematical difficulties can affect performance in             inside the classroom and that pupils understand the
+            other areas of the curriculum, and in order to reduce           links between them. It should not be assumed that
+            the risk of children developing negative attitudes and          pupils can consistently identify and make sense of
+            anxiety about mathematics.                                      these links on their own.
+
+          • The intervention should be informed by the                    • The intervention should motivate pupils and
+            evidence base regarding effective teaching                      prevent or counteract the association of mathematics
+            and the typical development of mathematical                     with boredom or anxiety. The use of games,
+            capabilities. How does the intervention relate to the           for example, is a recurring feature of promising
+            recommendations in this guidance report?                        programmes, especially with primary school children.
+
+
+
+
+        *Evaluations of interventions can be found in the upcoming EEF review of mathematics programmes, on the projects section of the
+        EEF website, or in the Evidence 4 Impact database maintained by the Institute for Effective Education.
+
+
+
+
+26                                     Education Endowment Foundation
+• Pay careful attention to what a pupil might miss           • It is important to avoid ‘intervention fatigue’
+  if they take part in an intervention. Will they be           from the perspective of both teachers and pupils.
+  missing activities they enjoy? Will they miss out on         Interventions do not always need to be very time
+  curriculum content that they need to learn? Would            consuming or intensive to be effective.
+  class teaching be more effective? It is essential that
+  the intervention is more effective than the instruction
+  pupils would otherwise receive; if this is not the case,
+  intervention pupils may fall further behind their peers.
+
+
+
+
+ Box H: Specific learning difficulties in mathematics
+  There are major debates about whether there is a specific disorder that can be termed ‘dyscalculia’, whether
+  it should be regarded as the lower end of a continuum of mathematical capabilities, or whether it occurs
+  when pupils struggle with maths despite otherwise typical academic performance. We still do not yet know
+  whether children with more severe or more specific mathematical difficulties require fundamentally different
+  types of interventions from others.44 If pupils are really struggling with maths, the most effective response
+  is likely to be to attain a good understanding of their strengths and weaknesses, and target support
+  accordingly (see Recommendation 1).
+
+
+
+
+                                         Improving mathematics in Key Stages 2 and 3                               27
+ 8   Support pupils to make a successful transition
+     between primary and secondary school
+
+
+
+
+           There is a large dip in mathematical attainment and attitudes towards maths as children move from primary to
+           secondary school in England. For example, one large national study of primary attainment in England found
+           that, at the end of Year 7—a full year after the transition to secondary school—pupils’ performance on a test of
+           primary numeracy was below their performance at the end of Year 6.45
+
+
+
+
+         It is clear that schools should be concerned about               to build on key aspects of the primary mathematics
+         supporting pupils to make an effective transition.               curriculum in ways that are engaging, relevant and
+         Unfortunately, there is very little evidence concerning the      not simply repetitive?
+         effectiveness of particular interventions that specifically
+         address this dip. The broader research evidence,              • How are secondary schools providing
+         however, does suggest some key considerations:                  structured intervention support for Year 7
+                                                                         pupils who are struggling to make progress (see
+         • Are primary and secondary schools developing                  Recommendation 7)?
+           a shared understandings of curriculum,
+           teaching, and learning? Both primary and                    • How are pupils allocated to maths classes when
+           secondary teachers are likely to be more effective            they enter Year 7? The research evidence suggests
+           if they are familiar with the mathematics curriculum          that allocating pupils to maths classes based on
+           and teaching methods outside of their age-phase.              their prior attainment (often called ‘setting’ or ‘ability
+                                                                         grouping’) does not, on average, lead to an increase
+         • How are primary schools ensuring that pupils                  in attainment overall and may widen attainment
+           leave with secure mathematical knowledge and                  gaps. It has a slightly negative impact on pupils
+           understanding? Primary schools could provide                  allocated to lower sets, although pupils allocated
+           pupils with an effective defence against the common           to higher sets may benefit slightly. Disadvantaged
+           problems of transitioning to a new school.                    pupils are more likely to be assigned to lower sets,
+                                                                         so setting is likely to lead to a widening of the
+         • When pupils arrive in Year 7, are secondary                   attainment gap between disadvantaged pupils and
+           teachers attaining a good understanding                       their peers.46
+           of their strengths and weaknesses? (See
+           Recommendation 1.) Do they use this information
+
+
+
+
+28                                   Education Endowment Foundation
+Evidence summary
+• There is little evidence concerning the effectiveness of particular interventions that specifically address the
+   transition. This recommendation considers the broader evidence regarding effective teaching, and applies
+   it to the specific problem posed by the transition. There are a large number of meta-analyses on setting,
+   which consistently suggest it widens the gap between lower and higher sets.
+
+
+
+
+                                      Improving mathematics in Key Stages 2 and 3                                   29
+ GLOSSARY
+
+
+                         A physical object that pupils or teachers can touch and move, used to support the teaching and learning
+     Manipulatives       of mathematics. Popular manipulatives include Cuisenaire rods and Dienes blocks.
+
+
+                         A particular type of systematic research review which focuses on the quantitative evidence from different
+     Meta-analysis       studies and combines these statistically to seek a more reliable or more robust conclusion than can be
+                         drawn from separate studies.
+
+                         For any integers a and b, a is a multiple of b if a third integer c exists so that a = bc.
+     Multiple            For example, 14, 49 and 70 are all multiples of 7 because 14 = 7 x 2, 49 = 7 x 7 and 70 = 7
+                         x 10; -21 is also a multiple of 7 since -21 = 7 x -3.47
+
+
+     Mixed fraction      A whole number and a fractional part expressed as a common fraction. Example: 1⅓ is a mixed fraction.48
+
+
+     Non-example         Something that is not an example of a concept.
+
+                         A pair of numbers with a particular total, for example number bonds for ten are all pairs of whole numbers
+     Number bonds        with the total 10.49
+
+                         A part to whole comparison. Example: where £20 is shared between two people in the ratio 3:5, the first
+                         receives £7.50 which is 3/8 of the whole Åí20. This is his proportion of the whole.
+                         If two variables x and y are related by an equation of the form y = kx, then y is directly proportional to x; it
+     Proportion          may also be said that y varies directly as x. When y is plotted against x this produces a straight-line graph
+                         through the origin.
+                         If two variables x and y are related by an equation of the form xy = k, or equivalently y = k/x, where k is a
+                         constant and x ≠ 0, y ≠ 0, they vary in inverse proportion to each other50
+
+
+                         A measure of how quickly one quantity changes in comparison to another quantity. For example, speed is
+     Rate                a measure of how distance travelled changes with time.51
+
+
+                         A part-to-part comparison. The ratio of a to b is usually written a:b.
+
+     Ratio               For example, in a recipe for pastry fat and flour are mixed in the ratio 1:2 which means that the fat used
+                         has half the mass of the flour, i.e. amount of fat/amount of flour = 1/2. Thus ratios are equivalent to
+                         particular fractional parts.52
+
+                         ‘Representation’ refers to a particular form in which mathematics is presented.53
+                         Examples of different representations include:
+     Representations     • two fractions could be represented on a number line;
+                         • a quadratic function could be expressed algebraically or presented visually as a graph; and
+                         • a probability distribution could be presented in a table or represented as a histogram.
+
+                         A synthesis of the research evidence on a particular topic, that uses strict criteria to exclude studies that
+     Systematic review   do not fit certain methodological requirements. Systematic reviews that provide a quantitative estimate of
+                         an effect size are called meta-analyses.
+
+
+
+
+30                                           Education Endowment Foundation
+                                                                                        REFERENCES
+
+
+1. Shulman, L. S. (1986). Those who understand:           8. Carbonneau, K. J., Marley, S. C., & Selig, J. P.
+   Knowledge growth in teaching. Educational                 (2013). A meta-analysis of the efficacy of teaching
+   Researcher, 15(2), 4-14.; Coe, R., Aloisi, C.,            mathematics with concrete manipulatives. Journal
+   Higgins, S., & Major, L. E. (2014). What makes            of Educational Psychology, 105(2), 380.
+   great teaching? Review of the underpinning
+   research. London: The Sutton Trust;                    9. NCETM curriculum glossary https://www.
+                                                             ncetm.org.uk/public/files/17308038/
+   Baumert, J., Kunter, M., Blum, W., Brunner, M.,           National+Curriculum+Glossary.pdf
+   Voss, T., Jordan, A., Tsai, Y.-M. (2010). Teachers’
+   Mathematical Knowledge, Cognitive Activation in       10. Carbonneau, K. J. et al. (2013). 11.
+   the Classroom, and Student Progress. American
+   Educational Research Journal, 47(1), 133-180.         11. Nunes, T. et al. (2009).
+   doi:10.3102/0002831209345157
+                                                         12. Carbonneau, K. J. et al. (2013).
+2. Dowker, A. (forthcoming). Review of Mathematics
+   Education Programmes. London: The Education           13. Ainsworth, S. (2006). DeFT: A conceptual
+   Endowment Foundation.                                     framework for considering learning with multiple
+                                                             representations. Learning and Instruction, 16(3),
+3. Higgins, S., Katsipataki, M., Coleman, R.,                183-198. doi: 10.1016/j.learninstruc.2006.03.001
+   Henderson, P., Major, L.E., Coe, R. & Mason, D.
+   (2018). The Sutton Trust- Education Endowment         14. Ainsworth, S. (2006).
+   Foundation Teaching and Learning Toolkit. London:
+   Education Endowment Foundation.                       15. Woodward, J., Beckmann, S., Driscoll, M., Franke,
+                                                             M., Herzig, P., Jitendra, A., Koedinger, K. R.,
+4. Elliott, V. et al (2016). A marked improvement? A         & Ogbuehi, P. (2012). Improving mathematical
+   review                                                    problem solving in grades 4 through 8: A practice
+   of the evidence on written marking. London:               guide (NCEE 2012- 4055). Washington, DC:
+   Education Endowment Foundation.                           National Center for Education Evaluation and
+                                                             Regional Assistance, Institute of Education
+5. Smith III, J. P., diSessa, A. A., & Roschelle,            Sciences, U.S. Department of Education. Retrieved
+   J. (1994). Misconceptions reconceived: A                  from http://ies.ed.gov/ncee/wwc/publications_
+   constructivist analysis of knowledge in transition.       reviews.aspx#pubsearch/
+   The Journal of the Learning Sciences, 3(2), 115-
+   163.                                                  16. Gersten, R. et al (2009). Assisting students
+                                                             struggling with mathematics: Response to
+6. Ibid.                                                     Intervention (RtI) for elementary and middle
+                                                             schools (NCEE 2009-4060). Washington, DC:
+7. Hansen, A. (Ed.) (2017). Children’s Errors in             National Center for Education Evaluation and
+   Mathematics (4th ed.). London: Sage.; Ryan, J.,           Regional Assistance, Institute of Education
+   & Williams, J. (2007). Children’s mathematics             Sciences, U.S. Department of Education. Retrieved
+   4-15: Learning from errors and misconceptions.            from http://ies.ed.gov/ncee/wwc/publications/
+   McGraw- Hill Education.;                                  practiceguides/
+
+   Hart, K. M., Brown, M. L., Kuchemann, D. E.,          17. Siegler, R. et al (2010). Developing effective
+   Kerslake, D., Ruddock, G., & McCartney, M. (1981).        fractions instruction for kindergarten through 8th
+   Children’s understanding of mathematics: 11-16.           grade: A practice guide (NCEE #2010-4039).
+   London: John Murray.                                      Washington, DC: National Center for Education
+                                                             Evaluation and Regional Assistance, Institute
+                                                             of Education Sciences, U.S. Department of
+                                                             Education. Retrieved from whatworks.ed.gov/
+                                                             publications/practiceguides
+
+
+
+                                Improving mathematics in Key Stages 2 and 3                                        31
+ REFERENCES
+
+     18. Brown, J. S., & Van Lehan, K. (1982). Towards a          29. Kramarski, B., & Mevarech, Z. R. (2003).
+         generative theory of ‘bugs’. In T. P. Carpenter, J.          Enhancing mathematical reasoning in the
+         M. Moser, & T. A. Romberg (Eds.), Addition and               classroom: The effects of cooperative learning
+         Subtraction: A cognitive perspective. Hillsdale, NJ:         and metacognitive training. American Educational
+         Lawrence Erlbaum.                                            Research Journal, 40(1), 281-310.
+
+     19. Ellington, A. J. (2003). A meta-analysis of the          30. Rittle-Johnson, B., Loehr, A. M., & Durkin, K.
+         effects of calculators on students’ achievement              (2017). Promoting self-explanation to improve
+         and attitude levels in precollege mathematics                mathematics learning: A meta-analysis and
+         classes. Journal for Research in Mathematics                 instructional design principles. ZDM, ZDM
+         Education, 433-463.; Hembree, R., & Dessart,                 Mathematics Education, 49 (4), pp. 1-13599–611.
+         D. J. (1986). Effects of hand-held calculators
+         in precollege mathematics education: A meta-             31. Ellis, A. K., Denton, D. W., & Bond, J. B. (2014). An
+         analysis. Journal for research in mathematics                analysis of research on metacognitive teaching
+         education, 17(2), 83-99.                                     strategies. Procedia-Social and Behavioral
+                                                                      Sciences, 116, 4015–4024.
+     20. Ruthven, K. (1998). The Use of Mental, Written and
+         Calculator Strategies of Numerical Computation           32. Kyriacou, C. and Issitt, J. (2008) What
+         by Upper Primary Pupils within a ‘Calculator-                characterises effective teacher-initiated
+         Aware’ Number Curriculum. British Educational                teacher-pupil dialogue to promote conceptual
+         Research Journal, 24(1), 21-42.                              understanding in mathematics lessons in England
+                                                                      in Key Stages 2 and 3: a systematic review.
+     21. Siegler et al. (2010).                                       Technical report. In: Research Evidence in
+                                                                      Education Library. London: EPPI-Centre, Social
+     22. Ibid.                                                        Science Research Unit, Institute of Education,
+                                                                      University of London.
+     23. Nunes, T., Bryant, P., & Watson, A. (2009). Key
+         understandings in mathematics learning. London:          33. Walshaw, M., & Anthony, G. (2008). The teacher’s
+         Nuffield Foundation.                                         role in classroom discourse: A review of recent
+                                                                      research into mathematics classrooms. Review of
+     24. Jones, I., & Pratt, D. (2012). A Substituting Meaning        educational research, 78(3), 523.
+         for the Equals Sign in Arithmetic Notating Tasks.
+         Journal for Research in Mathematics Education,           34. Ma, X., & Kishor, N. (1997). Assessing the
+         43(1), 2-33.                                                 relationship between attitude toward mathematics
+                                                                      and achievement in mathematics: a meta-analysis.
+     25. Nunes, T. et al. (2009).                                     Journal for Research In Mathematics Education,
+                                                                      28(1), 27.
+     26. Muijs, D. et al (forthcoming), Evidence review for
+         the EEF metacognition review. London: Education          35. Greany, T., Barnes, I., Mostafa, T., Pesniero, N., &
+         Endowment Foundation.                                        Swenson, C. (2016). Trends in Maths and Science
+                                                                      Study (TIMSS): National Report for England.
+     27. Lai, E. R. (2011). Metacognition: A literature review.       London: Department for Education.
+         Always learning: Pearson research report.
+                                                                  36. Hill, N. E., & Tyson, D. F. (2009). Parental
+     28. Wittwer, J., & Renkl, A. (2010). How effective               involvement in middle school: a meta-analytic
+         are instructional explanations in example-based              assessment of the strategies that promote
+         learning? A meta-analytic review. Educational                achievement. Developmental psychology,
+         Psychology Review, 22(4), 393-409.                           45(3), 740.
+
+
+
+
+32                                          Education Endowment Foundation
+                                                                                           REFERENCES
+
+37. Patall, E. A., Cooper, H., & Robinson, J. C. (2008).   45. Brown, M., Askew, M., Hodgen, J., Rhodes, V.,
+    Parent Involvement in Homework: A Research                 Millett, A., Denvir, H., & Wiliam, D. (2008). Individual
+    Synthesis. Review of Educational Research, 78(4),          and cohort progression in learning numeracy
+    1039-1101.                                                 ages 5-11: Results from the Leverhulme 5-year
+                                                               longitudinal study. In A. Dowker (Ed.), Mathematical
+38. Petronzi. D. (2016). The Development of the                Difficulties: Psychology and Intervention (pp. 85-
+    Numeracy Apprehension Scale for Children Aged              108). Oxford: Elsevier.
+    4-7 Years: Qualitative Exploration of Associated
+    Factors and Quantitative Testing. University of        46. Higgins, S., Katsipataki, M., Coleman, R.,
+    Derby: Ph.D. Thesis.                                       Henderson, P., Major, L.E., Coe, R. & Mason, D.
+                                                               (2018). The Sutton Trust-Education Endowment
+39. Hembree, R. (1990). The nature, effects, and relief        Foundation Teaching and Learning Toolkit. London:
+    of mathematics anxiety. Journal for Research in            Education Endowment Foundation.
+    Mathematics Education, 21(1), 33-46.
+                                                           47. NCETM curriculum glossary https://www.
+40. Stein, M. K., Remillard, J., & Smith, M. S. (2007).        ncetm.org.uk/public/files/17308038/
+    How curriculum influences student learning. In F.          National+Curriculum+Glossary.pdf
+    K. Lester (ed.), Second Handbook of Research on
+    Mathematics Teaching and Learning (pp 319-369).        48. Ibid.
+    Charlotte, NC: Information Age Publishing).
+                                                           49. Ibid.
+41. Higgins, S., Xiao, Z. and Katsipataki, M.
+    (2012) The Impact of Digital Technology on             50. Ibid.
+    Learning: A Summary for the Education
+    Endowment Foundation. London:                          51. Ibid.
+    Education Endowment Foundation. https://
+    educationendowmentfoundation.org.uk/public/            52. Ibid.
+    files/Publications/The_Impact_of_Digital_
+    Technologies_on_Learning_(2012).pdf                    53. Ibid.
+
+42. Dowker, A. (forthcoming). Review of Mathematics
+    Education Programmes. London: The Education
+    Endowment Foundation.
+
+43. Gersten, R. et al (2009).
+
+44. Dowker, A. (2009). What Works for Children with
+    Mathematical Difficulties? The Effectiveness of
+    Intervention Schemes. London: Department
+    of Children, Schools and Families.; Kaufmann,
+    L., Mazzocco, M. M., Dowker, A., von Aster, M.,
+    G.bel, S. M., Grabner, R. H., Henik, A., Jordan,
+    N., Karmiloff-Smith, A. D., Kucian, K., Rubinsten,
+    O., Szucs, D., Shalev, R., & Nuerk, H. C. (2013).
+    Dyscalculia from a developmental and differential
+    perspective. Frontiers in Psychology 4: 516.
+
+
+
+
+                                 Improving mathematics in Key Stages 2 and 3                                          33
+ HOW WAS THIS GUIDANCE COMPILED?
+
+
+     This guidance report draws on the best available evidence regarding the teaching of maths at Key Stages 2 and 3. The primary
+     source of evidence for the recommendations is an evidence review conducted by Prof. Jeremy Hodgen, Dr Colin Foster, and Dr
+     Rachel Marks.
+
+     The guidance report was created over three stages:
+
+     1. Scoping.
+        The process began with a consultation with teachers, academics, and other experts. The EEF team selected the area of
+        interest (mathematics
+        at Key Stages 2 and 3), appointed an Advisory Panel and evidence review team, and agreed research questions for the
+        evidence review. The Advisory Panel consisted of both expert teachers and academics.
+
+     2. Evidence review.
+        The evidence review team conducted searches for the best available international evidence. Where possible, the review
+        focused on meta-analyses and systematic reviews.
+
+     3. Writing recommendations.
+        The EEF worked with the support of the Advisory Panel to draft the recommendations. Academic and teaching experts were
+        consulted on drafts of the report.
+
+     We would like to thank the many researchers and practitioners who provided support and feedback on drafts of this guidance.
+
+
+
+
+34                                             Education Endowment Foundation
+Improving mathematics in Key Stages 2 and 3
+                                         Production and artwork by Percipio
+                                                     https://percipio.london
+
+
+
+
+Education Endowment Foundation   www.educationendowmentfoundation.org.uk
+5th Floor, Millbank Tower
+21–24 Millbank                      @EducEndowFoundn
+London
+SW1P 4QP                            Facebook.com/EducEndowFoundn
+

@@ -1,0 +1,890 @@
+AI Opportunities Action Plan
+Government Response
+
+
+
+
+CP 1242
+AI Opportunities Action Plan
+Government Response
+Presented to Parliament
+by the Secretary of State for Science, Innovation and Technology
+by Command of His Majesty
+
+January 2025
+
+
+
+
+CP 1242
+© Crown copyright 2025
+
+This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.
+To view this licence, visit nationalarchives.gov.uk/doc/open-government-licence/version/3.
+
+Where we have identified any third party copyright information you will need to obtain permission from the
+copyright holders concerned.
+
+This publication is available at www.gov.uk/official-documents.
+
+Any enquiries regarding this publication should be sent to us at aiactionplan@dsit.gov.uk.
+
+ISBN 978-1-5286-5363-3
+
+E03258823 01/25
+
+Printed on paper containing 40% recycled fibre content minimum.
+
+Printed in the UK by HH Associates Ltd. on behalf of the Controller of His Majesty’s Stationery Office.
+AI Opportunities Action Plan Government Response
+
+
+
+
+Contents
+Contents __________________________________________________________________ 3
+Foreword by the Prime Minister ________________________________________________ 4
+Government Response to the AI Opportunities Action Plan ___________________________ 5
+  Lay the foundations to enable AI _____________________________________________ 5
+  Change lives by embracing AI _______________________________________________ 7
+  Secure our future with homegrown AI__________________________________________ 7
+  Next steps_______________________________________________________________ 7
+  Building sufficient, secure, and sustainable infrastructure __________________________ 8
+  Unlocking data assets in the public and private Sector_____________________________ 9
+  Training, retaining and attracting the next generation of AI scientists and founders ______ 11
+  Enabling safe and trusted AI development through regulation, safety and assurance ____ 13
+  Adopt a “scan -> pilot -> scale” approach in government __________________________ 15
+  Enable public and private sectors to reinforce each other _________________________ 18
+  Address private-sector-user adoption barriers __________________________________ 19
+  Advancing AI ___________________________________________________________ 20
+
+
+
+
+                                               3
+AI Opportunities Action Plan Government Response
+
+
+Foreword by the Prime Minister
+Artificial Intelligence is the defining opportunity of our generation. It is not a technology that is
+coming; a future revolution on the horizon. It is already here, materially changing lives –
+preventing illness in our NHS, creating exciting new companies in our economy, pushing the
+boundaries of scientific discovery in our universities. It will turbocharge every mission in this
+Government’s Plan for Change. And the potential for further innovation is vast.
+
+AI-powered scans can help doctors detect disease earlier. AI can cut NHS waiting lists by
+scheduling better appointments. It allows teachers to personalise their lessons to their
+children's needs. It can support small businesses with their record-keeping, spot potholes more
+quickly, and help speed up planning applications. Indeed, right across our public services, it
+offers frontline staff the precious gift of time. A chance to reconnect with the human, face-to-
+face aspects of their job, which I know is something that attracts so many people to public
+service in the first place.
+
+In short, in the coming years, there is barely an aspect of our society that will remain
+untouched by this force of change. But this Government will not sit back passively and wait for
+change to come. It is our responsibility to harness it and make it work for working people. And
+it is our responsibility to make sure that Britain maintains its position as a world leader in AI,
+even as the competition increases. Some countries are going to make AI breakthroughs and
+export them to the world. Other countries will be left to buy those breakthroughs by importing
+them. This Action Plan sets out how Britain will be the former – a plan to make our country an
+AI superpower.
+
+We start from a position of strength. This is the nation of Babbage, Turing and Lovelace –
+driving change is in our DNA. Already, Britain is the third largest AI market in the world. We
+have established a world-leading infrastructure for AI safety. Vast resources of talent in our
+universities and scientific institutions. Numerous technology companies, operating at the AI
+frontier, are proud to call our country home. And our values of democracy, open commerce
+and the rule of law are suited to the test of the times – crucial for the free exchange of ideas
+needed to maximise AI’s potential.
+
+Nonetheless, this race is speeding up and we must continue to move fast. Within days of our
+election, we commissioned Matt Clifford CBE to develop this plan. Today, I am happy to
+endorse it and take the recommendations forward. Harnessing AI and using it to deliver our
+Plan for Change requires ambition, purpose and focus. This is a unique chance to boost
+growth, raise living standards, transform public services, create the companies of the future in
+Britain and deliver our Plan for Change. This Action Plan shows we are ready to take it.
+
+The Rt Hon Keir Starmer KCB KC MP, Prime Minister
+
+
+
+                                                   4
+AI Opportunities Action Plan Government Response
+
+
+Government Response to the AI
+Opportunities Action Plan
+Lay the foundations to enable AI
+Building sufficient, secure, and sustainable AI infrastructure
+The government is committed to building cutting-edge, secure, and sustainable AI
+infrastructure. We will take forward the recommendation to expand our sovereign compute
+capacity by at least 20x by 2030 – as compute needs grow, such expansion is critical if the UK
+is to keep pace.
+
+The government will now start delivery of a new state of the art supercomputing facility that will
+double the capacity of our national AI Research Resource. DSIT will immediately start to
+develop the business case process and proceed to lock in a site and suppliers in 2025. UK
+researchers and SMEs will be able to begin accessing the AI Research Resource in early
+2025, using the powerful supercomputers at Bristol (Isambard AI) and Cambridge (Dawn),
+enabling our best and brightest to make new discoveries and help drive economic growth.
+
+In recognition of the importance of compute for scientific disciplines beyond AI, DSIT is also
+extending the UK’s leading scientific computing resource, Archer2, at Edinburgh University,
+until November 2026. This will ensure that our leading scientists have the resources they need.
+
+This investment in sovereign compute complements the more than £25 billion of private sector
+investment in new UK data centres announced since July.1
+
+The government will also work with stakeholders to develop a long-term compute strategy that
+will ensure the UK has the AI infrastructure and compute capacity it needs to deliver new
+scientific innovations and discoveries that will drive productivity and growth throughout the
+economy. The government will publish the Compute Strategy in Spring 2025.
+
+AI Growth Zones
+As the Action Plan sets out, the UK must maximise opportunities to crowd in private sector
+investment and facilitate close government-industry collaboration. The government will create
+AI Growth Zones (AIGZs), areas with enhanced access to power and support for planning
+approvals, to accelerate the build out of AI infrastructure on UK soil. The government will
+deliver the first AI Growth Zone at Culham, the headquarters of the UK Atomic Energy
+Authority (UKAEA), subject to the agreement of a public-private partnership that delivers
+
+
+1
+  Department for Science Innovation and Technology, ‘Press Release: Tech Secretary welcomes foreign
+investment in UK data centres which will spur economic growth and AI innovation in Britain’, 2024 (Accessed 04
+December 2024)
+
+                                                       5
+AI Opportunities Action Plan Government Response
+
+benefits to the local area, the UKAEA’s fusion energy mission and the UK’s wider national AI
+infrastructure. The government and UKAEA will seek a private-sector partner who would
+develop one of the UK’s largest AI data centres, beginning with 100MW of capacity and with
+plans to scale up to 500MW. The pilot would pioneer innovative public-private models to
+deliver secure, dedicated public sector computing capacity, supporting key national priorities. A
+process to identify a private sector partner will commence in Spring 2025, alongside steps to
+select further AI Growth Zones. AIGZs have the potential to grow the AI sector to support AI
+adoption across the economy and enable the government to build new strategic partnerships
+with leading AI players. They also have the potential to deliver local benefits, including job
+creation, enhanced digital and energy infrastructure and sustainability initiatives.
+
+AI Energy Council
+Clean and renewable energy solutions are needed to power the increasing energy demands of
+AI. To identify potential solutions, the Science and Technology Secretary of State and the
+Energy Secretary will co-chair a new AI Energy Council formed of industry leaders from the
+energy and AI sectors. The Energy Council will provide expert insight on the energy needs of
+AI, opportunities to accelerate investment in the development of renewable and innovative
+energy solutions, including Small Modular Reactors (SMRs) and the role of AI in a modern,
+efficient and sustainable energy system.
+
+National Data Library
+To make new advances in AI that benefit our society we need to ensure researchers and
+innovators have access to new data. We will responsibly, securely and ethically unlock the
+value of public sector data assets to support AI research and innovation through the creation of
+the National Data Library and the government’s wider data access policy. Both will be
+underpinned by strong privacy-preserving safeguards. The government will set out further
+details on the National Data Library in due course.
+
+AI Skills and Talent
+Creating a strong talent pipeline and ensuring we address wider skills demands will be critical
+to realising our AI ambitions. Prestigious scholarship and fellowship programmes have an
+important role to play, alongside broader efforts to drive greater diversity across the AI talent
+pool. The creation of Skills England and the Curriculum and Assessment Review will also
+enable us to upskill the existing workforce as well as teach young people the key skills they
+need to succeed in the future. DSIT will work with DfE, DBT and UKRI to take forward the
+recommendations designed to attract and support top talent and ensure we continue to train
+world-class AI experts.
+
+Regulation
+Ensuring we have the right regulatory regime that addresses risks and actively supports
+innovation will drive AI trust and adoption across the economy. The government will set out its
+approach on AI regulation and will act to ensure that we have a competitive copyright regime
+that supports both our AI sector and the creative industries.
+                                                6
+AI Opportunities Action Plan Government Response
+
+
+Change lives by embracing AI
+AI presents exciting opportunities to improve people’s lives, including by making our public
+services better. To transform our public services with AI and encourage the private sector to
+stimulate growth through AI adoption, we will take forward Matt Clifford’s recommendations on
+adoption, including to employ a flexible ‘Scan, Pilot, Scale’ approach to adoption of AI across
+our public services. We intend to accept these recommendations in full and start by prioritising
+the scaling up of successful pilots that adopt AI in the public interest, such as Caddy, led by the
+Incubator for AI.
+
+Government will appoint AI Champions in particular sectors highlighted in the Industrial
+Strategy. DSIT will also work with devolved and local government to identify AI adoption
+opportunities to drive growth.
+
+
+Secure our future with homegrown AI
+The Action Plan highlights how quickly AI has advanced. A small number of companies at the
+frontier of AI are set to wield outsized global influence. The UK has a window of opportunity to
+secure a stake, strengthening our global leadership in AI, protecting our economic security and
+positioning UK citizens to benefit.
+
+To seize this opportunity, the government will launch a new function with the mandate to
+strengthen the UK’s sovereign AI capabilities by supporting national champions at the frontier
+of AI. The function will operate with agility and draw on wider government functions to partner
+with AI companies, including by:
+
+   •   Leveraging AI Growth Zones to support partnered companies and ensuring that new
+       compute capacity is utilised strategically.
+   •   Exploring making available high-potential data sets for partnered companies, in
+       coordination with the National Data Library.
+   •   Supporting top AI talent to relocate to the UK to work with UK-based partnered
+       companies.
+   •   Helping to build relationships between partnered AI companies and the UK’s national
+       security community.
+
+Achieving this ambitious mandate will require an agile team with leading industry expertise.
+The government will provide further details by Spring 2025.
+
+
+Next steps
+The government will continue to develop its policy response to the Action Plan as part of the
+broader work ahead of the Spring 2025 Spending Review. It will further set out its wider
+approach to AI in the Industrial Strategy’s Digital and Technologies Sector Plan. To track
+                                                 7
+AI Opportunities Action Plan Government Response
+
+effectively against the delivery of this plan, the Technology Secretary of State has created an
+AI Opportunities Unit in DSIT which will report to him regularly on progress across government.
+
+
+Building sufficient, secure, and sustainable infrastructure
+ Recommendation                            Response                                   Delivery
+                                                                                      Timeline
+
+ Recommendation 1                          Agree. DSIT will publish a long-term       Spring 2025
+                                           compute strategy in Spring 2025 and
+ Set out, within six months, a long-       is committed to setting out a 10-year
+ term plan for UK’s AI infrastructure      roadmap for compute.
+ needs, backed by a 10-year
+ investment commitment.
+
+ Recommendation 2                          Agree. DSIT will set out how we will       24/25 FY to
+                                           deliver on this as part of its long-term   2030/2031
+ Expand the capacity of AIRR by at         compute strategy. We are making a          FY
+ least 20x by 2030 – starting within 6     start next year by starting delivery of
+ months.                                   a new state of the art supercomputing
+                                           facility that will at least double the
+                                           capacity of our national AI Research
+                                           Resource.
+
+ Recommendation 3                          Agree. DSIT will set out mission-          Spring 2025
+                                           focused plans for allocation of
+ Strategically allocate sovereign          compute as part of a long-term
+ compute by appointing mission-            compute strategy that will be
+ focused “AIRR programme                   published in Spring 2025.
+ directors” with significant autonomy.
+
+ Recommendation 4                          Agree. The government will deliver         Spring 2025
+                                           the first AI Growth Zone at Culham,
+ Establish ‘AI Growth Zones’ (AIGZ)        the headquarters of the UK Atomic
+ to facilitate the accelerated build out   Energy Authority (UKAEA), subject to
+ of AI data centres.                       the agreement of a public-private
+                                           partnership that delivers benefits to
+                                           the local area, the UKAEA’s fusion
+                                           energy mission and the UK’s wider
+                                           national AI infrastructure. By Spring
+                                           2025, the government will set out a
+                                           process to identify and select further
+                                           AIGZs. This process will take into
+                                           account how AI Growth Zones can
+
+                                                  8
+AI Opportunities Action Plan Government Response
+
+                                       support regional growth opportunities,
+                                       including those identified in Local
+                                       Growth Plans and align with the
+                                       industrial Strategy’s Digital and
+                                       Technologies Sector. It will also
+                                       consider energy requirements,
+                                       working with the National Energy
+                                       System Operator.
+
+Recommendation 5                       Agree. DSIT will set out how the UK       Spring 2025
+                                       will seek to address the sustainability
+Mitigate the sustainability and        and security challenges of AI
+security risks of AI infrastructure,   infrastructure as part of its long-term
+while positioning the UK to take       compute strategy.
+advantage of opportunities to
+provide solutions.
+
+Recommendation 6                       Agree. DSIT will set out its approach     Spring 2025
+                                       to international collaborations as part
+Agree international compute            of its long-term compute strategy.
+partnerships with likeminded
+countries to increase the types of
+compute capability available to
+researchers and catalyse research
+collaborations.
+
+
+
+
+Unlocking data assets in the public and private Sector
+Recommendation                         Response                                  Delivery
+                                                                                 Timeline
+
+Recommendation 7                       Agree. DSIT will explore how it will      Further
+                                       take forward this recommendation as       details
+Rapidly identify at least five high    it develops the National Data Library     published by
+impact public data sets it (National   and its wider data access policy. The     Summer
+Data Library - NDL) will seek to       government will set out further details   2025
+make available to AI researchers       on the National Data Library and data
+and innovators.                        access policy in due course.
+
+Recommendation 8                       Agree. See above.                         Further
+                                                                                 details
+                                                                                 published by
+
+                                              9
+AI Opportunities Action Plan Government Response
+
+(NDL) Strategically shape what data                                              Summer
+is collected, rather than just making                                            2025
+data available that already exists.
+
+Recommendation 9                        Agree. See above.                        Further
+                                                                                 details
+(NDL) Develop and publish                                                        published by
+guidelines and best practice for                                                 Summer
+releasing open government data                                                   2025
+sets which can be used for AI,
+including on the development of
+effective data structures and data
+dissemination methods.
+
+Recommendation 10                       Agree. See above.                        Further
+                                                                                 details
+(NDL) Couple compute allocation                                                  published by
+with access to proprietary data sets.                                            Summer
+                                                                                 2025
+
+Recommendation 11                       Agree. See above.                        Further
+                                                                                 details
+(NDL) Build public sector data                                                   published by
+collection infrastructure and finance                                            Summer
+the creation of new high-value data                                              2025
+sets that meet public sector,
+academia and startup needs.
+
+Recommendation 12                       Agree. See above.                        Further
+                                                                                 details
+(NDL) Actively incentivise and                                                   published by
+reward researchers and industry to                                               Summer
+curate and unlock private data sets.                                             2025
+
+Recommendation 13                       Partially agree. DCMS and DSIT will      Spring 2025
+                                        engage with partner organisations
+Establish a copyright cleared British   and industry to consider the potential
+media asset training data set, which    role of government in taking forward
+can be licenced internationally at      this recommendation.
+scale.
+
+
+
+
+                                              10
+AI Opportunities Action Plan Government Response
+
+
+Training, retaining and attracting the next generation of AI
+scientists and founders
+Recommendation                         Response                                     Delivery
+                                                                                    Timeline
+
+Recommendation 14                      Agree. Working closely with DSIT             Spring 2025
+                                       and the Industrial Strategy Council,
+Accurately assess the size of the      Skills England will bring businesses,
+skills gap.                            training partners and unions together
+                                       with national and local government to
+                                       develop a clear assessment of the
+                                       country’s skills need – including AI
+                                       and digital skills – and map pathways
+                                       by which they can be filled. Updated
+                                       assessments will be published
+                                       regularly.
+
+Recommendation 15                      Agree. DSIT and DfE will work                Autumn 2027
+                                       closely with the Office for Students
+Support Higher Education               (OfS) and other stakeholders to
+Institutions (HEI) to increase the     support HEIs to develop appropriate
+numbers of AI graduates and teach      training, such as AI related degree
+industry-relevant skills.              provision.
+
+Recommendation 16                      Agree. DSIT, supported by the DfE,           Autumn 2026
+                                       will explore how to scale up and
+Increase the diversity of the talent   combine where possible, extra-
+pool.                                  curricular activities for girls in schools
+                                       to cover AI, building on the National
+                                       Cyber Security Centre’s successful
+                                       work on cyber security skills. DfE and
+                                       DSIT will work together with industry
+                                       to publish a plan to facilitate
+                                       significant and sustained progress on
+                                       improving the gender balance across
+                                       digital education, training and
+                                       employment.
+
+Recommendation 17                      Agree. Working closely with the              Autumn 2026
+                                       Industrial Strategy Council, Skills
+Expand education pathways into AI.     England will bring businesses,
+                                       training partners and unions together
+
+                                              11
+AI Opportunities Action Plan Government Response
+
+                                         with national and local government to
+                                         meet industry workforce digital and AI
+                                         skills needs, as set out in the
+                                         Industrial Strategy.
+
+Recommendation 18                        Agree. DSIT will work with UKRI to       Autumn 2026
+                                         explore whether the AI scholarships
+Launch a flagship undergraduate          are best placed at undergraduate,
+and master’s AI scholarship              master’s or PhD level with the aim to
+programme on the scale of Rhodes,        establish a new, prestigious scheme
+Marshall or Fulbright for students to    by autumn 2026.
+study in the UK.
+
+Recommendation 19                        Agree. DfE will take this forward with   Autumn 2025
+                                         Skills England, aligning with the work
+Ensure its lifelong skills programme     of the independent Curriculum and
+is ready for AI.                         Assessment Review (CAR) which will
+                                         report in Autumn 2025. DSIT will
+                                         engage with the CAR to highlight the
+                                         importance of digital and AI skills in
+                                         the curriculum.
+
+Recommendation 20                        Agree. DSIT and DBT will consider        Spring 2026
+                                         how this could be achieved learning
+Establish an internal headhunting        lessons from DBT's existing Global
+capability on a par with top AI firms    Entrepreneur and Global Talent
+to bring a small number of truly elite   Network programmes.
+individuals to the UK.
+
+
+Recommendation 21                    Partially Agree. The Industrial              Summer
+                                     Strategy will set out how the UK will        2025
+Explore how the existing             attract highly skilled AI workers from
+immigration system can be used to    abroad. The UK offers internationally
+attract graduates from universities  competitive visas that can support a
+producing some of the world’s top AI range of individual needs, including
+talent.                              for talent to join UK-based
+                                     organisations or to start their own
+                                     business. Talented AI graduates from
+                                     institutions not on the HPI eligibility
+                                     lists can enter the UK through any
+                                     one of a number of other visa routes,
+                                     including Skilled Worker, Innovator
+
+
+
+                                               12
+AI Opportunities Action Plan Government Response
+
+                                       Founder, Government Authorised
+                                       Exchange and Global Talent.
+
+Recommendation 22                      Agree. DSIT will work with UKRI to       Autumn 2026
+                                       expand its AI Fellowship programmes
+Expand the Turing AI Fellowships       by 2026/27.
+offer.
+
+
+
+
+Enabling safe and trusted AI development through regulation,
+safety and assurance
+Recommendation                         Response                                 Delivery
+                                                                                Timeline
+
+Recommendation 23                      Agree. DSIT will confirm AISI’s        Spring 2025
+                                       funding through upcoming Spending
+Continue to support and grow the AI    Reviews. DSIT will consult on
+Safety Institute (AISI) to maintain    proposed legislation to provide
+and expand its research on model       regulatory certainty to help kickstart
+evaluations, foundational safety and   growth and protect UK citizens and
+societal resilience research.          assets from the critical risks
+                                       associated with the next generation of
+                                       the most powerful AI models. The
+                                       government intends to establish AISI
+                                       as a statutory body.
+
+Recommendation 24                      The government has launched a            End of 2024
+                                       consultation.
+Reform the UK text and data mining
+regime so that it is at least as
+competitive as the EU.
+
+Recommendation 25                      Agree. Ahead of the Spending             Spring 2025
+                                       Review 2025, each sponsor
+Commit to funding regulators to        department will liaise with their
+scale up their AI capabilities, some   regulator to identify the future
+of which need urgent addressing.       capability needs for their regulators,
+                                       taking into account existing funding
+                                       models, and how they intend to
+                                       mitigate AI risks and drive growth,
+
+
+
+                                             13
+AI Opportunities Action Plan Government Response
+
+                                       which DSIT, with HMT support, will
+                                       assess.
+
+Recommendation 26                      Agree. Relevant sponsor                    Initially
+                                       departments commit to stressing the        Spring 2025,
+Ensure all sponsor departments         importance of safe AI innovation in        but
+include a focus on enabling safe AI    their strategic guidance to regulators     continuous
+innovation in their strategic          – where this is identified as an issue,    thereafter
+guidance to regulators.                and where legislation requires/allows
+                                       for such guidance to be issued.
+
+                                       DBT and DSIT will work together to
+                                       empower the Regulatory Innovation
+                                       Office (RIO) to drive regulatory
+                                       innovation for technologies and
+                                       innovation through behavioural
+                                       changes within regulators. Where
+                                       appropriate and aligned to the
+                                       government’s missions and industrial
+                                       strategy, the RIO will work with DBT
+                                       to issue targeted strategic guidance
+                                       to regulators. DBT will provide a
+                                       public update as part of its wider
+                                       approach to regulation.
+
+Recommendation 27                      Agree. DSIT, through the RIO, will         Initially
+                                       identify priority sectors with high-       Spring 2025,
+Work with regulators to accelerate     growth potential and work with             but
+AI in priority sectors and implement   relevant regulators to identify pro-       continuous
+pro-innovation initiatives like        innovation initiatives. DSIT will update   thereafter
+regulatory sandboxes.                  on progress by Summer 2025.
+
+Recommendation 28                      Agree. Sponsor departments will            Initially
+                                       request that regulators with significant   Spring 2025,
+Require all regulators to publish      AI activities publicly report on their     but
+annually how they have enabled AI      activities to promote AI innovation.       continuous
+innovation in their sector.            Where this is not already happening,       thereafter
+                                       DSIT will work with sponsor
+                                       departments to request this and will
+                                       provide an update on progress as
+                                       part of a wider update on regulators
+                                       with significant AI activity by Summer
+                                       2025.
+
+
+                                             14
+AI Opportunities Action Plan Government Response
+
+Recommendation 29                       Agree. DSIT will seek to prioritise        Spring 2026
+                                        additional funding for AISI’s Systemic
+Support the AI assurance                AI safety programme at Spending
+ecosystem to increase trust and         Reviews, as well as support DSIT’s
+adoption by:                            existing programme of work designed
+                                        to stimulate the AI Assurance
+a) Investing significantly in the
+                                        ecosystem. DSIT will also explore
+development of new assurance
+                                        other options for growing the
+tools, including through an
+                                        domestic AI safety market and
+expansion to AISI’s systemic AI
+                                        provide a public update on this by
+safety fast grants programme to
+                                        Spring 2025.
+support emerging safety research
+and methods.
+
+b) Building Government-backed
+high-quality assurance tools that
+assess whether AI systems perform
+as claimed and work as intended.
+
+Recommendation 30                       Agree. DSIT will work with the Alan        Update in
+                                        Turing Institute and UKRI to drive         Autumn 2025
+Consider the broader institutional      progress at the cutting edge, support
+landscape and the potential of the      the government’s missions and
+Alan Turing Institute to drive          attract international talent.
+progress at the cutting edge,
+support the government’s missions
+and attract international talent.
+
+
+
+
+Adopt a “scan -> pilot -> scale” approach in government
+Recommendation                          Response                                   Delivery
+                                                                                   Timeline
+
+Recommendation 31                       Agree. In its role as Digital Centre for   Update
+                                        Government, DSIT will appoint an AI        Autumn
+SCAN – Appoint an AI lead for each      lead for each mission to help identify     2025.
+mission to help identify where AI       where AI could be a solution.              Ongoing
+could be a solution within the                                                     thereafter
+mission setting, considering the user
+needs from the outset.
+
+
+
+
+                                              15
+AI Opportunities Action Plan Government Response
+
+Recommendation 32                      Agree. DSIT will build a cross-          Update in
+                                       government technical horizon             Autumn
+SCAN - A cross-government,             scanning and market intelligence         2025
+technical horizon scanning and         capability that understands AI
+market intelligence capability that    capabilities.
+understands AI capabilities and use-
+cases as they evolve to work closely Linked to this, the government will
+with mission leads and maximise      consider how it can support adoption
+the expertise of both.               in the private sector, for example
+                                     sharing emergent use-cases and
+                                     enabling diffusion across sectors.
+
+Recommendation 33                      Agree. DSIT will explore two-way         Update in
+                                       partnerships with AI vendors and         Summer
+SCAN – Two-way partnerships with       startups to anticipate future AI         2025
+AI vendors and startups to             developments and signal public
+anticipate future AI developments      sector demand.
+and signal public sector demand.
+
+
+Recommendation 34                      Agree. DSIT will develop a               Summer
+                                       framework for sourcing AI – whether      2025
+PILOT – Consistent use of a            to build in-house, buy or run
+framework for how to source AI –       innovation challenges.
+whether to build in-house, buy or
+run innovation challenges – that
+evolves over time, given data,
+capability, industry contexts and
+evaluation of what’s worked.
+
+Recommendation 35                      Agree. DSIT will have a rapid            At Digital
+                                       prototyping capability as part of the    Centre
+PILOT – A rapid prototyping            new Digital Centre of Government in      launch
+capability that can be drawn on for    DSIT.
+key projects where needed,
+including technical and delivery
+resource to build and test proof of
+concepts, leveraging in house AI
+expertise, together with specialists
+in design and user experience.
+
+Recommendation 36                      Agree. DSIT will build on i.AI and       Ongoing,
+                                       GDS’s work to hire external AI talent.   update in
+PILOT - Specific support to hire
+external AI talent.
+
+                                             16
+AI Opportunities Action Plan Government Response
+
+                                                                                 Autumn
+                                                                                 2025
+
+Recommendation 37                       Agree. DSIT will build on i.AI’s         Update in
+                                        experimentation environment              Autumn
+PILOT - A data-rich experimentation     including streamlined approaches to      2025
+environment including streamlined       accessing data sets, access to
+approach to accessing data sets,        language models and necessary
+access to language models and           infrastructure like compute.
+necessary infrastructure like
+compute.
+
+Recommendation 38                       Agree. DSIT will scope and               Update in
+                                        understand options to improve AI         Autumn 2025
+PILOT - A faster, multi-stage gated     procurement with a faster, multi-
+and scaling AI procurement process      stage, gated process.
+that enables easy and quick access
+to small-scale funding for pilots and
+only layers bureaucratic controls as
+the investment-size gets larger.
+
+Recommendation 39                       Agree. DSIT will scope the               Update in
+                                        development of a scaling service that    Autumn
+SCALE - A scaling service for           takes successful pilots and drives       2025
+successful pilots with senior support   wide implementation.
+and central funding resource.
+
+Recommendation 40                       Agree. DSIT will scope options to    Update in
+                                        improve AI procurement with Mission- Autumn
+SCALE - Mission-focused national        focused national AI tenders.         2025
+AI tenders to support rapid adoption
+across decentralised systems led by
+the mission delivery boards.
+
+Recommendation 41                       Agree. DSIT will learn from other        Update in
+                                        countries, such as Singapore's           Autumn
+SCALE - Development or                  GovTech, to explore options for          2025
+procurement of a scalable AI tech       building on GDS and i.AI’s tech stack.
+stack that supports the use of
+specialist narrow and large
+language models for tens or
+hundreds of millions of citizen
+interactions across the UK.
+
+
+
+
+                                              17
+AI Opportunities Action Plan Government Response
+
+Recommendation 42                        Agree. DSIT will commit to                 Update in
+                                         interoperable, reusable, and open          Autumn
+SCALE - Mandating infrastructure         source code whenever appropriate, in       2025
+interoperability, code reusability and   line with the Technology Code of
+open sourcing.                           Practice.
+
+
+
+
+Enable public and private sectors to reinforce each other
+Recommendation                           Response                                   Delivery
+                                                                                    Timeline
+
+Recommendation 43                        Agree. DSIT will procure smartly from Update in
+                                         the AI ecosystem.                     Autumn 2025
+Procure smartly from the AI
+ecosystem as both its largest
+customer and as a market shaper.
+
+Recommendation 44                        Agree. DSIT will scope options to use Update in
+                                         digital government infrastructure to  Autumn 2025
+Use digital government                   create new opportunities for
+infrastructure to create new             innovators, including through scoping
+opportunities for innovators.            improvements to AI procurement with
+                                         a faster, multi-stage, gated process
+                                         and through Mission-focused national
+                                         AI tenders.
+
+Recommendation 45                        Agree. DSIT will pilot the AI              Summer
+                                         Knowledge Hub.                             2025
+Publish best-practice guidance,
+results, case-studies and open-
+source solutions through a single,
+“AI Knowledge Hub”.
+
+Recommendation 46                        Agree. DSIT has identified the             Summer
+                                         following ‘quick wins’, and will rapidly   2025
+In the next three months, the Digital    work to:
+Centre of Government should
+identify a series of quick wins to           1. Scale and open source 1-2
+support the adoption of the scan,               public sector-led AI solutions
+pilot scale approach and enable                 that are currently in pilot
+public and private sector to reinforce          phase.
+each other.
+
+                                                18
+AI Opportunities Action Plan Government Response
+
+                                             2. Scale a citizen facing AI tool
+                                                that enables citizens to
+                                                engage with government in a
+                                                more personalised and
+                                                efficient way.
+
+                                             3. Run Hackathons, aligned to
+                                                the 5 key missions. This will
+                                                be a key way to engage
+                                                startups in mission delivery.
+
+                                             4. Pilot the AI Knowledge Hub.
+
+                                             5. Appoint an AI lead for each
+                                                mission to help identify where
+                                                AI could be a solution.
+
+
+
+
+Address private-sector-user adoption barriers
+Recommendation                           Response                                  Delivery
+                                                                                   Timeline
+
+Recommendation 47                        Agree. DSIT will work with HMT, DBT Spring 2025
+                                         and lead departments, as part of the
+Leverage the new Industrial              Industrial Strategy development, to
+Strategy. The development of a new       identify opportunities for AI adoption
+Industrial Strategy presents an          in key industries. This work will build
+opportunity to drive collective action   on the Cross-government Review of
+to support AI adoption across the        Technology Adoption for Growth,
+economy.                                 Innovation and Productivity led by
+                                         Government Chief Scientific Adviser
+                                         (GCSA), Professor Dame Angela
+                                         McLean with National Technology
+                                         Adviser (NTA) Dr Dave Smith.
+
+Recommendation 48                        Agree. DSIT, HMT and DBT will work        Summer
+                                         via the Industrial Strategy to identify   2025
+Appoint AI Sector Champions in key       where industry leaders with AI-
+industries like the life sciences,       specific sector expertise have a role
+financial services and the creative      to play in driving adoption, informed
+industries to work with industry and     by knowledge of the current market
+
+
+
+                                               19
+AI Opportunities Action Plan Government Response
+
+government and develop AI               for solutions and needs of each
+adoption plans.                         sector.
+
+Recommendation 49                       Agree. DSIT will work with devolved      Initially
+                                        and local government to identify AI      Summer
+Drive AI adoption across the whole      adoption development opportunities       2025, then
+country.                                to drive growth and, where an            continuous
+                                        opportunity is identified, to
+                                        incorporate AI adoption objectives
+                                        into Local Growth Plans within the
+                                        next 12 months.
+
+
+
+
+Advancing AI
+Recommendation                          Response                                 Delivery
+                                                                                 Timeline
+
+Recommendation 50                       Agree. The government will create a      Further
+                                        new function which will draw on wider    details to be
+Create a new unit, with the power to    government functions to partner with     shared by
+partner with the private sector to      AI companies, including by:              Spring 2025
+deliver the clear mandate of
+maximising the UK’s stake in frontier      •   Leveraging AI Growth Zones to
+AI.                                            support partnered companies
+                                               and ensuring that new
+                                               compute capacity is utilised
+                                               strategically.
+                                           •   Exploring making available
+                                               high-potential data sets for
+                                               partnered companies, in
+                                               coordination with the National
+                                               Data Library.
+                                           •   Supporting top AI talent to
+                                               relocate to the UK to work with
+                                               UK-based partnered
+                                               companies.
+                                           •   Helping to build relationships
+                                               between partnered AI
+                                               companies and the UK’s
+                                               national security community.
+
+                                               20
+E03258823
+
+ISBN 978-1-5286-5363-3
+
+This publication is available from: www.gov.uk/official-documents.
+
+If you need a version of this document in a more accessible format, please email
+alt.formats@dsit.gov.uk. Please tell us what format you need. It will help us if you say what
+assistive technology you use.
+

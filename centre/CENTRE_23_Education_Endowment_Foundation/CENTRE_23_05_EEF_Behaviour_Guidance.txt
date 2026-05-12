@@ -1,0 +1,2026 @@
+IMPROVING BEHAVIOUR
+IN SCHOOLS
+Guidance Report
+
+
+
+
+        ......
+      ...
+We would like to thank the many researchers and practitioners who provided support and feedback on drafts of this guidance. We
+would particularly like to thank the Advisory Panel and Evidence Review Team:
+
+Advisory Panel: John d’Abbro OBE (New Rush Hall Group), Jane Bateman (Underwood West Academy), Prof Neil Humphrey
+(University of Manchester), Dr Alex Sutherland (RAND), Jenny Thompson (Dixons Trinity Academy)
+
+Evidence Review Team: Dr Darren Moore, Simon Benham-Clarke, Ralphy Kenchington, Dr Christopher Boyle, Prof Tamsin Ford,
+Dr Rachel Hayes, Morwenna Rogers (University of Exeter)
+
+Guidance report authors: Igraine Rhodes (EEF) and Michelle Long (Dixons Music Primary)
+
+
+
+
+                                            Education Endowment Foundation
+                                                                                  CONTENTS
+
+
+Foreword                                                                                2
+Introduction                                                                            3
+Summary of recommendations                                                              6
+
+
+
+ Recommendation 1      Know and understand your pupils and their influences             8
+
+
+
+ Recommendation 2      Teach learning behaviours alongside managing misbehaviour       16
+
+
+
+ Recommendation 3      Use classroom management strategies to support good             20
+                       classroom behaviour
+
+ Recommendation 4      Use simple approaches as part of your regular routine           24
+
+
+
+ Recommendation 5      Use targeted approaches to meet the needs of individuals        28
+                       in your school
+
+ Recommendation 6      Consistency is key                                              32
+
+
+References                                                                             40
+How was this guidance compiled?                                                        44
+Appendix I: Charlie Taylor’s checklists                                                45
+Appendix II: Behaviour implementation model                                            47
+
+
+
+
+                                   Improving behaviour in schools                            1
+    FOREWORD
+
+
+                           Misbehaviour in lessons is something that has    address ‘problem pupils’, rather than universal systems. It
+                           been documented by teachers for centuries.       recommends that teachers are trained in specific strategies
+                           And while most pupils in most lessons are        if they’re dealing with pupils with high behaviour needs.
+                           well-behaved, it’s a major cause of stress for
+                           teachers and can have a lasting impact on the    The third focuses on the importance of consistency and
+                           outcomes of the pupils in the class. There’s a   coherence when it comes to behaviour policies. This
+                           clear need for school to have consistent and     means that once senior leaders have considered the
+                           clear behaviour policies that promote positive   rationale for putting a new behaviour strategy or approach
+                           behaviour in lessons.                            to work, they need to spend time and care embedding it
+                                                                            across the entire school.
+                            This EEF guidance report is designed
+                            to support senior leaders in primary and        To develop this report’s six recommendations for
+                            secondary schools to make better-informed       improving behaviour we not only reviewed the best
+                 decisions about their behaviour strategies. It includes    available international research, but also consulted with
+                 a number of practical examples of programmes and           teachers and other experts.
+                 approaches that should be helpful in schools and
+                 classrooms where behaviour is generally good as well as    As with all EEF guidance reports, its publication is just the
+                 where there are problems.                                  start of how we aim to support schools in implementing
+                                                                            these recommendations. We will now be working with
+                 The recommendations in this report focus on three areas:   the sector, including through our colleagues in the
+                                                                            Research Schools Network, to build on them with further
+             The first details strategies to prevent misbehaviour           training, resources and tools. This report is well-timed for
+             happening. A key theme from these recommendations is           school leaders to consider alongside the recent Timpson
+             the importance of knowing individual pupils well, so that      report on exclusions, and to be part of professional
+             schools and teachers know which factors might affect           conversations around behaviour that will be central to the
+             pupil behaviour and what the school can do to address          Department for Education’s Behaviour Support Networks.
+             these. Focusing on developing good relationships also
+                                         ensures pupils feel valued         And, as ever, we will be looking to support and test the
+                                         and supported, meaning they        most promising programmes that put the lessons from
+                                         are less likely to misbehave.      the research into practice. Our hope is that this guidance
+    “There’s a clear need                It is also good that many          will help to support a consistently excellent, evidence-
+    for school to have                   simple approaches that don’t       informed education system in England that creates
+                                         take much time or money to         great opportunities for all children and young people,
+    consistent and clear                 implement—like providing           regardless of their family background.
+    behaviour policies                   breakfast clubs, or greeting
+    that promote positive pupils individually before a
+                                         lesson—can have a really
+    behaviour in lessons.” positive impact on behaviour.
+                                         The second focuses on how          Sir Kevan Collins
+                                         to deal with bad behaviour
+                 when it happens. A key message is that schools should      Chief Executive
+                 use personalised approaches—like daily report cards—to     Education Endowment Foundation
+
+
+
+
+2                                              Education Endowment Foundation
+                                                                                                    INTRODUCTION
+
+
+Who is the guidance for?                                      What does this guidance cover?
+
+This guidance is applicable to primary and secondary          The strategies outlined should be helpful in schools and
+school settings. It is hoped that most of the guidance        classrooms where behaviour is generally good as well as
+will be useful for class teachers, while all should be        where there are problems. ‘Behaviour’, throughout this
+relevant to senior leaders who are considering school         report, is taken to mean the whole range of ways pupils
+behaviour policies and approaches. Further audiences          can act in school, including disruptive or aggressive
+who may find the guidance relevant include other school       behaviours, prosocial behaviours, and learning behaviours
+staff, governors, parents, policymakers, and educational      (which are explained further in Recommendation 2). This
+researchers. Some elements will also be applicable to         guidance aims to help schools to support their pupils with
+those in Early Years settings, though they are not the main   the entire range of behaviours they may encounter.
+audience and the evidence literature consulted was for
+those aged 4-18.
+
+
+
+
+Acting on this guidance
+
+Major decisions about your school’s approach to               Schools may also want to seek support from our national
+behaviour are likely to be most effective if made in          network of Research Schools—a collaboration between
+conjunction with a range of stakeholders including            the EEF, the Institute for Effective Education, and the
+teaching and non-teaching staff, pupils, and parents.         Department for Education. Research Schools aim to lead
+To maximise its impact, this report should be read in         the way in the use of evidence-based teaching, building
+conjunction with other EEF guidance including Putting         affiliations with large numbers of schools in their region,
+Evidence to Work: A School’s Guide to Implementation.         and supporting the use of evidence at scale.
+
+
+
+
+                                                Improving behaviour in schools                                              3
+    INTRODUCTION
+
+
+            Children began to be the tyrants, not the slaves, of their households. They no longer rose from their seats
+            when an elder entered the room; they contradicted their parents, chattered before company, gobbled up the
+            dainties at table, and committed various offences against Hellenic tastes, such as crossing their legs. They
+            tyrannised over the paidagogoi and schoolmasters.1
+
+            Kenneth John Freeman, paraphrasing Hellenic perceptions of the youth in 600–300 BC
+
+
+
+
+          There is much research on the ramifications of poor        been fairly stable at 70-76% over the last 10 years4: the
+          pupil behaviour on the school learning environment. It     problem is significant but not spiralling out of control.
+          is one of the most difficult tasks that both experienced
+          and new teachers have to contend with in schools2          Ofsted data provides an enlightening starting point
+          and one of the perennial issues that affects teacher       for school leaders aiming to improve behaviour in
+          retention.3 However, while behaviour is a significant      their school:
+          issue affecting teachers in many schools, most pupils in
+          most lessons behave well. As for classroom and school      • Even in schools where behaviour is judged by
+          behaviour worsening over time, it has been common             Ofsted to be inadequate overall, the behaviour in
+          since ancient times to perceive the younger generation        most classrooms is rated more highly.
+          as behaving worse than their predecessors, but teacher
+          voice surveys show that the proportion of teachers         • The main area for improvement when addressing
+          saying behaviour at their school is good or better has        behaviour is most often consistency.
+
+
+
+
+                       ......
+                     ...
+
+
+
+
+4                                   Education Endowment Foundation
+                                                                                                 INTRODUCTION
+
+
+Figure 1: Analysis of areas for improvement relating to behaviour in 95 schools inspected between January
+and March 2014 (From the Ofsted report ‘Below the Radar’) 5
+
+
+          Main areas for improvement linked to behaviour and safety
+
+          Behaviour Management (consistency)
+                Monitoring Behaviour (systems)
+                        Improving engagement
+                Increasing pupil’s responsibility
+                 Raising teachers’ expecations
+               Poor behaviour (outside lessons)
+                           Reducing exclusions
+                          General improvement
+              Behaviour management (training)
+                             Work with parents
+
+                                                    0    5        10   15   20   25   30    35       40
+
+                                                    All schools
+         Inconsistency in how behaviour was dealt with across different classes was prevalent in
+         over a third of the Ofsted reports on the 95 schools studied.
+
+         Section 6 of this guidance focuses on implementation: using the strengths within the
+         existing staff team and ensuring pupils hear the same message from all staff is likely to
+         enhance the effectiveness of any behaviour policy.
+
+
+
+This report has three sections. The first details         behaviour when they have misbehaved or have a
+proactive strategies that can be deployed at              chronic issue with their behaviour in school. Finally,
+classroom level to reduce the chance of misbehaviour      the guidance covers implementation. Implementing
+occurring: a school-wide focus on these strategies        approaches to behaviour strategically and consistently
+should reduce efforts expended reacting to poor           is likely to be more important than the choice of
+behaviour. Next, the guidance covers reactive             approach itself, and the impact of any good strategy
+strategies for supporting pupils to improve their         can be enhanced by getting this right.
+
+
+
+
+                                              Improving behaviour in schools                                       5
+    SUMMARY OF RECOMMENDATIONS
+
+                                                                                      Proactive
+
+
+
+    1                                          2                                            3
+    Know and understand                        Teach learning behaviours                     Use classroom management
+    your pupils and their                      alongside managing                            strategies to support good
+    influences                                 misbehaviour                                  classroom behaviour
+
+
+
+
+     • Pupil behaviour has multiple            • Teaching learning behaviours                • Effective classroom management
+       influences, some of which teachers        will reduce the need to manage                   can reduce challenging behaviour,
+       can manage directly                       misbehaviour                                     pupil disengagement, bullying and
+                                                                                                  aggression
+     • Understanding a pupil’s context         • Teachers can provide the
+       will inform effective responses to        conditions for learning behaviours          • Improving classroom management
+       misbehaviour                              to develop by ensuring pupils can                usually involves intensive training
+                                                 access the curriculum, engage with               with teachers reflecting on their
+     • Every pupil should have a                 lesson content and participate in                classroom management, trying a
+       supportive relationship with a            their learning                                   new approach and reviewing their
+       member of school staff                                                                     progress over time
+                                               • Teachers should encourage pupils
+                                                 to be self-reflective of their own          • Reward systems based on pupils
+                                                 behaviours                                       gaining rewards can be effective
+                                                                                                  when part of a broader classroom
+                                                                                                  management strategy
+
+
+
+
+    Page 8                                     Page 16                                       Page 20
+
+    				                                           					Implementation
+
+
+
+    6                                                 • Consistency and coherence at a whole-school level are paramount
+
+                                                      • Whole-school changes usually take longer to embed than individually
+    Consistency is key                                    tailored or single-classroom approaches
+
+                                                      • However, behaviour programmes are more likely to have an impact on
+                                                          attainment outcomes if implemented at a whole-school level
+    Page 32
+
+
+6                                           Education Endowment Foundation
+                                                  Reactive
+
+
+
+4                                    5
+Use simple approaches as             Use targeted approaches to            Sections are colour coded
+part of your regular routine         meet the needs of individuals         for ease of reference
+                                     in your school
+
+
+
+
+• Some strategies that don’t         • Universal behaviour systems are
+  require complex pedagogical          unlikely to meet the needs of all
+  changes have been shown to be        your students
+  promising
+                                     • For pupils with more challenging
+• Breakfast clubs, use of specific     behaviour, the approach should be
+  behaviour-related praise and         adapted to individual needs
+  working with parents can all
+  support good behaviour             • Teachers should be trained in
+                                       specific strategies if supporting
+• School leaders should ensure the     pupils with high behaviour needs
+  school behaviour policy is clear
+  and consistently applied
+
+
+
+
+Page 24                              Page 28
+
+
+
+
+                                        Improving behaviour in schools                                 7
+    1       Know and understand your
+            pupils and their influences
+
+
+
+
+                        ‘A multitude of interrelated factors influence each child’s developmental course and academic growth.’ 6
+
+                        Chodkiewicz and Boyle (2017)
+
+
+
+
+                      Good relationships matter                                     How can we get to know our pupils?
+
+                      Supportive relationships are a key motivation for             Consider your school context and the system that
+                      teachers joining the profession,7 and happily, both           would work for you. Is it possible to structure your
+                      teacher and pupil surveys show that teachers usually          school such that someone knows each pupil, their
+                      have positive relationships with students. Research           strengths and interests? Can this be managed for
+                      suggests that teachers knowing their students well            some pupils, if not all? In primary schools and special
+                      can have a positive impact on classroom behaviour.8           schools, the class teacher may be able to provide this
+                      In settings where multiple adults frequently work with        role. In secondary schools, an existing pastoral system
+                      individual pupils, effective communication between            might be a good place to start to proactively support
+                      those key adults is important. Information needs to           your pupils to respond well to influences in and out of
+                      be sought and willingly shared by pupils and parents.         school that could affect their behaviour. At the teacher
+                      Understanding pupils better can be more effective than        level, regularly and intentionally focusing small amounts
+                      relying on a default response (see Box 1).                    of time working on relationships with individual pupils
+                                                                                    can have a big impact. This could be as simple as
+                                                                                    asking about their weekend or how their football team
+                                                                                    is performing.
+
+
+    Box 1: Default responses*
+
+    Two children are disruptive in a classroom this morning:
+
+    Pupil 1 feels he is lacking attention from the teacher and wants this even if it is negative;
+
+    Pupil 2 wants to escape the classroom as she is bored, so acts up to get removed.
+
+    If the teacher’s default is to send out the child, this would reinforce Pupil 2’s unhelpful behaviour, whereas for Pupil 1, this strategy
+    could dissuade the behaviour. Reprimanding the child in class could reorient Pupil 2 but would reinforce Pupil 1’s misbehaviour.
+
+    *With thanks to Louise Denne University of Warwick, for the example.
+
+
+
+
+8                                                 Education Endowment Foundation
+Consider the things that might affect pupil behaviour
+and what the school can do to address these
+There are many factors that can explain pupil behaviour     form tutor reveals that she is a talented musician, so
+in schools. Figure 2 highlights the interactions between    she is encouraged to join the school band where she
+positive and negative influences over behaviour and         makes more friends. She is also encouraged to have
+illustrates how pupils will move between quadrants          regular conversations with her in-school mentor. As her
+depending on the influence of life and educational          influences in school improve, Pupil B becomes more
+events. By becoming aware of events before their effect     aware of her own behaviours as well as being positively
+becomes extreme, there is more chance of mitigating         influenced by the friends and mentor she has grown
+any negative change and of being able to keep the           close to; she adjusts her behaviour positively without
+pupil in positive zones, both in terms of overall school    much disciplinary action being taken.9
+behaviour and overall influences. When the school
+becomes aware of a negative change in circumstance,         Being in an informed position where staff can be
+they could act to increase the number of positive           aware of negative influences starting or continuing to
+influences or reduce the negative, perhaps through          affect a pupil’s life is key to building understanding
+counselling. If behaviour deteriorates, they will be in a   and to identifying the most effective behaviour
+better position to counteract the negative influence with   management approach.
+an appropriate positive intervention.
+
+Consider, for example, Pupil A in Year 8 who has
+experienced the death of a close relative. The pupil
+begins in Quadrant A (the optimal position). However,       Figure 2: The link between positive and negative school
+the bereavement is understandably a negative influence      behaviour and influences
+on behaviour and the pupil may gradually move through
+the quadrants (first to bottom right and then bottom                                            Influences
+left). These changes may be subtle but over time they                       Quadrant D:             +                  Quadrant A:
+can have a substantial effect on the pupil’s wellbeing or                   Investigate                                Optimal
+curricular development.
+
+Or consider the example of Pupil B, a Year 10 pupil                                                          Pupil A
+who has been disrupting lessons and walking out             Behaviour                                                                    Behaviour
+of class. Investigating this behaviour, the school                      -                                                            +
+                                                                                          Pupil B
+staff team becomes aware that she has not made
+solid friendships so has low social confidence since
+moving to the school the previous term. Alongside
+implementing the sanctions in the school’s behaviour                        Quadrant C:                                Quadrant B:
+                                                                            Sub Optimal                                Resilient
+policy, school staff focus on improving the influences                                              -
+on Pupil B’s behaviour. An informal meeting with her                                            Influences
+
+
+
+
+                                                 Improving behaviour in schools                                                                      9
+     Box 2: The Establish-Maintain-Restore (EMR) method
+
+     A good way to build positive relationships with pupils is the EMR method, which has promising results from a small study.
+     Summarised below, it involves focusing intentionally on the pupils who it is most difficult to connect with, who may be most in
+     need of a consistent, positive relationship. It is recommended that this technique should take no longer than 30 minutes per
+     week and can be completed during periods the adult already spends with pupils, representing an efficient use of time.
+
+                                 Establish                                 Maintain                                Restore (R3)
+      Definition                 Intentional practices to cultivate        Proactive efforts to prevent            Intentionally repairing harm to
+                                 a positive relationship with each         relationship quality from diminishing   the relationship after a negative
+                                 student (i.e. build trust, connection &   over time (i.e. ongoing positive        interaction (i.e. reconnecting with
+                                 understanding)                            interactions)                           student)
+
+      Practical                  Set aside window of time to spend         5-to-1 ratio of positive to negative    R3 = Reconnect, Repair, Restore
+      strategies                 with student                              interactions
+                                                                                                                   Take responsibility for negative
+                                 Inquire about student’s interests         Positive notes home                     interaction
+
+                                                                                                                   Deliver an empathy statement
+                                 Communicate positively:                   Greet students at the door
+                                                                                                                   Let go of the previous incident &
+                                 Open ended questions                      Relationship check-in                   start fresh
+
+                                 Affirmations                              Random, special activities              Communicate your care for having
+                                                                                                                   the student
+                                 Reflexive listening
+                                                                                                                   Engaging in mutual problem
+                                                                                                                   solving
+                                 Validation
+
+                                 Reference student info
+
+                                 Deliver constructive feedback wisely
+
+
+
+
+10                                                 Education Endowment Foundation
+There are influences on behaviour which teaching                can become more pronounced in the later primary
+staff can affect directly, others where there is a              and secondary years where the social skills aspect
+potential for teaching staff to influence or advise, and        becomes more valuable.11
+a third category where influences may be outside the
+purview of teaching staff.                                      Table 1 outlines in-school influences that the
+                                                                Department for Education has identified as affecting
+Challenging experiences for pupils at home or in the            pupil mental health. These could play a major role in
+community may negatively affect their ability to learn          behaviour presenting in the classroom. Considering
+or cope with the school environment, which could                both the influences and the extent to which the school
+lead to a withdrawal from learning.10 In some cases,            can influence them should lead to a more effective
+this can lead to the void being filled with negative            choice of strategies when considering how to create
+behaviour, which is sometimes linked to maintaining             policies and individual response plans for positive and
+self-esteem and social standing with peers. This                negative behaviours in school.
+
+
+
+
+Table 1: Factors affecting mental health in schools12
+
+
+   Risk Factors                                                  Protective factors
+
+   • Bullying including online (cyber)                           • Clear policies on behaviour and bullying
+
+   • Discrimination                                              • Staff behaviour policy (also known as code of conduct)
+
+   • Breakdown in or lack of positive friendships                • ‘Open door’ policy for children to raise problems
+
+   • Deviant peer influences                                     • A whole-school approach to promoting good mental
+                                                                   health
+   • Peer pressure
+                                                                 • Good pupil to teacher/school staff relationships
+   • Peer on peer abuse
+                                                                 • Positive classroom management
+   • Poor pupil to teacher/school staff relationships
+                                                                 • A sense of belonging
+
+                                                                 • Positive peer influences
+
+                                                                 • Positive friendships
+
+                                                                 • Effective safeguarding and Child Protection policies
+
+                                                                 • An effective early help process
+
+                                                                 • Understand their role in and be part of effective multi-
+                                                                   agency working
+
+                                                                 • Appropriate procedures to ensure staff are confident to
+                                                                   raise concerns about policies and processes, and know
+                                                                   they will be dealt with fairly and effectively
+
+
+
+
+                                                        Improving behaviour in schools                                        11
+      Box 3: A social network experiment
+
+       In 2016, researchers in America carried out an experiment to find an effective way to reduce bullying in
+       middle schools—pupils 11–16 years old—using social norms (see Blakemore, 2018, referenced below).
+       Pupils were encouraged to start a grassroots campaign against bullying, designing posters to be
+       displayed around school with their own name and photo on or handing out orange wristbands to other
+       students who were engaging in friendly behaviours as a visible reward for action against bullying; 2,500
+       wristbands were given out and tracked during the study.
+
+       In the schools that implemented the anti-bullying campaign, reports of student conflict reduced by 30%
+       compared to a control group. Researchers also asked pupils at the beginning of the programme to name
+       whom they had chosen to spend time with over the last week; they found stronger effects in schools
+       where ‘highly connected’ students (those whom more people had chosen to spend time with) were
+       chosen for the anti-bullying programme.
+
+       This experiment fits with our understanding of adolescent motivation: many teenagers are influenced by their
+       peer networks and motivated by social justice. These levers can be more powerful than the risk of negative
+       consequences (such as an anti-bullying sanction).
+
+
+
+     While every person’s behaviour and their motivations      independent, and more fixed sense of self. During the
+     for it are complex and unique, the age of your pupils,    teenage years, peer influence is more important than
+     or their actual stage of development, can affect their    at any other age. Social pressure (real or imagined)
+     behaviour in ways that are predictable.                   contributes to increased risk-taking behaviour at this
+                                                               age and can also lead to risk aversion, such as a
+     Adolescence—most broadly defined as 10–25 years           sudden reluctance to answer questions in class. It is
+     old—is a significant time for brain development           common to be acutely self-conscious, particularly in
+     associated with developing a stronger, more               early adolescence (11–14).
+
+
+
+
+12                              Education Endowment Foundation
+Negative experiences that might influence behaviour
+
+There is a growing body of research identifying the       such as heart disease, respiratory disease, drug
+harmful effects of adverse childhood experiences          addiction, or self-harm.13
+(ACEs) on the rest of a person’s life. ACEs are
+significant stressful events occurring during childhood   ACEs can be a helpful way of understanding how
+or adolescence and can be direct, such as the             services can be tailored towards individuals. This
+child suffering abuse or neglect, or indirect, such       research is in its early stages even within healthcare,
+as the child’s parent suffering mental illness or         but as the terminology is becoming more prevalent in
+drug addiction. The research suggests that ACEs           schools, some are beginning to use ACEs as a framework
+have a strong link with chronic diseases, social and      to understand their pupils. Knowing about any trauma
+emotional issues, with a higher ACE score correlating     a pupil has experienced or is experiencing can inform
+with worse outcomes on all fronts. Two thirds of          support a school provides. See Recommendation 5
+people have at least one ACE, but the 8% of people        (description of St Mary’s) for an example of how one
+in England who have four or more ACEs are at an           school is using this theory as part of their tailored support
+increased risk of a range of negative health outcomes     for pupils in relation to their behaviour.
+
+
+
+
+                                               Improving behaviour in schools                                             13
+     Bullying
+
+     A key influence on a child’s behaviour in school         Collaboration in 2009, the authors Ttofi and
+     is being the victim of bullying. As well as causing      Farrington reviewed 53 school initiatives and pulled
+     stress for the pupil, being bullied is linked to lower   out effective programmes and programme features.15
+     attainment outcomes.14 School approaches to              They found that anti-bullying programmes were
+     prevent and respond to bullying are likely to involve    often effective at reducing bullying, with an average
+     establishing and maintaining high quality behaviour      reduction in bullying of 20-23% after implementing
+     management throughout the whole school with              a programme.
+     support from parents and other stakeholders.
+                                                              Successful programmes tended to be more
+     In a systematic review and meta-analysis of anti-        intensive and implemented over an extended period,
+     bullying programmes produced by the Campbell             containing the following elements:
+
+
+
+
+       • Whole-school anti-bullying policy                    • Improved playground supervision
+
+       • Classroom rules: often set collaboratively by        • Classroom management: see recommendation 3
+          the class
+                                                              • Disciplinary methods: punitive measures such
+       • School conferences: assemblies to introduce the        as being sent to the headteacher or being
+          initiative and inform pupils about bullying           deprived of privileges
+
+       • Cooperative group work: school staff cooperating     • Teacher training: training taking place over more
+          to work with bullies and victims of bullying          than 4 days and lasting 10 hours or more was
+                                                                most effective
+       • Information for parents: this could include a
+          manual to structure a teacher’s conversation or a   • Parent training/meetings: educational events for
+          leaflet for parents to digest at home                 parents relating specifically to bullying
+
+
+
+
+14                              Education Endowment Foundation
+                                                                                                              @
+                                                                                                                  @
+                                                                                                             @    @   @
+
+
+
+
+ Where’s the evidence?
+  Evidence from psychology demonstrates a clear development pattern that affects behaviour in children
+  and young people, which can support teacher understanding.
+
+  Research on ACEs demonstrates that being exposed to four or more significant adverse experiences tends
+  to affect children and teenagers’ behaviour as well as their physical and mental health, both immediately and
+  throughout their lives. This is a relatively new field of research and it appears that interventions can reduce the
+  harmful effects, but more research is needed to understand the most useful ways of applying this knowledge
+  to support children and young people in schools.
+
+  There is a strong evidence base that teacher-pupil relationships are key to good pupil behaviour and that
+  these relationships can affect pupil effort and academic attainment.
+
+
+
+
+First stop for further reading:
+
+Sarah-Jayne Blakemore (2018) ‘Inventing Ourselves: The Secret Life of the Teenage Brain’.
+Neuroscientist Professor Sarah-Jayne Blakemore explains the changes in the brain during adolescence and relates
+this to behaviour in children, teenagers, and young adults in an accessible and enlightening manner.
+
+Children’s Commissioner (2012) ‘Practical Tips for Schools: outstanding safeguarding practice in primary schools’.
+https://dera.ioe.ac.uk/15496/2/Practical_Tips_You_Have_Someone_to_Trust_Final_Sept_2012%5B1%5D.pdf
+This safeguarding advice includes a large section on encouraging children to feel that school is a place they can
+talk about any concerns they have.
+
+John Norlin (May 1st 2018) ‘3 Steps to Strengthen Relationships in Your Classroom’.
+https://www.characterstrong.com/blog/establishmaintainrestore
+This blog describes in more detail the rationale behind, and practical application of, the Establish-Maintain-Restore
+approach outlined above.
+
+
+
+
+                                                 Improving behaviour in schools                                           15
+ 2   Teach learning behaviours
+     alongside managing misbehaviour
+
+
+
+
+           ‘The successful management of behaviour relies on far more than a set of strategies to draw upon when
+           pupils misbehave’ 16 							Ellis and Tod (2018)
+
+
+
+         Teachers want their pupils to learn yet report disruptive   to eradicate all misbehaviour, it can certainly be
+         behaviours as preventing this. In a recent Teacher Tapp     minimised and the general climate for learning
+         survey, 28% of primary and 31% of secondary teachers        can be improved through the explicit teaching of
+         said that in their last lesson, teaching and learning had   learning behaviours, reducing the need for teachers
+         largely stopped because of poor behaviour.17 Teachers       to constantly ‘manage’ misbehaviour.18 A learning
+         often have a plethora of techniques in their repertoires    behaviour is any behaviour that supports learning,
+         to manage misbehaviour and low-level disruption             such as paying attention to the teacher or persevering
+         within their classroom. However, whilst it is impossible    with a difficult task.
+
+
+
+
+         The importance of teaching learning behaviours
+
+                                                                     Managing a child’s misbehaviour does not necessarily
+           ‘A learning behaviour can be thought of as a              lead to that child learning: they may be quieter, but not
+           behaviour that is necessary in order for a person         necessarily engaging with the content of the lesson.
+           to learn effectively in the group setting of the          Instead, research suggests that when children improve
+           classroom.’19                                             their learning behaviours, this skill set can improve both
+                                                                     academic achievement and cognitive ability.20
+
+                                                                     Pupils who are aware of their own behaviour, who
+                 Emotional                                           can self-regulate and deploy coping skills, will be less
+                                                                     likely to misbehave in school. Once such strategies
+                   Social                                            have been developed and strengthened, they turn
+                                                                     into essential life skills and help students to become
+                                                                     motivated and determined to succeed. Behaviour-for-
+                 Cognitive
+                                                                     learning approaches can be supported by the evidence
+                                                                     on social and emotional learning, self-regulation, and
+                                                                     essential life skills.
+
+
+
+
+         What are the learning behaviours that we should focus on?
+
+         Although much of the research available focuses on          and with the curriculum - impacts on the other, and
+         evaluating specific interventions or outcomes,21 Ellis      positive change can be achieved by recognising
+         and Tod’s recent review of the literature provides a        which of these relationships needs to be developed
+         conceptual framework for teachers to use to evaluate        or strengthened with specific teaching. This could
+         approaches to managing misbehaviour and to teach            be for the whole class, for a small group, or on an
+         behaviour for learning.                                     individual basis.
+
+         The model (see Figure 3) suggests that each of three        In Recommendation 1 we explored the possible
+         pupil relationships – with themselves, with others          factors that influence pupil behaviour and the extent
+
+
+
+
+16                                 Education Endowment Foundation
+to which schools can affect these. The framework          Figure 3: The behaviour or learning conceptual
+suggests that learning behaviours fall within the realm   framework adapted from Powell and Tod 2004.
+of the school’s—and even the individual teacher’s—
+influence and thus warrant more attention from
+school practitioners.
+                                                                                       Community / Cultures
+Ellis and Tod’s model is adapted from a previous
+framework from Powell and Tod in 200422 , shown in
+                                                                                            Relationship with self
+Figure 3. In this model, a single learning behaviour
+(from those detailed below) is placed at the centre of
+the model. The triangle surrounding this behaviour
+is the ‘triangle of influence’ representing the
+behaviour being influenced by emotional, social, and                                             Learning
+                                                             Services                            behaviour                        Family
+cognitive factors. These factors and the learning
+behaviour itself can be addressed through the three
+relationships (with self, others, and the curriculum)                        Relationship                       Relationship
+                                                                             with others                        with curriculum
+experienced by the individual in the classroom.
+
+Changing a learning behaviour is a dynamic process
+with reciprocal influences, as represented by the
+arrows. The circle, and terms inside this, show the                                                Policy
+influence of context.
+
+For example, if dealing with setbacks was placed in
+the middle of the triangle, although this is a mostly
+emotional learning behaviour, it will be influenced       • ensuring participation (relationship with others)—
+by social and cognitive factors—perhaps being               set a classroom culture where pupils are proud to
+embarrassed in front of peers (a social factor) is          say they found a task difficult at first and are not
+often a reason the pupil wants to give up, and limited      afraid to get things wrong.
+experience of success is influencing the want to give
+up more quickly. A teacher hoping to improve this         A range of learning behaviours is outlined below though
+pupil’s responses to setbacks could respond by:           there may be other terms and concepts you already use
+                                                          that suit your own school context better.
+• increasing engagement (relationship with self)—
+  discussing a time the pupil has given up when           • Emotional learning behaviours:
+  experiencing a setback and challenging them to            inner voice, mental well-being, dealing with setbacks;
+  stick with the next task, listening to any concerns       and self-esteem, self-worth, and self-competence.
+  the pupil has about being able to achieve or issues
+  with self-motivation;                                   • Social learning behaviours:
+                                                            pupil relationship with teacher, pupil relationship with
+• improving access (relationship with                       peers, collaborative learning, and bullying.
+  curriculum)—ensuring the pupil has appropriately-
+  levelled work that will lead to the experience of       • Cognitive learning behaviours:
+  success as long as they stick with it; praising           motivation, growth mindset, working memory/
+  the pupil for achieving and highlighting that their       cognitive load, and communication—improving
+  perseverance got them through it; and                     through effective teacher-pupil dialogue, modelling.
+
+
+
+
+                                               Improving behaviour in schools                                                              17
+     Box 4: Motivation
+
+     Extrinsic motivation—in the form of external influences such as gaining rewards and praise—is useful
+     to address some minor misbehaviours or to encourage positive behaviour. Teachers can use tangible
+     techniques such as rewards and sanctions, or less tangible strategies such as praise and criticism, to
+     improve motivation, behaviour, and learning. However, it is intrinsic motivation, or self-motivation, that is
+     crucial to improving resilience, achieving goals, and ultimately is the key determiner to success. Children who
+     are intrinsically motivated achieve better and are less likely to misbehave.
+
+     Carol Dweck’s research on ‘growth mindset’—the theory that intelligence is not a fixed characteristic but
+     can instead be increased through effort—suggests that teaching students to have this mindset can motivate
+     children not only to improve academically but also to behave better.23 In her book, Dweck also discusses
+     how teaching children skills such as collaboration and self-improvement can reduce bullying and empower
+     bystanders to stand up to bullying that may be taking place. 24
+
+     Encouraging a growth mindset rather than a fixed mindset involves, as a teacher:
+
+     • having a growth mindset yourself—truly believe that all your students will achieve and improve;
+
+     • praising a students’ effort rather than the person, the end piece of work or results (‘You have worked so
+        hard on this’; ‘You’re persevering brilliantly through tough new concepts’); and
+
+     • avoiding fixed mindset labelling that praises intelligence or talent (‘You’re so clever’; ‘You’re so talented’).
+
+     Intrinsic motivation approaches are rooted in cognitive psychology but are challenging to implement
+     impactfully in schools. With growth mindset in particular, it has become very popular for schools to promote a
+     growth mindset but study results have been mixed. Dweck herself has warned that mindset approaches are
+     difficult to implement:
+
+     “It’s really hard to pass a growth mindset on to others and create a growth mindset culture. It’s not about
+     educators giving a mindset lecture or putting up a poster – it’s about embodying it in all their practices.”
+
+     School leaders should be aware that light-touch training in a growth mindset approach is unlikely to be
+     effective on its own: this strategy requires careful consideration.
+
+
+
+
+18                             Education Endowment Foundation
+ Where’s the evidence?
+  Several high-quality studies suggest that a shift of focus from managing a child’s behaviour towards
+  teaching a child learning behaviours may be beneficial. This research evidence fits with the message from
+  the 2005 report from The Practitioners’ Group on School Behaviour and Discipline led by Sir Alan Steer,
+  “‘Learning Behaviour’”.
+
+  The body of evidence relating specifically to self-regulation is covered more thoroughly in the EEF’s
+  Guidance Report, ‘Metacognition and self-regulated learning’.
+
+
+
+
+First stop for further reading
+
+Elton (1989) ‘Discipline in Schools’, London: Her Majesty’s Stationery Office.
+http://www.educationengland.org.uk/documents/elton/elton1989.html
+On classroom environment, the Elton Report provides checklists of strategies to manage and avoid misbehaviour in
+lessons. The focus is mostly on classroom environment; get this right and you are less likely to have children misbehave.
+
+Ellis and Tod (2018) ‘Behaviour for Learning: Promoting Positive Relationships in the Classroom’.
+Ellis and Tod provide a conceptual framework for schools and teachers to critically evaluate different approaches to
+managing behaviour and how to implement a behaviour-for-learning approach.
+
+Guy Claxton (2018) ‘The Learning Power Approach: Teaching learners to teach themselves’.
+Claxton’s recent book distils learning from his experience and new research since the launch of his Building Learning
+Power approach 15 years ago, outlining how learning behaviours can enhance learning outcomes.
+
+Carl Hendrick (2019), ‘The Growth Mindset Problem’.
+https://aeon.co/essays/schools-love-the-idea-of-a-growth-mindset-but-does-it-work
+In this essay, published by Aeon, teacher and researcher Carl Hendrick discusses the evidence on growth mindset
+and the difficulties in replicating positive lab-based outcomes in schools.
+
+
+
+
+                                                 Improving behaviour in schools                                             19
+ 3   Use classroom management strategies
+     to support good classroom behaviour
+
+
+
+
+           ‘Pupils are potentially losing up to an hour of learning each day in English schools because of … disruption
+           in classrooms. This is equivalent to 38 days of teaching lost per year.’25
+
+           Ofsted, 2014
+
+
+
+
+         Classroom management is a major concern for                  climate, attendance, and attainment.28 While
+         teachers, often leading to stress, burnout, and exit         attendance at school and bullying are not wholly the
+         from the profession as well as being a deterrent for         preserve of schools,29 schools have a role to play.
+         those considering teaching as a career.26 It is cited as a   This is of particular concern as in 2019, ‘… both
+         challenge for headteachers across all school phases.27       authorised and unauthorised absence rates have
+                                                                      increased since last year, the rate of the latter now
+         Effective classroom management can reduce                    being the highest since records began.’30 Increasing
+         challenging behaviour, pupil disengagement, bullying,        school absence or being bullied are linked to lower
+         and aggression, leading to improved classroom                attainment outcomes.31
+
+
+
+
+         Training for classroom management
+
+         Evidence suggests that effective training for building       Training teachers in classroom management practices
+         classroom management expertise involves teachers or          can improve pupil behaviour in the classroom—and
+         school staff:                                                not just for those pupils most likely to misbehave.
+                                                                      There are several programmes that schools can buy
+         • Reflecting on their own approach;                          ‘off the shelf’ to improve classroom management
+         • Trying a new approach; and                                 and the evidence suggests these should improve
+         • Reviewing progress over time.32                            classroom behaviour, particularly in classrooms with
+                                                                      above average levels of disruption.
+
+
+
+
+20                                  Education Endowment Foundation
+Which staff might need most support?
+
+Classroom management tends to be more of a                headteachers. Figure 4 from the 2013 TALIS report
+problem for teachers earlier in their careers than for    in secondary schools demonstrates that while there
+those with more experience. The OECD’s Teaching           is no statistically significant difference between male
+and Learning International Survey (TALIS) is a regular    and female teachers or those with and without a
+(5 yearly) survey of teachers and headteachers across     Master’s degree, there is a substantial improvement
+over 40 countries which focuses on teaching practices     in classroom climate associated with being in the
+and the working conditions of teachers and their          profession longer than five years.
+
+
+Figure 4: Average classroom climate score, by characteristics of the teacher
+
+
+    Gender                    Female
+
+                                Male                                                                Source: TALIS database.
+
+    Teaching                                                                                        Note: The thin black line in the
+    Experience              1-5 years
+                                                                                                    centre of each bar represents
+                           6-10 years
+                                                                                                    the estimated 95% confidence
+                          11-15 years
+                                                                                                    interval. Scores greater than
+                           16+ years                                                                zero indicate better than average
+                                                                                                    classroom climate, scores less
+    Highest
+    Qualification   Bachelor’s degree                                                               than zero indicate worse than
+                     Master’s degree
+                                                                                                    average classroom climate.
+
+                                    -0.4   -0.2           0.0          +0.2           +0.4
+
+                                                Classroom Climate Score
+
+
+
+
+Early career teachers should understand that:
+
+• it is normal for them to have more issues with          • some students will need a more tailored approach
+  behaviour management in their classroom than               (see Recommendation 5) which may require
+  more experienced colleagues; it is okay to ask             reflection and adapting to the situation; and
+  for help;
+                                                          • what works for one teacher might not work for
+• even the most experienced teachers implementing            another with the same pupil: it may take a while
+  universal classroom management strategies well will        to find the right strategy and it may help to ask a
+  find they do not work for all pupils all the time;         range of colleagues about their approaches.
+
+
+
+
+                                                  Improving behaviour in schools                                                        21
+     Box 5: Incredible Years® Teacher Classroom Management
+
+      Several high-quality studies suggest that Incredible Years® Teacher Classroom Management (TCM) can have a positive effect on
+      pupil behaviour. The TCM programme is part of a suite of programmes for children, parents, and teachers (www.incredibleyears.
+      com). This programme aims to provide teachers of 3-8-year-olds with the skills to effectively manage their classroom and
+      promote children’s social, emotional, and academic competence. The focus is on strengthening teachers’ classroom
+      management strategies, promoting children’s prosocial behaviour, and reducing children’s classroom aggression
+      and non-cooperation with peers and teachers. The programme also helps teachers work with parents to support their school
+      involvement and promote consistency between home and school. Teachers attend a full-day training session each month for
+      six months using collaborative learning, discussions of staff’s own experiences, and group work to find solutions to problems
+      encountered in the classroom.
+
+
+
+ Figure 5: The Incredible Years Teaching Pyramid®
+
+
+                                                                                                                    Use selectively:
+                                                                                                                    • Loss of privileges
+                                                                                                                    • Timeout
+                                                                                                                    • Call parent
+                                                                     Disruptive                                     • Work chore
+                                                                                           Consequences
+                                                                     behaviours
+                                                                                              Reminder of
+                                                                                           expected behaviour
+                                                                                                 Warning of
+                                                                                               consequences
+
+                                                    Non-disruptive                              Distractions
+                                                    behaviours
+                                                                                               Non verbal cues
+                                                                                           Positive verbal redirect
+                                                                                          Re-engagment strategies
+
+                                   Responsibility
+                                   Predictability                                                    Clear limits
+                                   Obedience
+                                                                                                  Classroom structures
+                                                                                                                                                            Use Liberally
+                 Social skills
+                 Academic skills
+                                                                                      Praise                                       Incentives
+                 Motivation
+
+                                                                                   Encouragment                                        Celebrations
+                                                                                                                                                                            Use Liberally
+
+     Problem Solving
+     Cooperation
+     Self-esteem                                                Empathy           Attention and           Play              Problem             Listening   Talking
+                                                                                  involvement                                 solving
+
+
+
+                         Benefits for child                                                             Teacher skills and strategies
+
+
+
+
+ Adapted from Webster-Stratton, C. and Reid, M. J. (2001) Incredible Years Teacher Training Program: Content, Methods and
+ Processes (Facilitator Manual), Seattle.
+
+
+
+
+22                                                              Education Endowment Foundation
+Reinforcing positive behaviours                            to have some positive results previously but did not
+                                                           improve outcomes in a recent EEF study, similarly
+Putting in place clear reward systems can improve          failing to have an impact in other recent studies where
+pupil behaviour in the classroom when used as part of      the programme was targeted at pupils with behavioural
+a broader teacher classroom management strategy.           issues. This should not suggest that clear reward
+Reward systems mainly involve the presentation of          and sanction systems in class are ineffective: indeed,
+something such as a reward or praise to reinforce          the evidence suggests rewards and sanctions can be
+desirable behaviours, but can sometimes also involve       motivating for children and young people. Schools in
+removing something- such as a right to sit next to a       England generally have structured reward systems
+friend or time to play - known as punishment.              in place which have been adapted carefully to suit
+                                                           their context—indeed, in the EEF study of Good
+Following on from Recommendation 2, reward systems         Behaviour Game, most schools in the trial already
+can be an effective way to improve pupils’ learning        had systems in place, and perhaps because of this
+behaviours. Reward systems are often included in           found adopting an external system without adaptation
+whole-class and whole-school approaches to behaviour       (for the purposes of the trial) challenging. Bought-in
+and could include star charts or house points systems.     systems may be effective in schools without such
+                                                           systems already functioning. Figure 5 suggests some
+Research in the U.K. has been inconclusive about           different reinforcement strategies, the potential benefits
+interventions focusing exclusively on reward systems,      for children, and the extent to which schools should
+such as Good Behaviour Game.33 This was shown              consider using them.
+
+
+
+ Where’s the evidence?
+  A review of the literature found 31 studies of classroom-based strategies to manage behaviour aimed at the whole class.
+  Studies came from a range of countries including the U.K. though most were from the U.S.A. (19). The vast majority of studies took
+  place in primary schools, with only three studies including secondary-age pupils.
+
+  Overall, consistently positive (small to medium) effects are seen for approaches that train teachers in classroom management
+  approaches. Of programmes available in the U.K., the Incredible Years® Teacher Classroom Management programme is the ‘off-
+  the-shelf’ programme with the largest evidence base, accounting for seven studies in our literature review.
+
+  Evidence for ‘bought-in’ reinforcement programmes is mixed; however, most programmes that focus on teacher training in
+  classroom management also involve reinforcement systems. This combination of training teachers alongside delivering a
+  rewards-focused reinforcement programme holds most promise.
+
+
+
+
+First stop for further reading
+
+Ofsted (2014) ‘Below the Radar - Low level disruption in the country’s classrooms’
+https://www.gov.uk/government/publications/below-the-radar-low-level-disruption-in-the-countrys-classrooms
+This report provides an overview of the level of disruption occurring in classrooms in England.
+
+Carolyn Webster-Stratton (2012) ‘Incredible Teachers: Nurturing Children’s Social, Emotional, and Academic
+Competence’, Seattle: Incredible Years Inc.
+Webster-Stratton pioneered the Incredible Years approach and in this book outlines strategies teachers can use to
+support 3-8 year-olds with their behaviour, including how to partner with parents.
+
+
+
+
+                                                Improving behaviour in schools                                                         23
+ 4   Use simple approaches as
+     part of your regular routine
+
+
+
+
+           ‘Many problems—or behaviors—that affect wellbeing do not require lengthy or complex interventions involving
+           consultations, workshops, training, or support’34
+
+           Dennis Embry and Anthony Biglan, 2008
+
+
+
+         While perfecting your school’s approach to behaviour     • using simple approaches to improve teacher–
+         is likely to require training, external expertise, and      student relationships (see Recommendation 2); and
+         coordination across the school (see Recommendations
+         3, 5, and 6), some strategies that do not require        • using checklists to ensure behaviour policies and
+         complex pedagogical changes have been shown to be           procedures are embedded with rigour.
+         promising. The message here is not to overlook simple
+         things done well, such as:                               Most of these strategies have little or no cost, yet the
+                                                                  research suggests that they could reduce challenging
+         • starting the day with a free breakfast club;           behaviour and lead to improved attainment, improved
+                                                                  attendance, and a more purposeful learning climate.
+         • greeting each student positively at the door;
+
+         • giving specific behaviour-related praise throughout
+           the lesson;
+
+
+
+
+         Breakfast clubs
+
+         The EEF ‘Magic Breakfast’ research showed that           in attainment across the class. Teachers reported
+         pupil behaviour and attainment improved for schools      improved behaviour in their classrooms, suggesting
+         that ran a breakfast club. Interestingly, it appeared    that breakfast clubs provide an opportunity to improve
+         that it was not whether more pupils ate breakfast that   outcomes for all children, not just those who attend a
+         made the difference, as a similar number of children     breakfast club, through better classroom environments.
+         in the classes reported eating breakfast at the end of
+         the study as at the beginning. It may be that school     Schools should consider breakfast clubs as a cost-
+         breakfasts are more nutritious or that attending the     effective way to raise pupil attainment. Schools wishing
+         club effectively prepares pupils for learning.           to achieve an impact equivalent to two months’
+                                                                  additional progress should aim to deliver a breakfast
+         While around 25% of children attended the clubs,         club similar to the model tested by the EEF: free,
+         schools that ran a breakfast club saw an improvement     universal, and before school.
+
+
+
+
+24                                  Education Endowment Foundation
+Box 6: Positive greetings at the door and the 5:1 ratio
+Several ‘pro-active’ behaviour
+approaches aim to improve
+behaviour by reinforcing positive
+behaviours, prior to negative
+behaviours occurring. Some of
+these strategies are interwoven
+into classroom management
+programmes, which can be very
+effective but require substantial
+teacher training in order to
+ensure fidelity. Some pro-active
+approaches, however, are much
+simpler to implement. Below
+is a summary of two easily
+implemented ‘behaviour kernel’-
+based approaches with very
+small-scale but promising results.
+
+Recent research conducted with 11-14 year-olds suggests that greeting students positively at the classroom door is not only
+very low cost but has a high yield in terms of improving pupil behaviour in the classroom.35 Misbehaviour often occurs in schools
+around the start and end of lessons and when moving around the school building. By intentionally promoting and practising
+successful transitions into the classroom, teachers are empowered to help their students to be ready to learn. When delivered
+consistently, greeting pupils at the classroom door can help teachers to positively and personally connect with each student, deliver
+‘pre-corrective’ statements to remind students of class expectations, and deliver behaviour-specific praise. This strategy can be
+delivered by an individual teacher, but in secondary school in particular, there is likely to be an additional advantage to consistency
+at whole-school level.
+
+In another promising study, teachers in disruptive classes of pupils aged between 9 and 14 years old were trained over two
+45-minute sessions to increase their use of behaviour-specific praise. Teachers were given reminders at intervals to praise students,
+alongside training focused on the ‘magic 5:1 ratio’ of positive-to-negative interactions. The 5:1 ratio theory is that for every criticism
+or complaint the teacher issues, they should aim to give five specific compliments, approval statements and positive comments
+or non-verbal gestures. This ratio has been shown to be key to long-lasting marriages and has been explored in other fields, such
+as medicine and business. Several interventions focusing on positive approaches to behaviour in classrooms promote this idea,
+but this research was the first experimental study to explore the feasibility and effectiveness of the approach. Over the two-month
+study, pupils increased their on-task behaviour by an average of 12 minutes per hour (or an hour per day), while pupils in similar
+comparison classes did not change their behaviour. This study implies that teachers with disruptive classes could benefit from
+increasing their positive interactions with pupils.
+
+
+
+
+                                                  Improving behaviour in schools                                                             25
+     Working with parents to gain consistency
+
+     Particularly where behaviour is an issue for a child,         Promising approaches involve parents and teachers
+     involving other stakeholders—in particular their parents—     setting goals for their child, agreeing and implementing
+     can strengthen the impact of any intervention put in place.   specific strategies that can be implemented at home
+     The EEF’s guidance report, ‘Working with parents to           and school to help their child’s behaviour, responding
+     support children’s learning’ is a good place to begin for     consistently to children’s behaviour, and gathering
+     guidance on involving parents in tailored strategies.         information to assess their child’s progress.
+
+
+
+
+26                                Education Endowment Foundation
+ Where’s the evidence?
+  There is a substantial and growing evidence base relating to ‘behaviour kernels’: behaviour influence
+  techniques for ensuring an orderly classroom and a harmonious school culture that, if implemented with
+  fidelity, should change behaviour. These ‘kernels’ could aim to reinforce positive behaviours, such as a
+  headteacher lottery, where token rewards for positive behaviour are linked to random rewards from the
+  headteacher at the end of the week. Alternatively, they could be used to discourage unwanted behaviours,
+  such as positive practice (or ‘overcorrection’), where pupils repeat the correct behaviour when they have
+  acted inappropriately – for example if a child walked down a silent corridor noisily, they might be asked to
+  walk down the corridor again silently. The greatest impact on improving behaviour with simple strategies is
+  seen in classrooms with high rates of disruptive and inattentive behaviour but there is potential for strategies
+  implemented consistently across the school to see bigger changes.
+
+  Some of the research is small-scale or not UK-specific. More studies are needed to ensure that teachers and
+  headteachers can make informed decisions about simple strategies to implement.
+
+
+
+
+ Box 7: Charlie Taylor’s checklists
+  Charlie Taylor was a government expert adviser for behaviour and gathered the views of several headteachers
+  of outstanding schools in deprived areas. He found that their approach to improving behaviour was similar:
+  do the simple things well with consistency. After reading a book by a surgeon who had implemented simple
+  checklists in hospital to be read aloud prior to surgery to avoid infections, he decided the same could be done
+  for improving behaviour. He refers to the lists as a ‘menu’ to choose from. See Appendix I.
+
+
+
+
+First stop for further reading
+
+Dennis Embry and Anthony Biglan (2008), ‘Behaviour kernels: fundamental units of behavioural influence’
+Clinical Child and Family Psychology Review 11:75–113.
+Behaviour kernels are simpler, easier to implement actions to change behaviour. Whilst the research literature is not as strong in all
+areas, these strategies have the advantage of being easier to try out, with the effect (or lack thereof) often seen more quickly than
+with more complex programmes. This paper describes 52 behaviour kernels with links to research surrounding them.
+
+Institute for Fiscal Studies and National Children’s Bureau (2016), ‘Magic Breakfast: evaluation report and executive summary’.
+https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/magic-breakfast/
+The report from an evaluation funded by the EEF into the effect of universal, before-school breakfast clubs run by charity Magic
+Breakfast. You can also check if you are eligible for fundng by contacting Magic Breakfast at https://www.magicbreakfast.com/
+
+
+
+
+                                                 Improving behaviour in schools                                                          27
+ 5         Use targeted approaches to meet
+           the needs of individuals in your school
+
+
+
+
+                      ‘A flexible but consistent approach is not a soft option and requires considerable resilience in the adults who
+                      are trying to support and teach young people immersed in their own difficulties’ 36
+
+                      John Cornwall, 2015
+
+
+
+
+              Recommendations 1–4 focused on structuring the                     interventions are often most effective when adapted to
+              school and classroom such that unwanted behaviours                 the needs of the individuals involved.
+              are less likely to occur. However, universal systems are
+              unlikely to meet the needs of all students. For those              However, a tailored approach to support an individual’s
+              pupils who need more intensive support with their                  behaviour should complement the school’s behaviour
+              behaviour, a personalised approach is recommended.                 policy without lowering expectations of any pupil’s
+              This may involve targeted interventions implemented by             behaviour. The research behind Ofsted’s latest
+                                    trained teachers; teachers reflecting        inspection framework warns against ‘expectancy effects’:
+                                    on their classroom management                low expectations communicated from teachers can
+ “A tailored approach               techniques for the whole class may           detrimentally affect pupils’ achievements. Furthermore,
+                                    also be particularly beneficial for the      children and particularly adolescents have a heightened
+ to support an                      individuals with greater needs. For          awareness of fairness: they are unlikely to respond well to
+ individual’s behaviour pupils who are disruptive, targeted                      differential treatment.
+ should complement
+ the school’s behaviour
+ policy.”
+
+
+
+
+                    Targeted approaches benefit from tailoring
+
+                    There is a wide range of interventions that may improve      It is notable that the interventions found to have a
+                    aspects of school behaviour, including those already         positive effect on behaviour largely focused on positive
+                    covered under other areas of EEF focus—examples              responses to the challenge of misbehaviour—training
+                    include social and emotional learning, parental              teachers to positively encourage learning behaviours
+                    engagement, and self-regulation (see further reading         and putting in place reward systems—rather than
+                    below). Other areas which may be effective for individuals   primarily focusing on punitive measures. The
+                    include programmes to encourage physical activity,           interventions tended not to be radically different from the
+                    support to improve social skills, and interventions to       pro-active interventions detailed in recommendations
+                    reduce specific types of unwanted behaviour.                 1-4, just more intensive or more targeted.
+
+
+
+
+28                                             Education Endowment Foundation
+Programme types with positive outcomes                        Where’s the evidence?
+
+Additional programmes may be put in place for pupils           Evidence for targeted interventions comes from 25 targeted
+who are struggling with behaviour or in classes where          studies, including 15 RCTs. Most of the research available is based
+behaviour is particularly poor. Large effects were seen        in primary school settings: there is a need for more research on
+for both:
+                                                               targeted interventions in secondary school settings.
+
+• functional behavioural assessment interventions, and         Targeted programmes tend to demonstrate a bigger effect on
+                                                               behaviour outcomes compared to whole-class or whole-school
+• programmes using daily report cards.
+                                                               programmes—this is to be expected as pupils are generally
+Functional behavioural assessments involve shared              selected because they need specific support. However, targeted
+training and collaborative decision-making between             approaches have less consistent results than universal approaches,
+in-school staff and other key external bodies such             with studies varying from reporting no effect to very large effects.
+as a social worker or speech therapist. Observation
+is used to learn about the reasons for a pupil’s
+behaviour including any triggers for challenging
+behaviour. For example, an assessment by the
+teacher might conclude that a particularly disruptive        Daily report cards are usually completed once or
+child’s behaviour is attention-seeking. A school             twice daily by the class teacher in a primary school,
+counsellor could speak with the student to confirm.          or carried to each class and completed by all class
+The school team could then decide how to change              teachers in secondary. The teacher reports against
+the attention the pupil gets in class to encourage           key behaviour targets set in relation to the individual
+better behaviour. While effective, this approach can be      child’s improvement needs (an example target could
+time-consuming, but the individual techniques may be         be, ‘Paid attention in class’). These report cards aim to
+useful in isolation: identify the challenging behaviours,    improve communication between the child and adults
+the triggers and the previous strategies used; decide        surrounding them about the child’s behaviour.
+a positive behavioural strategy to adopt; set goals,
+benchmarks and responsibilities; implement and               In both cases, these interventions were to some extent
+monitor progress; summarize and evaluate outcomes.           tailored to the behavioural needs of individual children.
+
+
+
+
+SEND and behaviour
+
+While pupils with behavioural issues might need a                                                     “Targeted programmes
+tailored approach, they do not necessarily have a
+special educational need. Similarly, children with special
+                                                                                                      tend to demonstrate
+educational needs and disabilities will not necessarily                                               a bigger effect on
+need additional support with their behaviour. If you                                                  behaviour outcomes
+know that a pupil who has behavioural issues also has a
+special educational need, understanding best practice                                                 compared to whole-
+for supporting that particular need may help with their                                               class or whole-school
+behaviour and thus could be a good starting point for
+their behaviour support.
+                                                                                                      programmes”
+
+
+
+
+                                                 Improving behaviour in schools                                                       29
+     One school’s approach: understanding pupils and tailoring support
+
+     St Mary’s Catholic School in Blackpool utilises several    human connection beyond the usual learning focus
+     recommendations from this report and several ‘best         of the school. This interaction can support learning
+     bet’ strategies as part of a tailored response to pupil    conversations further down the line and creates a
+     behaviour. Upon entry to St Mary’s, all Year 7 pupils      supportive relationship that may help a pupil speak up
+     complete the Pupil Attitudes to Self and School (PASS)     about issues they have in and beyond school. Teachers
+     survey from GL Assessment, which gives the school          are also encouraged to call home for as many pupils
+     an indication of pupil attitudes across nine areas         as possible, for positive reasons as well as when they
+     including self-regard and feelings about school.37 The     have a concern, developing the relationship with the
+     pastoral team scrutinise all available information from    family around the pupil.
+     the child’s primary school and the local police (through
+     the school’s Police Community Support Officer) to          The school’s behaviour manager then looks at the
+     establish an estimated ACE score (Adverse Childhood        ‘need’ from the information available and creates
+     Experiences score) which is updated whenever the           a ‘roadmap’ of intervention from the broad range
+     school becomes aware of new issues.38 They also            available (see Table 2). This roadmap will look to
+     perform a diagnostic and liaise with Learning Support      strategically develop what intervention is required to
+     if any further assessments are required.                   target the main need. It will also consider ‘the next
+                                                                step’ if the intervention works or fails.
+     Form tutors are given specific training on the 2x10
+     model to positively engage pupils from their first         This support will then occur weekly (or more
+     meeting. Based on similar principles to the EMR            frequently if the need is greater). Support follows a
+     method outlined in Recommendation 1, the 2x10              structured path so that the student has clarity about
+     model focuses on spending 2 minutes of non-                expectations such as designated collection times,
+     school-related conversation with target pupils for 10      designated room. The intervention will typically run for
+     days to try and form a relationship, establishing a        3-6 weeks depending on need.
+
+
+
+
+30                             Education Endowment Foundation
+Table 2: Interventions at St Mary’s Catholic School
+
+ Internal         Learning          Life          Family              Behaviour             Chaplaincy    LAC             External
+                  Support           Coach         liaison             Managment                           co-ordinator
+                  Department                      worker
+
+
+Nurse             Assessment        Life Coach    Assessment of       Listening and         1 to 1        Paid 1 to 1     Womens
+                  (screening)       1:1 Support   needs               communication                       Mentor          Refuge
+PSP Lite                                                                                    Rainbows/
+                  Targeted                        Youth mediation     Breaking Habits       Boys’ group   HeadStart       Youth
+PSP               Withdrawal                      service (y11)                                           Referral        Therapy
+                  Intervention                                        Positive Attitude     Councelling
+Link - internal                                   Family mediation                                        Financial       CAMHS
+                  Educational                     - parent to child   Managing feelings &                 Assistance
+Managed           Psychology                                          behaviour                                           FIN
+Move              Involvement                     Family liaison                                          Academy Extra
+                                                                      Self Esteem                                         CIN
+Education         Person-Centred                  Attendance
+welfare officer   Planning                        support             Self Awareness                                      CP
+                  Approach
+Part Time                                         Referral to         Social Skills                                       WISH /
+Timetable         KS4 Mentoring                   external agency                                                         AWAKEN
+                                                                      Handling Anger
+Early Help        Shared in-class                 1:1 with pupil                                                          Resilience
+Form L2                                                               Reintegration                                       Coaches
+                  support
+                                                  Financial
+Lexonics                                          Assistance          Retracking                                          The Link
+                  Exam Access
+                  Arrangements                                                                                            (Grange)
+                                                                      Skills for School
+                                                                                                                          CASHER
+                                                                      Planning
+                                                                      for personal                                        Aspired Futures
+                                                                      development
+                                                                                                                          Young
+                                                                      Resilience                                          Carers
+
+                                                                      Interpersonal/                                      NSPCC
+                                                                      Self Management
+
+                                                                      Teamwork
+
+                                                                      Participation
+                                                                      & Exercise
+
+                                                                      One Page Profiles
+
+
+
+
+First stop for further reading
+
+https://educationendowmentfoundation.org.uk/tools/guidance-reports/
+EEF guidance reports on: working with parents to support children’s learning, teaching assistants, meta-cognition, and self-regulation.
+
+Angela Watson, ‘The 2×10 strategy: a miraculous solution for behavior issues?’.
+https://thecornerstoneforteachers.com/the-2x10-strategy-a-miraculous-solution-for-behavior-issues/
+In this blog, American teacher Angela Watson reflects on teachers’ experiences of using the 2x10 strategy.
+
+
+
+
+                                                  Improving behaviour in schools                                                            31
+ 6       Consistency is key
+
+
+
+
+                “It is reasonably straightforward to identify what a good culture might look like, but like a diet, the difficulty lies
+                in embedding and maintaining it. This includes staff training, effective use of consequences, data monitoring,
+                staff and student surveys and maintaining standards.”
+
+
+                Tom Bennett, 2017
+
+
+
+
+                                    While classroom-level strategies         research literature cannot help with. Where evidence
+     “Only a quarter                have a big impact on pupil               gaps exist—for example related to the use of isolation
+     of secondary and               behaviour, consistency and               rooms, which are commonly used but do not appear
+                                    coherence are paramount at a             to have been robustly evaluated to date—a useful
+     half of primary                whole-school level.                      framework for school leaders to consider involves
+     teachers agreed                                                         assessing the effectiveness of their particular approach
+                                    It is helpful to consider the extent     against the outcomes they are aiming to achieve as
+     that the behaviour             to which whole-school approaches         well as any unintended consequences.40
+     policy in their                to behaviour interventions fit
+     school was applied             frameworks for whole-school              Furthermore, leaders need to consider whether a
+                                    approaches more broadly:                 strategy that has been shown as promising from
+     consistently.”                                                          research can be implemented in their setting, with the
+                                                                             expectation that it can be put in place consistently and
+               • Are all staff trained, including teaching assistants,       with similar results. Your school’s context will affect
+                  receptionists, lunchtime staff, and everyone else          your choices, and continuous assessment of how
+                  who interacts with children?                               policies are working can ensure you deploy the most
+                                                                             successful strategies.
+               • Is there a sense of shared responsibility among staff
+                  and ideally students too, or is this new policy going to   As Figure 6 shows, even in schools where behaviour
+                  feel ‘done to’ the school community by leadership?         is judged by Ofsted to be inadequate overall, the
+                                                                             behaviour in most classrooms is not inadequate. This
+               • Are those in the wider school community (beyond             should be treated as good news: even if behaviour is
+                  the SLT and teachers) involved?                            an urgent priority in your school, it is likely that on any
+                                                                             given day, many lessons are not being disturbed by
+               • What impact will you see in school if this strategy is      poor behaviour. It is likely you already have staff in your
+                  successful? How do you plan to measure this?               team who are behaviour experts and that they could
+                                                                             share examples of what works for them with other staff.
+
+               • When would you expect to see an impact? Is it               The same report revealed that only a quarter of
+                  feasible for this approach be left in place until          secondary and half of primary teachers agreed that
+                  then, or will changes be made that will blur the           the behaviour policy in their school was applied
+                  outcome? If so, is now the right time to implement         consistently by all staff. Only a third of all teachers
+                  the strategy?                                              said the headteacher provided support in managing
+                                                                             behaviour. School leaders can support their teachers
+               Considering research evidence is important, but               and middle leaders to achieve better consistency
+               as there is not robust evidence in every field, there         between the classrooms in their school, and any new
+               are decisions school leaders need to make that the            strategies should aim towards this.
+
+
+
+
+32                                        Education Endowment Foundation
+Figure 6:From  ‘Below
+           Number   ofthe Radar’ judgements from lessons in two secondary and two primary school
+                       behaviour
+           inspections in 2014 where ‘behaviour and safety was judged to be inadequate overall.
+        Number
+           (From of behaviour
+                  ‘Below      judgements
+                          the Radar’) 39 from lessons in two secondary and two primary schools
+         inspections in 2014 where ‘behaviour and saftey was judged to be inadequate overall.
+
+
+                                                                                                      Source: Ofsted Inspection
+
+
+
+
+       Number of lessons
+
+
+
+
+                           Secondary school           Secondary school            Primary school              Primary school
+                           case study A (38)          case study B (26)           case study A (11)           case study B (18)
+
+                                 Outstanding              Good           Requires improvement                   Inadequate
+
+                           Number of lessons observed in parentheses
+                           No lessons were judged outstanding for behaviour in either of the primary school case studies
+
+
+
+
+ Box 8: Zero tolerance / no excuses
+ Zero tolerance behaviour policies, sometimes described as “no excuses”, aim to create a strict and clear whole-
+ school approach to discipline. Typically, under such policies, pupils will automatically receive detentions for a
+ range of misbehaviours such as being late, forgetting homework or using rude language. Other more serious
+ conduct, such as bringing a weapon to school, may result in exclusion – without exception.
+
+ Advocates of zero tolerance approaches include some successful leaders within the charter school movement
+ in the United States, who regard zero tolerance approaches as key contributors to improving the outcomes
+ of pupils in areas of high disadvantage.41 On the other hand, some have criticised the use of zero tolerance,
+ with MPs on the Education Select Committee in England expressing concern that such policies may be linked
+ unnecessary exclusions.42
+
+ To date, very few robust studies have assessed the impact of zero tolerance policies on pupil outcomes, and
+ no high-quality studies have been completed in English schools. It would be valuable to conduct more rigorous
+ evaluations. However, in the absence of such studies, the wider evidence base may help schools considering
+ whether to change any aspect of their behaviour policy. For example, providing training for teachers in classroom
+ management and having a consistent approach across the school that can be adapted for some pupils with
+ specific needs are likely to improve behaviour within zero tolerance or alternative approaches.
+
+
+
+
+                                                                Improving behaviour in schools                                    33
+     Figure 7: Pathways to effectiveness from QCA findings
+
+
+
+
+          Tailored to
+          individuals         +           Teacher
+                                          training           +       Relationships
+
+
+                                                                                                      Effective
+                                                                                                      behaviour
+                                                                                                      outcomes
+
+                                         Academic
+                                         Issues
+                                                             +         Learning
+                                                                       Behaviours
+
+
+
+
+     Consider combinations of strategies that are more powerful together
+
+     When deciding which behaviour approaches to adopt           As shown in Figure 7, tailoring approaches to individuals
+     as part of your school’s behaviour strategy, it may         and focusing on building relationships can be effective,
+     be helpful to consider combining two intervention           but this needs to occur with an appropriate amount of
+     approaches which are supported by evidence:                 teacher training. An alternative is to focus on academic
+                                                                 issues and teaching learning behaviours (described in
+     • tailor approaches to individual pupils, focus on          Recommendation 2), but not focus on relationships. This
+       improving relationships, and include intensive            might be interpreted as a response to behaviour that
+       teacher training (over 20 hours); and                     is more focused on individual student responsibility for
+                                                                 behaviour and academic goals.
+     • focus on academic issues, teaching coping and
+       resilience skills (separate from any efforts to improve
+       relationships).
+
+
+
+
+34                             Education Endowment Foundation
+Implement whole-school approaches strategically to see sustained change
+
+Whatever approaches you adopt, they will need time to         Appendix II (Implementation logic model) demonstrates
+embed. Implementation of whole-school programmes              the high-level implementation logic model a school might
+can be slower and take more sustained coordination to         construct when implementing changes to their behaviour
+see a change. Implementing such changes will require          policy. In this logic model, you can see a process
+longer-term planning and monitoring.                          spanning an academic year involving the whole school
+                                                              to ensure school staff and pupils take ownership of the
+When assessing the success of a school-wide                   new policy. This is a complex change, but even relatively
+behaviour initiative, school leaders should consider:         simple changes such as a change to mobile phone
+                                                              policy are likely to benefit from careful implementation,
+• the aims of the initiative;                                 wide consultation, and room for adaptation through
+                                                              iterative feedback. Any change to a
+• the realistic rate and scale of change expected; and        behaviour policy in your school is,
+                                                              by its nature, calling for behavioural      “Even relatively simple
+• anticipated pressure points: times or situations when       change, whether in a targeted
+                                                                                                          changes are likely to
+   maintaining the change may become difficult.               group of pupils, all pupils, staff, or a
+                                                              combination of these.                       benefit from careful
+Behaviour approaches usually have a behavioural                                                  implementation, wide
+outcome as their primary aim: to reduce disruptive            Whether implementing a new rewards
+behaviour in lessons, for example, or to increase             and sanctions system or moving            consultation and
+respectful behaviour in the playground. Attainment            towards using a redistributive justice    iterative feedback.”
+outcomes may be expected to follow, particularly with         approach to respond to behaviour
+approaches that reduce disruption in lessons. Whole-          incidents, teacher and pupil behaviours
+school approaches can promote inclusion, improve              become ingrained and can be difficult to change, so most
+school culture, engender positive role models, and            whole-school behaviour policy or practice change will likely
+clarify organisational principles, ultimately improving the   take more than a school term to demonstrate impact. The
+school for staff as well as pupils; thus a comprehensive      logic model demonstrated in Appendix II would provide
+behaviour strategy might, in time, expect to see an           a discussion framework for senior leaders. It would be
+impact on wide-ranging measures such as pupil and             supplemented with individual plans and even logic models
+staff attendance and wellbeing.43                             for components of this complex whole-school change.
+
+
+
+
+                                                  Improving behaviour in schools                                                35
+     Enhance the effects of universal, whole-school approaches by considering how these
+     interact with targeted approaches you employ.
+     Public Health England provides a model of                           • Which elements is our school performing strongly in?
+     elements of a whole-school approach for wellbeing
+     interventions (Figure 8) which may be of relevance                  • Which elements do we need to work on?
+     in considering whole-school approaches to
+     behaviour. Each element needs considering by                        • Are there any elements where we are unsure of our
+     school leadership. It may be helpful to discuss as a                   performance? What might we need to do to have
+     leadership team:                                                       enough information on how we are performing?
+
+
+
+     Figure 8: Elements of a whole-school approach for wellbeing interventions (PHE 2015)44
+
+
+
+
+                                  An ethos and                Curriculum teaching
+                                  environment                 and learning
+                                  that promotes               to promote resilience
+                                  respect and                 and support social and
+                                  values adversity            emotional learning
+
+
+
+
+               Targeted support                                                        Enabling
+               and appropriate                                                         student voice
+               referral                    Leadership and management                   to influence
+                                           that supports and champions                 decisions
+                                           efforts to promote emotional
+                                           health and wellbeing
+
+
+
+
+                     Working with                                            Staff development
+                     parents/carers                                          to support their own
+                                                                             wellbeing and that
+                                                                             of students
+
+                                               Identifying need and
+                                               monitoring impact
+                                               of interventions
+
+
+
+
+36                                Education Endowment Foundation
+Case Study: Wilbraham Primary School in Fallowfield, Manchester
+
+
+
+
+Headteacher Steve Wheeldon gives out ‘Headteacher Star’ stickers every Friday. Steve visits all classrooms and
+asks each teacher and teaching assistant to publicly select a child for praise. If the reason they give is work-
+related, Steve asks to see the work and the chosen pupil is also given a sticker for their book.
+
+Students are issued raffle tickets for good deeds throughout the week, and these are all put into a pot for a
+‘pocket-money prize’ once a week, so more raffle tickets mean more chance of winning.
+
+Steve’s policy draws on a number of high-potential strategies:
+
+• Reinforcing good behaviour with public praise
+
+• Sharing the job of selecting reward winners with all staff in the school, demonstrating a united approach to the
+   children
+
+• Prizes are worth no value (stickers) or low value (pocket money prizes) and are not guaranteed, preventing an
+   over-reliance on extrinsic motivation
+
+• Ensuring children feel their work is seen and that work in books should be their best
+
+
+
+
+                                               Improving behaviour in schools                                        37
+     Box 8: Mobile phone usage
+     Mobile phones are often linked to behaviour incidents, from pupils being sanctioned for using their phone
+     during class to their link to bullying incidents over social media. Many schools are limiting mobile phone use
+     to improve behaviour and refocus pupils on their learning – indeed, mobile phones will shortly be banned in
+     all schools in France. But what does the evidence say?
+
+     In 2015, the Centre for Economic Performance published a paper investigating the effects of mobile phone
+     bans in schools. The research team surveyed schools in four cities in England on their mobile phone usage
+     and compared this with their national test data. They found that pupils performed better in high-stakes exams
+     following a mobile phone ban within a school, with improvements particularly seen from the lowest-attaining
+     pupils, as long as pupils were compliant with the ban.
+
+     The results suggest restricting mobile phone use could improve attainment results. However, they should be
+     interpreted with some caution. Firstly, the data is correlational and doesn’t show a mobile phone ban caused
+     the change in attainment. Secondly, high compliance with a mobile phone ban implies a well-implemented
+     policy. It may be the way the policy was implemented, or indeed other policies implemented at the same time,
+     which caused the change, as a mobile phone ban is often part of wider changes. Ultimately, school leaders
+     need to make decisions based on their context, but careful implementation of any change is likely to affect
+     how it is received by pupils and thus how effective it is at changing behaviour and attainment outcomes.
+
+
+
+
+38                           Education Endowment Foundation
+Where’s the evidence?
+ Among behaviour interventions, those at whole-school level more consistently improve attainment outcomes. The effects of
+ whole-school approaches on behaviour and learning outcomes tend to be smaller and take longer to emerge than in classroom-based
+ approaches.45 This is to be expected, particularly given the difference in the level of disruption between classrooms in most schools:
+ improving behaviour across the school may not have much of an effect on the lessons where behaviour was already good, but that
+ does not mean the policy is not working. The effect of a whole-school approach can be enhanced when deployed in combination with
+ targeted additions and modifications for pupils who consistently struggle to meet the standard set by the approach.46
+
+
+
+
+First stop for further reading
+
+Putting Evidence to Work - A School’s Guide to Implementation
+https://eef.li/implementation/
+The EEF guidance report on implementation is a key document for school leaders implementing any strategic change.
+
+Valdebenito, Eisner, Farrington, Ttofi, and Sutherland (2018), ‘School-based interventions for reducing disciplinary school
+exclusion: a systematic review’, Campbell Systematic Reviews
+https://campbellcollaboration.org/library/reducing-school-exclusion-school-based-interventions.html
+
+Edward Timpson (2019), ‘Timpson review of school exclusion’, Department for Education
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/799979/Timpson_review_of_
+school_exclusion.pdf
+This guidance report focuses on approaches to reduce behaviour incidents and support pupils to behave well. School leaders also
+need to make difficult decisions regarding consequences when serious misbehaviour occurs. The texts above provide support with
+considering an appropriate response. Most exclusions, whether fixed-term or permanent, are for behaviour-based reasons. The
+Campbell systematic review (2018) on exclusions exposes the differential rates at which children and young people aged 4-18 from
+different backgrounds are excluded from schools and reviews evidence for various interventions schools may use to reduce their
+exclusion rates. The more recent Timpson review focuses in on practice in schools in England, the reasons behind it and policy
+changes that could improve conditions for pupils at risk of exclusion, including a new government commitment to address poor
+behaviour in schools.
+
+Lavis & Robson (2015), ‘Promoting children and young people’s emotional health and wellbeing: A whole school and college
+approach’, Public Health England
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/414908/Final_EHWB_
+draft_20_03_15.pdf
+Public Health England’s publication incorporates the model above and guidance for school leaders.
+
+Cat Scutt (2019), ‘Banning Mobile Phones in Schools: Reflecting on the Debate’
+https://impact.chartered.college/article/banning-mobile-phones-schools-reflecting-debate/
+Cat Scutt considers the evidence on mobile phone usage in a blog for the Chartered College of Teaching. This may provide a useful
+springboard for discussion for school stakeholders contemplating a change in policy.
+
+
+
+
+                                                 Improving behaviour in schools                                                           39
+ REFERENCES
+
+
+     1.   Freeman, Kenneth John (1907) ‘Schools of Hellas: an            10. Chodkiewicz, A. R. and Boyle, C. (2016) ‘Promoting
+          Essay on the Practice and Theory of Ancient Greek                  positive learning in students aged 10–12 years using
+          Education from 600 to 300 BC.’                                     attribution retraining and cognitive behavioural therapy:
+                                                                             A pilot study’, School Psychology International, 37 (5),
+     2.   Barmby, P. (2006) ‘Improving teacher recruitment                   pp. 519–535. DOI: 10.1177/0143034316667114.*
+          and retention: the importance of workload and pupil
+          behaviour’, Educational Research, 48 (3), pp. 247–265*;        11. Bosnjak, A., Boyle, C. and Chodkiewicz, A. R. (2017)
+          Jennings, P. A. and Greenberg, M. T. (2009) ‘The                   ‘An intervention to retrain attributions using CBT:
+          Prosocial Classroom: Teacher Social and Emotional                  A pilot study’, The Educational and Developmental
+          Competence in Relation to Student and Classroom                    Psychologist, 34 (1), pp. 19–30.*
+          Outcomes’, Review of Educational Research, 79 (1), pp.
+          491–525*: doi:10.3102/0034654308325693; Kokkinos,              12. Department for Education (2018) ‘Mental health and
+          C. M. (2007) ‘Job stressors, personality and burnout in            behaviour in schools’, available at https://assets.
+          primary school teachers’, British Journal of Educational           publishing.service.gov.uk/government/uploads/system/
+          Psychology, 77 (1), pp. 229–243.                                   uploads/attachment_data/file/755135/Mental_health_
+                                                                             and_behaviour_in_schools__.pdf
+     3.   Aloe, A. M., Shisler, S. M., Norris, B. D., Nickerson, A. B.
+          and Rinker, T. W. (2014) ‘A multivariate meta-analysis of      13. http://www.healthscotland.scot/population-groups/
+          student misbehavior and teacher burnout’, Educational              children/adverse-childhood-experiences-aces/overview-
+          Research Review, 12, pp. 30–44: http://dx.doi.                     of-aces
+          org/10.1016/j.edurev.2014.05.003
+                                                                         14. Education Policy Institute (2018): https://epi.org.uk/
+     4.   Department for Education (2017) Teacher voice                      publications-and-research/bullying-a-review-of-the-
+          omnibus: May to July 2016, cited in Bennet, T (2017).              evidence/ *
+
+     5.   Ofsted (2014) ‘Below the radar: low-level disruption in        15. Ttofi and Farrington (2009) ‘School-based programs
+          the country’s classrooms’.                                         to reduce bullying and victimisation’. Campbell
+                                                                             Collaboration. http://www.campbellcollaboration.org/
+     6.   Chodkiewicz, A. R. and Boyle, C. (2017) ‘Positive                  media/k2/attachments/School-based_Anti-Bullying_
+          psychology school-based interventions: A reflection                Programs_v2_R.pdf
+          on current success and future directions’, Review of
+          Education, 5 (1), pp. 60–86*. DOI: 10.1002/rev3.3080           16. Bennett, T. (2017) ‘Creating a Culture: How school
+                                                                             leaders can optimise behaviour’, available at: https://
+     7.   Day, C., Stobart, G., Sammons, P., Kington, A., Gu,                assets.publishing.service.gov.uk/government/uploads/
+          Q., Smees, R. and Mujtaba, T. (2006) ‘Variations in                system/uploads/attachment_data/file/602487/
+          teachers’ work, lives and effectiveness’ DfES.*                    Tom_Bennett_Independent_Review_of_Behaviour_in_
+                                                                             Schools.pdf
+     8.   Sammons, P., Lindorff, A. M., Ortega, L. and Kington,
+          A. (2016) ‘Inspiring teaching: learning from exemplary         17. TeacherTapp, 2019: http://teachertapp.co.uk/
+          practitioners’, Journal of Professional Capital and
+          Community, 1 (2), pp. 124–144; Scheuermann, B. and
+          Hall, J. A. (2012) ‘Positive behavioral supports for the
+          classroom’, Pearson/Merrill Prentice Hall.*
+
+     9.   Behaviour evidence review (in process).*
+
+
+
+
+40                                               Education Endowment Foundation
+18. Bitsika, V. (2003) ‘“But I’m Not Really Bad”: Using             classroom management practices: Effects on disruptive
+    an Ideographic Versus a Nomothetic Approach to                  or aggressive student behavior’, Society for Research on
+    Understand the Reasons for Difficult Behaviour in               Educational Effectiveness*; Whear, R., Thompson‐Coon,
+    Children’, Journal of Psychologists and Counsellors in          J., Boddy, K., Ford, T., Racey, D. and Stein, K. (2013) ‘The
+    Schools, 13 (1), pp. 87–98*; Ellis, S. and Tod, J. (2018)       effect of teacher‐led interventions on social and emotional
+    ‘Behaviour for Learning: Promoting Positive Relationships       behaviour in primary school children: a systematic review’,
+    in the Classroom’, Routledge*; McDermott, P. A.,                British Educational Research Journal, 39 (2), pp. 383–420;
+    Mordell, M. and Stoltzfus, J. C. (2001) ‘The organization       Wilson, S. J. and Lipsey, M. W. (2007) ‘School-based
+    of student performance in American schools: Discipline,         interventions for aggressive and disruptive behavior:
+    motivation, verbal learning, nonverbal learning’, Journal       Update of a meta-analysis’, American journal of preventive
+    of Educational Psychology, 93 (1), p. 65*; Nolan, K. M.         medicine, 33 (2), pp. S130–S143.*
+    (2011) ‘Oppositional behavior in urban schooling: Toward
+    a theory of resistance for new times’, International        22. Powell S, Tod J (2004) ‘A systematic review of how theories
+    Journal of Qualitative Studies in Education, 24 (5), pp.        explain learning behaviour in school contexts’. In: Research
+    559-572*; Norwich, B. and Rovoli, I. (1993) ‘Affective          Evidence in Education Library. London: EPPI-Centre,
+    factors and learning behaviour in secondary school              Social Science Research Unit, Institute of Education.*
+    mathematics and English lessons for average and low
+    attainers’, British Journal of Educational Psychology,      23. Dweck, Carol S. (2008) ‘Mindset: the new psychology of
+    63 (2), pp. 308–321*; Núñez, J. L. and León, J. (2015)          success’, New York: Ballantine Books.
+    ‘Autonomy support in the classroom’, European
+    Psychologist; Olvera, P. (2007) ‘Assessment of Antisocial   24. Ibid.
+    Behavior in Elementary School Children: Manifestations,
+    Risk Factors, Models of Development and Assessment          25. DfE (2014) ‘Below the radar: low-level disruption in
+    of Comorbid Learning Disabilities’, ProQuest*; Powell,          the country’s classrooms’ https://assets.publishing.
+    S. and Tod, J. (2004) ‘A systematic review of how               service.gov.uk/government/uploads/system/uploads/
+    theories explain learning behaviour in school contexts’,        attachment_data/file/379249/Below_20the_20radar_20-
+    EPPI-Centre, Social Science Research Unit, Institute of         _20low-level_20disruption_20in_20the_20count
+    Education, University of London.*                               ry_E2_80_99s_20classrooms.pdf
+
+19. Ellis, S. and Tod, J. (2018) ‘Behaviour for Learning:       26. Aloe, A. M., Shisler, S. M., Norris, B. D., Nickerson, A. B.
+    Promoting Positive Relationships in the Classroom’,             and Rinker, T. W. (2014) ‘A multivariate meta-analysis of
+    Routledge.*                                                     student misbehavior and teacher burnout’, Educational
+                                                                    Research Review, 12, pp. 30–44: http://dx.doi.
+20. McDermott, P. A., Mordell, M. and Stoltzfus, J. C. (2001)       org/10.1016/j.edurev.2014.05.003* Day, C., Stobart,
+    ‘The organization of student performance in American            G., Sammons, P., Kington, A., Gu, Q., Smees, R. and
+    schools: Discipline, motivation, verbal learning,               Mujtaba, T. (2006) ‘Variations in teachers’ work, lives
+    nonverbal learning’, Journal of Educational Psychology,         and effectiveness’, DfES*; Department for Education
+    93 (1), p. 65.*                                                 (2010) The importance of teaching: The schools white
+                                                                    paper, London: DfE*; Jacobson, D. A. (2016) ‘Causes
+21. Korpershoek, H., Harms, T., de Boer, H., van Kuijk, M.          and effects of teacher burnout’, Walden University*;
+    and Doolaard, S. (2016) ‘A meta-analysis of the effects         Ozdemir, Y. (2007) ‘The role of classroom management
+    of classroom management strategies and classroom                efficacy in predicting teacher burnout’, International
+    management programs on students’ academic,                      Journal of Social Sciences, 2 (4), pp. 257–263*.
+    behavioral, emotional, and motivational outcomes’, Review
+    of Educational Research, 86 (3), pp. 643–680*; Oliver,      27. Leithwood, K. and Day, C. (2008) ‘The impact of school
+    R. M., Wehby, J. H. and Reschly, D. J. (2011) ‘Teacher          leadership on pupil outcomes’, London: DCSF.*
+
+
+
+
+                                            Improving behaviour in schools                                                         41
+ REFERENCES
+
+     28. Department for Education (2010) ‘The importance of                Positive Behavior Interventions, 18 (3), pp. 156–167;
+         teaching: The schools white paper’, London: DfE*;                 Long, A. C., Renshaw, T. L. and Camarota, D. (2018)
+         Zyngier, D. (2007) ‘Listening to teachers–listening to            ‘Classroom Management in an Urban, Alternative School:
+         students: substantive conversations about resistance,             a Comparison of Mindfulness and Behavioral Approaches’,
+         empowerment and engagement’, Teachers and                         Contemporary School Psychology, 22 (3), pp. 233–248.
+         Teaching: theory and practice, 13 (4), pp. 327–347*;
+         Gastic, B. (2008) ‘School truancy and the disciplinary        34. Embry, D.D. and Biglan, A. (2008), ‘Evidence-based
+         problems of bullying victims’, Educational Review, 60             Kernels: Fundamental Units of Behavioral Influence’,
+         (4), pp. 391–404*; Marzano, R. and Marzano, J. S.                 Clinical Child and Family Psychology Review (2008)
+         (2003) ‘The key to classroom management’, Educational             11:75–113.
+         Leadership, 61 (1), pp. 6–13*.
+                                                                       35. Cook, C. R. et al. (2018) ‘Positive Greetings at the Door:
+     29. Department for Education (2015) ‘School attendance                Evaluation of a Low-Cost, High-Yield Proactive Classroom
+         parental responsibility measures: Statutory guidance for          Management Strategy’, Journal of Positive Behavior
+         local authorities, school leaders, school staff, governing        Interventions, 20(3) pp149-159.*
+         bodies and the police’, https://assets.publishing.service.
+         gov.uk/government/uploads/system/uploads/attachment_          36. Cornwall, John (2015). ‘The Human Element in Education:
+         data/file/581539/School_attendance_parental_                      Nurture, Self-Efficacy and the Psychology of Academic
+         responsibility_measures_statutory_guidance.pdf -review.           Inclusion.’ Innovative Practice and Interventions for Children
+                                                                           and Adolescents with Psychosocial Difficulties and
+     30. Department for Education (2019) ‘Pupil absence in                 Disorders, 60-82.*
+         schools in England: 2017 to 2018’, https://assets.
+         publishing.service.gov.uk/government/uploads/                 37. https://www.gl-assessment.co.uk/products/pupil-
+         system/uploads/attachment_data/file/787463/                       attitudes-to-self-and-school-pass/
+         Absence_3term_201718_Text.pdf *
+                                                                       38. http://www.healthscotland.scot/population-groups/
+     31. Department for Education (2016) ‘The link between                 children/adverse-childhood-experiences-aces/overview-
+         absence and attainment at KS2 and KS4 2013/14                     of-aces
+         academic year’, https://assets.publishing.service.gov.
+         uk/government/uploads/system/uploads/attachment_              39. Ofsted (2014) ‘Below the radar: low-level disruption in the
+         data/file/509679/The-link-between-absence-and-                    country’s classrooms’.
+         attainment-at-KS2-and-KS4-2013-to-2014-academic-
+         year.pdf; Education Policy Institute (2018) ‘Bullying: A      40. Department for Education (2018) ‘Investigative research
+         review of the evidence’.*                                         into alternative provision’, https://assets.publishing.service.
+                                                                           gov.uk/government/uploads/system/uploads/attachment_
+     32. Recommendation from evidence review on behaviour,                 data/file/748910/Investigative_research_into_alternative_
+         Darren Moore et al. (in process).*                                provision.pdf - see Chapter 4.
+
+     33. Humphrey (2016) ‘Good Behaviour Game’ Education               41. Krowka, S., Hadd, A. and Marx, R. (2017) ‘“No Excuses”
+         Endowment Foundation; Breeman, L. D et al. (2016)                 Charter Schools for Increasing Math and Literacy
+         ‘Effects of the Good Behavior Game on the behavioral,             Achievement in Primary and Secondary Education’,
+         emotional, and social problems of children with psychiatric       Campbell Collaboration.
+         disorders in special education settings’, Journal of
+
+
+
+
+42                                              Education Endowment Foundation
+42. Education Select Committee (2018)
+    https://publications.parliament.uk/pa/cm201719/
+    cmselect/cmeduc/342/34205.htm
+
+43. Adolphus, K., Lawton, C. L. and Dye, L. (2013) ‘The
+    effects of breakfast on behavior and academic
+    performance in children and adolescents’, Frontiers in
+    human neuroscience, 7, 425*; Bodin, M. C., South, S.
+    H. and Ingemarson, M. (2016) ‘A Quasi-Randomized
+    Trial of a School-Wide Universal Prevention Program:
+    Results and Lessons Learned’, Scandinavian Journal of
+    Educational Research, 60 (4), pp. 449–476*; Bradshaw,
+    C. P., Waasdorp, T. E. and Leaf, P. J. (2012) ‘Effects
+    of school-wide positive behavioral interventions and
+    supports on child behavior problems’, Pediatrics,
+    peds-2012; Garner (2003); Hershfeldt, P. A., Sechrest,
+    R., Pell, K. L., Rosenberg, M. S., Bradshaw, C. P. and
+    Leaf, P. J. (2009) ‘Double-Check: A framework of
+    cultural responsiveness applied to classroom behavior’,
+    Teaching Exceptional Children Plus, 6 (2), pp. 2–18*;
+    Smith, G. (2010) ‘Relation of Parental Social, Cognitive,
+    and Behavioral Frameworks With School Behavior
+    of High School Students’, Doctor of Education in
+    Educational Leadership Thesis, University of Phoenix*.
+
+44. Public Health England (2015) ‘Promoting children and
+    young people’s emotional health and wellbeing: A whole
+    school and college approach’.
+
+45. From the evidence review; the average effect of whole-
+    school approaches to behaviour was 0.19.*
+
+46. Waschbusch, D. A., Pelham Jr, W. E., Massetti,
+    G., & Northern Partners in Action for Children and
+    Youth. (2005). ‘The Behavior Education Support and
+    Treatment (BEST) school intervention program: Pilot
+    project data examining schoolwide, targeted-school,
+    and targeted-home approaches’. Journal of Attention
+    Disorders, 9(1), 313-322.
+
+
+
+
+*   Denotes that the source for reference is the evidence review feeding into this guidance report, which was 			
+    conducted by a team at Exeter University and is due to be made public in September 2019.
+
+
+
+
+                                            Improving behaviour in schools                                          43
+ HOW WAS THIS GUIDANCE COMPILED?
+
+ This guidance report was written by Igraine Rhodes (EEF) and Michelle Long (Dixons Music Primary). It draws on the best available
+ evidence regarding behaviour in schools, based on a series of evidence reviews conducted by Dr Darren Moore and his team at the
+ University of Exeter.
+
+ The guidance report was created over three stages.
+
+ 1. Scoping. The process began with a consultation with teachers, academics, and other experts, including visits to several schools.
+ The EEF team appointed an Advisory Panel and evidence review team and agreed research questions for the evidence review. The
+ Advisory Panel consisted of both expert teachers and academics.
+
+ 2. Evidence reviews. The evidence review team conducted searches for the best available international evidence on three
+ areas relating to behaviour: models for why children and young people misbehave in schools, evidence about classroom-based
+ approaches to behaviour and evidence about school-wide approaches to behaviour.
+
+ 3. Writing recommendations. The authors worked with the support of the Advisory Panel to draft the recommendations. Academic
+ and teaching experts were consulted on drafts of the report.
+
+ The advisory panel included John d’Abbro OBE (New Rush Hall Group), Jane Bateman (Underwood West Academy), Prof Neil
+ Humphrey (University of Manchester), Dr Alex Sutherland (RAND) and Jenny Thompson (Dixons Trinity Academy).
+
+ We would like to thank the many researchers and practitioners who provided support and feedback at the scoping stage and on
+ drafts of this guidance. These include Tom Bennett (researchED), Phil Brown (St Mary’s Catholic Academy), Simon Cox (Blackpool
+ Research School), Dr Louise Denne (Warwick University), Lisa Finnegan (Ash Grove Academy), Prof Philip Garner (University of
+ Northampton), Terry Haydn (University of East Anglia), Lisa Hesmondhalgh (Peover Superior Endowed Primary School), Anita
+ Kerwin-Nye (Every Child Should), Terry Leighton (Dixons Manningham Academy), Neil Miley (Dixons Kings Academy), Pauline Myers
+ (Department for Education), Shirley Watson (Dixons City Academy), Rob Webster (UCL Institute of Education), Steve Wheeldon
+ (Wilbraham Primary School).
+
+
+
+
+44                                           Education Endowment Foundation
+APPENDIX I:
+CHARLIE TAYLOR’S CHECKLISTS
+For senior leadership team:                                                                                  For teachers:
+Policy:              Ensure absolute clarity about the expected standard of pupils’ behaviour.               Classroom:      Know the names and roles of any adults in class.
+                     Ensure that behaviour policy is clearly understood by all staff, parents, and pupils.                   Meet and greet pupils when they come into the classroom.
+                     Display school rules clearly in classes and around the building; staff and pupils                       Display rules in the class—and ensure that the pupils and staff know what they
+                     should                                                                                                  are.
+                     know what they are.
+                                                                                                                             Display the tariff of sanctions in class.
+                     Display the tariff of sanctions and rewards in each class.
+                                                                                                                             Have a system in place to follow through with all sanctions.
+                     Have a system in place for ensuring that children never miss out on sanctions
+                     or rewards.                                                                                             Display the tariff of rewards in class.
+                                                                                                                             Have a system in place to follow through with all rewards.
+                                                                                                                             Have a visual timetable on the wall.
+Leadership:          Model the behaviour you want to see from your staff.                                                    Follow the school behaviour policy.
+Building:            Visit the lunch hall and playground, and be around at the beginning and the end of
+                     the school day
+                     Ensure that other Senior Leadership Team members are a visible presence                 Pupils:         Know the names of children.
+                     around the school
+                                                                                                                             Have a plan for children who are likely to misbehave.
+                     Check that pupils come in from the playground and move around the school in
+                     an orderly manner.                                                                                      Ensure other adults in the class know
+                                                                                                                             the plan.
+                     Check up on behaviour outside the school.
+                                                                                                                             Understand pupils’ special needs.
+                     Check the building is clean and well-maintained.
+Staff:               Know the names of all staff.                                                            Teaching:       Ensure that all resources are prepared in advance.
+                     Praise the good performance of staff.                                                                   Praise the behaviour you want to see more of.
+                     Take action to deal with poor teaching or staff who fail to follow the                                  Praise children doing the right thing more than criticising those who are doing the
+                     behaviour policy.
+                                                                                                                             wrong thing (parallel praise).
+                                                                                                                             Differentiate.
+Children:            Praise good behaviour.
+                     Celebrate successes.                                                                                    Stay calm.
+                                                                                                                             Have clear routines for transitions and for stopping the class.
+Teaching:            Monitor the amount of praise, rewards, and punishments given by individual staff.
+                                                                                                                             Teach children the class routines.
+                     Ensure that staff praise good behaviour and work.
+                     Ensure that staff understand special needs of pupils.
+Individual pupils:   Have clear plans for pupils likely to misbehave and ensure staff are aware of them.     Parents:        Give feedback to parents about their child’s behaviour—let them know about the
+                     Put in place suitable support for pupils with behavioural difficulties.                                 good days as well as the bad ones.
+                     Build positive relationships, particularly with parents of pupils with
+                     behaviour difficulties.
+APPENDIX II
+BEHAVIOUR IMPLEMENTATION MODEL
+Problem (Why?)                 Intervention Description (What?)              Implementation Activities (How?)                  Implementation Outcomes (How Well?)                                                        Final Outcomes (And so?)
+Policy implementation          Active ingredient one                         Collaborative expectation setting                 Short term (3 months):                                                                     Short term (3 months):
+• Policies not always          Relevant policy:                              • Refresh behaviour policy in collaboration       Fidelity:                                                                                  • Pupils understand the school
+  being followed. There        • The behaviour policy makes sense to           with pupils and staff. Launch                   • Pupils and staff demonstrate knowledge and understanding of support and                    rules and the behaviour
+  is variability and lack of     staff and pupils. It is used consistently     ‘Expectations’ and provide clarity to all          consequences if they do not meet expectations.                                            expected of them.
+  consistency for staff,         in both culture-setting and corrective        pupils about the standards expected.                                                                                                       • There are fewer incidents
+                                                                                                                               • QA of policy implementation demonstrates increase in consistency.
+  students and parents.          behaviour conversations.                    • Half termly assemblies promoting

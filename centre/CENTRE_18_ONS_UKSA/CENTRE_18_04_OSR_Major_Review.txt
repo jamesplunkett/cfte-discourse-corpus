@@ -1,0 +1,1780 @@
+Independent Review of the
+UK Statistics Authority
+
+
+
+
+By Professor Denise Lievesley CBE
+CONTENTS
+Lead Reviewer Foreword                         3
+Executive Summary                              6
+
+Approach to the Review                         12
+Statistical Quality                            14
+The UK statistical system                      17
+
+Introduction                                   20
+Review Findings                                21
+Governance                                     21
+Eﬃcacy                                         32
+Accountability                                 52
+Eﬃciency                                       56
+
+Annex A - Structure of UK statistical system   60
+Annex B - Stakeholder Engagement               61
+Interviews                                     63
+Written evidence                               67
+Annex C - Terms of Reference                   68
+Annex D - Review team members                  72
+Glossary                                       73
+
+
+
+
+2                                                   UKSA Review
+                                                businesses, academia, civic society etc.) are
+Lead                                            dependent upon relevant, timely and
+                                                impartial data. Many of these data cannot
+                                                be collected except by oﬃcial agencies
+Reviewer                                        (under the auspices of the UKSA) due to,
+                                                for example, restrictions on access to
+                                                administrative data and the need for
+Foreword                                        mandatory compliance with some data
+                                                collection. This brings an additional
+                                                responsibility upon oﬃcial statisticians to
+I am delighted to present the findings and      ensure that they are meeting the data
+recommendations resulting from my               requirements of a large range of
+Review of the UK Statistics Authority           organisations and individuals.
+(UKSA). The Review has been carried out
+within the framework provided by the            I am honoured to lead this Review because
+Cabinet Oﬃce Public Bodies Review               of my long held belief in the critical
+Programme and this has provided a helpful       importance of oﬃcial statistics which are
+structure to my work and the resultant          fundamental for evidence-based policy and
+findings.                                       decision making. Statistics we can trust are
+                                                essential for a healthy society as they help
+The UKSA sits at the helm of a complex          to ensure well-informed decisions by
+statistical structure which incorporates        putting the best available evidence at the
+multiple producers of statistics, ranging in    heart of policy development and
+size from the Oﬃce for National Statistics      implementation. They also enlighten
+(ONS) with over five thousand staﬀ              through making explicit what is known
+(including field force) through to units of     through scientific evidence and,
+only a handful of statisticians based in        importantly, what is not known.
+government departments and arm’s length
+bodies. But importantly the UKSA also           It is critical to appreciate that oﬃcial
+includes the Oﬃce for Statistics Regulation     statistics have an even broader role: they
+(OSR), the regulatory body for statistics.      also serve to empower, enabling citizens to
+This juxtaposition of production and            call governments to account and providing
+regulation is unusual and is a large focus of   a window on society. As such they are an
+the review. (The structure of the               indispensable part of a democratic society.
+organisation is detailed in Annex A.)
+                                                The UN Fundamental Principles of National
+The quality of oﬃcial statistics matters to     Oﬃcial Statistics describes this context
+us all because decisions and research both      well: “Oﬃcial statistics provide an
+inside government and beyond (in                indispensable element in the information
+                                                system of a democratic society, serving the
+
+
+
+
+UKSA Review                                                                                 3
+Government, the economy and the public            thus facilitating access to massive amounts
+with data about the economic,                     of data in a more timely way than hitherto.
+demographic, social and environmental             It will be essential for oﬃcial statisticians to
+situation . To this end, oﬃcial statistics that   work in collaboration with digital, data and
+meet the test of practical utility are to be      technology experts to employ sound
+compiled and made available on an                 methodologies ensuring the validity of
+impartial basis by oﬃcial statistical             conclusions which are robust and
+agencies to honour citizens’ entitlement to       reproducible. An ethical and secure
+public information.”                              framework will be needed in order to
+                                                  manage the risks associated with the use
+The Review has examined the structure of          of AI.
+the statistical system, in order to see
+whether it facilitates or inhibits the            This Review is examining a truly complex
+production of quality data. It was important      environment, as even some of the most
+not to duplicate the more detailed reviews        experienced users of the statistical system
+and consultations which are taking place,         told me. Thus I have attempted to throw
+for example in relation to the Census and         light on the parts that are particularly
+the Code of Practice for Statistics, and so       controversial, or unusual, or where I have
+this Review attempts to complement                heard misapprehensions about the UK’s
+where possible the ongoing evaluations            approach. In doing so I have been mindful
+conducted by the OSR. Given the extensive         of the work of others; in particular, the
+number of statistical releases published by       2016 independent review of economic
+the ONS each year , each with their own           statistics by Professor Sir Charles Bean
+purpose and users, this Review has not            and the work of the Public Administration
+sought to assess the quality of individual        and Constitutional Aﬀairs Select
+publications but rather to contribute to the      Committee (PACAC) examining the UKSA,
+framework by which outputs can be                 which I have found most helpful.
+assessed. Having said this, I do wish to
+acknowledge the detailed comments on              In the time I have had, there are many
+individual statistical programmes provided        areas where I have only just touched the
+to the Review by a number of users – these        surface of the issues being addressed by
+have provided useful context and will be          the UKSA. Sometimes this is because the
+fed back to the UKSA.                             UKSA is operating in an environment
+                                                  where they only have partial control –
+I write at a time of potential change for         examples are the division of statistical
+statistical production and analysis through       authority between the four administrations
+the development of technologies such as           of the Union; the career development,
+Artificial Intelligence (AI). Such                terms and conditions for specialist civil
+developments are fuelled by the                   servants; the need for data sharing across
+exponential growth in computer power              departments; the funding arrangements
+
+
+
+
+4                                                                                    UKSA Review
+for oﬃcial statistics – and in these cases I    making and current aﬀairs. This
+have tried to provide some commentary           enthusiasm and engagement to help
+even though recommendations might not           statistics users better understand the
+be appropriate.                                 world in which they live is central to the
+                                                organisation’s work and will continue to
+It is a sign of the importance of the UKSA      play an important part in ensuring that the
+that so many users of statistics, other         UKSA continues to rise to the
+providers of data, data intermediaries, and     opportunities and challenges facing a
+experts in the organisation of the public       modern Statistics Oﬃce. I am very grateful
+service gave up their time to write and/or      for their openness and contribution to the
+talk to me and my team (listed at Annex D).     review. My thanks must be extended to Sir
+I hope they appreciate that it is impossible    Robert Chote, Professor Sir Ian Diamond
+to write a review which reflects the wide       and Ed Humpherson.
+range of views expressed, but perhaps this
+Review will be the starting point for some      Finally, I have been helped in this
+fruitful discussions. Of particular note too    endeavour throughout by the commitment
+are the members of the Challenge Panel          and energy of my Review team (members
+(listed in Annex B) who contributed             listed in Annex D). I am immensely grateful
+enormously by making me look at my              to them for their support and advice to me
+recommendations through diﬀerent                throughout the Review, and for their
+lenses. I am also especially grateful to        willingness to engage constructively on so
+senior staﬀ in many other national              many aspects of an oﬃcial statistics
+statistical oﬃces for the frank exchange of     agency’s role.
+views on the challenges facing statistical
+oﬃces and for their willingness to share        Professor Denise Lievesley CBE
+ideas for improvements with me. The             Lead Reviewer
+international standing of the UKSA is
+remarkably high and was enhanced by its
+boldness in the face of the need for just-in-
+time data during the Covid-19 Pandemic.
+
+It has been a great pleasure to spend time
+with non-executive and executive
+members of the UKSA, ONS, OSR and the
+wider Governmental Statistical Service
+(GSS). They demonstrated commendable
+professionalism to contribute to UKSA’s
+strategic objectives. In particular, they
+valued the opportunities to work on topics
+that are relevant to peoples’ lives, policy
+
+
+
+
+UKSA Review                                                                               5
+Executive                                       While the housing of both the production
+                                                (ONS) and regulation (OSR) under the
+                                                UKSA Board is unusual and is the source of
+Summary                                         concern amongst some in the user
+                                                community, the Review ultimately
+                                                concludes that the current set up is fit for
+The findings of this Review are set out         purpose. However the UKSA, ONS and OSR
+under the four quadrants of the Public          should take additional steps in order to
+Sector Bodies Review guidance,                  better clarify how the organisations work
+Governance, Accountability, Eﬃcacy and          together in practice and how the OSR
+Eﬃciency.                                       holds ONS to account. The Statistics and
+                                                Registration Service Act 2007 should be
+                                                updated to better reflect the separation of
+Governance                                      powers that exist in practice.
+The Governance section considers the
+formal constitutional arrangements that         In July 2017 pre-release access (the
+underpin the establishment of the               practice of sharing statistics and their
+Authority in statute, and how this works in     commentary pre-publication, most
+practice. The Review also explores themes       commonly to Government Ministers and
+including how the statistical agenda is set,    their advisers) to ONS statistics was
+how the UKSA Board operates,                    removed in all but exceptional
+arrangements for financial and risk             circumstances. The Review was surprised
+management, the ONS executive, the              to learn that this is not the case with other
+relationship between the ONS and OSR,           departments, including across the
+the relationship with the Devolved              Devolved Administrations. This is out of
+Administrations and the international           step with international good practice and
+position of the UKSA.                           pre-release access should be removed
+                                                across all government departments.
+The central conclusion is that it is time for
+the Board to move into a more visible,          The UKSA has responsibility for the
+ambitious space, primarily through              statistical system across the four
+establishing a Triennial Statistical Assembly   administrations of the UK. All stakeholders
+which will consult widely with statistics       agree that the current system is complex
+users and producers to understand the           which can be time consuming and cause
+range of views regarding the priorities and     points of friction. This is most acute, but
+data needs for the UK. This will lead to a      not limited to, tensions where
+more transparent and robust setting of the      administrative data is not comparable
+statistical agenda with a greater emphasis      between nations (e.g. on health).
+on user needs.                                  Additionally, significant resource disparities
+
+
+
+
+6                                                                                UKSA Review
+exist between the ONS and the statistical      should be delivered to provide an update
+teams in Devolved Administrations which        on the work of the statistical system and
+impacts on UK wide data collection. A          priorities for the year ahead. This should
+change in approach is required, led by         build on the OSR’s annual State of the
+UKSA at a strategic level working with the     Statistical System report. The lecture would
+Devolved Administrations and other key         raise the profile of the Board, further user
+stakeholders such as the Department for        engagement and establish the UKSA’s
+Levelling Up, Housing and Communities.         leadership role in the statistical space.
+
+Given the above findings, the                  Recommendation 2: The Review
+recommendations on governance are:             recommends that the expertise of the
+                                               senior staﬀ of the ONS would be greatly
+Recommendation 1: The UK Statistics            enhanced by the appointment of a
+Authority should lead the establishment        Director General for Methodology who
+and delivery of a Triennial Statistical        would be a focal point for the
+Assembly. This Assembly should involve         improvement and communication of data
+key organisations inside and outside           quality, and who would foster engagement
+Government and across the four Nations,        with senior methodologists in other
+with the remit of determining the UK’s         national statistical oﬃces and in academia.
+needs for statistics through a wide
+consultative process. This should include      Recommendation 3: The Government
+the private sector, government                 should amend the statistical legislation so
+departments, local government, academia,       that the Act reflects current practice, taking
+think tanks and media representatives.         the opportunity to make clearer the
+                                               practical operation of the UKSA. For
+The UKSA will then respond to this by          example, that the OSR reports separately
+producing a proposal for the statistical       to UKSA, not via the National Statistician,
+priorities for the next three years, thus      and that the Director General of the OSR is
+identifying data gaps and ensuring that        an Accounting Oﬃcer and is expected to
+users can hold the statistical system to       report separately to the Public
+account on the delivery of the programme       Administration and Constitutional Aﬀairs
+of work. It will also enable other producers   Committee (PACAC).
+of statistics to complement the work of the
+oﬃcial statistical system and factor this      Recommendation 4: The inconsistent
+work into annual budget allocation             application of Pre-Release Access to oﬃcial
+processes.                                     statistics across the UK Statistical system
+                                               has the potential to undermine trust. The
+To respond to the Statistical Assembly and     Cabinet Oﬃce and devolved legislatures
+to supplement its findings, an annual          should amend the relevant secondary
+public lecture from the Chair of the UKSA      legislation for each nation at the earliest
+
+
+
+
+UKSA Review                                                                                 7
+opportunity to follow the approach to Pre-      the Cabinet Oﬃce, with the support of HM
+Release Access taken by the ONS in line         Treasury, to bring departments together to
+with the Code of Practice for Statistics.       remove the barriers to data sharing and to
+                                                hold departments to account when they
+Recommendation 5: The UKSA should               are not sharing data as required by law.
+build on existing work and lead discussions     The medium and long term cost to
+between the four nations and strengthen         government of not establishing a standard,
+the Concordat of Statistics to encourage        cross government approach needs to be
+more UK wide data by creating common            better understood and owned at the most
+standards and improving harmonisation           senior levels of government.
+where appropriate and mutually agreed.
+HM Treasury should ensure that funding is       While broader data sharing barriers are
+available to support the harmonisation of       slowing the progress of IDS, many of those
+key data.                                       consulted by the Review shared concerns
+                                                about the programme itself. The ONS must
+                                                listen to these concerns and take urgent
+Efﬁcacy                                         steps to ensure the successful delivery of
+The eﬃcacy chapter focuses on the               the IDS, which is a vital programme for
+outcomes for users of the UKSA’s work by        government.
+exploring data sharing across government,
+the role of the National Statistician,          The UK has been lucky to have had a
+innovation and legacy technology, data          succession of talented and passionate
+ethics, the Integrated Data Service (IDS),      National Statisticians, and the incumbent
+Government Statistical Service (GSS),           continues this trend. However, the role is
+international engagement, communication         extremely broad, requiring both strong
+of statistics, user engagement, the ONS         statistical expertise together with the
+website and regulating the use of statistics.   people skills and business acumen to lead
+                                                a large organisation. This undermines the
+The Review concludes that the UKSA’s            resilience of the organisation each time a
+eﬃcacy is hampered by the systemic and          new leader is sought and the Cabinet
+cultural barriers to responsible data           Oﬃce, working with UKSA, should review
+sharing between government departments          the role description well ahead of the next
+– this is most keenly apparent, but not         campaign and examine how it is nurturing
+limited to, the development of the              the talent pipeline within government.
+Integrated Data Service (IDS). It is not for
+the UKSA to resolve this issue alone.           UKSA’s role in safeguarding and promoting
+Indeed the benefits of data sharing extend      the production and publication of oﬃcial
+beyond statistical work and will result in      statistics is central to all that it does. While
+more eﬃcient delivery of public services.       there are many excellent examples of the
+The responsibility therefore must lie with      eﬀective communication of oﬃcial
+
+
+
+
+8                                                                                  UKSA Review
+statistics, some users felt that the ONS’s     the OSR play a critical role in monitoring
+overall approach to communicating              the use of statistics in public debate and
+statistics is not as eﬀective as it could be   intervening where necessary. As the
+and that it can lack a coherent approach.      current and former Chairs of the UKSA and
+The website was cited repeatedly as not        PACAC have noted, there is scope to
+meeting user needs. Additionally, high         strengthen the Ministerial Code to
+profile events such as the Gross Domestic      mandate adherence to the UKSA Code of
+Product (Blue Book) revisions in               Practice for Statistics. This Review concurs.
+September 2023 could have been less
+surprising for users if there was greater      Following the UK’s departure from the
+understanding of the limitations of data       European Union (EU), the UK is no longer a
+amongst key stakeholders. UKSA may wish        member of Eurostat, the European
+to work with expert partners to improve        Statistical Oﬃce. The departure from
+their messaging, and ensure that the           Eurostat reduces the influence which the
+Board membership includes a                    UK can have on the development of
+communications expert.                         methodology and standards for statistics
+                                               across Europe, and also means that the UK
+UKSA expends considerable eﬀort to meet        has to replace the benefits of cross-
+the needs of the wide range of users of        national cooperation through working with
+statistics, both within central government     other agencies and through bilateral
+and beyond. The success of this                cooperation. Steps should therefore be
+engagement varies across theme or topic        taken to strengthen and clarify the UKSA’s
+areas. To truly deliver the UKSA strategy      approach to international engagement.
+Statistics for the Public Good (2020-2025),
+it is important that genuine user              Falling response rates to surveys are
+engagement is embedded across all theme        having a detrimental impact on the quality
+areas and that the obligation in the Code      of outputs – most notably on the Labour
+of Practice to consult users before making     Force Survey. One potential mitigation is to
+changes to statistics should be reinstated.    mandate responses, as some other
+Additionally, the informal, sometimes          countries do such as Australia. The
+opaque, process of appointments to the         possibility of mandating responses for
+National Statistician’s Advisory Committees    some key surveys should be explored in
+has caused concern amongst some users          the UK.
+and thus this process should be more
+formalised and transparent to increase         Given the above findings, the
+trust and accountability with users.           recommendations to improve UKSA’s
+                                               eﬃcacy are:
+Many of those interviewed by the Review
+shared their deep concern about the rise       Recommendation 6: The centre of
+of misinformation and the misuse of            government, led by Cabinet Oﬃce, HM
+statistics in the public arena. The UKSA and   Treasury and No. 10 must actively work to
+
+
+
+UKSA Review                                                                                9
+resolve the systemic, often cultural,             •   Examine the talent pipeline and talent
+barriers to data sharing between                      development structures it has in place
+departments. All government departments,              across the GSS to ensure that those
+particularly those who own significant                with potential to be future applicants
+amounts of data, must prioritise data                 for the National Statistician post and
+sharing for statistics and research                   other senior roles in the statistical
+purposes and support the development of               system are identified and nurtured.
+programmes such as the Integrated Data
+Service to enable greater sharing of data         Recommendation 9: Within ONS a suite
+across government for statistical and             of actions relating to communications
+research purposes.                                should be adopted, including:
+
+Recommendation 7: The Integrated Data             •   Urgently improving the website so that
+Service (IDS) is critical in facilitating the         it meets user requirements more
+greater use of administrative data and                eﬀectively;
+bringing greater eﬃciencies to statistical        •   Ensuring that there is a better
+analysis and decision making across                   understanding of the levels of
+government and academia. The Review                   uncertainty around specific oﬃcial
+therefore recommends that the ONS takes               statistics, particularly economic, to
+action to ensure that the purpose, scope              reduce public (and government)
+and requirements of the IDS are clearly               surprise to revisions; and
+communicated and that the needs and               •   Building partnerships with
+concerns of departmental data owners are              organisations that foster relevant
+suﬃciently understood.                                communication expertise to improve
+                                                      engagement with the wider needs of
+Recommendation 8: Regarding the                       users.
+National Statistician role, Cabinet Oﬃce,
+working with the UKSA Board should:               Recommendation 10: The Authority
+                                                  Board should look to appoint a Non-
+•    Commission a review of the role of           Executive Director with relevant
+     the National Statistician well ahead         communications experience to advise and
+     of the next recruitment campaign,            support the UKSA.
+     examining the many component parts
+     of the National Statistician role in order   Recommendation 11: The Advisory
+     to decide whether to propose changes         Groups working with the National
+     tothe role and what this may look like.      Statistician should become more formal:
+     This should also identify where changes      recruitment should be open and be clearly
+     to the Act may be required to facilitate     advertised to encourage applications. The
+     the delegation or sharing of the             style, design and attendance at the
+     National Statistician’s responsibilities;    meetings should also be reviewed to
+     and                                          ensure that they facilitate frank
+
+
+
+10                                                                                UKSA Review
+constructive sharing of views and              eﬀective the UKSA relationship is to
+feedback.                                      Parliament and the appropriateness of the
+                                               relationship between the UKSA and the
+Recommendation 12: To demonstrate the          Cabinet Oﬃce. The Review focuses on the
+commitment to user engagement and              UKSA’s relationship with the UK Parliament,
+remind producers of its importance, the        Cabinet Oﬃce sponsorship, the strategy
+reference to ‘consult users before making      and business plan and functional
+changes that aﬀect statistics or               standards.
+publications’ in the UKSA Code of Practice
+should be reinstated so that users are         As a Non-Ministerial Department the UKSA
+consulted before producers make                is accountable to the Parliaments of the
+substantial changes to statistical data        UK, Scotland and Wales, and the Northern
+collection or outputs.                         Ireland Assembly. In the UK Parliament,
+                                               this function is led by PACAC. The Review
+Recommendation 13: Internationally, the        found this relationship to be working well,
+UKSA should:                                   though PACAC could engage further on
+• In consultation with His Majesty’s           matters of regulation (i.e. OSR). UKSA
+  Government, prioritise the                   should work where appropriate with other
+  establishment and signing of a               Select Committees and continue to
+  Memorandum of Understanding with             champion the use of ONS’s data and
+  Eurostat in line with the option provided    statistics across both Houses. In the
+  in the Trade and Cooperation                 devolved legislatures, where the
+  Agreement; and Update its                    engagement is less mature and more ad
+  international strategy, Statistics for the   hoc, further engagement is encouraged
+  Global Good, to provide more detail on       where appropriate.
+  how it will engage and lead within key
+  global organisations,including the           Within government the UKSA is sponsored
+  Organisation for Economic Co-                by the Cabinet Oﬃce, under the auspices
+  operation and Development (OECD)             of Baroness Neville-Rolfe, Minister of State.
+  and International Monetary Fund (IMF).       The consensus from those working in both
+                                               the UKSA and Cabinet Oﬃce is that the
+Recommendation 14: The UKSA should             current relationship is eﬀective, though the
+engage with the Cabinet Oﬃce to explore        sponsor team is under-resourced. The
+the consequences of mandatory                  current Memorandum of Understanding
+completion of the Labour Force Survey.         (otherwise known as a Framework
+                                               Document), which underpins the
+                                               sponsoring relationship as set out in
+Accountability                                 Managing Public Money, is now almost four
+The accountability chapter explores            years old so in line with good practice
+whether ministers have enough assurance        should be updated.
+to meet their duties, how accountable and
+
+
+
+UKSA Review                                                                                11
+In light of the above, the recommendations    existing financial guidelines.
+on accountability are:
+                                              In the Spending Review 2021 settlement,
+Recommendation 15: The UKSA should            UKSA agreed with HM Treasury to deliver
+build on its work engaging with               cash releasing eﬃciencies worth 10
+Parliamentarians and Select Committees of     percent of spending on ongoing baseline
+both Houses and devolved legislatures         activities (circa £21m). In November 2022
+further. It should continue to seek out       the UKSA agreed to further eﬃciencies in
+opportunities to proactively add insights     response to the Chancellor’s Eﬃciency and
+and value to the work and interests of the    Savings Review. As a result, this Review has
+Select Committees. Equally, Select            not sought to identify additional savings.
+Committees should actively seek to use
+ONS data and analysis.                        Beyond HM Treasury, the ONS has for
+                                              some time delivered outputs partially or
+Recommendation 16: The Cabinet Oﬃce           wholly funded by other government
+should look to supplement the existing        departments who have sought out their
+sponsor team with resource to give the        capability and expertise. Within the
+support and resilience required.              Prioritisation Framework these projects
+                                              may be seen as high priority but
+Recommendation 17: The Memorandum             discretionary, but the funding attached to
+of Understanding between the UKSA and         some of the work could risk providing such
+Cabinet Oﬃce as Sponsor Body should be        a financial incentive as to distort the ONS’s
+reviewed by both organisations to ensure      overall priorities, and impact on other,
+that it reflects the requirements in the HM   ‘business as usual’ deliverables. A more
+Treasury Framework Document Guidance          formal framework would help balance the
+for Arm’s Length Bodies mindful of the        risks and rewards of the discretionary work
+UKSA’s statutory independence.                more transparently.
+
+                                              While a significant amount of collaboration
+Efﬁciency                                     between the ONS and external
+The final chapter of the Review discusses     organisations, most significantly
+the theme of Eﬃciency. As detailed in the     universities, already exists there is scope to
+terms of reference, the UKSA has already      develop further relationships, in order to
+committed with HM Treasury to achieving       build skills, extend the pipeline of talent
+eﬃciencies over the current spending          and bring fresh perspectives, expertise and
+review period and so consideration of         ways of working into government.
+further eﬃciencies is outside the scope of
+this Review. However, the Review has          On eﬃciency, the recommendations are:
+examined evidence regarding talent
+planning and retention and adherence to       Recommendation 18: The UKSA should
+
+
+
+
+12                                                                             UKSA Review
+develop a framework to follow when
+considering ad-hoc commissions for
+statistics in order to be open about the
+opportunity costs of such work.
+
+Recommendation 19: The UKSA should
+step up eﬀorts to build partnerships
+outside of government, particularly with
+universities and think tanks, given the clear
+economic and social benefits to this
+collaboration..
+
+
+
+
+UKSA Review                                     13
+                                                Governance: The UKSA’s current
+Approach to                                     governance arrangements, including the
+                                                adequacy of the independence of the
+                                                UKSA, the production and regulatory
+the Review                                      functions and whether there is any conflict
+                                                between the respective parts of the UKSA
+Public bodies, which include those known        and the UKSA’s approach to UK-wide data.
+as arm’s length bodies, play a key role in      Additionally, the Review will establish
+delivering public services across a range of    whether the UKSA board has a clear
+sectors in the United Kingdom including         purpose, processes for the appointment of
+health, the environment and statistics.         Board members, arrangements for
+                                                financial and risk management and how
+The Public Bodies Review Programme was          well it communicates with stakeholders.
+launched in 2022 to ensure that public          Furthermore, it will examine how the UKSA
+bodies across the UK are operating              works to support policy development
+eﬀectively and delivering the best possible     across government and its wider role with
+outcomes for citizens.                          respect to the whole UK statistics system,
+                                                including the UKSA’s role post EU-exit.
+The reviews have three objectives:
+                                                Eﬃcacy: The extent to which the UKSA is
+•    To ensure arm’s length bodies are          producing statistics that respond to
+     eﬀectively delivering services that meet   changing user needs and its ability to
+     the needs of citizens;                     anticipate and prioritise without
+•    That they are doing so as eﬃciently as     compromising on quality. The Review will
+     possible; and                              also examine how the UKSA communicates
+•    That they have clear governance and        statistics to diﬀerent users and determine
+     lines of accountability.                   the extent to which the ONS is able to take
+                                                advantage of developments in data science
+As part of this wider programme, this           capabilities. Furthermore, this review will
+Review of UKSA was commissioned by              explore whether the UKSA and its
+Baroness Neville Rolfe, Minister of State for   constituent parts have clear remits and
+Cabinet Oﬃce, and launched on 5 June            mandates, have the correct delivery model
+2023.                                           and clear, measurable performance
+                                                indicators.
+The terms of reference (Annex C) for the
+Review follow the four themes of the Public     Accountability: Whether there is an
+Bodies Review Programme: governance,            eﬀective relationship between the UKSA
+eﬃcacy, accountability and eﬃciency. The        and the Cabinet Oﬃce as sponsor
+Review was asked to explore:                    department, if the UKSA’s accountability to
+                                                Parliament is understood, specifically
+
+
+
+
+14                                                                              UKSA Review
+focusing on the relationship with PACAC              Practice for Statistics;
+and whether the Committee is content             •   A UK-wide review announced by the
+with its relationship with the UKSA.                 Secretary of State for Science,
+Additionally, the review will cover the              Innovation and Technology in
+UKSA’s compliance with relevant functional           October 2023, regarding data collection
+standards, including Data, Digital and               on biological sex in public bodies and
+Technology (DdaT) and analysis.                      due to launch in early 2024.
+
+Eﬃciency: The Review will examine the            The Review occasionally references these
+UKSA’s adherence to existing financial           areas of work and makes some relevant
+guidelines while identifying any possibilities   observations, however it has sought
+to improve the productivity of the UKSA’s        wherever possible to avoid duplication.
+workforce. It should be noted that the
+UKSA has recently agreed significant             The Review has taken a comprehensive
+eﬃciencies with HM Treasury. As such, the        approach to evidence gathering. The call
+primary purpose of this review is not to         for evidence (June–July 2023) resulted in 38
+seek to identify additional eﬃciencies on        responses, which has been supplemented
+top of the existing plans for the spending       with meetings with around 100 key
+review period. However, where relevant,          stakeholders from all sectors including the
+observations or recommendations have             GSS, other Government stakeholders,
+been made that should further improve            business, media, civil society and
+eﬃciency. Finally, this review will explore      international statistics oﬃces. The Review
+the UKSA’s talent planning and                   has also drawn upon desk research and in-
+management.                                      depth interviews with relevant colleagues
+                                                 from across the UKSA and is grateful to all
+This Review has been conducted alongside         those who have engaged and contributed
+ongoing UKSA programmes and reviews              to the Review since it began.
+which have their own oversight
+arrangements. These include:
+
+•   The ONS consultation on the future of
+    population and migration statistics
+    (considering the future of the England
+    and Wales Census);
+•   The development of the Integrated Data
+    Service (a new cross-Government
+    platform accessible to accredited
+    researchers to access to data and
+    analytical tools) led by the ONS;
+•   The OSR led review of the Code of
+
+
+
+
+UKSA Review                                                                                 15
+                                                diﬀerent parts of the population of
+Statistical Quality                             interest. This underlies some of the recent
+Given that quality is central to the            concern about the results from the Labour
+reliability, usability and trustworthiness of   Force Survey.
+statistics it is helpful to set out some
+observations regarding statistical quality      Timeliness and punctuality: The timeliness
+early in the Review.                            of information reflects the length of time
+                                                between the dates to which the statistics
+Statistical quality is a multi-dimensional,     apply and their availability. Punctuality is
+relative and dynamic concept. It refers to      the time lag between the release data and
+the combination of activities and choices       the target date when it should have been
+made by the producer of statistics in the       delivered, for instance, with reference to
+whole process, namely in defining what          dates such as those announced in the
+data are to be collected, in collecting,        oﬃcial publication calendar. A further
+analysing and interpreting the data and in      aspect relating to the timing of data is the
+making them available to others. The            frequency of release.
+Review employed the definition of the
+quality of statistics as used across the        Accessibility and clarity: There are
+European Statistical system. Six criteria       multiple aspects to the issue of
+are considered: relevance; accuracy;            accessibility of data including how to locate
+timeliness and punctuality; accessibility       and identify the data one needs, whether it
+and clarity; comparability and coherence.       is easily accessible, whether there is a
+                                                pricing policy, the format and delivery
+Relevance is the degree to which the            mechanisms for the data etc. Clarity refers
+statistics, the ways they are produced and      to information (methodological reports,
+the concepts which underlie them, meet          metadata, quality assessments,
+the needs of users.                             interpretation, data descriptions etc.)
+                                                accompanying the data and the
+Accuracy denotes the closeness of               responsiveness of the oﬃcial statistical
+estimates to the truth, and is impacted by      staﬀ to queries and requests for
+many aspects of the methodology of data         assistance.
+collection and analysis. Users tend to focus
+on the sample size, which is important as it    Comparability is important whenever
+impacts on the precision of the estimates.      users wish to make comparisons over time,
+But many other aspects of the design and        space, or non-geographical domains.
+implementation of the statistical               Ensuring comparability matters so that
+programme are also critical, particularly       users can have reasonable confidence that
+those which might result in bias such as        changes over time, diﬀerences across
+failure to achieve a high response rate or a    geographical areas or diﬀerences between
+response rate which varies greatly over         groups in the population are a reflection of
+
+
+
+
+16                                                                               UKSA Review
+reality and not an artefact of diﬀerent         thing as Absolute Quality. Data have to be
+methodologies being used. A tension             considered in relation to their use and
+which often exists is between specificity (ie   hence the term ‘fitness for purpose’ is
+relevance) and comparability. The Review        used. The OSR writes in the introduction
+raises this particularly in relation to the     to the Code of Practice for Statistics that
+balance to be achieved between UK data          “statistical quality means that statistics fit
+versus data specific to the policies in the     their intended uses, are based on
+four diﬀerent administrations, but also in      appropriate data and methods, and are
+relation to the focus on collecting data in     not materially misleading. Quality requires
+the same way over time to maximise              skilled professional judgement about
+comparability versus making changes in          collecting, preparing, analysing, and
+response to diﬀerent demands or                 publishing data and statistics in ways that
+changing circumstances, or to make              meet the needs of people who want to use
+improvements in the quality of the data.        the statistics.”
+
+Coherence of statistics relates to their        This explains the emphasis in this Review
+adequacy to be reliably combined in             on building a UKSA which has a good
+diﬀerent ways and for various uses, often       understanding of the needs of the wide
+in an attempt to mitigate diﬀerent biases in    range of current users and has good
+diﬀerent data sources. Sometimes data are       intelligence systems to be able to judge
+combined which have diﬀerent                    what data will be valuable in the future,
+frequencies. For example, there is an           combined with the confidence to make
+increasing interest in combining data from      decisions about statistical trade-oﬀs and
+administrative records which may be             priorities. The proposal in this Review of a
+available in a more timely way with the         Triennial Statistics Assembly is intended to
+results from surveys which can have the         support UKSA in this role.
+advantage of using statistically determined
+questions.                                      Although not a measure of quality, the
+                                                costs involved in the production of statistics
+As is obvious from the descriptions above       inevitably act as a constraint on quality. It is
+some aspects of quality can be traded           also vital for the UKSA to take into account
+against other aspects. One of the most          the impact of response burden, particularly
+common trade-oﬀs occurs between                 on businesses which bear some of the
+timeliness and accuracy. Accurate data too      costs of data collection. UKSA also needs to
+late to input into decision making are of       be aware of the plans of other agencies
+limited value – a fact which underpinned        which collect data – deliberate replication
+some of the decisions regarding statistical     may be acceptable but ignorant duplication
+priorities during the Covid Pandemic. The       has costs for the UK.
+implications of quality being                   Underpinning the achievement of quality
+multidimensional is that there is no such       data is the fact that we must ensure the
+
+
+
+
+UKSA Review                                                                                   17
+integrity and honesty of the statisticians.      diﬃcult to measure quantitatively even
+The Professional Guidelines of the               though this may be fundamental.
+International Statistical Institute includes
+the following principle – ‘While statisticians   This Review has been prepared mindful of
+operate within the value systems of their        these observations and the importance
+societies, they should attempt to uphold         that statistics are produced with
+their professional integrity without fear or     independence and integrity.
+favour. They should also not engage or
+collude in selecting methods designed to
+produce misleading results, or in
+misrepresenting statistical findings by
+commission or omission’ .
+
+One of the challenges to the integrity of
+oﬃcial statistics is that there is an
+increasing focus on statistics used in
+performance measures. This has the
+problem that Ministers are being held to
+account by the statistics being gathered by
+statisticians within their departments.
+
+The integrity of the data is particularly at
+risk if the indicators are used for naming
+and shaming in league tables. It is vital,
+therefore, that statisticians feel that they
+are supported to uphold their professional
+principles if they are put under pressure to
+manipulate data. We should do well to
+remember Goodhart’s Law “When a
+measure becomes a target, it ceases to be
+a good measure” or David Boyle’s Paradox
+‘If we don’t count something it gets ignored
+If we do count it, it gets perverted’ .
+
+Whilst it is important to promote wider use
+of data in decision making, the danger with
+a measurement culture should be
+recognised in that sometimes excessive
+attention is given to what can be easily
+measured, at the expense of what is
+
+
+
+
+18                                                                              UKSA Review
+                                                 publication of oﬃcial statistics that ‘serve
+The UK                                           the public good’;
+
+                                                 b. The ONS: Perhaps the most recognised
+
+statistical                                      brand within the UKSA, the
+
+                                                 ONS is the UKSA’s production function and
+                                                 UK’s largest independent producer of
+system                                           oﬃcial statistics including GDP, prices and
+                                                 the decennial Census amongst others. The
+A defining feature of the UK’s statistical       Permanent Secretary of the ONS is the
+system is that it is decentralised: multiple     National Statistician, currently Professor Sir
+public bodies across all four UK nations are     Ian Diamond, who also represents the UK
+responsible for producing and publishing         on the international stage, most notably
+the statistics that underpin our lives. This     the United Nations Statistical Commission,
+Review uses the UKSA’s definition of ‘the        as well as regional bodies such as the UN
+UK Statistical System’ which incorporates        Economic Commission for Europe
+the UKSA itself, its respective production       (UNECE);
+(ONS) and regulation arm (OSR) and the
+                                                 c. The OSR: Formerly known as the
+wider network of statisticians embedded in
+                                                 Monitoring and Assessment function, the
+departments across government (GSS).
+                                                 OSR identity was greatly enhanced
+                                                 following the 2016 Bean Review. It is the
+Beyond government and public bodies, the
+                                                 UKSA’s regulation function providing
+UK is lucky to have a rich and vibrant civil
+                                                 independent regulation of oﬃcial statistics
+society of statisticians and statistics users.
+                                                 produced in the UK. It is led by the Director
+This community and strength of
+                                                 General of Regulation , currently Ed
+relationship was commended in evidence
+                                                 Humpherson.
+from other national systems, some of
+whom have a more distant relationship            d. The GSS: The GSS is a network of all
+between oﬃcial statistics and academia.          those who are involved in the production
+While the Review will discuss these wider        of oﬃcial statistics in the UK including
+groups at length – especially how the UKSA       other government departments and some
+can best engage and harness their                arm’s length bodies. Importantly, oﬃcial
+expertise – for the purpose of this Review       statisticians in Scotland, Wales and
+any reference to the UK statistical system       Northern Ireland are part of the GSS. The
+is defined as the following components:          GSS is also part of the cross-government
+                                                 Analysis Function, which brings together
+a. The UKSA: This is an independent body         seven diﬀerent professions including
+at arm’s length from government with the         economists and actuaries together to
+statutory objective of promoting and             deliver analysis across government.
+safeguarding the production and
+
+
+
+
+UKSA Review                                                                                     19
+     Figure 1: Overview of the UK statistical system.
+
+
+
+
+20                                                      UKSA Review
+The production of statistics began to be        of the organisation and its membership.
+centralised in the UK during World War II at    The work of the Authority is further defined
+the behest of Winston Churchill. In 1941        in secondary legislation created under the
+the Central Statistical Oﬃce was                Act and other legislation including the
+established in the Cabinet Oﬃce, the UK         Census Act 1920. Section 7(1) of the Act
+government’s central coordinating               states that the Authority has the objective
+department, in order to improve                 of promoting and safeguarding the
+harmonisation and standardisation of the        production and publication of oﬃcial
+collection and production of some oﬃcial        statistics that ‘serve the public good’. The
+statistics which hitherto had been entirely     public good includes informing the public
+decentralised with individual departments       about social and economic matters;
+housing their own statistics production         assisting in the development and
+facilities.                                     evaluation of public policy; regulating
+                                                quality and publicly challenging the misuse
+In the eighty years since how the UK            of statistics.
+collects and produces its statistics has
+continued to evolve and integrate across        The importance of statistics in today’s
+the system, with each wave of reform            society cannot be understated and the
+seeking to improve the eﬃciency and             UKSA plays a key role across the Statistical
+quality of the system. Most significantly, in   System. It fulfils its statutory
+1996 the ONS was established, merging           responsibilities predominantly, – though
+the Central Statistical Oﬃce with the Oﬃce      not solely, – through the work of the ONS,
+for Population and Census Surveys (which        which informs decision makers across
+operated in England and Wales only) and         society and helps citizens better
+created for the first time a large, central     understand the nation, and the OSR which
+statistics body.                                regulates the quality of statistics and helps
+                                                increase their value, coherence and
+The next major reform took place in 2007        accessibility.
+with the creation of the UKSA through the
+Statistics and Registration Service Act 2007
+(‘the Act’). This created an independent,
+non-ministerial, statutory body, which
+reports directly to the UK Parliament, and,
+recognising the constitutional changes of
+the late 1990s, the Scottish Parliament, the
+Welsh Parliament and the Northern Ireland
+Assembly.
+
+The Act (which refers to UKSA as the
+Statistics Board) establishes the objectives
+
+
+
+
+UKSA Review                                                                                 21
+                                                of statistical production and standards
+Introduction                                    across the UK. It is part of a global
+                                                community of statistics producers, users
+The science of statistics helps us to           and organisations that work together to
+understand the world and our place in it.       set standards, identify user needs and
+From measuring what contributes to our          address common opportunities and
+economic prosperity and the impact of           challenges impacting society.
+global economic shocks that have aﬀected
+the whole of society in recent times, to        Given the importance of learning from
+helping us identify and track changing          other countries as well as ensuring that UK
+patterns of human life and behaviour. The       data has credibility in international and
+power of statistics shapes our                  regional agencies, the Review consulted
+understanding of the world in which we live.    many national statistics oﬃces including
+                                                Australia, Canada, France, Ireland, the
+Strong governance, oversight and methods        Netherlands, New Zealand and Sweden
+to maximise the value of statistics and         who highlighted the opportunities and
+their use is crucial as new technologies,       challenges they are facing. Many of these
+uses and requirements arise. Recent years       resonate in the UK environment. The
+have seen changes in the sources, uses          opportunities centred on the growth of
+and delivery of statistics. For example,        digital data sources, alongside the
+better understanding of consumer                development of technologies to enable the
+spending patterns by using debit and            management and use of large data. Taking
+credit card transactions data, making           advantage of these developments is seen
+Census data more accessible to users            to be essential in the context of falling
+through interactive maps to better              response rates to conventional surveys,
+understand the areas in which they live,        growing demands for more timely
+and capitalising on the power of artificial     statistics, and pressures on public sector
+intelligence and understanding public           budgets, but is not at all straightforward
+sentiment towards this. Eﬀective                when many statistical systems are tied up
+communication of statistics is also critical.   in legacy IT systems, and when there is
+Often produced with levels of uncertainty       often poor public understanding of the
+and a ‘best estimate’ of the subject being      importance of data sharing. All the oﬃcial
+measured, users of statistics need to be        statistical oﬃces are concerned to build
+provided with information not only on the       and retain trust in their outputs which is
+uses but also on the limitations of the data.   threatened by the rise of misinformation.
+
+The statistical system is multifaceted,         In addition to these challenges, there are
+comprising a range of organisations,            unique domestic factors that the UKSA
+governance arrangements and expertise,          must navigate. In particular ensuring data
+which combine to provide an environment         quality across a decentralised system,
+
+
+
+
+22                                                                             UKSA Review
+understanding the impact of devolution
+upon data collection and statistical
+coherence for the UK, and establishing
+fruitful relationships within the
+international statistics landscape following
+the UK’s exit from the European Union and
+Eurostat, the EU statistical agency.
+
+
+
+
+UKSA Review                                    23
+Governance
+This section considers the current
+governance arrangements, including             RECOMMENDATION 1:
+exploring the adequacy of the                  The main recommendation is that every
+independence of the UKSA, determining if       three years the UK Statistics Authority will
+there is any conflict between its production   lead the establishment and delivery of a
+                                               Triennial Statistical Assembly. This
+and regulatory functions while also            Assembly should involve key
+considering the Authority’s approach to        organisations inside and outside
+UK-wide data, board eﬀectiveness and           Government and across the four nations,
+                                               with the remit of determining the UK’s
+diversity. Additionally, the Review explores   needs for statistics through a wide
+whether the UKSA board has a clear             consultative process. This should include
+purpose, processes for the appointment of      the private sector, government
+                                               departments, academia, think tanks and
+Board members, the arrangements for            media representatives. The list of
+financial and risk management and how it       organisations involved should be
+communicates with stakeholders. This also      reviewed ahead of each Assembly to
+                                               ensure it captures a broad range of user
+includes ensuring that it is operating with    and producer views.
+the appropriate degree of separation.
+                                               The UKSA will then respond to this by
+Furthermore, it examines how the UKSA          producing a proposal for the statistical
+works to support policy development            priorities for the next three years, thus
+across government and its wider role with      identifying data gaps and ensuring that
+                                               users can hold the statistical system to
+respect to the whole UK statistics system,     account on the delivery of the programme
+including the UKSA’s role post EU-exit and     of work. It will also enable other
+its relationships with the Devolved            producers of statistics to complement the
+                                               work of the oﬃcial statistical system and
+Administrations.                               factor this work into annual budget
+                                               allocation processes.
+The main conclusion is that it is time for     To respond to the Statistical Assembly and
+the Board to step into a more visible,         to supplement its findings, an annual
+ambitious space. As is the case with many      public lecture from the Chair of the UKSA
+                                               should be delivered to provide an update
+systems which have evolved over decades,       on the work of the statistical system and
+there are ongoing perennial, structural        priorities for the year ahead. This should
+issues that require strategic leadership to    build on the OSR’s annual State of the
+                                               Statistical System report. The lecture
+resolve. The UKSA Board is best placed to      would raise the profile of the Board,
+provide this leadership – both across          further user engagement and establish
+government and with the sizable, active        the UKSA’s leadership role in the statistical
+                                               space.
+user community within the UK and beyond.
+
+
+
+
+24                                                                               UKSA Review
+In addition, recommendations include:
+
+
+  RECOMMENDATION 2:                                RECOMMENDATION 5:
+  The Review recommends that the                   The UKSA should build on existing work
+  expertise of the senior staﬀ of the ONS          and lead discussions between the four
+  would be greatly enhanced by the                 nations and strengthen the Concordat of
+  appointment of a Director General for            Statistics to encourage more UK wide data
+  Methodology who would be a focal point           by creating common standards and
+  for the improvement and communication            improving harmonisation where
+  of data quality, and who would foster            appropriate and mutually agreed. HM
+  engagement with senior methodologists            Treasury should ensure that funding is
+  in other national statistical oﬃces and in       available to support the harmonisation of
+  academia.                                        key data.
+
+
+
+  RECOMMENDATION 3:                              Triennial Statistical Assembly
+  The Government should amend the                The UKSA’s unique statutory responsibility
+  statistical legislation so that the Act        to promote and safeguard the protection
+  reflects current practice, taking the
+  opportunity to make clearer the practical      and publication of oﬃcial statistics that
+  operation of the UKSA. For example, that       serve the public good is increasingly
+  the OSR reports separately to UKSA, not        valuable in today’s society which has a
+  via the National Statistician, and that the
+  Director General of the OSR is an              greater reliance on data. Many users, both
+  Accounting Oﬃcer and is expected to            inside and outside of government, feel that
+  report separately to PACAC.                    there is too little transparency in the way
+                                                 the statistical agenda is set, and are
+                                                 unclear how they might get their needs to
+  RECOMMENDATION 4:                              be recognised. Further, the consultations
+  The inconsistent application of Pre-           which do take place are sometimes
+  Release Access to oﬃcial statistics across     perceived to be somewhat tokenistic and
+  the UK statistical system has the potential
+  to undermine trust. The Cabinet Oﬃce
+                                                 not open to new suggestions and ideas
+  and devolved legislatures should amend         from the user community. The UKSA
+  the relevant secondary legislation for each    should take a more prominent role in
+  nation at the earliest opportunity to follow
+  the approach to Pre-Release Access taken
+                                                 identifying data needs and using this to set
+  by the ONS in line with the Code of            the programme for UK statistical priorities
+  Practice for Statistics.                       thus demonstrating its interests in
+                                                 ensuring that the UK has the data needed
+                                                 for sound decision making across society.
+
+                                                 At the same time UKSA should feel
+
+
+
+
+UKSA Review                                                                                    25
+empowered to make statements when               ensure that it is empowered to raise
+they feel that the statistical agenda is not    concerns about stopping data collection
+appropriately taking account of the needs       for products it does not fund at the highest
+of society. This is particularly the case       levels of government. This is in compliance
+when important data collection is stopped       with the first of the UN Fundamental
+or constrained for financial reasons.           Principles of Oﬃcial Statistics, namely:
+                                                “oﬃcial statistics that meet the test of
+This issue is illustrated by a recent example   practical utility are to be compiled and
+from March 2023: the Coronavirus                made available on an impartial basis by
+Infection Survey, established in 2020 and       oﬃcial statistical agencies to honour
+reporting estimates of Covid-19 prevalence      citizens’ entitlement to public information” .
+across the UK, was stopped after the UK
+Health Security Agency removed funding.         The Statistics Assembly should be carried
+Whilst the survey has now been replaced         out in consultation with other
+with a smaller alternative, this decision to    organisations - such as the UK Research
+remove a key health surveillance tool was       and Innovation (UKRI), the Chambers of
+met with concern by many, including those       Commerce, OBR, the Royal Statistical
+providing evidence at the ongoing               Society (RSS), the Federation of Small
+independent UK Covid-19 Inquiry.                Businesses and the Academy for the Social
+Professor Sir John Edmunds of the London        Sciences - and should engage widely with
+School of Hygiene and Tropical Medicine         statistics users and producers to
+was recently quoted as saying “our              understand their views regarding the
+surveillance is no better than it was in the    priorities and data needs for the UK over
+beginning of 2020. During the pandemic          the forthcoming period. This should
+we set up an amazing surveillance system        include the UK Government and
+for tracking the disease and the virus          Parliament, the Devolved Administrations
+variants that were causing it. Then in 2022     and Parliaments/Assembly, academia,
+as the pandemic was ending the shutters         private sector statistics producers and
+came down and that stopped. Everything          users, wider statistics users (including local
+has gone back to where it was before            government, businesses, media and civil
+2020”.                                          society) and international stakeholders.
+
+The UKSA Board has the legitimacy,              The consultation should conclude in a
+credibility and expertise to oﬀer proactive     public event and accompanying report
+leadership to resolve challenges and corral     where the Chair of the Statistics Authority
+support to ensure that the UK has the data      can set out the findings of the consultation
+it needs to understand and address the          and react with a plan for the statistical
+issues of the day, even when funded             programme. This will enable other
+elsewhere in government. As such, the           organisations to plan complementary
+UKSA should use this to its advantage and       work, thus reducing data duplication and
+
+
+
+
+26                                                                               UKSA Review
+increasing the coherence of the various          national statistics oﬃces.
+outputs. The Statistics Assembly output will
+be able to inform annual budgetary
+                                                 UKSA Board
+planning and departmental spending bids.
+                                                 The UKSA Board is the overarching body to
+The Assembly would also encourage
+                                                 which both ONS and OSR are directly
+departments with policy responsibility for
+                                                 accountable, and the GSS is nominally
+specific data to respond to the proposals
+                                                 accountable through the National
+relevant to them.
+                                                 Statistician. The Board is unitary, made up
+                                                 of a Non-Executive Chair and a minimum
+The Review heard feedback from a range of
+                                                 of five Non-Executive members, plus the
+stakeholders that the current UKSA
+                                                 National Statistician and Permanent
+structure is not always clear to
+                                                 Secretary of the ONS and the Director
+stakeholders, in particular there is a sense
+                                                 General for Regulation (who leads the OSR)
+of limited separation between ONS and
+                                                 and one of the three Deputy National
+OSR, which has the potential to damage
+                                                 Statisticians, who serve on rotation.
+trust in oﬃcial statistics. The suggested
+                                                 Currently there are eight Non Executives
+process and event would have the
+                                                 on the Board including the Chair, Sir
+additional benefit of providing an
+                                                 Robert Chote, who was appointed for a five
+opportunity to set out and explain the
+                                                 year term in 2022.
+statistical system in a way which will benefit
+users and the broader public.
+                                                 The Act states that Board members are
+                                                 appointed by the Minister for Cabinet
+It is critical that the statistical programme
+                                                 Oﬃce, in consultation with the Chair of the
+achieves an appropriate balance between
+                                                 UKSA Board, Scottish and Welsh Ministers
+the continuation of important time series
+                                                 and the Department for Finance and
+and responsiveness to emerging issues.
+                                                 Personnel for Northern Ireland. All
+Thus the Assembly should be cognizant of
+                                                 appointments are regulated by the
+the need for continuity - over time, an
+                                                 Commissioner for Public Appointments,
+Assembly will adjust and update the
+                                                 who has spoken with regret about
+previous Assembly’s proposals rather than
+                                                 frequent delays in the appointments
+beginning from scratch. Similarly, users
+                                                 process across government.
+must resist using it as a way to make totally
+unrealistic requests for data. It needs to be
+                                                 Current Board members have a wide range
+conducted in a constructive way respectful
+                                                 of relevant skills and expertise and,
+of the impact of multiple demands on the
+                                                 crucially for the integrity of the body, are
+system. The Assembly could also be seen
+                                                 politically independent. Recommendation
+as an international facing opportunity for
+                                                 10 supports the appointment of a NED
+the UKSA to play a part in the broader
+                                                 with communications experience at the
+international conversation exploring
+                                                 next opportunity. The new appointments
+common themes and challenges facing
+                                                 to the Board expected in 2024 should
+
+
+
+
+UKSA Review                                                                                27
+further bolster the operational and political   the encouragement they received to
+independence of the UKSA. The length of         engage with specific teams across the
+appointments should also be extended            organisation to better understand the
+beyond three years to enable appointees         work and priorities.
+to build their understanding of the
+complex statistical system and to have          There is concern that the frequency of
+greater impact.                                 Board meetings puts pressure on the
+                                                Executive team and means that the papers
+The Board meets 11 times a year. As per         they receive can feel like slightly amended
+good governance practice, a Board               management papers and, as a result of a
+Eﬀectiveness Evaluation is undertaken           discussion of some topics too frequently,
+internally each year. The 2022 internal         they are not engaging at an appropriately
+evaluation concluded that the Board is          strategic level. It was also suggested that
+working well, but highlighted that:             time freed up by less frequent meetings
+                                                might enable the Non Executive Board
+•    The frequency of Board meetings may        members to help the statistical system in
+     need to be reconsidered;                   more focussed ways.
+•    Board papers are good but could more
+     clearly highlight the issues as well as    The peripatetic nature of Board meetings
+     the successes; and                         was also seen as positive, particularly when
+•    Papers should be clearer on what is        they are held in Scotland, Wales and
+     worrying the Executive and what is         Northern Ireland which provides an
+     required from the Board as a source of     opportunity for the Board to engage
+     support.                                   substantively with the Devolved
+                                                Administrations in person. However, it was
+The Review met with each of the members         clear that more can be done to exploit
+of the UKSA Board and the Board                 these opportunities, for example, guest
+Secretary, as well as observing meetings of     attendees from across the GSS and
+the full Board and the Regulation               Devolved Administrations should feel
+Committee, which acts independently as          empowered to contribute to discussion
+the OSR’s ‘board’. Consistent with the          beyond the items they are specifically
+feedback in the Board Eﬀectiveness              presenting in order to provide reflections
+Evaluation, members spoke positively            and expertise.
+about their experience of working on the
+Board, the management information               In this respect, there was a general
+(including Key Performance Indicators) that     recognition among members that their
+were provided and the professional,             focus on some of the more persistent
+transparent way in which it operates. Non       features, challenges and risks of the
+Executives also welcomed the induction          statistical system - such as improving data
+process when they joined the Board and          cohesion, the barriers to data sharing
+
+
+
+
+28                                                                              UKSA Review
+across government or the international         programme which involved deep dives into
+strategy post EU exit - could be stronger,     risks in diﬀerent areas of the UKSA. The
+and that engagement in some areas, for         Review encourages the Board to keep this
+example with the Devolved                      under review.
+Administrations, could be seen as
+‘tokenistic’.                                  When discussing UKSA’s governance with
+                                               external stakeholders, concerns were
+There was also a recognition amongst           identified which can be categorised as
+some members that the way in which             follows:
+issues and papers are presented to the
+Board do not represent issues in the most      a. The relationship between ONS and
+frank manner or seek steers and advice         OSR. There is a perception amongst some
+from members. This can have the eﬀect of       of ‘cosiness’ between the UKSA’s
+masking the true extent of persistent          production arm the ONS and regulatory
+challenges and risks facing the                arm, the OSR;
+organisation and the statistical system as a
+                                               b. The role and remit of the National
+whole. The Review is reassured to note
+                                               Statistician and the talent pipeline to
+that those submitting Board papers are
+                                               ensure continued good leadership for the
+now required to ask the Board specific
+                                               future;
+questions to gather advice and insight and
+highlight areas of concern, and feels that     c. How the UKSA leads on statistical
+this approach should continue in order to      matters across the whole of the UK, in its
+bring a greater level of constructive          engagement with Devolved
+challenge into the UKSA meetings.              Administrations;
+
+                                               d. The ambiguity of the UKSA relationship
+The Review also examined the UKSA’s
+                                               with, or responsibilities for, the wider
+arrangements for financial and risk
+                                               statistical profession and system across
+management. The UKSA Board has three
+                                               government (the GSS); and
+sub committees: Remuneration;
+Regulation; and Audit and Risk. The Audit      e. Whether the UKSA Board has a clear
+and Risk Committee provides scrutiny and       international vision and strategy post EU-
+advice to the Board and National               exit.
+Statistician in their risk management
+responsibilities and membership includes       To these themes a sixth has been added,
+four Non-Executive members and two             which is the visibility of the Chair and the
+independent members. The Review heard          UKSA Board across government and with
+evidence of an improved approach to risk       stakeholders nationally and internationally.
+management following changes at Board
+level, which led to a change from an annual    The UKSA’s current strategy for the GSS -
+review of risks by the Board to a rolling      Statistics for the Public Good (2020 - 2025)
+
+
+
+
+UKSA Review                                                                                 29
+- is guided by four principles: Radical,       (Recommendation 2). Some of the most
+Ambitious, Inclusive and Sustainable. To       trusted statistical oﬃces worldwide have
+fully tackle the challenges and embrace the    very senior methodologists (often Deputy
+opportunities it faces across the GSS, the     National Statisticians). This person could
+UKSA must draw on these principles             also assist the organisation in the better
+eﬀectively. It must be Radical in the way it   communication of quality in outputs.
+delivers new data insights, Ambitious in the
+way it collaborates with partners, Inclusive
+                                               The relationship between ONS
+in the way it describes society and
+                                               and OSR
+Sustainable in the way it uses resources
+                                               The UKSA Board oversees both a
+and infrastructure. The Review explores
+                                               production arm, the ONS led by the
+the work of the UKSA mindful of these
+                                               National Statistician, and the regulatory
+principles and the importance of quality
+                                               arm, the OSR led by the Director General
+oﬃcial statistics to enable eﬀective
+                                               for Regulation. The latter has responsibility
+decision making across society.
+                                               for setting the Code of Practice for
+                                               Statistics (the Code), assessing compliance
+ONS Executive Committee                        with the Code (including awarding National
+Reporting to the UKSA Board within the         Statistics designation to oﬃcial statistics
+ONS is the ONS executive team led by the       that meet the criteria) and reporting
+National Statistician. The executive meets     concerns regarding oﬃcial statistics for
+regularly through two core executive           example, relating to quality. The Statutory
+committees, the National Statistics            Code of Practice provides guidance to
+Executive Group (NSEG) which includes          ensure statistical best practice, centred
+cross-GSS representation and the               around the principles of trustworthiness,
+Executive Committee. The Executive             quality and value.
+Committee is responsible for ONS
+business delivery. To be fully eﬀective        The existence of a regulatory oﬃce that
+Committee members must avoid siloed            upholds the principles of the Code and can
+working and work collaboratively to meet       report concerns about the quality and use
+the collective goals of the ONS.               of oﬃcial statistics is unique to the United
+                                               Kingdom’s decentralised statistical system.
+The Review recommends that the expertise       Representatives from international
+of the senior staﬀ of the ONS would be         statistics oﬃces observed with admiration
+greatly enhanced by the appointment of a       the value of having such an oﬃce.
+Director General for Methodology who           Speaking at an event in September 2023,
+would be a focal point for the                 Walter Radermacher, former Director
+improvement and communication of data          General of Eurostat and Chief Statistician
+quality, and who would foster engagement       of the European Union, commented that
+with senior methodologists in other            this is a strength of the UK statistical system.
+national statistical oﬃces and in academia
+
+
+
+30                                                                                UKSA Review
+The co-existence of both a statistics                Terms of Reference were amended so
+producer (ONS) and regulator (OSR) within            that the Regulation Committee
+the UKSA structure was viewed very                   ‘recommend the budget of the OSR to
+diﬀerently by those who engaged with the             the Authority Board for approval and
+Review. Those working closely within the             monitor progress against the OSR work
+structure felt that it worked eﬀectively,            programme and business plan’.
+though acknowledged it did look ‘strange         •   The Director General for Regulation was
+on paper’. Those less close to the structure         confirmed as an Additional
+observed that it could undermine                     Accounting Oﬃcer within responsibility
+accountability expressing concern about an           for OSR in 2020. This carries with it
+apparent ‘cosiness’ between the two functions.       the responsibility for ensuring that
+                                                     resources approved by the UKSA Board
+This debate is not new, indeed since the             for the OSR are used for the purposes
+creation of the UKSA in 2008, the pros and           intended and means that the National
+cons of such a structure have been well              Statistician does not control the
+explored. Including in the Bean Review and           regulatory arm’s budget.
+the PACAC report on the Governance of            •   It should also be noted that the
+oﬃcial statistics in 2019.                           Director General for Regulation reports
+                                                     to the Chair of the Authority and not
+Over time steps have been taken by the               the National Statistician.
+UKSA to clarify and further formalise the
+separation and distinction between the           These steps have helped to build a clearer
+regulatory and production functions. For         separation between production and
+example;                                         regulation functions that on balance the
+                                                 Review considers satisfactory. The Chair of
+•   The OSR was formally launched in             PACAC, William Wragg MP observed in
+    November 2016 to establish a distinct        correspondence with the Review that ‘It is
+    brand for the regulatory function as         the view of the Committee that the steps
+    recommended by the Bean Review.              taken by the Authority to more visibly
+•   A separate website and social media          separate its production and regulatory
+    accounts for the OSR exist, distinct from    functions in the period since [the Report
+    the ONS and UKSA websites.                   by the Committee’s predecessor in 2019]
+•   The OSR manages its own consultations        have been helpful and suﬃcient to address
+    and publishes its own vision, annual         previous concerns’.
+    report and business plan focused on
+    regulatory priorities.                       The UKSA should continue to actively seek
+•   The UKSA Board agreed in 2019 to             to clarify the organisational structure in its
+    change the Terms of Reference for the        communications to avoid misunderstanding
+    Regulation Committee so that it has a        or confusion regarding the work and
+    role in allocating the OSR’s budget. The     relationship of the ONS and OSR which can
+
+
+
+
+UKSA Review                                                                                  31
+ultimately damage trust in oﬃcial statistics.   Having reviewed the organisation
+It was suggested that one positive step         thoroughly, this Review is satisfied that
+would be to introduce OSR email                 there is suﬃcient operational
+addresses. Currently both UKSA and OSR          independence between the ONS and OSR.
+colleagues share a ‘@statistics.gov.uk’ email   The Review could find no tangible evidence
+domain making it unclear as to who works        to support assertions that the two
+in which arm of the organisation in email       organisations are too cosy or that a
+communications.                                 fundamental, unmanageable conflict of
+                                                interest exists between the two that
+The Review also observed a meeting of the       undermines the integrity or quality of the
+Regulation Committee, who in practice act       statistics produced by ONS, though it is
+as the OSR’s board. The agenda included         important to pay attention to the
+consideration of sensitive topics including     perception of independent scrutiny.
+the ONS’s handling of the sex and gender
+identity question in the 2021 Census. The       Greater assurance could be provided to
+discussion and challenge in the Committee       concerned users about the value of the
+indicated a healthy level of scrutiny and       OSR and the robust relationship it has with
+constructive debate that members of the         ONS. For ONS, this should be by way of an
+Committee noted is a consistent feature of      annual update to the UKSA Board (which
+meetings.                                       should be publicly available) setting out
+                                                where and how they have addressed the
+The concerns of those who consider the          OSR’s recommendations that year, and
+relationship between the two parts of the       broader changes that have been made
+organisation to be too close or unclear are     within ONS as a result of OSR
+understandable given the unique                 interventions. For OSR they should
+organisational structure. Others also raised    continue to implement the
+questions as to whether the balance of the      recommendations of the Sturgis Report
+UKSA Board examining ONS issues is              (2023), particularly on monitoring and
+equivalent to that of the Regulation            reporting on recommendations made,
+Committee examining regulatory matters.         including the recommendations relating to
+The existence of a small number of              the ONS.
+misunderstandings by users also appear to
+perpetuate, such as that the Director           Whilst the UKSA is operating in compliance
+General for Regulation is line managed by       with the existing legislation the current
+the National Statistician (he is not) or that   descriptions of the governance
+the National Statistician controls the          arrangements in the act contribute to
+budget of the OSR (he does not). Nor does       misconceptions and so the act should be
+the National Statistician attend Regulation     updated at the earliest opportunity. The
+Committee meetings.                             language regarding governance in the Act
+                                                should be reviewed to ensure clarity on
+
+
+
+
+32                                                                             UKSA Review
+how the system operates in practice             standards.
+(Recommendation 3).
+                                                The Concordat is supplemented by the
+                                                Inter Administration Committee (IAC) which
+Devolved Administrations
+                                                meets quarterly. It is chaired by the
+The UKSA has responsibility for the
+                                                National Statistician and membership
+statistical system, including its regulation,
+                                                includes the Chief Statisticians of the
+for the whole of the UK and thus has
+                                                Devolved Administrations and the Registrar
+significant interaction with producers and
+                                                General for Scotland amongst others. Its
+users in the Devolved Administrations.
+                                                role involves considering statistical matters
+                                                across the UK, promoting approaches to
+Devolution has given Scotland, Wales and
+                                                the production of coherent, harmonised
+Northern Ireland the authority to collect
+                                                data and considering UK government
+and publish data in devolved policy areas,
+                                                statistics needed for devolved purposes
+such as health and education. In reserved
+                                                and devolved statistics needed for UK
+matters, such as the economy or work and
+                                                purposes.
+pensions, data collection remains under
+UK government control and these statistics
+                                                The benefit of such a system is clear:
+are produced by UK Ministerial
+                                                Devolved Administrations have the ability
+departments or the ONS. Consequently,
+                                                to collect locally relevant data to better
+depending on the statistic, the level of
+                                                inform policy making and ensure
+geography that ONS is delivering varies,
+                                                accountability. This underscores the
+from a UK wide level (e.g. economic
+                                                purpose of devolution, and such statistics
+statistics like GDP); a Great Britain level
+                                                are a vital tool for Devolved
+(e.g. Opinions and Lifestyle Survey); an
+                                                Administrations to make eﬀective
+England and Wales level (e.g. the Census)
+                                                decisions.
+to an England only level (e.g. health
+statistics).
+                                                Nevertheless, stakeholders agree that the
+                                                current system is complex and time
+The working relationship between the four
+                                                consuming, with multiple points of friction.
+nations is underpinned by a Concordat
+                                                Despite good working relationships
+which sets out the agreed framework for
+                                                between individuals (which all sides were
+co-operation between the UK Government
+                                                keen to stress are in place) the structural
+(including UKSA and ONS) and Devolved
+                                                challenges within the system do have a
+Administrations in relation to the
+                                                major impact on output.
+production of statistics - for and within the
+UK - and statistical standards. Last signed
+                                                These challenges are multi-faceted. The UK
+by all parties in October 2021, its focus is
+                                                Government's chief concern is the lack of
+on data coherence; international standards
+                                                comparable data on devolved matters:
+and obligation; data sharing; consultation
+                                                where the data is collected as a by-product
+and wider collaboration and professional
+
+
+
+
+UKSA Review                                                                                  33
+of administration, diﬀerences in policies,    for very exceptional circumstances (for
+definitions, timing and other aspects of      example, during the Covid-19 pandemic ).
+methodologies can obstruct valid              This is increasingly recognised as an
+comparisons, potentially obscuring trends     international standard of the integrity of
+and disparities. This is most obvious in      oﬃcial statistics. However for statistics
+health, where diﬀerent approaches mean it     produced by other government
+is not possible to compare the                departments and the Devolved
+performance of the health systems of          Administrations Pre-Release Access
+Scotland, England and Wales, thus             remains common practice and varies in
+reducing some of the value of the data        implementation: for example, in Scotland
+which are collected. Comparable data are      access is provided to Scottish Ministers up
+highly valuable and can be delivered          to 5 days before publication.
+through bespoke surveys, though these
+are expensive to establish.                   d. Commissions of data from ONS (or
+                                              other UK departments) to Devolved
+The additional concerns from UK Ministers     Administrations are not always fulfilled
+and government are:                           because the statistics teams in Scotland,
+                                              Wales and Northern Ireland have to
+a. Current legislation grants Devolved        prioritise their work given their resources.
+Administration Ministers greater rights       This can lead to gaps in data. The Review
+over DA statistics than UK Ministers over     was concerned to learn that this has
+British (or English) statistics due to the    resulted in examples of UK-wide
+provisions in the legislation requiring ONS   forecasting being done using only English
+to seek approval from DA Ministers before     data because data from the Devolved
+they produce or publish statistics relating   Administrations has not been received.
+to devolved matters. No such provision        This assumes that everyone in the UK has
+exists regarding UK Ministers on reserved     the same characteristics and
+and/or English, statistics;                   circumstances as in England - which is
+                                              clearly the opposite of what was intended
+b. The Chief Statisticians of Scotland and    when devolution was introduced.
+Wales do not work out of arm’s length
+bodies, but rather out of Ministerial         From the perspective of statisticians
+departments with potential ramifications      working in the Devolved Administrations
+for independence of statistics. This diﬀers   their plea was that there needs to be an
+to the UK-wide (and English) setup where      understanding of the significant resource
+the National Statistician works in an         disparities across the UK. The statistics
+independent arm’s length body;                teams in the various parts of the Scottish,
+                                              Welsh and Northern Irish governments are
+c. Since 2017 the ONS no longer provides      very small compared to the ONS. They
+Pre-Release Access to its statistics except   expressed concern that there is insuﬃcient
+
+
+
+
+34                                                                             UKSA Review
+appreciation that there may be diﬀerent         There was a generalised assumption
+policy demands and diﬀerent user                amongst colleagues in the Devolved
+communities in the four nations.                Administrations that any move towards
+                                                ‘data comparability’ essentially meant that
+It is clear that a change in approach is        Scotland, Wales and Northern Ireland
+required to ensure that the statistical         would need to adopt what England does.
+system is eﬀective across all four              That approach, and mentality, goes against
+administrations of the UK. The UKSA should      the spirit of devolution and will undermine
+consider how it can harness the ability of      or delay progress. The politicisation of data
+the leadership of statistics in the Devolved    through, for example, league tables should
+Administrations to input into strategic, as     also be resisted.
+well as technical, issues and how it can help
+to strengthen the UK wide strategy. The         The UKSA should lead discussions
+Review learnt from those working in the         between the four nations and, ideally, set
+Devolved Administrations that formal            out reporting requirements for each
+engagement on UK data is currently felt to      nation, akin to how Eurostat operates
+be led at an operational, ONS level, rather     within the EU. At the very least the
+than a strategic, UKSA level.                   Concordat should be strengthened to
+                                                enable better UK-wide data, establishing
+Additionally, insuﬃcient advantage is being     common standards and improving
+taken of positive developments in one part      harmonisation where possible. The UKSA
+of the UK. Examples provided included the       should ensure that the proposed Triennial
+Scottish National Performance Framework         Statistical Assembly takes account of the
+, which was launched in 2007 to measure         needs of diﬀerent parts of the UK, and that
+wellbeing outcomes agreed with the              there are constructive discussions about
+Scottish Parliament, which is a good            the data which might be harmonised.
+example of democratising statistics from
+which other nations in the UK could learn.      These discussions should also review the
+As ONS seeks to develop better methods          funding arrangements in place for statistics
+of data sharing for research purposes, the      across the UK. While it is beyond the remit
+successful SAIL Databank in Wales should        of this Review to comment on devolved
+be seen as an exemplary model. The              arrangements, a more holistic approach to
+Northern Ireland Statistics and Research        funding seems warranted. Ultimately, if
+Agency’s recent statistical prioritisation      Devolved Administrations cannot provide
+exercise is also a leading example of how       the data required for UK-wide analysis to
+to eﬀectively communicate and consult           be made, this impacts UK policy makers. It
+with users ahead of making changes to           is in everyone’s interest that a better end-
+outputs .                                       to-end funding approach be established by
+A solution that is acceptable to all parties    HM Treasury at the next Spending Review
+must be found on data comparability.            to meet UK wide, as well as Devolved
+
+
+
+
+UKSA Review                                                                                35
+Administrations’ needs.
+
+Finally, the Cabinet Oﬃce and devolved
+legislatures should amend the relevant
+secondary legislation relating to Pre-
+Release Access to Oﬃcial Statistics for
+each nation at the earliest opportunity to
+follow the approach to Pre-Release Access
+taken by the ONS in line with the Code of
+Practice for Statistics (Recommendation 4).
+
+
+
+
+36                                            UKSA Review
+Efﬁcacy                                             RECOMMENDATION 8:
+                                                    On the National Statistician role, Cabinet
+This section discusses the theme of                 Oﬃce working with the UKSA Board
+eﬃcacy and focuses on the extent to which           should:
+the UKSA is able to produce statistics of           Commission a review of the role of the
+relevance both to policy and changing user          National Statistician well ahead of the
+needs. Additionally, this Review covers how         next recruitment campaign, examining
+                                                    the many component parts of the
+well the statistical system takes advantage         National Statistician role in order to
+of developments in the technology and the           decide whether to propose changes to the
+science of statistics. The question is raised       role and what this may look like. This
+                                                    should also identify where changes to the
+as to whether the UKSA and its constituent          Act may be required to facilitate the
+parts have clear remits and mandates, with          delegation or sharing of the National
+appropriate delivery models and                     Statistician’s responsibilities; and
+measurable performance indicators.                  Examine the talent pipeline and talent
+                                                    development structures it has in place
+                                                    across the GSS to ensure that those with
+In summary, the recommendations are:                potential to be future applicants for the
+                                                    National Statistician post and other senior
+                                                    roles in the statistical system are
+   RECOMMENDATION 6:                                identified and nurtured.
+  The centre of government, led by Cabinet
+  Oﬃce, HM Treasury and No. 10 must
+  actively work to resolve the systemic,
+  often cultural, barriers to data sharing
+  between departments. All government               RECOMMENDATION 9:
+  departments, particularly those who own
+  significant amounts of data, must                 On the National Statistician role, Cabinet
+  prioritise data sharing for statistics and        Oﬃce working with the UKSA Board
+  research purposes and, support the                should:
+  development of programmes such as the
+  Integrated Data Service, to enable greater        A suite of actions relating to
+  sharing of data across government for             communications should be adopted,
+  statistical and research purposes.                including:
+                                                    Urgently improving the website so that it
+                                                    meets user requirements more
+                                                    eﬀectively;
+   RECOMMENDATION 7:
+                                                    Ensuring that there is a better
+  The IDS is critical in facilitating the greater   understanding of the levels of uncertainty
+  use of administrative data and bringing           around specific oﬃcial statistics,
+  greater eﬃciencies to statistical analysis        particularly economic, to reduce public
+  and decision making across government             (and government) surprise to revisions;
+  and academia. The Review therefore                and
+  recommends that the ONS takes action to
+  ensure that the purpose, scope and                Building partnerships with organisations
+  requirements of the IDS are clearly               that foster relevant communication
+  communicated and that the needs and               expertise to improve engagement with
+  concerns of departmental data owners              the wider needs of users.
+  are suﬃciently understood.
+
+
+
+UKSA Review                                                                                       37
+     RECOMMENDATION 10:                                RECOMMENDATION 14:
+     The Authority Board should look to                The UKSA should engage with the Cabinet
+     appoint a Non-Executive Director with             Oﬃce to explore the consequences of
+     relevant communications experience to             mandatory completion of the Labour
+     advise and support the UKSA.                      Force Survey.
+
+
+
+
+     RECOMMENDATION 11:
+                                                     Data sharing across government
+     The Advisory Groups working with the
+     National Statistician should become more        All national statistical oﬃces in OECD
+     formal: recruitment should be open and          countries are increasingly using, and
+     clearly advertised for applications. The        realising the benefits of, administrative
+     style, design and attendance at the
+     meetings should also be reviewed to             data supplemented by surveys in the
+     ensure that they facilitate frank and           production of their key outputs. There are
+     constructive sharing of views and               multiple reasons for this: it is more cost
+     feedback.
+                                                     eﬀective; it reduces response burden,
+                                                     especially if the government already holds
+                                                     these data; widespread diﬃculties of
+     RECOMMENDATION 12:                              maintaining survey response rates;
+     To demonstrate the commitment to user           technological advances including the ease
+     engagement and remind producers of its          of accessing data remotely and data
+     importance, the reference to ‘consult
+                                                     merging developments; and the increasing
+     users before making changes that aﬀect
+     statistics or publications’ in the UKSA Code    demands for more timely data. There is
+     of Practice should be reinstated so that        also recognition that most diﬃcult
+     users are consulted before producers
+                                                     problems are multidimensional and need
+     make substantial changes to statistical
+     data collection or outputs.                     to be addressed by linking data across
+                                                     sectoral domains, though this is
+                                                     challenging. Some countries are further
+     RECOMMENDATION 13:                              advanced than the UK in this respect - in
+                                                     particular those where there are national
+     Internationally, the UKSA should:
+                                                     registers or identity numbers and where
+     In consultation with His Majesty’s              the public acceptability of the use of
+     Government, prioritise the establishment
+                                                     administrative data has been achieved by a
+     and signing of a Memorandum of
+     Understanding with Eurostat in line with        focus on the value of data use.
+     the option provided in the Trade and
+     Cooperation Agreement; and
+                                                     To fully realise the potential of the data
+     Update its international strategy, Statistics   held by government, an eﬀective system of
+     for the Global Good, to provide more
+     detail on how it will engage and lead
+                                                     responsible data sharing is critically
+     within key global organisations, including      important. This must be led at the highest
+     the OECD and IMF.                               levels within government. Evidence
+
+
+
+
+38                                                                                   UKSA Review
+received by the Review highlighted              on data sharing for statistical purposes
+repeatedly that a significant challenge to      was highlighted by Professor Sir Ian
+the UKSA’s eﬃcacy is caused by the              Diamond when he appeared before the
+barriers to data sharing between                Independent UK Covid-19 Inquiry in
+government departments - this is most           October 2023.
+clearly seen in relation to the Integrated
+Data Service (IDS) programme which is           Whilst the Central Digital and Data Oﬃce in
+essential to the development of better          the Cabinet Oﬃce is responsible for data
+statistical systems in future. The costs of     policy, standards and strategy, it is
+not addressing these challenges will            individual departments who are
+substantially outweigh the costs of             responsible for their own data.
+resolving the issues now.                       Departments can inadvertently see sharing
+                                                data as a risk (often with little or no benefit
+Many people consulted by the Review             to the individual department), this
+highlighted the detrimental impact that         therefore incentivises departments to
+these barriers have in undermining the          withhold data as a way of minimising risk
+ability of those working on data to deliver     for that department. Across government,
+high quality statistics or research in a        clear incentives to share data (when
+timely manner. The Digital Economy Act          appropriate) must be established, and
+2017 was introduced, in part, to facilitate     action taken when data is erroneously
+better data sharing (though the research        withheld. Amongst senior leadership - both
+section notably excluded health data), in       at Ministerial and Civil Service levels - there
+particular Chapter 7 of Part 5 which            needs to be greater discussion and
+amended the Authority’s 2007 Act to give        understanding of the significant costs of
+ONS greater access to data held within the      not sharing data across government, both
+public and private sectors to support the       to build a better understanding of the
+production of oﬃcial statistics and             circumstances of the population and for
+statistical research. However, there is         the more eﬃcient delivery of government
+widespread disappointment that this has         services.
+not resulted in the much needed step
+change of the quantity and frequency of
+data being shared.
+
+The general consensus from those that the
+Review heard from across the statistical
+system is that the challenge is more to do
+with culture than technical constraints.
+Though often cited as an excuse for not
+sharing, the legislative framework is in fact
+enabling. The challenging impact this has
+
+
+
+
+UKSA Review                                                                                  39
+In summary, the Review identified the            It is not possible for the UKSA to resolve
+following issues as barriers to eﬀective and     this issue alone. Indeed the benefits of
+eﬃcient data sharing across government:          data sharing extend beyond statistical
+                                                 work and can support the more eﬃcient
+•    Lack of clarity, or of consistency of       delivery of public services. Thus the
+     interpretation, amongst departments as      responsibility must lie with the Cabinet
+     to what data sharing legislation permits,   Oﬃce to bring departments together to
+     and whether their responsibility to         remove the barriers to data sharing, to
+     protect privacy would be violated;          hold departments accountable when they
+•    Fragmented and technically                  are not sharing data as required by law,
+     incompatible systems;                       and to ensure that attention is given to the
+•    A lack of understanding as to the           benefits of responsible, cross-government
+     benefits or incentives for departments      data sharing. In so far as there are financial
+     to share their data, with concerns          constraints the involvement of HM
+     amongst staﬀ in departments that they       Treasury at senior levels will also be
+     are carrying the risks but see little       required.
+     benefit;
+•    Resource constraints, with departments      Thus what is needed is greater ownership
+     reluctant to prioritise preparing data      of this problem at the centre, with a focus
+     for research purposes over their core       on delivery. In particular, the focus must be
+     functions;                                  on producing tangible solutions to address
+•    Cultural and organisational reasons,        the challenges, shifting cultural
+     including a hesitancy to make               expectations and creating better incentives
+     administrative data available externally    to promote sharing and address
+     in case, for example, issues are            reluctance to share data. The centre of
+     identified regarding the quality of the     government, led by Cabinet Oﬃce, HM
+     data.                                       Treasury and No. 10 must actively work to
+                                                 resolve the systemic, often cultural,
+Unfortunately, these barriers to accessible      barriers to data sharing between
+data have existed in some form for many          departments. All government departments,
+years. In his report for the Covid-19 Inquiry,   particularly those who own significant
+Gavin Freeguard noted that over the past         amounts of data, must prioritise data
+three decades there have been multiple           sharing for statistics and research
+reports, reviews or initiatives to tackle        purposes and support the development of
+challenges to data accessibility . As the UK     programmes such as the Integrated Data
+seeks to move away from surveys and rely         Service to enable greater sharing of data
+increasingly on administrative data,             across government for statistical and
+resolving these tensions and blockages to        research purposes. (Recommendation 6).
+data sharing is fundamental and the
+financial savings could be substantial.
+
+
+
+
+40                                                                                UKSA Review
+Innovation and legacy technology                 that projects have not often impacted
+The ONS has a wide ranging and ambitious         suﬃciently on the regular work of oﬃcial
+portfolio of innovation and                      statisticians.
+transformational programmes with the aim
+of leveraging digital data and technology, in    It is not unusual for innovative projects or
+order to improve the production and              schemes to be established outside of an
+utilisation of statistics across the expansive   organisation before being incorporated
+statistical system.                              into the business-as-usual work. For
+                                                 example, in 2016 the Dutch statistics oﬃce
+The ONS’s Data Science Campus was                (CBS) established the Centre for Big Data
+created following a recommendation in the        Statistics outside of its central oﬃce in
+Bean Review to establish a new centre for        order to identify new and existing big data
+the development and application of data-         sources and techniques. For ONS, now is
+science techniques to the production of          the time to integrate the Data Science
+economic statistics. Situated in its own         Campus more closely into the organisation
+distinct space at the Newport oﬃce, the          in order to gain the benefits of greater
+Campus has to date delivered a range of          collaboration. Synergies will no doubt be
+capability building work, individual projects    achieved by bringing data scientists closer
+and automated processes, for example             to oﬃcial statisticians and analysts across
+helping to embed data science techniques         the ONS and GSS. There are several
+such as reproducible analytical pipelines        powerful examples of statistical oﬃces
+(coding best practice) and cloud computing       incorporating research and development
+throughout its statistical divisions across      into their work. To name just one, Statistics
+the GSS. They are currently researching the      Canada has a strong reputation for
+use of AI in statistical production and in       delivering quality work using
+responding to user queries, for example          multidisciplinary teams.
+exploring Large Language Models (LLMs)
+to improve website search functionality via      The Review heard from the leadership of
+a tool called Statschat.                         the Data Science Campus who recognise
+                                                 this need for greater integration and is
+The Review heard significant positive            reassured by the plans they have which are
+feedback concerning the contribution of          centred around three core aims: to
+the Campus during the Covid response, for        improve the quality, timeliness and
+example in developing the Coronavirus            granularity of information available to
+Infection Survey. Staﬀ from the Data             improve insights for users; to support the
+Science Campus also helped establish the         ONS in becoming more eﬃcient; to build
+No. 10 Data Science Unit, 10DS. However,         data and data science capability across the
+the existence of small teams in the              public sector. This work should be
+Campus, separate from potential users            prioritised and supported by the UKSA to
+across the ONS and wider GSS, has meant          ensure delivery of these aims. The Campus

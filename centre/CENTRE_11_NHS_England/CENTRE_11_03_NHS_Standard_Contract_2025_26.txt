@@ -1,0 +1,2713 @@
+Classification: Official
+
+Publication reference: PRN01624
+
+
+
+
+NHS Standard Contract
+2025/26
+Service Conditions (Full Length)
+Version 2, September 2025
+
+In this version 2 of the 2025/26 NHS Standard Contract Service Conditions,
+we have updated the wording in the 31-day cancer wait standard in Annex A
+to align more closely with the National Cancer Waiting Times Monitoring
+Dataset Guidance published at
+https://www.england.nhs.uk/publication/national-cancer-waiting-times-
+monitoring-dataset-guidance/
+We have also added SC3.20, omitted in error from v1.
+
+
+
+
+Prepared by:         NHS Standard Contract team, NHS England
+                     england.contractshelp@nhs.net
+                                 NHS Standard Contract 2025/26
+
+
+
+
+              Some Service Conditions apply only to services within
+              particular service categories, as indicated in the right
+              column using the abbreviations set out below. The Parties
+              have indicated in the Particulars the service categories
+              applicable to their Contract:
+
+
+                All service categories                                   All
+
+                Accident and Emergency Services (Type 1 and Type 2      A+E
+                only)
+
+                Acute Services                                           A
+
+                Ambulance Services                                      AM
+
+                Cancer and/or Radiotherapy Services                      CR
+
+                Continuing Healthcare Services (including continuing    CHC
+                care for children)
+
+                Community Services                                       CS
+
+                Diagnostic, Screening and/or Pathology Services          D
+
+                End of Life Care Services                               ELC
+
+                Mental Health and Learning Disability Services          MH
+
+                Mental Health and Learning Disability Secure Services   MHSS
+
+                NHS 111 Services                                        111
+
+                Patient Transport Services (non-emergency)               PT
+
+                Urgent Treatment Centre Services (including Walk-in      U
+                Centre Services/Minor Injuries Units)
+
+
+
+
+2 | Service Conditions (Full Length)
+                                              NHS Standard Contract 2025/26
+
+
+CONTENTS
+
+PROVISION OF SERVICES ............................................................................................................5
+  SC1    Compliance with the Law and the NHS Constitution ....................................................5
+   SC2          Regulatory Requirements .............................................................................................6
+   SC3          Service Standards ........................................................................................................6
+   SC4          Co-operation .................................................................................................................9
+   SC5          Commissioner Requested Services and Hard To Replace Providers ....................... 11
+   SC6          Choice and Referral ................................................................................................... 12
+   SC7          Withholding and/or Discontinuation of Service .......................................................... 17
+   SC8          Unmet Needs, Making Every Contact Count and Self Care ...................................... 19
+   SC9          Consent...................................................................................................................... 21
+   SC10         Personalised Care ..................................................................................................... 21
+   SC11         Transfer of and Discharge from Care; Communication with GPs ............................. 22
+   SC12         Communicating with and Involving Service Users, Public and Staff ......................... 25
+   SC13         Equity of Access, Equality and Non-Discrimination ................................................... 28
+   SC14         Pastoral, Spiritual and Cultural Care ......................................................................... 29
+   SC15         Urgent Access to Mental Health Care ....................................................................... 29
+   SC16         Complaints ................................................................................................................. 30
+   SC17         Services Environment and Equipment ...................................................................... 30
+   SC18         Green NHS and Sustainability ................................................................................... 32
+   SC19         National Standards for Healthcare Food and Drink ................................................... 34
+RECORDS AND REPORTING ..................................................................................................... 34
+  SC20  Service Development and Improvement Plan ........................................................... 34
+   SC21         Infection Prevention and Control and Seasonal Vaccination .................................... 34
+   SC22         Assessment and Treatment for Acute Illness ............................................................ 35
+   SC23         Service User Health Records .................................................................................... 36
+   SC24         NHS Counter-Fraud Requirements ........................................................................... 37
+   SC25         Other Local Agreements, Policies and Procedures ................................................... 38
+   SC26         Clinical Networks, National Audit Programmes and Approved Research Studies .... 39
+   SC27         Formulary ................................................................................................................... 40
+   SC28         Information Requirements ......................................................................................... 40
+MANAGING ACTIVITY AND REFERRALS ................................................................................. 44
+ SC29   Managing Activity and Referrals ................................................................................ 44
+EMERGENCIES AND INCIDENTS ............................................................................................... 50
+  SC30  Emergency Preparedness, Resilience and Response .............................................. 50
+   SC31         Force Majeure: Service-Specific Provisions .............................................................. 53
+SAFETY AND SAFEGUARDING ................................................................................................. 53
+
+
+3 | Service Conditions (Full Length)
+                                              NHS Standard Contract 2025/26
+
+
+   SC32         Safeguarding Children and Adults ............................................................................. 53
+   SC33         Patient Safety ............................................................................................................ 55
+   SC34         End of Life Care ......................................................................................................... 58
+   SC35         Duty of Candour ......................................................................................................... 58
+   SC36         Payment Terms ......................................................................................................... 58
+QUALITY REQUIREMENTS ......................................................................................................... 68
+ SC37    Local Quality Requirements....................................................................................... 68
+   SC38         CQUIN ....................................................................................................................... 68
+PROCUREMENT OF PRODUCTS AND SERVICES ................................................................... 71
+  SC39  Procurement of Products and Services ..................................................................... 71
+   ANNEX A National Quality Requirements ............................................................................. 74
+   ANNEX B Provider Data Processing Agreement .................................................................. 84
+
+
+
+
+4 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+
+                 PROVISION OF SERVICES
+
+ SC1     Compliance with the Law and the NHS Constitution
+ 1.1     The Provider must provide the Services in accordance with the                All
+         Fundamental Standards of Care and the Service Specifications. The
+         Provider must perform all of its obligations under this Contract in
+         accordance with:
+
+         1.1.1      the terms of this Contract;
+
+         1.1.2      the Law; and
+
+         1.1.3      Good Practice,
+
+         and having regard to the CQC Quality Statements. The Provider must,
+         when requested by the Co-ordinating Commissioner, provide evidence
+         of the development and updating of its clinical process and procedures
+         to reflect Good Practice.
+
+
+ 1.2     The Commissioners must perform all of their obligations under this           All
+         Contract in accordance with:
+
+         1.2.1      the terms of this Contract;
+
+         1.2.2      the Law; and
+
+         1.2.3      Good Practice,
+
+         and having regard to the CQC Quality Statements.
+
+
+ 1.3     The Parties must have regard to and promote awareness of the NHS             All
+         Constitution, including the rights and pledges set out in it. The Provider
+         must ensure that all Sub-Contractors and all Staff abide by the NHS
+         Constitution.
+
+
+ 1.4     The Provider must:                                                           All
+
+         1.4.1       (if it is an NHS Trust or an NHS Foundation Trust) comply
+                     with the Fit and Proper Person Test Framework, adopting
+                     and applying the NHS Leadership Competency
+                     Framework in its recruitment and appraisal processes; and
+
+         1.4.2       comply with the requirements of regulations 4 – 7 of the
+                     2014 Regulations as appropriate to the Provider; and
+
+         1.4.3       (whether or not it is required to be CQC registered for the
+                     purpose of the Services) identify and give notice to the Co-
+                     ordinating Commissioner of the name, address and
+                     position in the Provider of the Nominated Individual.
+
+
+5 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 1.5     In performing their respective obligations under this Contract, each      All
+         Party must have due regard to the Armed Forces Covenant and the
+         Armed Forces Duty Statutory Guidance.
+
+
+ SC2     Regulatory Requirements
+ 2.1     The Provider must:                                                        All
+
+         2.1.1      comply, where applicable, with the registration and
+                    regulatory compliance guidance of any relevant Regulatory
+                    or Supervisory Body;
+
+         2.1.2      respond to all applicable requirements and enforcement
+                    actions issued from time to time by any relevant Regulatory
+                    or Supervisory Body;
+
+         2.1.3      comply, where applicable, with the standards and
+                    recommendations issued from time to time by any relevant
+                    Regulatory or Supervisory Body;
+
+         2.1.4      consider and respond to the recommendations arising from
+                    any audit, clinical outcome review programme, Serious
+                    Incident investigation report, Patient Safety Incident
+                    investigation report or other patient safety related review
+                    process;
+
+         2.1.5      comply with the standards and recommendations issued
+                    from time to time by any relevant professional body and
+                    agreed in writing between the Co-ordinating Commissioner
+                    and the Provider;
+
+         2.1.6      comply, where applicable, with the recommendations
+                    contained in NICE Technology Appraisals and have regard
+                    to other Guidance issued by NICE from time to time;
+
+         2.1.7      respond to any reports and recommendations made by
+                    Local Healthwatch; and
+
+         2.1.8      meet its obligations under Law in relation to the production
+                    and publication of Quality Accounts.
+
+
+ 2.2     The Parties must comply, where applicable, with their respective          All
+         obligations under, and with recommendations contained in, MedTech
+         Funding Mandate Guidance.
+
+
+ SC3     Service Standards
+ 3.1     The Provider must:                                                        All
+
+         3.1.1      not breach the thresholds in respect of the National Quality
+                    Requirements; and
+
+
+
+6 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+         3.1.2      not breach the thresholds in respect of the Local Quality
+                    Requirements.
+
+
+ 3.2A    A failure by the Provider to comply with SC3.1 will be excused if it is         All
+         directly attributable to or caused by an act or omission of a
+         Commissioner, but will not be excused if the failure was caused
+         primarily by an increase in Referrals.
+
+
+ 3.2B    For the purposes of SC3.2A, ‘an increase in Referrals’ will include           AM, 111
+         Activity due to an increased use of 999, 111 or any other emergency
+         telephone numbers.
+
+
+ 3.3     If the Provider does not comply with SC3.1 the Co-ordinating                    All
+         Commissioner may, in addition and without affecting any other rights
+         that it or any Commissioner may have under this Contract:
+
+         3.3.1      issue a Contract Performance Notice under GC9.3                      All
+                    (Contract Management) in relation to the breach or failure;
+                    and/or
+
+         3.3.2      take action to remove any Service User affected from the        All except AM,
+                    Provider’s care; and/or                                               111
+
+         3.3.3      if it reasonably considers that there may be further non-       All except AM,
+                    compliance of that nature in relation to other Service Users,         111
+                    take action to remove those Service Users from the
+                    Provider’s care.
+
+
+ 3.4     The Provider must continually review and evaluate the Services, must            All
+         act on insight derived from those reviews and evaluations, from
+         feedback, complaints, audits, clinical outcome review programmes,
+         Patient Safety Incidents, and from the involvement of Service Users,
+         Staff, GPs and the public (including the outcomes of Surveys), and
+         must demonstrate at Review Meetings the extent to which Service
+         improvements have been made as a result and how these
+         improvements have been communicated to Service Users, their
+         Carers, GPs and the public.
+
+
+ 3.5     The Provider must implement policies and procedures for reviewing               All
+         deaths of Service Users whilst under the Provider’s care and for
+         engaging with bereaved families and Carers.
+
+
+ 3.6     The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            All
+         comply with National Guidance on Learning from Deaths where
+         applicable.
+
+
+
+
+7 | Service Conditions (Full Length)
+                                  NHS Standard Contract 2025/26
+
+
+
+ 3.7     The Provider must:
+
+         3.7.1    if it is an NHS Trust or an NHS Foundation Trust (and except              A
+                  as otherwise agreed with the National Medical Examiner),
+                  establish and operate a Medical Examiner Office; and
+
+         3.7.2    comply with Medical Examiner Guidance as applicable.                     All
+
+
+ 3.8     The Provider must co-operate fully with the Responsible                           All
+         Commissioner and the original Referrer in any re-referral of the Service
+         User to another provider (including providing Service User Health
+         Records, other information relating to the Service User’s care and
+         clinical opinions if reasonably requested). Any failure to do so will
+         constitute a material breach of this Contract.
+
+
+ 3.9     The Provider (if it is an NHS Trust or an NHS Foundation Trust) must           A, A+E, CR
+         assess its performance using the Board Assurance Framework for
+         Seven Day Hospital Services as required by Guidance and must share
+         a copy of each assessment with the Co-ordinating Commissioner.
+
+
+ 3.10    Where the Provider provides vascular surgery Services, hyper-acute                 A
+         stroke Services, major trauma Services, STEMI heart attack Services
+         or children’s critical care Services, the Provider must ensure that those
+         Services comply in full with Seven Day Service Hospital Priority
+         Clinical Standards.
+
+
+ 3.11    If providing maternity and/or neonatal services, the Provider must               A, CS
+         implement the requirements on providers set out in the Delivery Plan
+         for Maternity and Neonatal Services in accordance with the timescales
+         which it sets out, and then comply with those requirements.
+
+
+ 3.12    In performing its obligations under this Contract, the Provider (if it is an      All
+         NHS Trust or an NHS Foundation Trust) must have regard to Learning
+         Disability Improvement Standards.
+
+
+ 3.13    The Provider must use all reasonable endeavours to ensure that each            MH, MHSS
+         relevant clinical team achieves level 3 or above compliance with the
+         requirements of the Early Intervention in Psychosis Scoring Matrix
+         effective treatment domain.
+
+
+ 3.14    The Co-ordinating Commissioner (in consultation with the other                    All
+         Commissioners) and the Provider must jointly assess, by no later than
+         30 September in each Contract Year, the effectiveness of their
+         arrangements for managing the interface between the Services and
+         local primary medical services, including the Provider’s compliance
+         with SC8.2-5, SC11.5-7, SC11.9-10, SC11.12 and SC12.2 of this
+         Contract.
+
+
+
+8 | Service Conditions (Full Length)
+                                  NHS Standard Contract 2025/26
+
+
+
+ 3.15    If the assessment undertaken under SC3.14 identifies any                           All
+         deficiencies, the Co-ordinating Commissioner and the Provider must:
+
+         3.15.1    agree, at the earliest opportunity, an action plan to address
+                   those deficiencies, ensuring that this action plan is informed
+                   by discussion with and feedback from the relevant Local
+                   Medical Committees;
+
+         3.15.2    arrange for the action plan to be approved in public by each
+                   of their Governing Bodies and to be shared with the relevant
+                   Local Medical Committees; and
+
+         3.15.3    in conjunction with the relevant Commissioners, implement
+                   the action plan diligently, keeping the relevant Local Medical
+                   Committees informed of progress with its implementation.
+
+
+ 3.16    The Provider (if it is not an NHS Trust or an NHS Foundation Trust)                All
+         must have regard to the Medical Practitioners Assurance Framework.
+
+
+ 3.17    The Provider must nominate a 2018 Act Responsible Person and must               A (where
+         ensure that the Co-ordinating Commissioner is kept informed at all             applicable),
+         times of the identity of the person holding that position. The Provider        MH, MHSS
+         must comply, and must ensure that its 2018 Act Responsible Person
+         complies, with their respective obligations under the 2018 Act and
+         2018 Act Guidance.
+
+
+ 3.18    The Provider must implement and maintain a system of early                          A
+         screening, risk assessment and health optimisation for all adult Service
+         Users waiting for inpatient surgery, in accordance with Perioperative
+         Care Pathways Guidance.
+
+
+ 3.19    If providing diagnostic imaging Services, the Provider must have                  A, D
+         regard to Guidance on Diagnostic Imaging Reporting Turnaround
+         Times.
+
+
+ 3.20    The Provider must use all reasonable endeavours to assist the                 All except AM,
+         Commissioners in implementing National Medicines Optimisation                   111, D, PT
+         Priorities.
+
+
+ SC4     Co-operation
+ 4.1     The Parties must at all times act in good faith towards each other and             All
+         in the performance of their respective obligations under this Contract.
+
+
+ 4.2     The Parties must co-operate in accordance with the Law and Good                    All
+         Practice to facilitate the delivery of the Services in accordance with this
+
+
+
+
+9 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         Contract, having regard at all times to the welfare and rights of Service
+         Users.
+
+
+ 4.3     The Provider and each Commissioner must, in accordance with Law,            All
+         Good Practice and any guidance issued by the Secretary of State
+         under sections 72 and 82 of the 2006 Act regarding the duty to co-
+         operate, co-operate fully and share information with each other and
+         with any other commissioner or provider of health or social care in
+         respect of a Service User in order to:
+
+         4.3.1   ensure that a consistently high standard of care for the Service
+                 User is maintained at all times;
+
+         4.3.2   ensure that high quality, integrated and co-ordinated care for
+                 the Service User is delivered across all pathways spanning
+                 more than one provider;
+
+         4.3.3   achieve continuity of service that avoids inconvenience to, or
+                 risk to the health and safety of, the Service User, employees
+                 of the Commissioners or members of the public; and
+
+         4.3.4   seek to ensure that the Services and other health and social
+                 care services delivered to the Service User are delivered in
+                 such a way as to maximise value for public money, optimise
+                 allocation of resources and minimise unwarranted variations
+                 in quality and outcomes.
+
+
+ 4.4     The Provider must ensure that its provision of any service to any third     All
+         party does not hinder or adversely affect its delivery of the Services or
+         its performance of this Contract.
+
+
+ 4.5     The Provider and each Commissioner must co-operate with each other          MH
+         and with any third party provider to ensure that, wherever possible, an
+         individual requiring admission to acute inpatient mental health services
+         can be admitted to an acute bed close to their usual place of residence.
+
+
+ 4.6     In performing their respective obligations under this Contract the          All
+         Parties must have regard to, and support each other to observe and
+         promote, the NHS's stated strategic objectives of improving outcomes
+         in population health and healthcare, tackling inequalities in outcomes,
+         experience and access, enhancing productivity and value for money,
+         and supporting broader social and economic development, through
+         active involvement in the work of the relevant local Integrated Care
+         Partnerships and/or through constructive mutual support and
+         challenge to and from those Integrated Care Partnerships and the
+         organisations which provide health and social care services within the
+         areas of those Partnerships.
+
+
+
+
+10 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 4.7     The Parties must at all times use all reasonable endeavours to                All
+         contribute towards the implementation of and have regard to any
+         relevant Joint System Plan and/or Integrated Care Strategy and must
+         perform any specific obligations on their respective parts agreed as
+         part of or pursuant to that Joint System Plan and/or Integrated Care
+         Strategy from time to time.
+
+
+ 4.8     Where the Provider provides community-based Services, it must use           CS, MH
+         all reasonable endeavours to agree, with local Primary Care Networks,
+         and implement ongoing arrangements through which delivery of those
+         Services and the delivery of complementary services to the relevant
+         Service Users by members of those Primary Care Networks will be
+         effectively integrated.
+
+
+ 4.9     The Provider must, in co-operation with each Primary Care Network          A, CS, MH
+         and with each other provider of health or social care services listed in
+         Schedule 2Ai (Service Specifications – Enhanced Health in Care
+         Homes), perform any obligations on its part set out or referred to in
+         Schedule 2Ai (Service Specifications – Enhanced Health in Care
+         Homes) and/or Schedule 2G (Other Local Agreements, Policies and
+         Procedures).
+
+
+ 4.10    The Provider must, in co-operation with each Primary Care Network             MH
+         listed in Schedule 2Aii (Service Specifications – Primary and
+         Community Mental Health Services), perform any obligations on its
+         part set out or referred to in Schedule 2Aii (Service Specifications –
+         Primary Mental Health Services) and/or Schedule 2G (Other Local
+         Agreements, Policies and Procedures).
+
+
+ SC5     Commissioner Requested Services and Hard To
+         Replace Providers
+ 5.1     The Provider must comply with its obligations under the Provider              All
+         Licence:
+
+         5.1.1   in respect of any Services designated as CRS by any
+                 Commissioner from time to time; and
+
+         5.1.2   if and while the Provider is designated as a Hard To Replace
+                 Provider by NHS England as appropriate to that designation.
+
+
+
+
+11 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+
+ SC6     Choice and Referral
+ 6.1     Each Party must comply with its obligations under and otherwise have      All except AM,
+         regard to Patient Choice Legislation and Guidance, including in           ELC, MHSS, PT
+         relation to patients’ rights to choice of provider and/or Consultant or
+         Healthcare Professional.
+
+
+ 6.2     The Provider must describe and publish all acute GP Referred                    A
+         Services in the NHS e-Referral Service through a Directory of Service,
+         offering choice of any clinically appropriate team led by a named
+         Consultant or Healthcare Professional as applicable. In relation to all
+         such GP Referred Services, the Provider must:
+
+         6.2.1   ensure that all such Services are able to receive Referrals
+                 through the NHS e-Referral Service; and
+
+         6.2.2   in respect of Services which are Directly Bookable:
+
+                 6.2.2.1 use all reasonable endeavours to make sufficient
+                         appointment slots available within the NHS e-Referral
+                         Service to enable any Service User to book an
+                         appointment for a GP Referred Service within a
+                         reasonable period via the NHS e-Referral Service;
+                         and
+
+                 6.2.2.2 ensure that it has arrangements in place to accept
+                         Referrals via the NHS e-Referral Service where the
+                         Service User or Referrer has not been able to book a
+                         suitable appointment, ensuring that it has safe
+                         systems in place for offering appointments promptly
+                         where this occurs.
+
+
+ 6.3     The Commissioners must use all reasonable endeavours to ensure                  A
+         that, in respect of all Referrals by GPs and other primary care
+         Referrers, the Provider is given accurate Service User contact details
+         and all pertinent information required by relevant local Referral
+         protocols in accordance with the PRSB Clinical Referral Information
+         Standard.
+
+
+ 6.4     The Commissioners must use all reasonable endeavours to ensure                  A
+         that all Referrals by GPs for GP Referred Services are made through
+         the NHS e-Referral Service.
+
+
+ 6.5     Each Commissioner must take the necessary action, as described in               A
+         NHS e-Referral Guidance, to ensure that all GP Referred Services are
+         available to their local Referrers within the NHS e-Referral Service.
+
+
+
+
+12 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 6.6     The Provider must offer clinical advice and guidance to GPs and other          A
+         primary care Referrers:
+
+         6.6.1   on potential Referrals, through the NHS e-Referral Service;
+                 and/or
+
+         6.6.2   on potential Referrals and on the care of Service Users
+                 generally, as otherwise set out in the Service Specifications,
+
+         whether this leads to a Referral being made or not.
+
+
+ 6.7     The price payable by each Commissioner for advice and guidance                 A
+         offered in accordance with SC6.6 will be either:
+
+         6.7.1   deemed to be included in the Fixed Payment set out in
+                 Schedule 3A (Aligned Payment and Incentive Rules), or
+
+         6.7.2   the Local Price as set out in Schedule 3C (Local Prices),
+
+         as appropriate.
+
+
+ 6.8     Subject to the provisions of NHS e-Referral Guidance:                          A
+
+         6.8.1   the Provider need not accept Referrals by GPs to Consultant-
+                 led acute outpatient Services made other than through the
+                 NHS e-Referral Service;
+
+         6.8.2   the Provider must implement a process through which the
+                 non-acceptance of a Referral under this SC6.8 will, in every
+                 case, be communicated without delay to the Service User’s
+                 GP, so that the GP can take appropriate action; and
+
+         6.8.3   each Commissioner must ensure that GPs within its area are
+                 made aware of this process.
+
+
+ 6.9     The Provider must use reasonable endeavours to:                                MH
+
+         6.9.1   describe and publish all mental health GP Referred Services
+                 in the NHS e-Referral Service through a Directory of Service,
+                 offering choice of any clinically appropriate team led by a
+                 named Consultant or Healthcare Professional, as applicable;
+                 and
+
+         6.9.2   ensure that all such Services are able to receive Referrals
+                 through the NHS e-Referral Service.
+
+
+ 6.10    This SC6.10 applies to all acute GP Referred Services and to all other      A, CS, MH
+         Services which the Provider chooses to list within the NHS e-Referral
+         Service.    The Provider must, having consulted all relevant
+         Commissioners, ensure that each Service to which this SC6.10
+         applies and each site from which that Service will be delivered is listed
+
+
+13 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         accurately and appropriately within the NHS e-Referral Service, so
+         that:
+
+         6.10.1 each Service to which the legal right to choice applies, as set
+                out in Patient Choice Legislation and Guidance, and each site
+                from which that Service will be delivered, is listed so as to be
+                available to all Referrers in England; and
+
+         6.10.2 all other Services and the sites from which those Services will
+                be delivered are listed so as to be available only for referral of
+                individuals whose Responsible Commissioner has specifically
+                commissioned that Service.
+
+
+ 6.11    The Provider must make the specified information available to                A, CS, D, MH
+         prospective Service Users through the NHS Website, and must in
+         particular use the NHS Website to promote awareness of the Services
+         among the communities it serves, ensuring the information provided
+         is accurate, up-to-date, and complies with the provider profile policy
+         set out at www.nhs.uk.
+
+
+         Local Access Policy
+
+ 6.12    In respect of Consultant-led Services to which the 18 Weeks Referral-         A, CS, MH
+         to-Treatment Standard applies, the Provider must publish on its
+         website and operate a Local Access Policy complying with the
+         requirements of the Co-ordinating Commissioner.
+
+
+         Acceptance and Rejection of Referrals
+
+ 6.13    Subject to SC6.8 and to SC7 (Withholding and/or Discontinuation of          All except CHC
+         Service), the Provider must:
+
+         6.13.1 accept any Referral of a Service User made in accordance
+                with the Referral processes and clinical thresholds set out or
+                referred to in this Contract and/or as otherwise agreed
+                between the Parties and/or as specified in any Prior Approval
+                Scheme, and in any event where necessary for a Service
+                User to exercise their legal right to choice as set out in Patient
+                Choice Legislation and Guidance; and
+
+         6.13.2 (subject to SC6.13.1) accept any clinically appropriate referral
+                for any Service of an individual whose Responsible
+                Commissioner (ICB or NHS England) is not a Party to this
+                Contract where necessary for that individual to exercise their
+                legal right to choice as set out in Patient Choice Legislation
+                and Guidance; and
+
+         6.13.3 where it can safely do so, accept a referral or presentation for
+                emergency treatment, within the scope of the Services, of or
+                by any individual whose Responsible Commissioner is not a
+                Party to this Contract.
+
+
+
+
+14 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 6.14    Any referral or presentation as referred to in SC6.13.2 or 6.13.3 will         All
+         not be a Referral under this Contract but the terms of this Contract will
+         by implication apply as between the Provider and the Responsible
+         Commissioner in relation to any such referral or presentation.
+
+
+ 6.15    Where the Provider accepts any referral or presentation as referred to         All
+         in SC6.13.2 or 6.13.3, it must (if it has not already done so), on
+         request, share the Particulars of this Contract with the Responsible
+         Commissioner in complete, up to date and unredacted form. If the
+         Responsible Commissioner has made such a request, it will be
+         entitled to withhold payment for services delivered in response to such
+         a referral or presentation until the Provider has shared the complete,
+         up to date and unredacted Particulars as requested.
+
+
+ 6.16    The existence of this Contract does not entitle the Provider to accept         All
+         referrals in respect of, provide services to, nor to be paid for providing
+         services to, individuals whose Responsible Commissioner is not a
+         Party to this Contract, except:
+
+         6.16.1 where such an individual is exercising their legal right to
+                choice as set out in Patient Choice Legislation and Guidance;
+                and then only if:
+
+                 6.16.1.1    the service provided to that individual is a Service
+                             as described in this Contract; and
+
+                 6.16.1.2    where this Contract otherwise identifies a site or
+                             sites at which or a geographical area within which
+                             the Service is to be delivered, the service provided
+                             to that individual is delivered from such a site or
+                             within that geographical area, as appropriate; or
+
+         6.16.2 where necessary for that individual to receive emergency
+                treatment.
+
+
+         Care (Education) and Treatment Reviews
+
+ 6.17    The Parties must co-operate with each other, with relevant local             MH, MHSS
+         authorities, and with other relevant providers of health, social care,
+         education and housing services, to implement and comply with Care
+         (Education) and Treatment Review Guidance.
+
+
+
+
+15 | Service Conditions (Full Length)
+                               NHS Standard Contract 2025/26
+
+
+
+
+         Urgent and Emergency Care Directory of Services
+
+ 6.18    If a Commissioner requires that any Services are to be listed in the         All
+         UEC DoS:
+
+         6.18.1 the Provider must nominate a UEC DoS Contact and must
+                ensure that the Co-ordinating Commissioner and each
+                Commissioner’s UEC DoS Lead is kept informed at all times
+                of the person holding that position;
+
+         6.18.2 that Commissioner must nominate a UEC DoS Lead and must
+                ensure that the Provider is kept informed at all times of the
+                person holding that position; and
+
+         6.18.3 the Provider must ensure that its UEC DoS Contact:
+
+                 6.18.3.1     continually validates UEC DoS entries in relation
+                              to the Services to ensure that they are complete,
+                              accurate and up to date at all times; and
+
+                 6.18.3.2     notifies each Commissioner’s UEC DoS Lead
+                              immediately on becoming aware of any
+                              amendment or addition which is required to be
+                              made to any UEC DoS entry in relation to the
+                              Services.
+
+
+ 6.19    Where it provides any Service to which the UEC Booking and Referral      A, A+E, AM,
+         Standard applies, the Provider must:                                      CS, 111, U
+
+         6.19.1 comply with the UEC Booking and Referral Standard as
+                applicable to the Services;
+
+         6.19.2 when updating, developing or procuring any relevant
+                information technology system or software, ensure that that
+                system or software enables direct electronic booking of
+                attendance slots for Service Users, in those Services, by
+                relevant providers in accordance with the UEC Booking and
+                Referral Standard;
+
+         6.19.3 once the relevant system or software is in place, use all
+                reasonable endeavours to make sufficient appointment slots
+                available to enable an appointment to be booked for any
+                Service User within a reasonable period; and
+
+         6.19.4 use all reasonable endeavours to ensure that, where relevant
+                systems or software are in place, Staff use those systems or
+                software to make electronic bookings for relevant Service
+                Users.
+
+
+
+
+16 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+
+ SC7     Withholding and/or Discontinuation of Service
+ 7.1     Nothing in this SC7 allows the Provider to refuse to provide or to stop         All
+         providing a Service if that would be contrary to the Law.
+
+
+ 7.2     The Provider will not be required to provide or to continue to provide a
+         Service to a Service User:
+
+         7.2.1      who in the Provider’s reasonable professional opinion is             All
+                    unsuitable to receive the relevant Service, for as long as
+                    they remain unsuitable;
+
+         7.2.2      in respect of whom no valid consent (where required) has        All except 111
+                    been given in accordance with the Service User consent
+                    policy;
+
+         7.2.3      who displays abusive, violent or threatening behaviour               All
+                    unacceptable to the Provider, or behaviour which the
+                    Provider determines constitutes discrimination or
+                    harassment towards any Staff or other Service User (within
+                    the meaning of the Equality Act 2010) (the Provider in each
+                    case acting reasonably and taking into account that
+                    Service User’s mental health and clinical presentation and
+                    any other health conditions which may influence their
+                    behaviour);
+
+         7.2.4      in that Service User’s domiciliary care setting or              All except 111
+                    circumstances (as applicable) where that environment
+                    poses a level of risk to the Staff engaged in the delivery of
+                    the relevant Service that the Provider reasonably
+                    considers to be unacceptable; or
+
+         7.2.5      where expressly instructed not to do so by an emergency              All
+                    service provider who has authority to give that instruction,
+                    for as long as that instruction applies.
+
+
+ 7.3     If the Provider proposes not to provide or to stop providing a Service          All
+         to any Service User under SC7.2:
+
+         7.3.1      where reasonably possible, the Provider must explain to
+                    the Service User, Carer or Legal Guardian (as
+                    appropriate), taking into account any communication or
+                    language needs, the action that it is taking, when that
+                    action takes effect, and the reasons for it (confirming that
+                    explanation in writing within 2 Operational Days);
+
+         7.3.2      the Provider must tell the Service User, Carer or Legal
+                    Guardian (as appropriate) that they have the right to
+                    challenge the Provider’s decision through the Provider’s
+                    complaints procedure and how to do so;
+
+
+
+
+17 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+         7.3.3      wherever possible, the Provider must inform the relevant
+                    Referrer (and if the Service User’s GP is not the relevant
+                    Referrer, subject to obtaining consent in accordance with
+                    Law and Guidance, the Service User’s GP) in writing
+                    without delay before taking the relevant action; and
+
+         7.3.4      the Provider must liaise with the Responsible
+                    Commissioner and the relevant Referrer to seek to
+                    maintain or restore the provision of the relevant care to the
+                    Service User in a way that minimises any disruption to the
+                    Service User’s care and risk to the Service User.
+
+
+ 7.4A    Except in respect of Services to which SC7.4B, SC7.4C or SC7.4D            All except AM,
+         applies:                                                                    MHSS, 111
+
+         7.4A1      If the Provider, the Responsible Commissioner and the
+                    Referrer cannot agree on the continued provision of the
+                    relevant Service to a Service User, the Provider must
+                    (subject to any requirements under SC11 (Transfer of and
+                    Discharge from Care; Communication with GPs)) notify the
+                    Responsible Commissioner (and where applicable the
+                    Referrer) that it will not provide or will stop providing the
+                    Service to that Service User.
+
+         7.4A2      The Responsible Commissioner must then liaise with the
+                    Referrer to procure alternative services for that Service
+                    User.
+
+
+ 7.4B    In relation to Ambulance Services:                                              AM
+
+         7.4B1      If the Provider, the Responsible Commissioner, and the
+                    emergency incident co-ordinator having primacy of the
+                    relevant incident, cannot agree on the continued provision
+                    of the relevant Service to a Service User, the Provider must
+                    (subject to any requirements under SC11 (Transfer of and
+                    Discharge from Care; Communication with GPs)) notify the
+                    Responsible Commissioner (and where applicable the
+                    Referrer) that it will not provide or will stop providing the
+                    Service to that Service User.
+
+         7.4B2      The Responsible Commissioner must then liaise with the
+                    Referrer as soon as reasonably practicable to procure
+                    alternative services for that Service User.
+
+
+ 7.4C    In relation to Mental Health Secure Services:                                  MHSS
+
+         7.4C1      If the Provider, the Responsible Commissioner and the
+                    Referrer cannot agree on the continued provision of the
+                    relevant Service to a Service User, the Provider must
+                    (subject to any requirements under SC11 (Transfer of and
+                    Discharge from Care; Communication with GPs)) give the
+                    Responsible Commissioner (and where applicable the
+
+
+18 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+                     Referrer) not less than 20 Operational Days’ notice that it
+                     will stop providing the Service to that Service User.
+
+         7.4C2       The Responsible Commissioner must then liaise with the
+                     Referrer to procure alternative services for that Service
+                     User.
+
+
+ 7.4D    In relation to 111 Services:                                                    111
+
+         7.4D1       If the Provider, the Responsible Commissioner, the
+                     Referrer and the Service User’s GP cannot agree on the
+                     continued provision of the relevant Service to a Service
+                     User, the Provider must notify the Responsible
+                     Commissioner and the Service User’s GP that it will not
+                     provide or will stop providing the Service to that Service
+                     User.
+
+         7.4D2       The Responsible Commissioner must then liaise with the
+                     Service User’s GP to procure alternative services for that
+                     Service User.
+
+
+ 7.5     If the Provider stops providing a Service to a Service User under               All
+         SC7.2, and the Provider has complied with SC7.3, the Responsible
+         Commissioner must pay the Provider in accordance with SC36
+         (Payment Terms) for the Service provided to that Service User before
+         the discontinuance.
+
+
+ SC8     Unmet Needs, Making Every Contact Count and Self
+         Care
+ 8.1     If the Provider believes that a Service User or a group of Service Users        All
+         may have an unmet health or social care need, it must notify the
+         Responsible Commissioner accordingly.                The Responsible
+         Commissioner will be responsible for making an assessment to
+         determine any steps required to be taken to meet those needs.
+
+
+ 8.2     If the Provider considers that a Service User has an immediate need        All except 111
+         for treatment or care which is within the scope of the Services it must
+         notify the Service User, Carer or Legal Guardian (as appropriate) of
+         that need without delay and must provide the required treatment or
+         care in accordance with this Contract, acting at all times in the best
+         interest of the Service User. The Provider must notify the Service
+         User’s GP as soon as reasonably practicable of the treatment or care
+         provided.
+
+
+ 8.3     If the Provider considers that a Service User has an immediate need             All
+         for care which is outside the scope of the Services, it must notify the
+         Service User, Carer or Legal Guardian (as appropriate) and the
+         Service User’s GP of that need without delay and must co-operate with
+         the Referrer to secure the provision to the Service User of the required
+
+
+
+19 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         treatment or care, acting at all times in the best interests of the Service
+         User. In fulfilling its obligations under this SC8.3, the Provider must
+         ensure that it takes account of all available information relating to the
+         relevant locally-available services (including information held in the
+         UEC DoS).
+
+
+ 8.4     If the Provider considers that a Service User has a non-immediate             All except 111
+         need for treatment or care which is directly related to the condition or
+         complaint which was the subject of the Service User’s original Referral
+         or presentation, it must notify the Service User, Carer or Legal
+         Guardian (as appropriate) of that need without delay. Unless referral
+         back to the Service User’s GP is required in order for the Provider to
+         comply with its obligations under SC29.4.1, and acting at all times in
+         the best interest of the Service User, the Provider must:
+
+         8.4.1       if that treatment or care is within the scope of the Services,
+                     provide the required treatment or care in accordance with
+                     this Contract;
+
+         8.4.2       if that treatment or care is not within the scope of the
+                     Services, co-operate with the Commissioner to secure the
+                     provision to the Service User of the required treatment or
+                     care; and
+
+         8.4.3       notify the Service User’s GP as soon as reasonably
+                     practicable of the treatment or care provided or secured.
+
+
+ 8.5     Except as permitted under an applicable Prior Approval Scheme, the            All except 111
+         Provider must not carry out, nor refer to another provider to carry out,
+         any non-immediate or routine treatment or care that is not directly
+         related to the condition or complaint which was the subject of the
+         Service User’s original Referral or presentation without the agreement
+         of the Service User’s GP.
+
+
+ 8.6     The Provider must develop and maintain an organisational plan to                   All
+         ensure that Staff use every contact that they have with Service Users
+         and the public as an opportunity to maintain or improve health and
+         wellbeing, in accordance with the principles and using the tools
+         comprised in Making Every Contact Count Guidance.
+
+
+
+
+20 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 8.7     In accordance with the Alcohol and Tobacco Brief Interventions
+         Guidance, the Provider must screen inpatient Service Users for
+         alcohol and tobacco use and, where appropriate:
+
+         8.7.1   offer brief advice or interventions to Service Users; and/or         A, MH, MHSS
+
+         8.7.2   refer the Service User to available alcohol advisory and/or          A, MH, MHSS
+                 smoking cessation services provided by the relevant Local
+                 Authority; and/or
+
+         8.7.3   if the Provider is an NHS Trust or an NHS Foundation Trust,              A
+                 refer the Service User to an appropriate NHS Smoking
+                 Cessation Advance Service.
+
+
+ 8.8     Where clinically appropriate, the Provider must support Service Users            All
+         to develop the knowledge, skills and confidence to take increasing
+         responsibility for managing their own ongoing care.
+
+
+ 8.9     The Provider must have regard to the Standards for Inpatient Mental           MH, MHSS
+         Health Services and must monitor the cardiovascular and metabolic
+         health of Service Users with severe mental illness and Service Users
+         with a learning disability, autism or both who are receiving anti-
+         psychotic medication, in accordance with:
+
+         8.9.1   NICE clinical guidance CG178 (Psychosis and schizophrenia
+                 in adults: prevention and management); and
+
+         8.9.2   the Lester Tool,
+
+         and if a need for further treatment or care is indicated, take appropriate
+         action in accordance with this SC8.
+
+
+ SC9 Consent
+ 9.1     The Provider must publish, maintain and operate a Service User                   All
+         consent policy which complies with Good Practice and the Law.
+
+
+ SC10 Personalised Care
+ 10.1    In the performance of their respective obligations under this Contract           All
+         the Parties must (where and as applicable to the Services):
+
+         10.1.1 give due regard to Guidance on Personalised Care; and
+
+         10.1.2 use all reasonable endeavours to                 implement      any
+                Development Plan for Personalised Care.
+
+
+ 10.2    The Provider must comply with regulation 9 of the 2014 Regulations.              All
+         In planning and reviewing the care or treatment which a Service User
+
+
+
+21 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         receives, the Provider must employ Shared Decision-Making, using
+         supporting tools and techniques approved by the Co-ordinating
+         Commissioner.
+
+
+ 10.3    Where required by Guidance, the Provider must, in association with          All except A+E,
+         other relevant providers of health and social care,                         AM, D, 111, PT,
+                                                                                            U
+         10.3.1   develop and agree a Personalised Care and Support Plan
+                  with the Service User and/or their Carer or Legal Guardian;
+                  and
+
+         10.3.2   ensure that the Service User and/or their Carer or Legal
+                  Guardian (as appropriate) can access that Personalised Care
+                  and Support Plan in a format and through a medium
+                  appropriate to their needs.
+
+
+ 10.4    The Provider must prepare, evaluate, review and audit each                  All except A+E,
+         Personalised Care and Support Plan on an on-going basis. Any review         AM, D, 111, PT,
+         must involve the Service User and/or their Carer or Legal Guardian (as             U
+         appropriate).
+
+
+ 10.5    The Provider must use all reasonable endeavours to ensure that, when          A, CS, MH
+         arranging an outpatient or community appointment in relation to any
+         Service (subject to the requirements of the Service Specification and
+         where clinically appropriate), it offers the Service User the option of a
+         telephone or video appointment, or any other available remote
+         consultation option, as an alternative to a face-to-face consultation.
+
+
+ 10.6    Where the Provider provides outpatient Services, it must have regard          A, CS, MH
+         to Guidance on Implementing Patient Initiated Follow-up.
+
+
+ 10.7    Where a Local Authority requests the cooperation of the Provider in           A, CS, MH
+         securing an Education, Health and Care Needs Assessment, the
+         Provider must use all reasonable endeavours to comply with that
+         request within six weeks of the date on which it receives it.
+
+
+ SC11 Transfer of and Discharge from Care;
+      Communication with GPs
+ 11.1    The Provider must comply with:
+
+         11.1.1     the Transfer of and Discharge from Care Protocols;                     All
+
+         11.1.2     the 1983 Act;                                                      MH, MHSS
+
+         11.1.3     the 1983 Act Code (including following all procedures              MH, MHSS
+                    specified by or established as a consequence of the 1983
+                    Act Code);
+
+
+
+
+22 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         11.1.4     Care (Education) and Treatment Review Guidance insofar            MH, MHSS
+                    as it relates to transfer of and discharge from care;
+
+         11.1.5     the 2014 Act; and                                                     All
+
+         11.1.6     Transfer and Discharge Guidance and Standards.                        All
+
+
+ 11.2    The Provider and each Commissioner must use its best efforts to                  All
+         support safe, prompt discharge from hospital and to avoid
+         circumstances and transfers and/or discharges likely to lead to
+         emergency readmissions or recommencement of care.
+
+
+ 11.3    Before the transfer of a Service User to another Service under this        All except 111,
+         Contract and/or before a Transfer of Care or discharge of a Service              PT
+         User, the Provider must liaise as appropriate with any relevant third
+         party health or social care provider, and with the Service User and any
+         Legal Guardian and/or Carer, to prepare and agree a Care Transfer
+         Plan. The Provider must implement the Care Transfer Plan when
+         delivering the further Service, or transferring and/or discharging the
+         Service User, unless (in exceptional circumstances) to do so would not
+         be in accordance with Good Practice.
+
+
+ 11.4    A Commissioner may agree a Shared Care Protocol in respect of any          All except 111,
+         clinical pathway with the Provider and representatives of local primary          PT
+         care and other providers. Where there is a proposed Transfer of Care
+         and a Shared Care Protocol is applicable, the Provider must, where
+         the Service User’s GP has confirmed willingness to accept the
+         Transfer of Care, initiate and comply with the Shared Care Protocol.
+
+
+ 11.5    When transferring or discharging a Service User from an inpatient or        A, A+E, CR,
+         day case or accident and emergency Service, the Provider must within        MH, MHSS
+         24 hours following that transfer or discharge issue a Discharge
+         Summary to the Service User’s GP and/or other Referrer and to any
+         relevant third party provider of health or social care, using the
+         applicable Delivery Method. The Provider must ensure that it is at all
+         times able to send and receive Discharge Summaries via all applicable
+         Delivery Methods.
+
+
+ 11.6    When transferring or discharging a Service User from a Service which       All except A+E,
+         is not an inpatient or day case or accident and emergency Service, the          111, PT
+         Provider must, if required by the relevant Transfer of and Discharge
+         from Care Protocol, issue the Discharge Summary to the Service
+         User’s GP and/or other Referrer and to any relevant third party provider
+         of health or social care within the timescale, and in accordance with
+         any other requirements, set out in that protocol.
+
+
+ 11.6A By 8.00am on the next Operational Day after the transfer and/or                   111
+       discharge of the Service User from the Provider’s care, the Provider
+       must send a Post Event Message to the Service User’s GP (where
+       appropriate, and not inconsistent with relevant Guidance) and to any
+
+
+23 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         relevant third party provider of health or social care to whom the
+         Service User is referred, using the applicable Delivery Method. The
+         Provider must ensure that it is at all times able to send Post Event
+         Messages via all applicable Delivery Methods.
+
+
+ 11.7    Where, in the course of delivering an outpatient Service to a Service        A, CR, MH
+         User, the Provider becomes aware of any matter or requirement
+         pertinent to that Service User’s ongoing care and treatment which
+         would necessitate the Service User’s GP and/or other Referrer taking
+         prompt action, the Provider must communicate this by issue of a Clinic
+         Letter to the Service User’s GP and/or other Referrer. The Provider
+         must send the Clinic Letter as soon as reasonably practicable and in
+         any event within 7 days following the Service User’s outpatient
+         attendance. The Provider must issue such Clinic Letters using the
+         applicable Delivery Method.
+
+
+ 11.8    The Commissioners must use all reasonable endeavours to assist the         All except AM,
+         Provider to access the necessary national information technology                 PT
+         systems to support electronic submission of Discharge Summaries
+         and Clinic Letters and to ensure that GPs are in a position to receive
+         Discharge Summaries and Clinic Letters via the Delivery Method
+         applicable to communication with GPs.
+
+
+ 11.9    Where a Service User has a clinical need for medication to be supplied       A, CR, MH
+         on discharge from inpatient or day case care, the Provider must ensure
+         that the Service User will have on discharge an adequate quantity of
+         that medication to last:
+
+         11.9.1 for the period required by local practice, in accordance with
+                any requirements set out in the Transfer of and Discharge
+                from Care Protocols (but at least 7 days); or
+
+         11.9.2 (if shorter) for a period which is clinically appropriate.
+
+         The Provider must supply that quantity of medication to the Service
+         User itself, except to the extent that the Service User already has an
+         adequate quantity and/or will receive an adequate supply via an
+         existing repeat prescription from the Service User’s GP or other
+         primary care provider.
+
+
+ 11.10   Where a Service User has an immediate clinical need for medication           A, CR, MH
+         to be supplied following outpatient clinic attendance, the Provider must
+         itself supply to the Service User an adequate quantity of that
+         medication to last for the period required by local practice, in
+         accordance with any requirements set out in the Transfer of and
+         Discharge from Care Protocols (but at least sufficient to meet the
+         Service User’s immediate clinical needs until the Service User’s GP
+         receives the relevant Clinic Letter and can prescribe accordingly).
+
+
+ 11.11   The Parties must at all times have regard to NHS Guidance on                 A, CR, MH
+         Prescribing Responsibilities, including, in the case of the Provider, in
+
+
+24 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         fulfilling its obligations under SC11.4, 11.9 and/or 11.10 (as
+         appropriate). When supplying medication to a Service User under
+         SC11.9 or SC11.10 and/or when recommending to a Service User’s
+         GP any item to be prescribed for that Service User by that GP following
+         discharge from inpatient care or clinic attendance, the Provider must
+         have regard to Guidance on Prescribing in Primary Care.
+
+
+ 11.12   Where a Service User either:                                                 A, A+E, CR, MH
+
+         11.12.1     is admitted to or discharged from hospital; or
+
+         11.12.2     attends an outpatient clinic or accident and emergency
+                     department,
+
+         the Provider must, where appropriate under and in accordance with
+         Fit Note Guidance, issue free of charge to the Service User or their
+         Carer or Legal Guardian any necessary medical certificate to prove
+         the Service User’s fitness or otherwise to work, covering the period
+         until the date by which it is anticipated that the Service User will have
+         recovered or by which it will be appropriate for a further clinical review
+         to be carried out.
+
+
+ 11.13   The Provider must use all reasonable endeavours to refer Service              A, MH, MHSS
+         Users, on discharge from inpatient care and where clinically
+         appropriate, into the NHS Discharge Medicines Service, in accordance
+         with the NHS Discharge Medicine Service Toolkit as applicable to the
+         Provider.
+
+
+ 11.14   The Parties must comply with their respective obligations under the           A, CHC, CS,
+         National Framework for NHS Continuing Healthcare and NHS-funded                ELC, MH,
+         Nursing Care and must co-operate with each other, with the relevant              MHSS
+         Local Authority and with other providers of health and social care as
+         appropriate, to minimise the number of NHS Continuing Healthcare
+         assessments which take place in an acute hospital setting.
+
+
+ SC12 Communicating with and Involving Service Users,
+      Public and Staff
+ 12.1    The Provider must:                                                                All
+
+         12.1.1     arrange and carry out all necessary steps in a Service
+                    User’s care and treatment promptly and in a manner
+                    consistent with the relevant Service Specifications and
+                    Quality Requirements until such point as the Service User
+                    can appropriately be discharged in accordance with the
+                    Transfer of and Discharge from Care Protocols;
+
+         12.1.2     ensure that Staff work effectively and efficiently together,
+                    across professional and Service boundaries, to manage
+                    their interactions with Service Users so as to ensure that
+
+
+
+
+25 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+                    they experience co-ordinated, high quality care without
+                    unnecessary duplication of process;
+
+         12.1.3     notify the Service User (and, where appropriate, their Carer
+                    and/or Legal Guardian) of the results of all investigations
+                    and treatments promptly and in a readily understandable,
+                    functional, clinically appropriate and cost effective manner;
+                    and
+
+         12.1.4     communicate in a readily understandable, functional and
+                    timely manner with the Service User (and, where
+                    appropriate, their Carer and/or Legal Guardian), their GP
+                    and other providers about all relevant aspects of the
+                    Service User’s care and treatment.
+
+
+ 12.2    The Provider must:                                                         All
+
+         12.2.1     provide Service Users (in relation to their own care) and
+                    Referrers (in relation to the care of an individual Service
+                    User) with clear information in respect of each Service
+                    about who to contact if they have questions about their
+                    care and how to do so;
+
+         12.2.2     ensure that there are efficient arrangements in place in
+                    respect of each Service for responding promptly and
+                    effectively to such questions and that these are publicised
+                    to Service Users and Referrers using all appropriate
+                    means, including appointment and admission letters and
+                    on the Provider’s website; and
+
+         12.2.3     wherever possible, deal with such questions from Service
+                    Users itself, and not by advising the Service User to speak
+                    to their Referrer.
+
+
+ 12.3    The Provider must comply with the Accessible Information Standard.         All
+
+
+ 12.4    The Provider must, having regard to Statutory Guidance on Working          All
+         In Partnership With People And Communities where applicable:
+
+         12.4.1     actively engage, liaise and communicate with Service
+                    Users (and, where appropriate, their Carers and Legal
+                    Guardians), Staff, GPs and the public in an open, clear and
+                    accessible manner in accordance with the Law and Good
+                    Practice, seeking their feedback whenever practicable; and
+
+         12.4.2     involve Service Users (and, where required by Law or as
+                    otherwise appropriate, their Carers and Legal Guardians),
+                    Staff, Service Users’ GPs and the public when considering
+                    and implementing (within the scope permitted by the
+                    Service Specifications) developments to and redesign of
+                    Services.
+
+
+
+
+26 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+         As soon as reasonably practicable following any reasonable request
+         by the Co-ordinating Commissioner, the Provider must provide
+         evidence of that involvement and of how the views of those involved
+         have been taken account of in the relevant developments to and
+         redesign of Services.
+
+
+ 12.5    In communicating with a Service User (and, where appropriate, their       All
+         Carer and/or Legal Guardian), the Provider must have regard to their
+         health literacy in order to support them to make informed decisions
+         about the Service User’s health, care and wellbeing.
+
+
+ 12.6    The Provider must:                                                        All
+
+         12.6.1     carry out the Friends and Family Test Surveys as required
+                    in accordance with FFT Guidance, using all reasonable
+                    endeavours to maximise the number of responses from
+                    Service Users;
+
+         12.6.2     (if it is an NHS Trust or an NHS Foundation Trust) carry out
+                    the National Quarterly Pulse Survey as required in
+                    accordance with National Quarterly Pulse Survey
+                    Guidance;
+
+         12.6.3     carry out Staff Surveys which must, where required by Staff
+                    Survey Guidance, include the appropriate NHS staff
+                    surveys;
+
+         12.6.4     carry out all other Surveys; and
+
+         12.6.5     co-operate with any surveys that the Commissioners
+                    (acting reasonably) carry out.
+
+         The form, frequency and reporting of the Surveys will be as set out in
+         Schedule 6D (Surveys) or as otherwise agreed between the Co-
+         ordinating Commissioner and the Provider in writing and/or required
+         by Law or Guidance from time to time.
+
+
+ 12.7    The Provider must review and provide a written report to the Co-          All
+         ordinating Commissioner on the results of each Survey. The report
+         must identify any actions reasonably required to be taken by the
+         Provider in response to the Survey. The Provider must implement
+         those actions as soon as practicable. The Provider must publish the
+         outcomes of and actions taken in relation to all Surveys.
+
+
+
+
+27 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+
+ SC13 Equity of Access, Equality and Non-Discrimination
+ 13.1    The Parties must not discriminate between or against Service Users,        All
+         Carers or Legal Guardians on the grounds of age, disability, gender
+         reassignment, marriage or civil partnership, pregnancy or maternity,
+         race, religion or belief, sex, sexual orientation, or any other non-
+         medical characteristics, except as permitted by Law.
+
+
+ 13.2    The Provider must provide appropriate assistance and make                  All
+         reasonable adjustments for Service Users, Carers and Legal
+         Guardians who do not speak, read or write English or who have
+         communication difficulties (including hearing, oral or learning
+         impairments). The Provider must carry out an annual audit of its
+         compliance with this obligation and must demonstrate at Review
+         Meetings the extent to which Service improvements have been made
+         as a result.
+
+
+ 13.3    In performing its obligations under this Contract the Provider must        All
+         comply with the obligations contained in section 149 of the Equality Act
+         2010 and section 6 of the HRA. If the Provider is not a public authority
+         for the purposes of those sections it must comply with them as if it
+         were.
+
+
+ 13.4    In consultation with the Co-ordinating Commissioner, and on                All
+         reasonable request, the Provider must provide a plan setting out how
+         it will comply with its obligations under SC13.3. If the Provider has
+         already produced such a plan in order to comply with the Law, the
+         Provider may submit that plan to the Co-ordinating Commissioner in
+         order to comply with this SC13.4.
+
+
+ 13.5    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must       All
+         implement EDS.
+
+
+ 13.6    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must       All
+         implement the high impact actions set out in the NHS Equality,
+         Diversity and Inclusion Improvement Plan and measure its progress
+         against the success metrics set out in the Plan, as well as the wider
+         metrics under the National Workforce Race Equality Standard and the
+         National Workforce Disability Equality Standard. The Provider must
+         be prepared, if requested to do so by the Co-ordinating Commissioner,
+         to provide a written report on its implementation and progress to its
+         public board meeting and/or to the Co-ordinating Commissioner.
+
+
+ 13.7    In performing its obligations under this Contract, the Provider must use   All
+         all reasonable endeavours to:
+
+         13.7.1   support the Commissioners in carrying out their duties under
+                  the 2006 Act in respect of the reduction of inequalities in
+
+
+
+28 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+                  access to health services and in the outcomes achieved from
+                  the delivery of health services; and
+
+         13.7.2   implement any Health Inequalities Action Plan.
+
+
+ 13.8    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must           All
+         nominate a Health Inequalities Lead and ensure that the Co-ordinating
+         Commissioner is kept informed at all times of the person holding this
+         position.
+
+
+ 13.9    The Provider must implement the Patient and Carer Race Equality            MH, MHSS
+         Framework.
+
+
+ SC14 Pastoral, Spiritual and Cultural Care
+ 14.1    The Provider must take account of the spiritual, religious, pastoral and       All
+         cultural needs of Service Users.
+
+
+ 14.2    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must           All
+         have regard to NHS Chaplaincy Guidelines.
+
+
+ SC15 Urgent Access to Mental Health Care
+ 15.1    The Parties must have regard to the Mental Health Crisis Care              A, A+E, MH,
+         Concordat and must reach agreement on the identification of, and            MHSS, U
+         standards for operation of, Places of Safety in accordance with the
+         Law, the 1983 Act Code and the Royal College of Psychiatrists
+         Standards.
+
+
+ 15.2    The Parties must co-operate to ensure that individuals under the age       A, A+E, MH,
+         of 18 with potential mental health conditions are referred for, and         MHSS, U
+         receive, age-appropriate assessment, care and treatment in
+         accordance with the 1983 Act.
+
+
+ 15.3    The Parties must use all reasonable endeavours to ensure that, where       A, A+E, MH,
+         an individual under the age of 18 requires urgent mental health             MHSS, U
+         assessment, care or treatment, that individual:
+
+         15.3.1 is not held in police custody in a cell or station;
+
+         15.3.2 is not admitted to an adult inpatient service (unless this is
+                clinically appropriate in line with the requirements of the 1983
+                Act); and
+
+         15.3.3 if admitted to an acute paediatric ward is treated in accordance
+                with NICE Guideline 225 (Self-harm: assessment,
+                management and preventing recurrence).
+
+
+
+
+29 | Service Conditions (Full Length)
+                               NHS Standard Contract 2025/26
+
+
+
+ 15.4    The Parties must use all reasonable endeavours to ensure that, where    A, A+E, MH,
+         an individual under the age of 18 requiring urgent mental health         MHSS, U
+         assessment, care or treatment attends or is taken to an accident and
+         emergency department:
+
+         15.4.1 a full biopsychosocial assessment is undertaken and an
+                appropriate care plan is put in place; and
+
+         15.4.2 the individual is not held within the accident and emergency
+                department beyond the point where the actions in SC15.4.1
+                have been completed.
+
+
+ SC16 Complaints
+ 16.1    The Commissioners and the Provider must each publish, maintain and          All
+         operate a complaints procedure in compliance with the Fundamental
+         Standards of Care, the NHS Complaint Standards and other Law and
+         Guidance.
+
+
+ 16.2    The Provider must:                                                          All
+
+         16.2.1 provide clear information to Service Users, their Carers and
+                representatives, and to the public, displayed prominently in
+                the Services Environment as appropriate, on how to make a
+                complaint or to provide other feedback and on how to contact
+                Local Healthwatch; and
+
+         16.2.2 ensure that this information informs Service Users, their
+                Carers and representatives, of their legal rights under the
+                NHS Constitution, how they can access independent support
+                to help make a complaint, and how they can take their
+                complaint to the Health Service Ombudsman should they
+                remain unsatisfied with the handling of their complaint by the
+                Provider.
+
+
+ SC17 Services Environment and Equipment
+ 17.1    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must        All
+         have due regard to, and where and as applicable comply with, NHS
+         Estates Guidance.
+
+
+ 17.2    The Provider must:
+
+         17.2.1 ensure that the Services Environment and the Equipment               All
+                comply with the Fundamental Standards of Care; and
+
+         17.2.2 comply with National Standards of Healthcare Cleanliness             All
+                2025.
+
+
+
+
+30 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 17.3    Unless stated otherwise in this Contract, the Provider must at its own          All
+         cost provide all Equipment necessary to provide the Services in
+         accordance with the Law and any necessary Consents.
+
+
+ 17.4    The Provider must ensure that all Staff using Equipment, and all                All
+         Service Users and Carers using Equipment independently as part of
+         the Service User’s care or treatment, have received appropriate and
+         adequate training and have been assessed as competent in the use
+         of that Equipment.
+
+
+ 17.5    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            All
+         not enter into, extend or renew any contractual arrangement under
+         which a Legal Services Provider is permitted to provide, promote,
+         arrange or advertise any legal service to Service Users, their relatives,
+         Carers or Legal Guardians, whether:
+
+         17.5.1 at the Provider’s Premises; or
+
+         17.5.2 on the Provider’s website; or
+
+         17.5.3 through written material sent by the Provider to Service Users,
+                their relatives, Carers or Legal Guardians,
+
+         if and to the extent that that legal service would or might relate to or
+         lead to the pursuit of a claim against the Provider, any other provider
+         or any commissioner of NHS services.
+
+
+ 17.6    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            All
+         use all reasonable endeavours to ensure that no Legal Services
+         Provider makes any unsolicited approach to any Service User or their
+         relatives, Carer or Legal Guardian while at the Provider’s Premises.
+
+
+ 17.7    The Provider must ensure that supplies of appropriate sanitary              A, MH, MHSS
+         products are available and are, on request, provided promptly to
+         inpatient Service Users free of charge.
+
+
+ 17.8    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            All
+         use reasonable endeavours to ensure that the Provider’s Premises
+         are Smoke-free at all times.
+
+
+ 17.9    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            All
+         comply, where applicable, with NHS Car Parking Guidance, and in
+         particular must ensure that any car parking facilities at the Provider’s
+         Premises for Service Users, visitors and Staff are available free of
+         charge to those groups and at those times identified in, and otherwise
+         in accordance with, that guidance.
+
+
+
+
+31 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 17.10   The Provider must operate a clinically appropriate policy for visits to     All except AM
+         and by, and accompaniment of, Service Users which complies with the             and PT
+         2014 Regulations and relevant Guidance.
+
+
+ SC18 Green NHS and Sustainability
+ 18.1    In performing its obligations under this Contract the Provider must take         All
+         all reasonable steps to minimise its adverse impact on the environment
+         and to deliver the commitments set out in Delivering a ‘Net Zero’
+         National Health Service.
+
+
+ 18.2    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must:            All
+
+         18.2.1 nominate a Net Zero Lead and ensure that the Co-ordinating
+                Commissioner is kept informed at all times of the person
+                holding this position;
+
+         18.2.2 maintain and deliver a Green Plan, approved by its Governing
+                Body, in accordance with Green Plan Guidance; and
+
+         18.2.3 provide an annual summary of progress on delivery of that
+                plan, covering actions taken and planned, with quantitative
+                progress data, to the Co-ordinating Commissioner and publish
+                that summary in its annual report.
+
+
+ 18.3    The Provider must have in place clear, detailed plans as to how it will          All
+         contribute towards a ‘Green NHS’ with regard to Delivering a ‘Net Zero’
+         National Health Service commitments in relation to:
+
+         18.3.1 air pollution, and specifically how it will take action:
+
+                  18.3.1.1   to reduce air pollution from fleet vehicles, to offer
+                             and promote more sustainable travel options for
+                             Service Users, Staff and visitors and to increase
+                             use of such options, in accordance with the NHS
+                             Net Zero Travel and Transport Strategy; and
+
+                  18.3.1.2   to phase out fossil fuels for primary heating and
+                             replace them with less polluting alternatives.
+
+         18.3.2 climate change, and specifically how it will take action:
+
+                  18.3.2.1   to reduce greenhouse gas emissions from the
+                             Provider’s Premises in line with targets in
+                             Delivering a ‘Net Zero’ National Health Service;
+
+                  18.3.2.2   in accordance with Good Practice, to reduce the
+                             carbon impacts of environmentally damaging
+                             gases used as anaesthetic and analgesic agents
+                             and as propellants in inhalers;
+
+
+
+
+32 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+                  18.3.2.3   to reduce piped nitrous oxide and nitrous oxide
+                             and oxygen mixture waste;
+
+                  18.3.2.4   to eliminate the use of desflurane in line with
+                             Desflurane Decommissioning and Clinical Use
+                             Guidance;
+
+                  18.3.2.5   to prescribe inhalers with the lowest environmental
+                             impact among suitable devices in line with NICE
+                             Guidance 245;
+
+                  18.3.2.6   to encourage Service Users to return their inhalers
+                             to pharmacies for appropriate disposal; and
+
+                  18.3.2.7   to adapt the Provider’s Premises and the manner
+                             in which Services are delivered to reduce risks
+                             associated with climate change and severe
+                             weather.
+
+
+ 18.4    Subject to SC18.4A, whilst adopting a strategic approach to buying            All
+         energy that protects against price volatility and ensures value for
+         money, the Provider (if it is an NHS Trust or an NHS Foundation Trust)
+         must either:
+
+         18.4.1 make all of its energy purchases through the Central Energy
+                Purchasing Agreement; or
+
+         18.4.2 ensure that energy is purchased at a lower cost than that
+                available through the Central Energy Purchasing Agreement
+                and that all electricity is purchased from a supplier with a fuel
+                mix containing at least 55% of electricity generated from
+                Renewable and Low Carbon Sources.
+
+
+ 18.4A The obligation in SC18.4 does not apply if the Provider is under a              All
+       binding contractual obligation to purchase energy through an
+       arrangement entered into before 1 April 2025 and it cannot exit that
+       arrangement without paying a financial penalty which would exceed
+       any savings that it could make by purchasing energy through either the
+       Central Energy Purchasing Agreement or from an alternative provider
+       as permitted by SC18.4.2.
+
+
+ 18.5    The Provider must, in performing its obligations under this Contract:         All
+
+         18.5.1    give due regard to the potential to secure wider social,
+                   economic and environmental benefits for the local
+                   community and population in its purchase and specification
+                   of products and services, and must discuss and seek to
+                   agree with the Co-ordinating Commissioner, and review on
+                   an annual basis, which impacts it will prioritise for action; and
+
+         18.5.2    (if it is an NHS Trust or an NHS Foundation Trust), when
+                   procuring goods, services and/or works, comply with the
+
+
+
+33 | Service Conditions (Full Length)
+                               NHS Standard Contract 2025/26
+
+
+                  requirements set out in the NHS Net Zero Supplier
+                  Roadmap.
+
+
+ SC19 National Standards for Healthcare Food and Drink
+ 19.1    The Provider must comply with the National Standards for Healthcare          All
+         Food and Drink, as applicable.
+
+
+
+               RECORDS AND REPORTING
+
+ SC20 Service Development and Improvement Plan
+ 20.1    The Co-ordinating Commissioner and the Provider must agree an                All
+         SDIP where required by and in accordance with Guidance.
+
+
+ 20.2    The Co-ordinating Commissioner and the Provider may at any time              All
+         agree an SDIP.
+
+
+ 20.3    Any SDIP must be appended to this Contract at Schedule 6C (Service           All
+         Development and Improvement Plans). The Commissioners and
+         Provider must comply with their respective obligations under any
+         SDIP. The Provider must report performance against any SDIP in
+         accordance with Schedule 6A (Reporting Requirements).
+
+
+ SC21 Infection Prevention and Control and Seasonal
+      Vaccination
+
+         Infection Prevention and Control
+
+ 21.1    The Provider must:
+
+         21.1.1 comply with the Code of Practice on the Prevention and           All except 111
+                Control of Infections and put in place and implement an
+                infection prevention programme in accordance with it;
+
+         21.1.2 if it is an NHS Trust or an NHS Foundation Trust, comply with,   All except 111
+                the National Infection Prevention and Control Manual;
+
+         21.1.3 if it is not an NHS Trust or an NHS Foundation Trust, have       All except 111
+                regard to the National Infection Prevention and Control
+                Manual;
+
+         21.1.4 nominate an Infection Prevention Lead and ensure that the        All except 111
+                Co-ordinating Commissioner is kept informed at all times of
+                the person holding this position;
+
+
+
+
+34 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+         21.1.5 have regard to NICE guideline NG15 (Antimicrobial                  All except 111
+                stewardship: systems and processes for effective
+                antimicrobial medicine use); and
+
+         21.1.6 have regard to the Antimicrobial Stewardship Toolkit for                 A
+                English Hospitals.
+
+
+ 21.2    The Provider must ensure that all laboratory services (whether            All except 111
+         provided directly or under a Sub-Contract) comply with the UK
+         Standards for Microbiology Investigations.
+
+
+ 21.3    The Provider (if it is an NHS Trust or an NHS Foundation Trust) must            A
+         use all reasonable endeavours, consistent with good practice, to
+         minimise its Broad-Spectrum Antibiotic Usage in accordance with the
+         requirements of the National Action Plan for Antimicrobial Resistance
+
+
+         Seasonal Vaccination
+
+ 21.4    The Provider must use all reasonable endeavours to ensure that all             All
+         eligible frontline Staff in contact with Service Users are vaccinated
+         promptly against influenza and/or Covid-19 in accordance with either:
+
+         21.4.1 the National Guidance on Seasonal Vaccination Programmes
+                 for Staff, where this has been published for the relevant
+                 vaccination programme; or
+
+         21.4.2 where such guidance is not available for the relevant
+                vaccination programme, the JCVI and Green Book Guidance.
+
+
+ 21.5    The Provider must use all reasonable endeavours to ensure that,            A, CS, MH
+         where Staff have any contact with a Service User who is either
+         immunosuppressed and/or pregnant (other than while that Service
+         User is an inpatient), they provide that Service User with brief advice
+         on Covid-19 vaccination, in accordance with JCVI and Green Book
+         Guidance, including on available routes for accessing a vaccination
+         service.
+
+
+ SC22 Assessment and Treatment for Acute Illness
+ 22.1    The Provider must implement the methodology described in NEWS 2               A, AM
+         Guidance for assessment of acute illness severity for adult Service
+         Users, ensuring that each adult Service User is monitored at the
+         intervals set out in that guidance and that in respect of each adult
+         Service User an appropriate clinical response to their NEW Score, as
+         defined in that guidance, is always effected.
+
+
+
+
+35 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+
+ SC23 Service User Health Records
+ 23.1    The Provider must accept transfer of, create and maintain Service                All
+         User Health Records as appropriate for all Service Users. The
+         Provider must securely store, retain and destroy those records in
+         accordance with Data Guidance, Records Management Code of
+         Practice for Health and Social Care and in any event in accordance
+         with Data Protection Legislation.
+
+
+ 23.2    The Provider must:                                                               All
+
+         23.2.1 if and as so reasonably requested by a Commissioner,
+                whether during or after the Contract Term, promptly deliver to
+                any third party provider of healthcare or social care services
+                nominated by that Commissioner a copy of the Service User
+                Health Record held by the Provider for any Service User for
+                whom that Commissioner is responsible; and
+
+         23.2.2 notwithstanding SC23.1, if and as so reasonably requested by
+                a Commissioner at any time following the expiry or termination
+                of this Contract, promptly deliver to any third party provider of
+                healthcare or social care services nominated by that
+                Commissioner, or to the Commissioner itself, the Service User
+                Health Record held by the Provider for any Service User for
+                whom that Commissioner is responsible.
+
+
+ 23.3    The Provider must give each Service User full and accurate                 All except 111,
+         information regarding their treatment and must evidence that in writing          PT
+         in the relevant Service User Health Record.
+
+
+         NHS Number
+
+ 23.4    Subject to and in accordance with Law and Guidance the Provider                  All
+         must:
+
+         23.4.1 ensure that the Service User Health Record includes the
+                Service User’s verified NHS Number;
+
+         23.4.2 use the NHS Number as the consistent identifier in all clinical
+                correspondence (paper or electronic) and in all information it
+                processes in relation to the Service User;
+
+         23.4.3 be able to use the NHS Number to identify all Activity relating
+                to a Service User; and
+
+         23.4.4 use all reasonable endeavours to ensure that the Service
+                User’s verified NHS Number is available to all clinical Staff
+                when engaged in the provision of any Service to that Service
+                User.
+
+
+
+
+36 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 23.5    The Commissioners must ensure that each Referrer (except a Service      All
+         User presenting directly to the Provider for assessment and/or
+         treatment) uses the NHS Number as the consistent identifier in all
+         correspondence in relation to a Referral.
+
+
+         Information Technology Systems
+
+ 23.6    Subject to GC21 (Patient Confidentiality, Data Protection, Freedom of   All
+         Information and Transparency) the Provider must ensure that all Staff
+         involved in the provision of urgent, emergency and unplanned care are
+         able to view key Service User clinical information from GP records,
+         whether via the Summary Care Records Service or a locally integrated
+         electronic record system supplemented by the Summary Care
+         Records Service.
+
+
+         NHS Digital Architecture Principles
+
+ 23.7    When updating, developing or procuring any information technology       All
+         system or software, the Provider must have regard to the NHS Digital
+         Architecture Principles.
+
+
+ SC24 NHS Counter-Fraud Requirements
+ 24.1    The Provider must put in place and maintain appropriate measures to     All
+         prevent, detect and investigate fraud, bribery and corruption, having
+         regard to NHSCFA Requirements.
+
+
+ 24.2    If the Provider:                                                        All
+
+         24.2.1 is an NHS Trust; and/or
+
+         24.2.2 holds a Provider Licence (unless required to do so solely
+                because it provides CRS as designated by the
+                Commissioners or any other commissioner),
+
+         it must take the necessary action to meet NHSCFA Requirements,
+         including in respect of reporting via the NHS fraud case management
+         system.
+
+
+ 24.3    If requested by the Co-ordinating Commissioner, or NHSCFA or any        All
+         Regulatory or Supervisory Body, the Provider must allow a person duly
+         authorised to act on behalf of NHSCFA, on behalf of any Regulatory
+         or Supervisory Body or on behalf of any Commissioner to review, in
+         line with the NHSCFA Requirements, the counter-fraud measures put
+         in place by the Provider.
+
+
+
+
+37 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+ 24.4    The Provider must implement any reasonable modifications to its             All
+         counter-fraud arrangements required by a person referred to in SC24.3
+         in order to meet the NHSCFA Requirements within whatever time
+         periods as that person may reasonably require.
+
+
+ 24.5   On becoming aware of any suspected or actual bribery, corruption or          All
+        fraud involving NHS-funded services, the Provider must promptly report
+        the matter to its nominated Local Counter Fraud Specialist and to
+        NHSCFA.
+
+
+ 24.6    On the request of the Department of Health and Social Care, NHS             All
+         England, NHSCFA, any Regulatory or Supervisory Body or the Co-
+         ordinating Commissioner, the Provider must allow NHSCFA or any
+         Local Counter Fraud Specialist nominated by a Commissioner, as
+         soon as it is reasonably practicable and in any event not later than 5
+         Operational Days following the date of the request, access to:
+
+         24.6.1 all property, premises, information (including records and
+                data) owned or controlled by the Provider; and
+
+         24.6.2 all Staff who may have information to provide,
+
+         relevant to the detection and investigation of cases of bribery, fraud or
+         corruption, directly or indirectly in connection with this Contract.
+
+
+ SC25 Other Local Agreements, Policies and Procedures
+ 25.1    If requested by the Co-ordinating Commissioner or the Provider, the         All
+         Co-ordinating Commissioner or the Provider (as the case may be)
+         must within 5 Operational Days following receipt of the request send
+         or make available to the other copies of any Services guide or other
+         written agreement, policy, procedure or protocol implemented by any
+         Commissioner or the Provider (as applicable).
+
+
+ 25.2    The Co-ordinating Commissioner must notify the Provider and the             All
+         Provider must notify the Co-ordinating Commissioner of any material
+         changes to any items it has disclosed under SC25.1.
+
+
+ 25.3    The Parties must comply with their respective obligations under the         All
+         documents contained or referred to in Schedule 2G (Other Local
+         Agreements, Policies and Procedures).
+
+
+
+
+38 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+
+ SC26 Clinical Networks, National Audit Programmes and
+      Approved Research Studies
+ 26.1    The Provider must:                                                           All except PT
+
+         26.1.1     participate in the Clinical Networks listed in Schedule 2F
+                    (Clinical Networks);
+
+         26.1.2     participate in:
+
+                     26.1.2.1         any national programme within the National
+                                      Clinical Audit and Patient Outcomes
+                                      Programme;
+
+                     26.1.2.2         any other national clinical audit or clinical
+                                      outcome review programme managed or
+                                      commissioned by HQIP; and
+
+                     26.1.2.3         any national programme included within the
+                                      NHS England Quality Accounts List for the
+                                      relevant Contract Year,
+
+                     relevant to the Services.; and
+
+         26.1.3     make national clinical audit data available to support
+                    national publication of Consultant-level activity and
+                    outcome statistics.
+
+
+ 26.2    The Provider must adhere to all protocols and procedures operated or         All except PT
+         recommended under the programmes and arrangements referred to in
+         SC26.1, unless in conflict with existing protocols and procedures
+         agreed between the Parties, in which case the Parties must review all
+         relevant protocols and procedures and try to resolve that conflict.
+
+
+ 26.3    The Provider must put arrangements in place to facilitate recruitment             All
+         of Service Users and Staff as appropriate into Approved Research
+         Studies.
+
+
+ 26.4    If the Provider chooses to participate in any Commercial Contract                 All
+         Research Study which is submitted to the Health Research Authority
+         for approval, the Provider must ensure that that participation will be in
+         accordance with the National Directive on Commercial Contract
+         Research Studies, at a price determined by NIHR for each Provider in
+         accordance with the methodology prescribed in the directive and under
+         such other contractual terms and conditions as are set out in the
+         directive.
+
+
+ 26.5    The Provider must comply with HRA/NIHR Research Reporting                         All
+         Guidance, as applicable.
+
+
+
+
+39 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 26.6    The Parties must comply with NHS Treatment Costs Guidance, as                  All
+         applicable.
+
+
+ SC27 Formulary
+ 27.1    Where any Service involves or may involve the prescribing of drugs,         A, CR, MH,
+         the Provider must:                                                            MHSS
+
+         27.1.1     ensure that its current Formulary is published and readily
+                    available on the Provider’s website;
+
+         27.1.2     ensure that its Formulary reflects all relevant positive NICE
+                    Technology Appraisals; and
+
+         27.1.3     make available to Service Users all relevant treatments
+                    recommended in positive NICE Technology Appraisals.
+
+
+ SC28 Information Requirements
+ 28.1    The Parties acknowledge that the submission of complete and                    All
+         accurate data in accordance with this SC28 is necessary to support
+         the commissioning of all health and social care services in England.
+
+
+ 28.2    The Provider must:                                                             All
+
+         28.2.1     provide the information specified in this SC28 and in
+                    Schedule 6A (Reporting Requirements):
+
+                    28.2.1.1     with the frequency, in the format, by the
+                                 method and within the time period set out or
+                                 referred to in Schedule 6A (Reporting
+                                 Requirements); and
+
+                    28.2.1.2     as detailed in relevant Guidance; and
+
+                    28.2.1.3     if there is no applicable time period identified,
+                                 in a timely manner;
+
+         28.2.2     where and to the extent applicable, conform to all NHS
+                    information standards notices, data provision notices and
+                    information and data standards approved or published by
+                    the Secretary of State, NHS England or NHS Digital;
+
+         28.2.3     implement any other datasets and information
+                    requirements agreed from time to time between it and the
+                    Co-ordinating Commissioner;
+
+         28.2.4     comply with Data Guidance issued by NHS England and
+                    NHS Digital and with Data Protection Legislation in relation
+                    to protection of patient identifiable data;
+
+
+
+
+40 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+         28.2.5     subject to and in accordance with Law and Guidance and
+                    any relevant standards issued by the Secretary of State,
+                    NHS England or NHS Digital, use the Service User’s
+                    verified NHS Number as the consistent identifier of each
+                    record on all patient datasets;
+
+         28.2.6     comply with the Data Guidance and Data Protection
+                    Legislation on the use and disclosure of personal
+                    confidential data for other than direct care purposes; and
+
+         28.2.7     use all reasonable endeavours to optimise its performance
+                    under the Data Quality Maturity Index (where applicable)
+                    and must demonstrate its progress to the Co-ordinating
+                    Commissioner on an ongoing basis, through agreement
+                    and implementation of a Data Quality Improvement Plan or
+                    through other appropriate means.
+
+
+ 28.3    The Co-ordinating Commissioner may request from the Provider any           All
+         information in addition to that to be provided under SC28.2 which any
+         Commissioner reasonably and lawfully requires in relation to this
+         Contract. The Provider must supply that information in a timely
+         manner.
+
+
+ 28.4    The Co-ordinating Commissioner must act reasonably in requesting           All
+         the Provider to provide any information under this Contract, having
+         regard to the burden which that request places on the Provider, and
+         may not, without good reason, require the Provider:
+
+         28.4.1     to supply any information to any Commissioner locally
+                    where that information is required to be submitted centrally
+                    under SC28.2; or
+
+         28.4.2     where information is required to be submitted in a particular
+                    format under SC28.2, to supply that information in a
+                    different or additional format (but this will not prevent the
+                    Co-ordinating       Commissioner        from       requesting
+                    disaggregation of data previously submitted in aggregated
+                    form); or
+
+         28.4.3     to supply any information to any Commissioner locally for
+                    which that Commissioner cannot demonstrate purpose
+                    and value in connection with the discharge of that
+                    Commissioner’s statutory duties and functions.
+
+
+ 28.5    The Provider and each Commissioner must ensure that any                    All
+         information provided to any other Party in relation to this Contract is
+         accurate and complete.
+
+
+
+
+41 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+         Counting and coding of Activity
+
+ 28.6    The Provider must ensure that each dataset that it provides under this    All
+         Contract contains the ODS code and/or other appropriate identifier for
+         the relevant Commissioner.        When determining the correct
+         Commissioner code in activity datasets, the Parties must comply with
+         Who Pays? Rules and must have regard to Commissioner Assignment
+         Methodology Guidance.
+
+
+ 28.7    The Parties must at all times comply with Guidance relating to clinical   All
+         coding published by NHS Digital or NHS England and with the
+         definitions of Activity maintained under the NHS Data Model and
+         Dictionary.
+
+
+ 28.8    Where NHS England issues new or updated Guidance on the counting          All
+         and coding of Activity and that Guidance requires the Provider to
+         change its counting and coding practice, the Provider must:
+
+         28.8.1 as soon as reasonably practicable inform the Co-ordinating
+                Commissioner in writing of the change it is making to effect
+                the Guidance; and
+
+         28.8.2 implement the change on the date (or in the phased sequence
+                of dates) mandated in the Guidance.
+
+
+ 28.9    Where any change in counting and coding practice required under           All
+         SC28.8 is projected, once implemented, to have, or is found following
+         implementation to have had, an impact on the Actual Annual Value of
+         Services, the Parties must adjust the relevant Prices payable,
+
+         28.9.1 where the change is to be, or was, implemented within the
+                Contract Year in which the relevant Guidance was issued by
+                NHS Digital or NHS England, in respect of the remainder of
+                that Contract Year; and
+
+         28.9.2 in any event, in respect of the whole of the Contract Year
+                following the Contract Year in which the relevant Guidance
+                was issued by NHS Digital or NHS England,
+
+         in accordance with the NHS Payment Scheme to ensure that that
+         impact is rendered neutral for that Contract Year or those Contract
+         Years, as applicable.
+
+
+ 28.10   Except as provided for in SC28.8, the Provider must not implement a       All
+         change of practice in the counting and coding of Activity without the
+         agreement of the Co-ordinating Commissioner.
+
+
+
+
+42 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 28.11   Either the Co-ordinating Commissioner (on behalf of the                   All
+         Commissioners) or the Provider may at any time propose a change of
+         practice in the counting and coding of Activity to render it compliant
+         with Guidance issued by NHS Digital or NHS England already in effect.
+         The Party proposing such a change must give the other Party written
+         notice of the proposed change at least 6 months before the date on
+         which that change is proposed to be implemented.
+
+
+ 28.12   The Party receiving notice of the proposed change of practice under       All
+         SC28.11 must not unreasonably withhold or delay its agreement to the
+         change.
+
+
+ 28.13   Any change of practice proposed under SC28.11 and agreed under            All
+         SC28.12 must be implemented on 1 April of the following Contract
+         Year, unless the Parties agree a different date (or phased sequence)
+         for its implementation.
+
+
+ 28.14   Where any change in counting and coding practice proposed under           All
+         SC28.11 and agreed under SC28.12 is projected, once implemented,
+         to have, or is found following implementation to have had, an impact
+         on the Actual Annual Value, the Parties must adjust the relevant Prices
+         payable:
+
+         28.14.1    where the change is to be, or was, implemented within the
+                    Contract Year in which the change was proposed, in
+                    respect of the remainder of that Contract Year; and
+
+         28.14.2    in any event, in respect of the whole of the Contract Year
+                    following the Contract Year in which the change was
+                    proposed,
+
+         in accordance with the NHS Payment Scheme to ensure that that
+         impact is rendered neutral for that Contract Year or those Contract
+         Years, as applicable.
+
+
+ 28.15   Where any change of practice in the counting and coding of Activity is    All
+         implemented, the Provider and the Co-ordinating Commissioner must,
+         working jointly and in good faith, use all reasonable endeavours to
+         monitor its impact and to agree the extent of any adjustments to Prices
+         which may be necessary under SC28.9 or SC28.14.
+
+
+         Aggregation and disaggregation of information
+
+ 28.16   Information to be provided by the Provider under this SC28 and            All
+         Schedule 6A (Reporting Requirements) and which is necessary for the
+         purposes of SC36 (Payment Terms) must be provided:
+
+         28.16.1    to the Co-ordinating Commissioner in aggregate form;
+                    and/or
+
+
+
+43 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+
+         28.16.2     directly to each Commissioner in disaggregated form
+                     relating to its own use of the Services, as the Co-ordinating
+                     Commissioner may direct.
+
+
+         SUS
+
+ 28.17   The Provider must submit commissioning data sets to SUS in                       All
+         accordance with SUS Guidance, where applicable. Where SUS is
+         applicable, if:
+
+         28.17.1     there is a failure of SUS; or
+
+         28.17.2     there is an interruption in the availability of SUS to the
+                     Provider or to any Commissioner,
+
+         the Provider must comply with Guidance issued by NHS England
+         and/or NHS Digital in relation to the submission of the national datasets
+         collected in accordance with this SC28 pending resumption of service,
+         and must submit those national datasets to SUS as soon as
+         reasonably practicable after resumption of service.
+
+
+         Data Quality Improvement Plan
+
+ 28.18   The Co-ordinating Commissioner and the Provider may at any time                  All
+         agree a Data Quality Improvement Plan (which must be appended to
+         this Contract at Schedule 6B (Data Quality Improvement Plans)). Any
+         Data Quality Improvement Plan must set out milestones to be met.
+
+
+
+     MANAGING ACTIVITY AND REFERRALS
+
+ SC29 Managing Activity and Referrals
+ 29.1    The Commissioners and the Provider must each monitor and manage                  All
+         Activity and Referrals for the Services in accordance with this SC29
+         and the NHS Payment Scheme.
+
+
+ 29.2    The Parties must not agree or implement any action that would operate            All
+         contrary to Patient Choice Legislation and Guidance or so as to restrict
+         or impede the exercise by Service Users or others of their legal rights
+         to choice.
+
+
+ 29.3    The Commissioners must use all reasonable endeavours to:                    All except 111
+
+         29.3.1     procure that all Referrers adhere to Referral processes and
+                    clinical thresholds set out or referred to in this Contract
+                    and/or as otherwise agreed between the Parties and/or as
+                    specified in any Prior Approval Scheme;
+
+
+
+44 | Service Conditions (Full Length)
+                                 NHS Standard Contract 2025/26
+
+
+         29.3.2     manage Referral levels in accordance with any Activity
+                    Planning Assumptions; and
+
+         29.3.3     notify the Provider promptly of any anticipated changes in
+                    Referral numbers.
+
+
+ 29.3A The Commissioners must notify the Provider promptly of any                    111
+       anticipated changes in Referral numbers.
+
+
+ 29.4    The Provider must:                                                          All
+
+         29.4.1      comply with and use all reasonable endeavours to manage
+                     Activity in accordance with Referral processes and clinical
+                     thresholds set out or referred to in this Contract and/or as
+                     otherwise agreed between the Parties and/or as specified
+                     in any Prior Approval Scheme, and in accordance with any
+                     Activity Planning Assumptions; and
+
+         29.4.2      comply with the reasonable requests of the
+                     Commissioners to assist the Commissioners in
+                     understanding and managing patterns of Referrals.
+
+
+         Indicative Activity Plan
+
+ 29.5    The Parties may agree (and must agree for any Services Paid for on          All
+         an Activity Basis) an Indicative Activity Plan for each Contract Year.
+         Where possible that plan should be agreed either before the date of
+         this Contract or (failing that) before the start of the relevant Contract
+         Year, specifying the threshold for each activity (and those agreed
+         thresholds may be zero).
+
+
+ 29.5A If the Parties have not been able to agree an Indicative Activity Plan:       All
+
+         29.5A.1     within three months of the Service Commencement Date;
+                     or
+
+         29.5A.2     by 30 June, where the Provider has been providing the
+                     Services under a previous contract before the Service
+                     Commencement Date,
+
+         each Commissioner may set an Indicative Activity Plan for the
+         Contract Year.
+
+
+
+
+45 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+ 29.5B   If an Indicative Activity Plan is not agreed, or a Commissioner does       All
+         not set an Indicative Activity Plan, an Indicative Activity Plan with an
+         indicative activity of zero will be deemed to apply for that Contract
+         Year.
+
+
+ 29.6    The Indicative Activity Plan will comprise the aggregated Indicative       All
+         Activity Plans of all of the Commissioners.
+
+
+         Activity Planning Assumptions
+
+ 29.7    The Co-ordinating Commissioner must notify the Provider of any             All
+         Activity Planning Assumptions for each Contract Year, specifying a
+         threshold for each assumption, either before the date of this Contract
+         or (failing that) before the start of the relevant Contract Year.
+
+
+         Reporting and Monitoring Activity
+
+ 29.8    The Provider must submit an Activity and Finance Report to the Co-         All
+         ordinating Commissioner and, where requested, any other
+         Commissioner, in accordance with Schedule 6A (Reporting
+         Requirements).
+
+
+ 29.9    Each Commissioner and the Provider will monitor actual Activity            All
+         reported in each Activity and Finance Report in respect of each
+         Commissioner against:
+
+         29.9.1     thresholds set out in any Indicative Activity Plan; and
+
+         29.9.2     thresholds set out in any Activity Planning Assumptions;
+                    and
+
+         29.9.3     any previous Activity and Finance Reports,
+
+         as appropriate.
+
+
+         Activity Management Meeting
+
+ 29.10   Following the submission of any Activity and Finance Report in             All
+         accordance with SC29.8, which indicates:
+
+         29.10.1    variances against the thresholds set out in any Indicative
+                    Activity Plan; and/or
+
+         29.10.2    any breaches of the thresholds set out in any Activity
+                    Planning Assumptions; and/or
+
+         29.10.3    any unexpected or unusual patterns of Referrals and/or
+                    Activity,
+
+
+
+
+46 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+         in relation to any Commissioner, either the Commissioner or the
+         Provider may issue to the other an Activity Query Notice. The relevant
+         Commissioner must notify the Co-ordinating Commissioner that an
+         Activity Query Notice has been issued.
+
+
+ 29.11   The Commissioner and the Provider must meet to discuss any Activity          All
+         Query Notice within 10 Operational Days following its issue.
+
+
+ 29.12   At that meeting the Commissioner and the Provider must:                      All
+
+         29.12.1    consider patterns of Referrals, of Activity and of the
+                    exercise by Service Users of their legal rights to choice; and
+
+         29.12.2    agree either:
+
+                    29.12.2.1       that the Activity Query Notice is withdrawn; or
+
+                    29.12.2.2       to conduct a Joint Activity Review, in which
+                                    case the provisions of SC29.13 to 29.16 will
+                                    apply.
+
+
+         Joint Activity Review
+
+ 29.13   Within 10 Operational Days following agreement to conduct a Joint            All
+         Activity Review under SC29.12, the Commissioner and the Provider
+         must meet:
+
+         29.13.1    to consider in further detail the matters referred to in
+                    SC29.12.1 and the causes of the unexpected or unusual
+                    pattern of Referrals and/or Activity; and
+
+         29.13.2    (if the Commissioner considers it necessary                  or
+                    appropriate) to agree an Activity Management Plan.
+
+
+ 29.14   If the Commissioner and the Provider fail to agree an Activity               All
+         Management Plan at or within 10 Operational Days following the Joint
+         Activity Review, the Commissioner may set an Activity Management
+         Plan. The Commissioner must notify the Co-ordinating Commissioner
+         that an Activity Management Plan has been agreed or set.
+
+
+ 29.15   The Parties must implement any Activity Management Plan agreed or            All
+         determined in accordance with SC29.13 or 29.14 inclusive in
+         accordance with its terms.
+
+
+ 29.16   If any Party breaches the terms of an Activity Management Plan, the          All
+         Commissioners or the Provider (as appropriate) may exercise any
+         consequences set out in it.
+
+
+
+
+47 | Service Conditions (Full Length)
+                                NHS Standard Contract 2025/26
+
+
+
+         Escalation procedure
+
+ 29.16A If a Commissioner has set an Indicative Activity Plan under SC29.5A             All
+        and/or an Activity Management Plan under SC29.14, and the Provider
+        considers that the Commissioner has not complied with the relevant
+        provisions of the Contract Technical Guidance, the Provider may refer
+        this as a Dispute to the Escalation Procedure instead of to Dispute
+        Resolution. Until resolution of the Dispute, the Provider must comply
+        with the disputed Indicative Activity Plan and/or Activity Management
+        Plan.
+
+
+ 29.16B The relevant Commissioner and the Provider must comply with the                 All
+        Escalation Procedure and, if the Escalation Panel determines that the
+        Commissioner is in breach of the Contract Technical Guidance, the
+        Commissioner is required to comply with any recommendations or
+        actions required by

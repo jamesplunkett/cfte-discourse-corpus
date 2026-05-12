@@ -1,0 +1,743 @@
+Better choices, more control?
+Principles and priorities for the responsible
+use of Generative AI in care and support
+
+
+
+
+                                                1
+  Contents
+
+1. Summary of key principles, practicalities and actions         3
+
+2. Introduction                                                  5
+
+3. Context                                                       6
+
+4. Experiences and understandings                                7
+
+5. Principles for the use of Generative AI in care and support   9
+
+6. Addressing barriers to the use of Generative AI               14
+
+7. Areas for urgent action                                       15
+
+   Annex: Methods                                                15
+
+
+
+
+                                                                      2
+  1. Summary of key principles, practicalities
+  and actions
+
+Overarching principles
+  1.	Generative AI tools must be designed and used to deliver better
+      social care, which gives people more choice and control over their
+      lives.
+  2.	Where Generative AI tools are used in social care, their design and
+      use must be aligned with the core principles of equity, dignity,
+      justice and safety.
+  3.	Generative AI tools created for use in social care must be co-
+      produced with people who will use them – people who draw on
+      care and support, people who provide unpaid care for family and
+      friends and care workers.
+  4.	Where Generative AI tools are used in social care, their design and
+      use must be aligned with the legal frameworks governing social
+      care, including the Care Act 2014, the Mental Capacity Act etc.
+  5.	There must be clear mechanisms for ensuring that these principles
+      are adhered to, and for holding people to account when they are
+      not.
+
+Enabling informed consent
+  6.	We need high quality, accessible information, advice and advocacy
+      to enable choice and control around the use of Generative AI
+      tools.
+  7.	People who draw on care and support, those who provide care
+      for friends or family members and care workers need training
+      to understand when and how Generative AI tools can be used
+      appropriately and optimally.
+  8.	Generative AI tools should only be used with our explicit
+      consent, we must always be aware that we are interacting with a
+      Generative AI rather than a person.
+  9.	We need clear and accessible information about the tools being
+      used in our care and support, including around what data will be
+      captured and how and where it will be shared and used.
+  10.	Current legislation and best practice should be followed in relation
+     to people who lack capacity to consent.
+  11.	Adjustments must be made to support meaningful consent among
+     those with cognitive and memory issues.
+
+
+
+
+                                                                              3
+Enabling personalised care
+   12.	Generative AI tools must support personalised care – we need
+      tools that open up more options for people, offering greater
+      flexibility and a wider range of opportunities.
+   13.	Generative AI tools shouldn’t be relied upon to make decisions
+      around care and support until they can fully understand and
+      respond to people’s needs and wishes in their unique contexts.
+
+Augmenting care, not replacing people
+   14.	Generative AI must be used to augment rather than substitute
+      human input to care and support.
+   15.	Generative AI should not be used as a substitute for connection
+      with people who matter to us.
+
+Protecting our data
+   16.	We need to retain control of our personal data at all times. Our
+      data is a valuable resource which should only be shared with our
+      consent.
+   17.	People who draw on care and support should not be forced to
+      share their data with commercial entities in order to access the
+      support they need.
+   18.	The safety and security of our data, and of the wider data sets on
+      which Generative AI tools draw is paramount.
+
+Accountability and regulation
+   19.	There must be clear accountability for any actions or decisions
+      taken by Generative AI tools in care and support.
+   20.	Where there is no clear line of accountability for decisions made,
+      or steps taken by Generative AI, then it should not be used
+      without direct human oversight.
+   21.	There needs to be ongoing quality monitoring and assurance of
+      Generative AI tools in use in social care.
+   22.	Safeguards and protections must extend to people who fund their
+      own care and support.
+
+Given the current limitations of these tools, we do not believe it will
+be appropriate to use Generative AI tools in care assessment and
+planning at present without direct human oversight.
+
+Addressing barriers to the use of Generative AI
+   1.	Action is needed to ensure that Generative AI tools are developed
+       to be accessible to as many people as possible – recognising the
+       need for tools to work for people with communication needs,
+       sensory impairments, mental capacity issues etc.
+
+
+
+
+                                                                             4
+   2.	There must be adequate alternatives for people who are not able to
+       make use of the technologies needed to work with Generative AI.
+   3.	We must not be put in a position where we are reliant on internet
+       connectivity / skills / digital tools to access adequate care and
+       support.
+   4.	We must not be wholly reliant on tools provided by commercial
+       entities, which may withdraw their support, or increase their
+       charges. Safeguards must be built into care plans to address these
+       eventualities.
+
+Areas for urgent action
+   •	The UK Government and regulators should urgently confirm how
+      the current legislative and regulatory framework applies to the use
+      of Generative AI tools in social care, and take steps to address any
+      gaps.
+   •	Regulators should issue clear guidance around the need for
+      informed consent if data relating to individuals is to be shared with
+      Generative AI tools – this should include the use of note taking
+      tools, ChatGPT etc.
+   •	Those commissioning and funding Generative AI tools for use in
+      social care, should only fund tools that have been co-produced
+      with people who draw on care and support.
+   •	The Government and regulators should urgently work together
+      with people who draw on care and support, people who provide
+      care to friends or family members and care workers, to issue
+      guidelines on the appropriate and responsible use of Generative AI
+      in social care.
+   •	Until new guidance is in place, the regulators should confirm
+      that Generative AI tools should not be used in care and support
+      assessment and planning, and delivery, without direct, accountable
+      human oversight.
+
+
+
+
+  2. Introduction
+
+This paper sets out a series of principles to inform policy and practice,
+practical issues where action is needed to address barriers to access,
+and areas for urgent action by Government and regulators, around
+the responsible use of Generative AI (Artificial Intelligence) in care and
+support in England. These have been co-produced with a group of
+people who draw on care and support and people who provide unpaid
+care to family members or friends.
+
+The group met in a series of three workshops which took place in
+October and November 2024, convened by Think Local, Act Personal
+(TLAP). A detailed account of the approach taken can be found in the
+
+
+                                                                              5
+Annex. The project formed part of a wider programme of work led by
+Dr Caroline Green at the University of Oxford Institute for Ethics in AI, in
+partnership with the Digital Care Hub and Casson Consulting.
+
+The aim of the discussions was to uncover what people who draw on
+care and support and people who provide unpaid care to family members
+and friends feel needs to happen to ensure that Generative AI is used
+responsibly in care and support in England.
+
+It was not simple to draw boundaries around the discussions, due to the
+lack of a simple definition of Generative AI, and the challenges in being
+clear about what separates Generative AI from other forms of Artificial
+Intelligence, and indeed from other digital technologies. As such many
+of the key principles would also apply to wider applications of digital
+technology in social care.
+
+However, participants recognised the context in which the overall
+programme, and this project, had been initiated (outlined in further detail
+below), i.e. one in which Generative AI tools were being developed and
+brought into use rapidly in social care.
+
+We recognised the urgent need for the perspectives of people who draw
+on care and support and of those who provide unpaid care for friends or
+family members, to inform these developments.
+
+.
+
+
+
+    3. Context
+
+Our co-production sessions were delivered as part of a wider programme
+of work, led by the University of Oxford, the Digital Care Hub and Casson
+Consulting. The aim of the sessions was to address a recognised gap
+in understanding of the perspectives of people who draw on care and
+support and people who provide unpaid care for family members or
+friends, in this programme.
+
+This wider programme started in February 2024 at a roundtable meeting
+which brought together technology and care providers, social care
+commissioners and leaders, academics and others. After the meeting
+participants issued a joint statement which recognised that “Generative
+AI is developing rapidly, especially ‘AI Chatbots’ that can create new text
+that mimics human conversation. AI chatbots are already being used in
+caring contexts, for example to generate care plans or writing meeting
+notes. This reflects the many possibilities for generative AI in social
+care. Whilst there are many possible use cases and potential benefits
+there are also risks in using this type of AI in care, to people drawing
+on care, people providing it, care tech providers, and other people and
+organisations operating in social care.” The aim of the programme was
+to identify and respond to the opportunities and risks of these emerging
+
+
+
+                                                                               6
+technologies and their rapid adoption in social care contexts.
+
+The aim of our project, within this programme, was bring together
+people who draw on care and support and people who provide unpaid
+care to family members or friends to consider their perspectives on these
+developments and to identify the key principles that mattered to them.
+
+This report sets out the issues that we identified through our discussions
+and the key principles that we think need to be taken into account. It
+also identifies some actions that we believe need to be taken, with some
+urgency.
+
+In a final phase of the wider programme, participants from our group
+will be part of further discussions bringing together stakeholders from a
+range of perspectives represented in this programme, to work towards a
+shared statement or position behind which we can all unite.
+
+
+
+
+   4. Experiences and understandings
+
+While everyone who took part in our co-production sessions brought a
+range of experiences and expertise, including in the use of Generative AI
+tools, one of the key challenges we faced as we deliberated was a lack
+of clarity around the definition of Generative AI and its boundaries with
+other forms of AI and wider digital technology.
+
+However, we recognised a number of key features of Generative AI tools
+including their dependency on drawing on large pools of data, their
+ability to “create” responses and approaches rather than simply to select
+from pre-determined lists or scripts, their ability to learn, and their ability
+to engage in unscripted written and verbal conversations.
+
+Most participants in our discussions had some degree of familiarity with
+Generative AI. The most widely recognised forms of Generative AI tools
+were those which were available free of charge, including ChatGPT.
+Several participants were also aware of the emergence of Generative
+AI ChatBots in both social care and other contexts. Some participants
+brought experience and expertise in using Generative AI tools in other
+aspects of their daily and working lives. And a small number of our
+participants were actively involved in the development of Generative AI
+tools for use in social care contexts.
+
+However, none of us were able to offer a succinct description of
+Generative AI or to be absolutely clear which of the day-to-day
+technologies we used in our own lives, were using Generative AI.
+
+We felt that this lack of clarity around where AI and Generative AI tools
+are being used was not trivial. Choice, control and informed consent
+
+
+
+
+                                                                                  7
+are all vital tenets of good social care. When we don’t understand the
+technologies with which we are interacting, and in some cases may not
+even be aware that we are interacting with technologies, then informed
+consent is not possible.
+
+We agreed that there needs to be more open discussion and
+opportunities for involvement in the development of Generative AI to
+start to address these gaps in understanding.
+
+Many of us are worried about the potential use of new technologies that
+we don’t fully understand. However, we also identified some optimism
+that Generative AI tools could play a role in enabling better care and
+support.
+
+In particular we hope that Generative AI might help deliver services that
+are more intuitive and responsive to individual needs. We also anticipate
+that Generative AI may be able to take on administrative tasks associated
+with social care, freeing up staff time to focus on the priorities of people
+who draw on care and support.
+
+However, the pace of current change is a cause for concern. The rapid
+development and adoption of Generative AI tools in social care is at odds
+with the need for new models of care and support to be co-produced
+with people who will use them – because doing this well takes time.
+
+We are also concerned about the lack of information, advice and
+support and training for people who draw on care and support, and for
+professionals in care and support services to guide the use of Generative
+AI tools.
+
+We recognised that there is a big difference between the use of generic
+Generative AI tools, and especially free or mass market tools like Chat
+GPT, as compared to the potential for applying Generative AI approaches
+within bespoke systems with closed data sets.
+
+Many of us were particularly concerned about the use of technologies
+that draw on and feed into large scale data sets, often shared across the
+globe. Our personal data, including data around our personal care and
+support needs and plans, is a precious commodity. We don’t want this
+to be shared without explicit consent. Put simply, we don’t want our
+stories being shared into large data sets, and potentially regurgitated by
+Generative AI tools in other contexts, without having explicitly agreed
+that this could happen.
+
+In the next section we set out the core principles that should inform how
+Generative AI is used in care and support services. We have organised
+these around some of the core “I statements” which are set out in the
+Making It Real framework. These statements were developed by people
+who draw on care and support and people who provide unpaid care
+for friends and family members to describe what good looks like in the
+provision of social care. The “I statements” set out a person-centred
+approach to improving social care. They are accompanied by “we
+statements” for those commissioning and providing care and support.
+We believe these statements could provide a helpful guide for those
+                                                                               8
+developing Generative AI solutions in social care, to help ensure they
+are able to contribute to great social care that aligns with the values of
+personalisation, choice and inclusion.
+
+
+  5. Principles for the use of Generative AI
+  in care and support
+
+Overarching principles
+We identified some overarching principles that we believe should inform
+the use of Generative AI in social care:                                           “I can live
+                                                                                 the life I want
+   •	Generative AI tools must be designed and used to deliver better              and do the
+      social care, which gives people more choice and control over their        things that are
+      lives.
+                                                                               important to me
+   •	Where Generative AI tools are used in social care, their design and      as independently
+      use must be aligned with the core principles of equity, dignity,
+                                                                                  as possible”
+      justice and safety.
+                                                                                makingitreal.org.uk
+   •	Generative AI tools created for use in social care must be co-
+      produced with people who will use them – people who draw on
+      care and support, people who provide unpaid care for family and
+      friends and care workers.
+   •	Where Generative AI tools are used in social care, their design and
+      use must be aligned with their use must aligned with the legal
+      frameworks governing social care, including the Care Act 2014,
+      the Mental Capacity Act etc.
+   •	There must be clear mechanisms for ensuring that these principles
+      are adhered to, and for holding people to account when they are
+      not.
+
+Current social care provision often falls short of the standards to which
+we would all aspire, so we are open to finding new ways to deliver
+better care. Generative AI could play a role in doing this, but it will only
+do so if its development and use is focused on enhancing the care and
+support that people receive, offering them more choice and control and
+more personalised care. It will not be achieved if Generative AI tools are
+developed simply to reduce the costs of current delivery.
+
+We recognise that Generative AI tools may be able to provide care
+and support services at a reduced cost. Reducing the cost of care is
+welcome, particularly for those who fund their own care. However, we
+are concerned that at present the pursuit of Generative AI tools is being
+driven solely by a desire to save money and time, rather than a curiosity
+around how we might use this technology to deliver better care and
+support than is delivered today.
+
+
+
+
+                                                                                                      9
+We repeatedly noted that we have not yet heard enough about how
+Generative AI tools can be used to improve care and support, and to
+make a positive difference in our lives. We heard a lot about the risks of
+using Generative AI in social care, and we do not yet have a clear enough
+sense of the potential rewards to balance against these.
+
+We are particularly concerned that at present Generative AI tools are
+at risk of reinforcing, rather than challenging societal biases, which are
+baked into many of the data sets upon which Generative AI tools draw.
+Without specific action to build out bias that exists across the existing
+system, Generative AI tools may well perpetuate harmful biases against
+disabled people, people from racialised communities, and others, may
+narrow rather than expanding people’s options, and may reduce their
+choice and control.
+
+We want tools that support and enable improvements in care and
+support, rather than perpetuating inequity across the system. We need
+clear mechanisms for ensuring that Generative AI tools in care and
+support are aligned with legal frameworks including around equality and
+human rights, as well as specific legislation relating to care and support,
+and we need mechanisms for redress when this is not the case.
+
+One way to ensure that Generative AI tools respond to the needs and
+wishes of people who draw on care and support is to develop them in
+co-production with those who will use them. We believe that people who
+draw on care and support, people who provide unpaid care to friends
+and family members and care workers should always be involved in the
+development of tools intended for use in social care. Importantly process
+of co-production around Generative AI tools should be ongoing with
+mechanisms for continuous improvement through feedback loops.
+
+Enabling informed consent
+   •	We need high quality, accessible information, advice and advocacy
+      to enable choice and control around Generative AI tools.                 “I know what
+                                                                                my rights are
+   •	People who draw on care and support, those who provide care
+      for friends or family members and care workers need training              and can get
+      to understand when and how Generative AI tools can be used              information and
+      appropriately and optimally.                                            advice on all the
+   •	Generative AI tools should only be used with our explicit consent        options for my
+      – we must be made aware whenever we are interacting with a              health, care and
+      Generative AI rather than a person.                                         housing”
+   •	We need clear and accessible information about the nature of the        makingitreal.org.uk
+      tools we are being asked to use, or which are being used in our
+      care and support, including what data will be captured and how
+      and where it will be shared and used, and what other uses our
+      data may be put to.
+   •	Current legislation and best practice should be followed in relation
+      to people who lack capacity to consent.
+
+
+
+                                                                                                    10
+   •	Adjustments must be made to support meaningful consent among
+      those with cognitive and memory issues.
+
+We are concerned that at present a range of generic and bespoke
+Generative AI tools are being developed that may “stand in” for people
+in interactions with people who draw on care and support.
+
+While some of us might choose to interact with Generative AI tools
+instead of people given the option, we should never find ourselves
+interacting with an AI without having chosen to do so.
+
+Ensuring this is the case will require particular care for people who may
+be living with cognitive impairments or learning disabilities.
+
+We need good quality, reliable and accessible information to enable us to
+make choices about when and how we want to use Generative AI tools
+in our care and support.
+
+Enabling personalised care
+   •	Generative AI tools must support personalised care – we need
+      tools that open up more options for people, offering greater                “I am
+      flexibility and a wider range of opportunities                          supported by
+                                                                               people who
+Many of us have experiences of automated systems forcing us into               see me as a
+a narrow set of choices, and we are concerned that the widespread
+implementation of Generative AI tools may perpetuate this.
+                                                                              unique person
+                                                                              with strengths,
+While we recognise that the aspiration may be for Generative AI tools to       abilities and
+offer a more flexible and intuitive experience, at present our experience      aspirations”
+suggests these tools may may reinforce tick box mentalities in social care.
+                                                                              makingitreal.org.uk
+We know that, at present, if Generative AI tools are asked to generate
+care plans, they will do so based on the data set of previous care plans
+– and this may mean we fail to identify and offer innovative or novel
+options for meeting people’s care needs.
+
+We need tools which can help us find new and creative ways to achieve
+the outcomes that matter to us.
+                                                                                     “I am
+   •	Generative AI tools shouldn’t be relied upon to make decisions            supported by
+      around care and support until they can fully understand and
+                                                                                 people who
+      respond to people’s needs and wishes in their unique contexts.
+                                                                               listen carefully
+Delivering good social care requires empathy and understanding and the          so they know
+ability to respond not just to people’s needs and wishes – which may be         what matters
+both expressed and unexpressed – but also to their specific contexts. We      to me and how
+are concerned that current Generative AI tools lack the sophistication or
+nuance to undertake these roles.
+                                                                               to support me
+                                                                               to live the life I
+We are also concerned that many of the data sets upon which Generative              want”
+AI tools are reliant include significant bias and reflect longstanding        makingitreal.org.uk
+inequalities in care and support. We need tools which are sufficiently
+
+
+                                                                                                    11
+nuanced to be able to be able to provide equity in care and support
+recognising the intersectionality of people’s needs and identities. We are
+not yet convinced that these tools exist.
+
+As such we are extremely concerned about the current use of Generative
+AI tools in case assessment and planning.
+
+Augmenting care, not replacing people
+   •	Generative AI must be used to augment rather than substitute
+      human input to care and support.                                           “I can choose
+                                                                                 who supports
+   •	Generative AI should not be used as a substitute for connection
+      with people who matter to us.                                              me, and how,
+                                                                                   when and
+While we recognise that technology providers see potential for                   where my care
+Generative AI tools to stand in for people in a range of contexts,               and support is
+including offering companionship, we don’t want Generative AI to
+                                                                                   provided”
+exacerbate people’s isolation from the real humans who matter to us.
+A Generative AI chatbot should not be assumed to be an adequate                  makingitreal.org.uk
+substitute for human contact – individuals need to be able to choose
+what matters to them.
+
+We would welcome new tools that would free up the people (both
+paid professionals and friends and family members) around us to do the
+things that matter to us, and to reduce the need to pay staff for laborious
+administrative processes. However, there needs to be a human “back
+stop” whenever we are dealing with Generative AI in care and support –
+for accountability and to act as a fail safe.
+
+Protecting our data
+   •	We need to retain control of our personal at all times. Our data is
+      a valuable resource which should only be shared with our consent.
+                                                                                   “I know how
+                                                                                   to access my
+   •	People who draw on care and support should not be forced to
+                                                                                     health and
+      share their data with commercial entities in order to access the
+      support they need.                                                            care records
+                                                                                    and decide
+   •	The safety and security of our data, and the wider data sets on
+      which Generative AI tools draw is paramount.
+                                                                                  which personal
+                                                                                 information can
+We recognise that there is a balance to be struck between the benefits of         be shared with
+sharing data with different providers, including potential enhancements            other people,
+to our care and support, and reduced friction between services, and the
+                                                                                   including my
+risks associated with sharing data, such as data breaches and loss of
+privacy.                                                                            family, care
+                                                                                  staff, school or
+We make trade-offs between the benefits of convenient service and the                 college”
+“costs” of giving away our data to service providers, on a regular basis in      makingitreal.org.uk
+our daily lives. We are willing to make these trade-offs in relation to social
+care too.
+
+
+
+
+                                                                                                       12
+However, we are concerned that at present our data may be being
+shared in ways to which we have not consented, and our data may be
+being traded without our full consent.
+
+In particular we are concerned about the potential risks associated with
+using tools such as meeting assistants and ChatGPT in contexts where
+personal information is at stake. This is not just about the sharing of
+names, addresses and other identifiable data. Our stories should not be
+shared into pooled data sets without our knowledge or consent.
+
+We are particularly concerned about the use of openly available and mass
+market Generative AI tools in social care, because it is not clear how our
+data can be adequately protected.
+
+We feel more comfortable with the use of these technologies in the
+context of bespoke tools trained on and contributing to closed data sets.
+
+Accountability and regulation
+   •	There must be clear accountability for any actions or decisions
+      taken by GenAI tools in care and support.                               “I feel safe and
+                                                                             am supported to
+   •	Where there is no clear line of accountability for decisions made,
+      or actions taken by Generative AI, then it should not be used          understand and
+      without direct human oversight.                                             manage
+   •	There needs to be ongoing quality monitoring and assurance of
+                                                                                 any risks”
+                                                                             makingitreal.org.uk
+      Generative AI tools in use in social care.
+   •	Safeguards and protections must extend to people who fund their
+      own care and support.
+
+We are deeply concerned that some of the ways in which Generative
+AI tools currently operate render them unsuitable for use in social care,
+where people’s lives can be at stake.
+
+These reservations apply both to the use of Generative AI tools in
+assessment and care planning contexts and their use in direct interaction
+with people, especially those who may be living with cognitive
+impairments.
+
+Key issues which give us cause for concern are:
+
+   •	The risk of “hallucinations” by current Generative AI tools.
+   •	That Generative AI tools do their thinking “in a black box”
+      making it impossible to trace back the “thinking” that informed
+      suggestions, or to understand how decisions were made /
+      responses identified.
+   •	The fact that Generative AI tools are so dependent on the quality
+      of input – and may fail to grasp the nuances of individual in their
+      wider contexts, which need to be understood for good decision
+      making in social care.
+   •	The fact that many Generative AI providers are not based in the
+      UK and may be able to avoid accountability.
+
+                                                                                                   13
+Given the current limitations of these tools, we do not believe it will
+be appropriate to use Generative AI tools in care assessment and
+planning at present without direct human oversight.
+
+
+
+
+    6. Addressing barriers to the use of
+    Generative AI
+
+Making Generative AI tools accessible
+The rapid shift towards adoption of Generative AI tools in social care
+raises concerns for us around the accessibility of these tools. A significant
+proportion of older and disabled people are already digitally excluded.
+The growth in the use of Generative AI tools must not exacerbate
+inequalities in relation to digital exclusion / access needs etc.
+
+We therefore believe that
+
+    •	Action is needed to ensure that Generative AI tools are developed
+       to be accessible to as many people as possible – recognising the
+       need for tools to work for people with communication needs,
+       sensory impairments, mental capacity issues etc.
+    •	There must be adequate alternatives for people who are not able
+       to make use of the technologies needed to work with Generative
+       AI.
+
+Sustainable provision
+Another key concern we shared was that, as Generative AI tools start
+to be used more commonly, we may find ourselves dependent on
+commercially-provided products which may become obsolete, may go up
+in price, or require expensive upgrades, or may become less accessible to
+us as things change.
+
+We may also find ourselves dependent on internet connectivity, which
+may become unaffordable, or may fail.
+
+We therefore believe:
+
+    •	We must not be put in a position where we are reliant on internet
+       connectivity / skills / digital tools to access adequate care and
+       support.
+    •	We must not be wholly reliant on tools provided by commercial
+       entities, which may withdraw their support, or increase their
+       charges. Safeguards must be built into care plans to address these
+       eventualities.
+
+
+.
+
+
+                                                                                14
+  7. Areas for urgent action
+
+Given the above, there are a number of urgent actions that need to be
+taken, in particular by the UK Government and regulators. In particular
+we believe:
+
+   •	The UK Government and regulators should urgently confirm how
+      the current legislative and regulatory framework applies to the use
+      of Generative AI tools in social care, and take steps to address any
+      gaps.
+   •	Regulators should issue clear guidance around the need for
+      informed consent if data relating to individuals is to be shared with
+      Generative AI tools – this should include the use of meeting note
+      bots etc.
+   •	Those commissioning and funding Generative AI tools for use in
+      social care, should only fund tools that have been co-produced
+      with people who draw on care and support.
+   •	The Government and regulators should urgently work together
+      with people who draw on care and support, people who provide
+      care to friends or family members and care workers, to issue
+      guidelines on the appropriate and responsible use of Generative AI
+      in social care.
+   •	Until new guidance is in place, the regulators should confirm
+      that Generative AI tools should not be used in care and support
+      assessment and planning, and delivery, without direct, accountable
+      human oversight.
+
+
+
+
+  Annex: Methods
+
+The approach to this project was designed by a small co-design group
+consisting of TLAP staff, members of the National Co-production
+Advisory Group, and the TLAP associate, Kate Jopling who facilitated and
+supported the workshops and wrote up this report.
+
+Three online workshops were held between October and November
+2024, each lasting around 2 hours, bringing together around 20
+individuals with experience of drawing on care and support or providing
+unpaid care to friends or family members. These individuals were
+recruited by TLAP and drawn from the National Co-production Advisory
+Group and from a wider network of people with lived experience.
+
+The first session involved open discussions around participants’
+understandings and experiences of Generative AI and discussion of their
+hopes and fears for these technologies.
+
+
+
+                                                                              15
+The second session started with a recap of the discussions during the
+first session, followed by a contribution from an organisation involved
+in developing technologies using Generative AI in social care, designed
+to stimulate participants’ thinking around how these technologies may
+be used. This conversation was followed by further discussion of the key
+principles which we might put forward around Generative AI.
+
+The key issues and principles emerging from the first and second sessions
+were circulated for further reflection between the second and third
+sessions. During the final session participants shared their reflections on
+how to refine and prioritise the principles that had emerged during the
+discussions.
+
+A note of these discussions was shared back with participants for any
+final reflections, after which this report was drafted. The final report was
+reviewed by the project’s co-design group.
+
+
+
+
+                                                                               16
+

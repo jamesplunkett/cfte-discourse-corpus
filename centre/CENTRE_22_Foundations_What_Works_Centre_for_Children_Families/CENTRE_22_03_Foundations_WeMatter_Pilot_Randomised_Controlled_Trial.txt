@@ -1,0 +1,2283 @@
+November 2025 | Report
+
+
+
+
+A pilot randomised
+controlled trial
+
+
+WEMATTER
+
+
+                         foundations.org.uk
+Authors
+Prof. Natalie Gold, Verian
+Dr. James Thom, Verian
+Dr. Danica Minic, Verian
+Penny Stothard, Verian
+Dr. Varvara Kuz, Verian
+Dr. Shi Zhuo, Verian
+Yasmine Yared, Verian
+Pieter Cornel, Verian
+
+Acknowledgements
+We would like to thank all the children and young people, and their parents and carers, who took
+part in our evaluation. We are grateful to the evaluation delivery team and Dr. Kelda Henderson
+and Professor Nicole Westmarland, as well as two lived experience experts working with Durham
+University, who gave invaluable assistance with the evaluation. We are also grateful for advice and
+contributions from the WeMatter youth advisory group and Rock Pool, and for the support from
+the entire WeMatter delivery team whose dedication to helping children and young people was a
+continued inspiration. This project would not have been possible without the funding and support
+provided by the Cabinet Office’s Evaluation Task Force. And finally, thank you to colleagues from
+Foundations – What Works Centre for Children & Families for their support.
+
+Funding and competing interests
+Foundations provided funding to Victim Support to deliver WeMatter, and to Verian to carry out
+an evaluation of the service. Foundations is funded by the Department for Education, England.
+
+About Foundations – What Works Centre for Children &
+Families
+Foundations, the national What Works Centre for Children & Families, believes all children should
+have the foundational relationships they need to thrive in life. By researching and evaluating the
+effectiveness of family support services and interventions, we’re generating the actionable evidence
+needed to improve them, so more vulnerable children can live safely and happily at home with the
+foundations they need to reach their full potential.
+
+About Verian
+Verian is a world leading, independent research, evidence, evaluation, and communications
+agency, providing services to government and the public realm. We work with our clients to help
+solve the next generation of public policy challenges.
+
+
+
+
+If you’d like this publication in an alternative format such as Braille, large print or audio, please
+contact us at: mailto:communications@foundations.org.uk.
+CONTENTS
+Executive summary .................................................................................................... 3
+Introduction............................................................................................................... 9
+What is WeMatter? .................................................................................................. 12
+Participants.............................................................................................................. 16
+  Trial flow ........................................................................................................................................ 16
+  Descriptive statistics ...................................................................................................................... 17
+  Implications for the evaluation ...................................................................................................... 21
+Impact evaluation .................................................................................................... 22
+  Evaluation questions ......................................................................................................................22
+  Evaluation design overview............................................................................................................22
+  Deviations from the protocol .........................................................................................................29
+  Findings ......................................................................................................................................... 30
+  Discussion ...................................................................................................................................... 47
+  Generalisability ..............................................................................................................................48
+Implementation and process evaluation .................................................................. 49
+  Evaluation questions ......................................................................................................................49
+  Evaluation design overview............................................................................................................49
+  Deviations from the protocol .........................................................................................................50
+  Findings .......................................................................................................................................... 51
+  Discussion ......................................................................................................................................93
+Cost evaluation......................................................................................................... 96
+  Evaluation questions ......................................................................................................................96
+  Evaluation design overview............................................................................................................96
+  Deviations from the protocol .........................................................................................................96
+  Findings ..........................................................................................................................................96
+Interpretation ......................................................................................................... 101
+Recommendations and next steps .......................................................................... 104
+Bibliography .......................................................................................................... 109
+Appendices.............................................................................................................. 112
+
+                                                                          1
+TERMS/ABBREVIATIONS & ACRONYMS
+Table 1. Summary of terms, abbreviations, and acronyms used in the
+report
+
+Abbreviation/acronym/term             Description
+
+
+CBT                                   Cognitive behavioural therapy
+
+
+CI                                    Confidence interval
+
+
+ CYP                                  Children and young people
+
+
+FSM status                            Free school meal status
+
+
+ICC                                   Intracluster correlation
+
+
+IE                                    Impact evaluation
+
+
+IPE                                   Implementation and process evaluation
+
+
+ITT                                   Intention to treat
+
+
+RCT                                   Randomised controlled trial
+
+
+SE                                    Standard error
+
+
+ToC                                   Theory of change
+
+
+TOT                                   Treatment on the treated
+
+
+
+
+                                  2
+EXECUTIVE SUMMARY
+Introduction
+Domestic abuse is estimated to affect one in five children and is the most common reason for
+referral to children’s social care. It has a negative impact on a wide range of outcomes, which can
+be mitigated by timely support for children and young people (CYP) who are victim-survivors.
+
+WeMatter is a digital, group-based support service for CYP who have been affected by domestic
+abuse, but are not classified as at high risk of harm and are not currently experiencing harm or
+living with the alleged perpetrator. It is run by the charity Victim Support. As well as the potential
+therapeutic advantages of a digital group-based intervention, these features may help to alleviate
+the high demand for services and could present a cost-effective solution for CYP who are not
+classified as at high risk.
+
+Therefore, supported by the Evaluation Accelerator Fund, which is managed by the UK Cabinet
+Office’s Evaluation Task Force, Foundations commissioned Verian to conduct an independent pilot
+evaluation of WeMatter.
+
+
+Impact evaluation
+Objectives
+The pilot impact evaluation (IE) sought to answer the following research questions:
+
+   1. Can the impact evaluation design be improved?
+   2. What effect did WeMatter have on CYP’s mental wellbeing compared to those who were
+      allocated to no intervention (a waitlist control)?
+   3. Did the effect of WeMatter on CYP’s mental wellbeing at Week 10 of the intervention vary
+      by age group and preferred setting of WeMatter delivery (school vs home)?
+
+Protocol overview
+The evaluation was a two-armed partially nested randomised controlled trial (RCT) comparing
+WeMatter provision (treatment) to no intervention (waitlist control). It was ‘partially nested’
+because participants in the treatment arm received the intervention in groups or ‘clusters’, whereas
+the control participants were not clustered. The treatment arm began WeMatter immediately (two
+to four weeks after referral), and the waitlist control arm received WeMatter approximately 12 to 14
+weeks after referral.
+
+Recruitment through pre-existing referral pathways started in April 2024 and the first CYP were
+randomised on 5 June 2024. WeMatter sessions for the treatment arm ran from 17 June 2024 to
+9 May 2025, and for the control arm from 26 August 2024 to 18 June 2025. The last endline data
+was collected on 3 June 2025.
+
+                                                   3
+The primary outcome was mental wellbeing, as measured by the Stirling Children’s Wellbeing Scale
+(Stirling Scale). Victim Support collected this measure at two time points, which corresponded to
+the beginning and end of the 10-week period in which the treatment arm received the intervention.
+The first served as a baseline and the second timepoint was the primary outcome.
+
+The primary analysis was an intention to treat (ITT) analysis examining the effects of WeMatter on
+participants’ Stirling Scale score. Our analytical strategy reflected the design of the trial, using
+partially nested heteroscedastic mixed-effects linear regression models for RCTs with clustering in
+the treatment arm but not in the control.
+
+The trial was granted ethical approval by Verian’s Research Ethics Panel, which is independent
+from the project team. Consent was taken from parents and then again (using age-appropriate
+materials) from CYP.
+
+Key findings
+Evaluation design
+The referral pipeline was insufficient to achieve the target sample size of 752 CYP. There was a
+need to (re-)establish referral networks, which hampered recruitment early in the trial. Attrition
+was high, with only 53% of those randomised being eligible for analysis. The main reasons for
+attrition were missing endline data, complications with the blocked design arising from the need to
+move CYP between groups, and critical deviations from the evaluation protocol on randomisation
+and data collection.
+
+Missing endline data was particularly concerning, because it appeared to occur more often in the
+treatment arm than in the control, and particularly for those CYP who were least engaged with the
+intervention. It therefore presents a serious risk of bias.
+
+As a result, we recommend a number of measures aimed at making trial procedures simpler and
+shifting the burden of the evaluation from the intervention delivery partner to the evaluator.
+
+Effects of the intervention
+Among CYP eligible for analysis, the Stirling score at endline was 45.93 (SD: 7.30) in the treatment
+arm, compared with 42.07 (SD: 7.35) in the control arm.
+
+The primary ITT analysis found a statistically significant effect of WeMatter on endline Stirling
+scores, when accounting for baseline (fixed-effect coefficient: 4.62; SE: 1.07; 95% CI: 2.49 to 6.76;
+p < .001). This is equivalent to a standardised effect size of 0.74, expressed as Glass’s Delta, which
+is a moderate effect. However, the patterns of missing data in this trial give good cause for caution
+about the robustness of its headline estimates of impact.
+
+In both school and home settings, mean endline Stirling scores were numerically greater in the
+treatment arm (school mean: 46.24, SD: 6.73; home mean: 44.53, SD: 9.59) than in the control
+arm (school mean: 42.14, SD: 7.22; home mean: 41.67, SD: 8.40).
+
+
+
+
+                                                   4
+Implementation and process evaluation
+Objectives
+The implementation and process evaluation (IPE) had the following aims:
+
+   1. To assess the extent to which WeMatter was implemented according to the intervention
+      protocol, and the perceptions of staff, stakeholders (e.g. schools, local authorities),
+      parents/carers, and CYP with regard to the implementation of WeMatter to inform how the
+      intervention can be improved.
+   2. To assess the extent to which WeMatter was perceived to achieve the expected outcomes.
+   3. To assess the theory of change (ToC) underpinning WeMatter.
+   4. To assess the extent to which the trial was carried out as planned in the evaluation protocol.
+   5. To assess how the implementation of the trial was perceived by staff, stakeholders,
+      parents/carers, and CYP, to inform how the evaluation design can be improved and scaled
+      up.
+
+Protocol overview
+The IPE involved a mix of in-depth interviews and group discussions, with: CYP who took part in
+WeMatter, parents/carers of CYP who attended WeMatter, CYP who were on the waitlist,
+parents/carers of control arm CYP, WeMatter facilitators, WeMatter triage staff, WeMatter project
+leaders and Victim Support leaders, and stakeholders (Rock Pool representative, local school, local
+authority). A total of 47 participants were included across the interviews and group discussions.
+Qualitative data was complemented by administrative data – for example, to assess dosage of the
+intervention based on session attendance data.
+
+A purposive sampling approach was used for interviews with CYP and parents/carers to ensure
+representation of a range of characteristics, including gender, age, course setting (i.e. home or
+school), ethnicity, free school meal status, and area. Interviews with CYP used a trauma-informed
+approach to ensure they were sensitive to CYP needs and preferences. Topic guides were adapted
+depending on the age of the CYP. Consent materials were age-appropriate and parents consented
+as well as CYP.
+
+Qualitative analysis used a flexible deductive-inductive framework approach, which involved
+summarising data from the interviews in a thematic framework, whose structure was updated as
+analysis progressed to accommodate emerging themes and patterns. Administrative data was
+analysed using descriptive statistics.
+
+Key findings
+WeMatter was mostly delivered with fidelity: pre-engagement activities and the main 10-session
+block were delivered as planned in terms of the number and frequency of sessions, the content
+covered in those sessions, and the approach used. Where there were any deviations, they were due
+to challenges in terms of securing certain service inputs – for example, sufficient referrals, CYP’s
+digital access to the service, or stable facilitator staff resource. To ensure that the service works as
+
+                                                    5
+intended, it will be critical that these inputs are consistently available, as otherwise key service
+mechanisms could be weakened.
+
+WeMatter was perceived to be effective in achieving its intended outcomes, including all priority
+outcomes. Key outcome areas where improvements were reported by CYP, parents/carers, and
+facilitators concerned CYP’s understanding of healthy and unhealthy relationships, their ability to
+manage their emotions, feeling supported, and overall improved mental wellbeing. These findings
+suggest that most priority outcomes are well defined in the ToC and adequately reflect the
+perceived impact of WeMatter, although a few minor adjustments to a couple of outcomes were
+also suggested.
+
+Certain aspects of the evaluation were conducted as intended and perceived to work well, while
+others involved deviations from the planned approach and posed challenges. Most notably, the
+waitlist design was felt to be acceptable to parents/carers and CYP, and outcome questionnaires
+easy and relevant to complete. The main challenges concerned the ‘blocked’ randomisation
+approach, which staff felt undermined service flexibility in scheduling WeMatter groups, as well as
+service delivery staff being responsible for data collection and management, which posed
+significant workload pressures. The main deviations and issues resulting from these challenges
+included: CYP being randomised more than once or re-allocated across WeMatter groups; no
+endline data being collected from CYP who withdrew from the service; and difficulties ensuring
+data quality.
+
+
+Cost evaluation
+Objectives
+The cost evaluation aimed to answer the following research questions:
+
+   1.   What was the total cost of running the WeMatter service for a year?
+   2.   What was the average cost per CYP accepted to receive WeMatter during the trial?
+   3.   What is the cost of introducing WeMatter to a new local authority (start-up costs)?
+   4.   What are the estimated values of the prerequisites for running WeMatter?
+
+In addition, we also reviewed the process of collecting, recording, and analysing cost data and
+identified useful learnings for the value for money evaluation in a full-scale RCT.
+
+Protocol overview
+We collected cost data for delivering the service from 3 June 2024 until 3 June 2025 from Victim
+Support. We broke cost items down between recurring costs, prerequisites, and start-up costs. New
+cost items that were identified during the delivery period and the process and implementation
+evaluation were categorised and added. Items categorised as costs to other public services and
+costs to wider society were estimated using information gathered during the interviews with the
+relevant stakeholders.
+
+
+
+
+                                                    6
+Key findings
+The total estimated cost of running the WeMatter service for a year during the pilot trial was
+£329,075, and the overall cost including activities needed for the evaluation was £430,323. The
+estimated delivery costs are not expected to change after the trial, apart from increases in staff
+costs due to increases in National Insurance.
+
+The average cost per CYP randomised during the trial period (excluding the costs associated with
+the evaluation) was £329,075 / 312 = £1,054.73. The complexity of the trial, staff turnover
+(possibly linked to trial requirements), and the lower number of referrals especially in the first
+months of the trial meant that the cost per CYP randomised into the trial was higher than Victim
+Support’s original estimate of £500 per CYP. That estimate was based on Victim Support’s planned
+capacity to delivery the service to 752 CYP during the trial period.
+
+Although it is difficult to assess the cost of introducing WeMatter to a new local area (including
+building referral pathways), we estimate this to be approximately £22,000. There are no major
+prerequisites for Victim Support to deliver WeMatter, other than referral pathways. However,
+Victim Support already has established referral pathways for other services that it provides, which
+could also be used for WeMatter.
+
+
+Synthesis
+Both the IE and the IPE found evidence of promise that WeMatter has the potential to improve
+mental wellbeing. These results are also supported by the results of Victim Support’s previous
+internal pilot, which found a ‘large’ effect on mental wellbeing, as measured by the Short Warwick–
+Edinburgh Mental Wellbeing Scale. However, although triangulating these data sources shows that
+they reinforce each other, all three sources are biased towards those who stayed engaged with the
+WeMatter programme and completed the intervention (including providing endline data).
+
+The most crucial thing for increasing the likelihood of effectiveness of the intervention in the future
+will be to make sure that the inputs are all available:
+
+   •   Sufficient recruitment to support the formation of age-banded groups: Group
+       size was often smaller than the target of eight CYP. The service recruited most participants
+       in the youngest age band (8–12) and few CYP in the older age band (16–17), and the older
+       CYP were also less likely to be retained.
+   •   Continuity of facilitators: There was high turnover of facilitators.
+   •   Availability of settings (especially during the school holidays): The school setting
+       was more popular than home, which may reflect more referrals from schools. In a scaled-up
+       trial, it will be important to investigate whether there is a differential impact in school and
+       home settings, as well as any differential attrition.
+
+
+
+
+                                                  7
+Pragmatic recommendations and next steps
+WeMatter showed evidence of promise: it has the potential to be effective. It would be feasible to
+conduct a full-scale trial. To test the intervention in a full trial, we recommend the following
+changes:
+
+   •   Recruitment: Implement a funded period of at least three months before the trial starts,
+       to allow Victim Support time to set up referral pipelines.
+   •   Sample size/power: Victim Support will need to recruit 992 CYP if aiming for a
+       standardised effect size of 0.2 (conventionally considered ‘small’).
+   •   Timings and settings: Take into account the fact that school-based groups are only able
+       to operate during term time, when triaging and allocating CYP; school availability is likely
+       to be a key constraint on future research.
+   •   Randomisation: Simplify the randomisation by removing the blocking, and set baseline
+       and endline collection to occur a fixed number of days after consent or randomisation.
+   •   Data management and monitoring: Establish a ‘trial manager’ role dedicated to
+       managing the trial’s processes, including responsibility for all data management; wherever
+       possible, data management should be automated and centralised.
+   •   Collection of outcome measures: Have the outcomes taken by independent assessors,
+       who are not involved in delivery of the intervention; explore the possibility of offering a
+       cash or voucher incentive for completing the baseline and endline measures; establish a
+       clear procedure for staying in touch with participants who drop out of the intervention but
+       who do not withdraw consent for follow-up.
+
+
+
+
+                                                 8
+INTRODUCTION
+Domestic abuse is estimated to affect one in five children (Radford et al., 2011) and is the most
+common reason for referral to children’s social care (Foundations, 2023b). It has a negative impact
+on a wide range of outcomes, including: emotional outcomes, such as feelings of guilt, depression,
+and low self-esteem (Calder & Regan, 2008); behavioural outcomes, such as substance abuse and
+risk-taking behaviour (Children’s Commissioner, 2018; Hughes et al., 2017); social outcomes, such
+as poor social networks and disaffection with education (Children’s Commissioner, 2018;
+Kitzmann et al., 2003); and physical outcomes, such as eating problems and stress-related
+conditions (Calder & Regan, 2008; Hughes et al., 2017).
+
+Research suggests that providing timely support for children and young people (CYP) who are
+victim-survivors of domestic abuse can mitigate or avert negative outcomes (Mullender et al.,
+2002). It can help CYP recover from the impact of trauma, achieve positive relationships, and lead
+healthy and happy lives. Without support, CYP may carry the impact of their experiences into the
+future (Holt et al., 2008). Section 3 of the Domestic Abuse Act 2021 now recognises CYP who
+witness, experience, or are exposed to the effects of domestic abuse as victim-survivors, granting
+them improved access to crucial support services.
+
+However, a recent report found that only 29% of parents who are victim-survivors in England and
+Wales, and who wanted support for their children, were able to access that support (Domestic
+Abuse Commissioner, 2022). There is a postcode lottery of support and a patchwork of different
+services across different local authorities. Further, existing domestic abuse support services tend to
+focus on CYP who are at high risk of harm, leaving CYP who have experienced abuse but are not
+classified as at high risk unable to benefit from support. Support services are often oversubscribed
+and can have waiting lists spanning several months. Out of the 317 service providers surveyed for
+the ‘A Patchwork of Provision: how to meet the needs of victims and survivors across England and
+Wales’ report for the Domestic Abuse Commissioner, 26% had waiting lists exceeding one month,
+with 4% of services having waiting times in excess of six months (Domestic Abuse Commissioner,
+2022).
+
+A major barrier to improving services is that there is very little evidence about which services
+improve outcomes for children in families at risk of – or experiencing – domestic abuse. A report
+by the Early Intervention Foundation (2021) identified more than 100 domestic abuse services
+operating across the UK, but less than a third of these have been evaluated, so we do not know if
+they improve outcomes. Where published evidence does exist, it is often not rigorous because it is
+based on small sample sizes, does not include a control group, or uses inconsistent and non-
+validated outcome measures (Foundations, 2023a). This limits our ability to make generalisable
+causal inferences about which interventions improve outcomes.
+
+WeMatter is a digital, group-based support service for CYP who have been affected by domestic
+abuse, but are not classified as at high risk of harm and are not currently experiencing harm or
+living with the alleged perpetrator. Developed by Victim Support (a specialist independent charity
+service provider), it was launched as a pilot in Devon, Cornwall, Staffordshire, Warwickshire, and
+
+
+
+                                                  9
+Brent (London) in September 2022, ending in March 2024. 1 The service utilises the CYP Domestic
+Abuse Recovery Toolkit developed by Rock Pool, the UK’s leading trauma-informed recovery
+service for adults and CYP that have experienced or witnessed domestic abuse. 2 WeMatter applies
+the Rock Pool Toolkit digitally in a group context. Distinctive features include that it is:
+
+    •   Group-based (social) – incorporating specific targeted activities, games, and discussions
+        that use simple cognitive behavioural therapy (CBT); and allowing CYP to access peer
+        support.
+    •   Digital – enabling CYP to obtain support regardless of their location.
+
+There is a wealth of evidence that CBT is effective at improving the psychological wellbeing of adult
+victim-survivors of domestic abuse (Guillermo-Anasicha et al., 2022; Tirado-Muñoz et al., 2014;
+Trabold et al., 2020). There is some preliminary evidence that it is an effective and cost-effective
+intervention to treat children and adolescents, albeit with a large degree of uncertainty and a
+significant heterogeneity of study results, with studies often having a high or unclear risk of bias
+(Spencer et al., 2023).
+
+There is less evidence about the group-based and digital elements of WeMatter, and little that
+directly relates to CYP. One study in the review of CBT for children and adolescents showed that
+group therapy had a positive effect, but the study had a small sample size and short follow-up
+period (McWhirter, 2011). There is some evidence for digital interventions in adults, but it is hard
+to interpret because the interventions being compared can be very different and the comparison
+groups vary. One meta-analysis that compared digital interventions for intimate partner violence to
+no-intervention controls found no effect, but that only covered five trials, which had high
+heterogeneity (Linde et al., 2020).
+
+As well as any potential therapeutic advantages, the group-based and digital nature of the
+intervention may help to alleviate the high demand for services, because it provides support that
+can be delivered to a larger group and could present a cost-effective solution for CYP who are not
+classified as at high risk.
+
+Therefore, supported by the Evaluation Accelerator Fund, which is managed by the UK Cabinet
+Office’s Evaluation Task Force, Foundations commissioned Verian to conduct an independent pilot
+evaluation of WeMatter, consisting of a pilot randomised controlled trial (RCT) and an
+implementation and process evaluation (IPE). The main aims of the pilot evaluation were:
+
+
+
+
+1 Further details on pilot of the WeMatter service can be found in the WeMatter Intervention Protocol, published on
+
+ Foundations’ website: https://foundations.org.uk/wp-content/uploads/2024/08/WeMatter-intervention-protocol.pdf
+2 Rock Pool supports organisations that want to improve practice, share knowledge and expertise, and enable their
+
+ workforce to inspire hope, promote resilience, and aid recovery for people affected by trauma. Its innovative, practical
+ solutions and training opportunities are informed by lived experience and what is known to work. The services include
+ programmes for adult victim-survivors and a domestic abuse recovery toolkit designed specifically for CYP that was
+ adopted by Victim Support for the WeMatter service.
+
+
+                                                           10
+   1. To evaluate the intervention’s theory of change (ToC) in a pilot context – i.e. small cohorts,
+      with a relatively high level of implementation support and commitment to the intervention
+      and evaluation.
+   2. To evaluate the viability of a full-scale impact evaluation (probably an RCT).
+
+To do this, Verian conducted a pilot impact evaluation (IE), a full IPE, and a cost evaluation. We
+randomised participants into treatment and control arms to help answer Foundations’ pilot
+evaluation questions:
+
+       1.   Does the intervention work?
+       2.   Does the intervention work differently in certain conditions?
+       3.   Does the intervention work as intended?
+       4.   To what extent was the intervention implemented as intended?
+       5.   How much does it cost to deliver the intervention?
+       6.   How can the intervention be improved?
+       7.   How can the evaluation be improved?
+
+These evaluation questions were adapted to be more specific to WeMatter and to reflect the aims of
+the pilot trial. The focus of the pilot was not on providing robust estimates to answer Questions 1,
+2, 3, and 5, but rather on trialling methods that aim to answer those questions and to gather data
+that would help inform the design of a full-scale RCT. Elements of the design were monitored and
+reviewed by Verian, Victim Support, and Foundations throughout the evaluation, including at
+progress review meetings in July and September 2024, and recommendations for a full-scale RCT
+are provided in this report.
+
+Foundations provided further ‘bridge funding’ to cover further delivery and evaluation of
+WeMatter from 8 May to 30 September 2025. Findings from the evaluation activities during this
+bridge funding period are in ‘Appendix H: Learnings from the bridge funding test and learn
+period’.
+
+
+
+
+                                                 11
+WHAT IS WEMATTER?
+WeMatter is a recovery service for children and young people affected by domestic abuse. The
+intervention was designed by Victim Support in consultation with Rock Pool and its key
+characteristics are outlined in this section. A more detailed description of the intervention can be
+found in the Intervention Protocol. 3
+
+
+Why?
+WeMatter aims to improve the wellbeing of CYP who have been affected by domestic abuse but are
+not classified as being at high risk of harm from the perpetrator or due to neglect, and are between
+the ages of 8 and 17 at the time of referral to Victim Support (by e.g. police, social workers, or
+schools). WeMatter was designed to help CYP understand their own experiences of domestic abuse,
+develop healthy coping strategies, increase their feelings of safety, and improve their wellbeing.
+
+Research suggests that providing timely support for CYP who are victim-survivors of domestic
+abuse can mitigate or avert negative outcomes (Mullender et al., 2002) and that CBT is effective for
+both adults and children (Guillermo-Anasicha et al., 2022; Spencer et al., 2023; Tirado-Muñoz et
+al., 2014; Trabold et al., 2020; Warshaw et al., 2013). WeMatter is distinctive in being group-based,
+and therefore offering peer support; and in being digital, enabling CYP to obtain support regardless
+of their location. There is little evidence specifically on these features, especially for CYP.
+WeMatter was a recovery service and was therefore only able to support CYP who were no longer
+experiencing domestic abuse and no longer living with the alleged perpetrator of the abuse.
+
+
+What? (Materials and procedures)
+The 10-week intervention was developed based on Rock Pool’s CYP Domestic Abuse Recovery
+Toolkit. 4 It made use of trauma-informed cognitive behavioural therapy techniques, incorporating
+specific targeted activities, games, and discussions.
+
+The intervention consisted of eight weekly one-hour group sessions, delivered by two specialist
+facilitators, with an introductory and concluding one-to-one session for each CYP and their
+facilitator. CYP were triaged within 48 hours of referral, and then began the 10-week programme
+(ideally within the next two weeks). CYP who engaged with at least five sessions (excluding the
+introductory and concluding sessions) were considered to have completed the programme.
+
+
+
+
+3 The WeMatter Intervention Protocol includes further detail on the intervention and its delivery (including how Victim
+
+ Support works with schools to facilitate school-based sessions), and can be found at: https://foundations.org.uk/wp-
+ content/uploads/2024/08/WeMatter-intervention-protocol.pdf.
+4 See: https://rockpool.life/course/combined-adult-children-and-young-people-domestic-abuse-recovery-toolkit
+
+
+
+
+                                                           12
+The CYP toolkit sessions followed a pre-determined order and modular structure:
+
+   1.   Introductions
+   2.   Abuse and early warning signs
+   3.   Self-esteem and negative automatic thoughts
+   4.   Gender roles and relationships with parents and carers
+   5.   Self-affirmations and safety planning
+   6.   How to explore anger and other emotions
+   7.   Healthy relationships
+   8.   Celebrations and goodbyes.
+
+Facilitators also provided one-to-one support whenever needed, and corresponded with CYP
+outside sessions to check in and encourage CYP’s engagement in the following sessions. During the
+intervention CYP also completed non-mandatory home tasks before and after each session.
+
+To qualify for the intervention CYP needed to have digital access and competency (with support
+from a trusted adult if needed), though during the pilot RCT there was a small pot of funding
+available from Victim Support to purchase IT equipment for families. As the intervention was
+delivered in English, the CYP also had to be proficient in English (which was assessed with the safe
+parent/carer in the triage call).
+
+
+Who provided?
+The intervention was delivered by Victim Support, an independent charity in England and Wales
+that provided specialist practical and emotional support to victim-survivors and witnesses of crime.
+The WeMatter team consisted of managers, triage officers, and a group of WeMatter facilitators
+who engaged with CYP and parents/carers, and who delivered the sessions:
+
+   •    CYP National Lead – acted as the programme’s lead and subject matter expert
+   •    Operations Manager – was responsible for the operational delivery of WeMatter
+   •    Triage and Early Interventions Officers – were responsible for assessing suitability of
+        referrals, completing initial needs and risk assessments, and engaging CYP and parents in
+        the evaluation
+   •    Project Leads – were responsible for managing facilitators, service development, partner
+        relationships, and referral pathways
+   •    CYP Programme Facilitators – delivered the programme sessions with support from project
+        leads.
+
+All facilitators were accredited by Rock Pool in the delivery of the trauma-informed psycho-
+educational CYP Domestic Abuse toolkit. All Victim Support staff had completed mandatory
+safeguarding training, and the WeMatter team had also received internal CYP training, which
+highlighted the risk of engaging in digital support and potential online harms, as well as additional
+training on neuro-divergence and on gathering insights from CYP focus groups.
+
+
+
+
+                                                 13
+How?
+The intervention was delivered digitally through Zoom. The target group size was eight CYP, but
+there could be groups of up to 12.
+
+
+Where?
+CYP could join from school or from their home. CYP and parents/carers indicated their preferred
+setting, which correlated with the timing of the sessions (during or outside the school day), and
+Victim Support worked with schools (and sometimes social workers) to help CYP attend sessions in
+private locations and on time.
+
+
+Where? (Local areas)
+Victim Support operated WeMatter in five areas between 2022 and 2024: Devon, Cornwall,
+Staffordshire, Warwickshire, and the London Borough of Brent. For the evaluation, the service was
+expanded to be England-wide, in order to increase the potential sample and widen the pipeline
+with a much wider referral network.
+
+
+When?
+The intervention consisted of eight weekly one-hour group sessions, delivered by two specialist
+facilitators trained to deliver the Rock Pool Toolkit, with an introductory and concluding one-to-
+one session for each CYP and their facilitator (in the week or two before and after the group
+sessions).
+
+
+Tailoring?
+Groups were formed based on CYP’s preferred delivery setting (school or home) as well as their age
+(8–12, 13–15, or 16–17), to account for differences in the developmental stages of the CYP, and
+allow the content and activities in the group sessions to be tailored to age.
+
+The activities, games, and discussions could be adapted to accommodate CYP’s support needs (e.g.
+neurodiversity, reading difficulty). The facilitators could also tailor and personalise elements of the
+delivery based on CYP needs and preferences.
+
+
+Modifications?
+The intended duration of each group, which should start within two weeks of CYP referral, was 10
+weeks. Due to a lower number of referrals than expected in the first three months of the trial,
+during the project review meeting between Verian, Victim Support, and Foundations in September
+2024, we agreed with Victim Support to increase the waiting time from referral to start of the
+
+
+
+                                                  14
+group sessions from two weeks to four weeks. No other modifications of the intervention occurred
+during the study.
+
+
+How well?
+The groups were supposed to consist of eight participants in order to offer the peer support that is
+part of this intervention. Verian monitored this using administrative data collected by Victim
+Support, including on randomisation, group allocations, and attendance. We found that groups
+were often smaller (the mean group size was 4.7 CYP for those randomised). The age cohorts of the
+groups were sometimes altered, depending on demand – for instance, having groups of 13–16 year
+olds.
+
+When we investigated fidelity in the IPE, we found that CYP’ sometimes did not have concluding
+one-to-one sessions if they were difficult to schedule, and it is not clear how widely home tasks
+were used. More details are in the section on ‘Implementation and process evaluation’.
+
+
+
+
+                                                 15
+PARTICIPANTS
+Trial flow
+The projected data in Table 2 was provided by Victim Support and covers England. The actual data
+is from the current evaluation. For more information about the trial participant journey, see Figure
+6.
+
+Table 2. Trial flow
+
+                                                                Projected         Actual
+
+
+1. Estimated size of the eligible population                    481,400           Unknown
+
+
+          2. Of those, estimated number of CYP from a
+                                                                120,350 (25.0%)   Unknown
+          minority ethnic background
+
+
+3. Estimated number of referrals                                1,500 (0.3%)      453
+
+
+                                                                                  This data is not
+                                                                                  available for the whole
+          4. Of those, estimated number of CYP from a                             referred sample (only
+                                                                450 (30.0%)
+          minority ethnic background                                              for those who
+                                                                                  consented to
+                                                                                  participate in the trial)
+
+
+5. Estimated number of CYP who consented to be
+                                                                1,008 (67.2%)     312 (68.9%)
+randomised
+
+
+          6. Of those, estimated number of CYP who were
+          marked ‘yes’ for disability or had ethnicity other    302 (30.0%)       170 (54.5%)
+          than ‘White’/‘prefer not to say’
+
+
+7. Estimated number of CYP across treatment and control
+                                                                736 (73.0%)       167 (53.5%)
+arms who completed at least five sessions
+
+
+          8. Of those, estimated number of CYP who were
+          marked ‘yes’ for disability or had ethnicity other
+                                                                221 (30.0%)       85 (50.1%)
+          than ‘White’/‘prefer not to say’ from the subset of
+          CYP who completed at least five sessions
+
+
+
+                                                     16
+                                                                      Projected              Actual
+
+
+ 9. Estimated number of CYP across treatment and control
+ for whom we have outcome data that is included in the                721 (71.5%)            165 (51.4%)
+ analysis
+
+
+            10. Of those, estimated number of CYP who were
+            marked ‘yes’ for disability or had ethnicity other        261 (36.2%)            60 (36.4%)
+            than ‘White’/‘prefer not to say’
+
+
+Note. Projected figures were provided by Victim Support in its proposal for funding to Foundations.
+
+
+Descriptive statistics
+Participants randomised into the trial (n = 312) were roughly evenly split between male (49.7%)
+and female (50.0%), with one transgender participant. They were mainly from the youngest age
+groups (born from 2012 to 2016: 61.9%), with few from the older age group (born from 2007 to
+2008: 8.0%). The majority of participants were White (74.7%), but there was a sizeable proportion
+of Asian (10.6%) and Mixed participants (10.9%); 35.9% had a disability and 67.3% were eligible
+for free school meals (FSM). Referrals were from all over England, with most coming from the
+West Midlands (50.5%), followed by the south-west (23.7%). The referral forms were most often
+completed by staff from other Victim Support services (following the same process as external
+agencies) (34.0%), followed by staff from local authorities (28.2%), and then schools (15.7%). The
+main delivery setting was in school (71.5%). The full breakdown of participant demographics and
+other characteristics is in Table 3.
+
+Table 3. Breakdown of characteristics for the CYP whose parents/carers
+consented to taking part in WeMatter
+
+ Participant characteristic                                Randomised CYP (n = 312)
+
+
+ Gender
+
+
+ Female                                                    156 (50.0%)
+
+
+ Male                                                      156 (50.0%)
+
+
+ Sex
+
+
+
+
+                                                           17
+Participant characteristic      Randomised CYP (n = 312)
+
+
+Female                          157 (50.3%)
+
+
+Male                            153 (49.0%)
+
+
+Missing                         2 (0.6%)
+
+
+Year of birth
+
+
+2007–2008                       25 (8.0%)
+
+
+2009–2011                       94 (30.1%)
+
+
+2012–2016                       193 (61.9%)
+
+
+Ethnicity
+
+
+Asian                           33 (10.6%)
+
+
+Black                           8 (2.6%)
+
+
+Mixed                           34 (10.9%)
+
+
+White                           233 (74.7%)
+
+
+Other ethnic group              3 (1.0%)
+
+
+Prefer not to say               1 (0.3%)
+
+
+Disability
+
+
+Has one or more disabilitiesa   112 (35.9%)
+
+
+
+
+                                18
+Participant characteristic      Randomised CYP (n = 312)
+
+
+FSM status
+
+
+Has FSM status                  210 (67.3%)
+
+
+Does not have FSM status        95 (30.4%)
+
+
+Prefer not to say               1 (0.3%)
+
+
+Missing                         6 (1.9%)
+
+
+Public care status
+
+
+Looked-after child              4 (1.3%)
+
+
+Main language
+
+
+English                         308 (98.7%)
+
+
+Other                           4 (1.3%)
+
+
+Engagement with other support
+
+
+Engaged with other support      202 (64.7%)
+
+
+Referral source
+
+
+School                          49 (15.7%)
+
+
+GP/health                       11 (3.5%)
+
+
+Internal Victim Support         106 (34.0%)
+
+
+
+
+                                19
+Participant characteristic    Randomised CYP (n = 312)
+
+
+Local authority               88 (28.2%)
+
+
+Other agency                  30 (9.6%)
+
+
+Police                        2 (0.6%)
+
+
+Referral by parent/guardian   26 (8.3%)
+
+
+Delivery setting
+
+
+Home                          88 (28.2%)
+
+
+School                        223 (71.5%)
+
+
+Home/school                   1 (0.3%)
+
+
+Region of England
+
+
+North-east                    4 (1.3%)
+
+
+North-west                    26 (8.3%)
+
+
+Yorkshire and The Humber      16 (5.1%)
+
+
+East Midlands                 12 (3.8%)
+
+
+West Midlands                 156 (50.0%)
+
+
+East of England               13 (4.2%)
+
+
+London                        7 (2.2%)
+
+
+
+
+                              20
+ Participant characteristic                                    Randomised CYP (n = 312)
+
+
+ South-east                                                    4 (1.3%)
+
+
+ South-west                                                    74 (23.7%)
+
+a. A CYP would be marked as having a disability if they fell into one of the following categories: blind or partially sighted,
+
+deaf (Sign Language user), disclosed mental health problem, hearing impaired, ill health, physical frailty, learning
+difficulty, neurodiverse condition (e.g. autism, dyslexia), other long-term health condition, physical disability, other
+vulnerability.
+
+
+Implications for the evaluation
+The achieved sample size was lower than planned, so the main analysis may be underpowered. This
+is especially true of sub-group analyses. Foundations and Verian therefore agreed to reduce the
+number of exploratory inferential analyses from those planned in the evaluation protocol5 and
+instead to report descriptive statistics for sub-group comparisons. The trial is a pilot and was not
+intended to produce a sample that is representative of the target population. Therefore, we do not
+consider the sample’s demographic breakdown except when considering balance between trial
+arms, or descriptively exploring sub-group differences including the features of completers and
+non-completers (see Table 4).
+
+The high rate of attrition (see Figure 6) between randomisation and analysis means there is a risk
+of bias in headline impact estimates. We address this risk in our discussion of the robustness of the
+impact evaluation’s findings.
+
+
+
+
+5 See: https://foundations.org.uk/wp-content/uploads/2024/08/WeMatter-evaluation-protocol.pdf
+
+
+
+
+                                                              21
+IMPACT EVALUATION
+Evaluation questions
+The research questions that the pilot IE sought to answer were:
+
+    1. Can the impact evaluation design be improved?
+    2. What effect did WeMatter have on CYP’s mental wellbeing at Week 10 of the intervention
+       (final week after the completion of all eight group sessions) measured using the Stirling
+       Children’s Wellbeing Scale, compared to those who were allocated to no intervention (a
+       waitlist control)?
+    3. Did the effect of WeMatter on CYP’s mental wellbeing at Week 10 of the intervention
+       measured using the Stirling Children’s Wellbeing Scale compared to no intervention (a
+       waitlist control) vary by age group and preferred setting of WeMatter delivery (school vs
+       home)?
+
+
+Evaluation design overview
+The evaluation was a two-armed partially nested RCT comparing WeMatter provision (‘treatment’)
+to no intervention using a waitlist control (‘control’). It was ‘partially nested’ because participants
+in the treatment arm received the intervention in groups, causing clustering of outcomes, but there
+was no clustering for those in the control arm (Lohr et al., 2014). The treatment arm began
+WeMatter immediately (two to four weeks after referral), and the control arm received WeMatter
+approximately 12 to 14 weeks after referral. Victim Support collected a questionnaire measure of
+wellbeing at two time points, which corresponded to the beginning and end of the 10-week period
+in which the treatment arm received the intervention (the introductory and concluding one-to-one
+sessions for the treatment arm). The control arm attended a specific baseline data collection call
+with Victim Support, with endline data being collected during their introductory one-to-one
+session (after they completed the waitlist and as they were about to start WeMatter). The trial’s
+primary outcome was CYP wellbeing in the two arms at the second timepoint (‘endline’) (Figure 1).
+
+Recruitment through pre-existing referral pathways started in April 2024 and the first CYP were
+randomised on 5 June 2024. WeMatter sessions for the treatment arm ran from 17 June 2024 to 9
+May 2025 and for the control arm from 26 August 2024 to 18 June 2025. The last endline data was
+collected on 3 June 2025 (Figure 1).
+
+
+
+A full description of the evaluation design and methodology is available in the evaluation protocol. 6
+
+
+
+
+6 See: https://foundations.org.uk/our-work/current-projects/a-pilot-randomised-controlled-trial-of-wematter
+
+
+
+
+                                                         22
+Figure 1. Participant journey for consented CYP in treatment and
+control arms (go to accessibility text)
+
+
+
+
+Recruitment and consent
+We adapted Victim Support’s usual triage process to allow enough time for parents/carers to
+understand the requirements of the trial and give informed consent. Recruitment began when the
+CYP was referred to Victim Support. CYP could be referred to Victim Support by various sources,
+
+
+                                               23
+such as the police, GPs, schools, social services, or charities. Detail of the source of referrals during
+this trial are in Table 3.
+
+Within 48 hours of a referral, a Victim Support triage officer conducted a triage call with the CYP’s
+safe parent/carer or the CYP themselves. The triage officer recorded details about the CYP and
+other services the CYP was engaging with, assessed their risks and needs, confirmed their eligibility
+for WeMatter, and provided the parents/carers and CYP with details about Victim Support’s
+services.
+
+After the triage call, Victim Support shared written materials about the intervention and trial with
+the parent/carer, including associated data collection and processing. A few days later, a Victim
+Support facilitator re-contacted the parent/carer by phone to confirm that they had read and
+understood the written materials, and to collect consent. CYP whose parents/carers consented
+were then randomised immediately on the call.
+
+The process from initial referral to randomisation is shown in Figure 2.
+
+Figure 2. Process from referral to randomisation (go to accessibility text)
+
+
+
+
+More details about the referral and triage process (e.g. what happened for CYP not wanting to take
+part or not suitable for a digital service) as well as the risk assessment and safeguarding measures
+are in the WeMatter intervention protocol. 7
+
+Randomisation
+The trial used a blocked randomisation design, which assigned CYP to ‘blocks’ according to their
+age cohort and preferred delivery setting, and allocated them to treatment or control arms with
+equal probability within their block. Under this design, all the treatment arm CYP in a given block
+would join the same WeMatter sessions, and the whole block (i.e. both arms) would have baseline
+and endline measures taken at/around the same points in time. We planned for each block to
+contain 16 CYP (i.e. eight in each trial arm), with an expected minimum block size of 12 so that
+WeMatter groups would always have at least six members.
+
+There were two practical challenges the randomisation process needed to address: (i) participants
+were recruited one by one as referrals came in, so it was not possible to randomise the whole
+sample all at once, pre-trial, and (ii) Victim Support needed to carry out the randomisation during
+the second call, after obtaining parental consent (see Figure 2).
+
+
+
+
+7 See: https://foundations.org.uk/wp-content/uploads/2024/08/WeMatter-intervention-protocol.pdf
+
+
+
+
+                                                      24
+To solve these issues, we devised an Excel randomisation sheet containing 47 blocks of 20 pre-
+generated participant IDs that we had pre-randomised. We randomised the first 16 IDs
+independently of the last four, so that a block of 16 CYP would always contain exactly eight CYP in
+each trial arm. Figure 3 shows an example of an unfilled randomisation block.
+
+Figure 3. Example of an unfilled block from our randomisation sheet.
+Number, CYP ID, and group assigned were pre-generated by Verian.
+The group ID was the block number plus a letter indicating allocation to
+trial arm (go to accessibility text)
+                                        Block number 46
+
+Facilitator 1                                          Immediate group    TBC
+Facilitator 2                                          Waitlist group     TBC
+Setting                                                Bookings closing   TBC
+Age
+
+Number         CYP ID    Group assigned      Group ID Time of call        Date of call
+             1      8739 immediate_start
+             2      2435 immediate_start
+             3      5013 waitlist
+             4      5900 immediate_start
+             5      7386 waitlist
+             6      5102 immediate_start
+             7      9711 immediate_start
+             8      5894 waitlist
+             9      5813 immediate_start
+            10      8798 waitlist
+            11      9983 waitlist
+            12      2653 immediate_start
+            13      1426 waitlist
+            14      1862 immediate_start
+            15      9353 waitlist
+            16      4198 waitlist
+            17      5361 waitlist
+            18      8879 immediate_start
+            19      2715 waitlist
+            20      9503 immediate_start
+
+
+Before recruiting any CYP into a new block, Victim Support decided the setting (school/home) and
+age cohort for that block. This meant they could vary the blocking to conform to delivery
+considerations. For example, the number of blocks for each age cohort would reflect the ages of
+
+
+                                                 25
+CYP being referred to them; and they could recruit into multiple blocks with the same age cohort
+and delivery setting, for WeMatter groups on different days of the week.
+
+During the second call with the parent/carer, Victim Support determined which block the CYP was
+suitable for based on their age and preferred WeMatter delivery setting. Then, if they obtained
+consent, they entered the participant into that block in the randomisation sheet, using the first
+unfilled row.
+
+Recruitment into a block closed either when the block was full or after approximately two weeks
+had elapsed since the first CYP had been entered into it. This was to ensure that CYP in the
+treatment arm began their WeMatter sessions promptly. Following the September 2024 review,
+this interval was extended to approximately four weeks to accommodate slower-than-expected
+recruitment.
+
+Primary outcome
+The primary outcome measure was the Stirling Children’s Wellbeing Scale (Stirling Scale), which
+was chosen to measure the priority outcome in the ToC of ‘improving CYP wellbeing’ (Liddle &
+Carter, 2010). This is a measure of mental wellbeing and therefore is a measure of the WeMatter
+service’s outcome relating to improving the mental wellbeing of CYP victims. It is validated for use
+with children aged 8–15 years old (Liddle & Carter, 2015). We expected this age range to cover
+most participants in the trial, since according to data supplied by Victim Support, in the last
+quarter of 2023, 53% of WeMatter beneficiaries were aged 8–11 years, 27% aged 12–14 years and
+20% aged 15–17 years.
+
+The Stirling Scale consists of 12 items, each with 5-point Likert response scales, with response
+options that range from ‘Never’ (1) to ‘All of the time’ (5) (for the full list of items covered see
+‘Appendix A: The Stirling Children’s Wellbeing Scale’). Wellbeing is assessed using the aggregate
+score (summing the scores for each item), with a minimum possible score of 12 and a maximum
+score of 60. The scale is free to use and can be administered electronically (Liddle & Carter, 2010).
+
+Victim Support collected the primary outcome on a one-to-one Zoom call with the CYP. To ensure
+the measures were sensible for participants and could be delivered via Zoom, we tested the primary
+outcome measure and materials with the WeMatter youth advisory group prior to their
+implementation.
+
+At the outset of the trial, we planned for the data collection calls to be led by the CYP’s assigned
+group facilitator, at Victim Support’s request. The rationale for this was that the facilitator would
+be well placed to create a safe environment for the CYP. Victim Support stressed the importance of
+building rapport and making risk assessments, the sensitive nature of the questions, and the Rock
+Pool guidance that individual assessments should be done by a facilitator. It was also logistically
+challenging to arrange for an additional person to join the individual assessments, or liaise with
+CYP and parents to set up a separate data collection session.
+
+However, this meant it was impossible to blind the person collecting the data to the CYP’s trial
+arm. See the ‘Deviations from the protocol’ section for more information. It also created a
+difference between the trial arms that could cause bias in any impact estimates because, by the end
+
+
+                                                 26
+of the trial, CYP in the treatment arm will have been more familiar with the facilitator after
+attending (up to) eight WeMatter sessions with them.
+
+We instructed the facilitators to collect outcomes by sharing their screen with the 12 Stirling Scale
+questions displayed alongside the 5 Likert scale response options. There was a short set of
+instructions at the top of the screen, which the facilitator read aloud to the child before asking the
+questions. Then, they read out each question one by one, and recorded the CYP’s answers. We
+provided training to the facilitators to make sure the scale administration followed consistent
+procedures and minimised potential biases, in line with the Child Outcomes Research Consortium
+(CORC) Best Practice Framework. 8
+
+Secondary outcome
+Following an evaluation review in September 2024, Foundations, Victim Support, and Verian
+agreed to introduce a secondary outcome measure for CYP aged 13 years and over, the Social
+Support Scale to measure ‘feelings of being supported’ as outlined in the ToC. Building trusted
+relationships with facilitators and feeling supported by their peers is supposed to impact CYP’s
+feeling of being supported. The Social Support Scale was developed for the ‘Mental health of
+children and young people in Great Britain 2004’ survey (Green et al., 2005) and the 2017 version
+of the survey was cognitively tested (Vizard et al., 2018). It consists of three items probing the
+extent of the child’s social networks (with response options ranging from ‘None’ (0) to ‘Two or
+more’ (2)) and a further seven items probing the availability of social support (with response
+options ranging from ‘Not true’ (0) to ‘Certainly true’ (2)) (see ‘Appendix B: Social Support Scale’
+for the full list of items). Social support is assessed using the aggregate score (summing the scores
+for each item), with a minimum possible score of 0 and a maximum score of 20.
+
+Data collection processes and timings
+Victim Support collected outcome measures at two time points: when CYP entered the trial after
+randomisation but before any CYP in the treatment arm for that block had their first WeMatter
+session (‘baseline’), and at the end of the (approximately) 10-week delivery period in which all eight
+treatment arm WeMatter sessions (and the introduction and concluding sessions) took place
+(‘endline’). For treatment participants, data collection was conducted in their introductory and
+concluding one-to-one sessions. For control participants, Victim Support conducted a separate
+data collection call around the time the treatment participants in their block were having their
+introductory one-to-one sessions. Endline data was collected for the control group during their
+introductory one-to-one sessions, when they started WeMatter.
+
+Victim Support collated outcome data and combined it with Excel sheets recording the
+randomisation of CYP into trial arms, and an overall monitoring sheet conveying demographic
+information and information about WeMatter session attendance.
+
+
+
+
+8 See: https://www.corc.uk.net/what-we-do/how-we-support-you/best-practice-framework
+
+
+
+
+                                                      27
+A member of the IE team at Verian calculated the aggregate scores for the Stirling and (where
+applicable) Social Support Scales at baseline and endline.
+
+Analysis
+The primary analysis was an intention to treat (ITT) analysis examining the effects of WeMatter on
+mental wellbeing, as measured by aggregate scores on the Stirling Scale. Our analysis design
+follows a simulation study that recommended running partially nested heteroscedastic mixed-
+effects linear regression models for RCTs with clustering in the treatment arm but not in the
+control (Candlish et al., 2018).
+
+The primary analysis model specification is as follows:
+
+                        𝑦𝑦𝑖𝑖𝑖𝑖ℎ = 𝛽𝛽0 + 𝛽𝛽1 𝑇𝑇𝑖𝑖𝑖𝑖ℎ + 𝛽𝛽2 𝑋𝑋𝑖𝑖𝑖𝑖ℎ + 𝜃𝜃𝑗𝑗ℎ 𝑇𝑇𝑖𝑖𝑖𝑖ℎ + 𝛾𝛾𝑖𝑖ℎ (1 − 𝑇𝑇𝑖𝑖ℎ ) + 𝜀𝜀𝑖𝑖𝑖𝑖ℎ 𝑇𝑇𝑖𝑖𝑖𝑖ℎ
+
+We define y as the aggregate score of the Stirling Scale collected at endline, i as the indicator for
+individual participants, j as the cluster indicator, and h as the block indicator. The clusters refer to
+the WeMatter groups, so participants in the same WeMatter group will belong to the same cluster.
+T is the treatment variable (0 = control group, 1 = treatment group) and X is a vector of control
+variables (including only the baseline Stirling score). The parameter 𝛽𝛽0 is an intercept, 𝛽𝛽1 is the
+treatment effect, and 𝛽𝛽2 is a vector of the coefficients of the control variables. The error terms
+𝜃𝜃𝑗𝑗ℎ ~ 𝑁𝑁�0, 𝜎𝜎𝜃𝜃2 �, 𝛾𝛾𝑖𝑖ℎ ~ 𝑁𝑁�0, 𝜎𝜎𝛾𝛾2 �, and 𝜀𝜀𝑖𝑖𝑖𝑖ℎ ~ 𝑁𝑁(0, 𝜎𝜎𝜀𝜀2 ) are respectively the random effects representing
+the between-cluster variation in the treatment group, the individual variation in the control group,
+and the individual variation in the treatment group. A simple explanation for the intuition
+underpinning this approach is that it estimates the overall effect of the treatment by averaging the
+h separate block treatment effects. In essence, we have h independent replications of a basic
+partially nested randomised controlled trial (each block represents a basic partially nested RCT),
+and the approach averages their results to estimate WeMatter’s treatment effect (Lohr et al., 2014).
+We report effect sizes (Glass’s Delta) and estimates of the intracluster correlation (ICC) alongside
+the model’s output.
+
+During the trial, Victim Support pooled some of the smaller blocks into larger groups for
+intervention delivery, to ensure the WeMatter sessions included enough CYP. The analysis needed
+to account for clustering in the delivery of the intervention, so where the WeMatter group assigned
+at randomisation was different from the group actually offered to the CYP, we used the delivery
+group.
+
+We also ran several exploratory and secondary analyses to evaluate the statistical robustness of the
+main ITT estimates of impact. Because sample and cluster (WeMatter group) sizes were much
+smaller than anticipated, Foundations and Verian agreed not to carry out some of the secondary
+analyses listed in the evaluation protocol. In those instances, we report the relevant descriptives
+instead.
+
+The ITT estimates derived from the primary analysis indicate the impact of offering CYP WeMatter
+rather than of them actually receiving it. To determine the impact of attending WeMatter, we
+estimated the effect of treatment on the treated (TOT), following the process set out in Bloom
+(2008).
+
+                                                                     28
+We ran all inferential analyses presented in this report using Stata 18.0, using the mixed command
+for the primary analysis model with approximated degrees of freedom following the Satterthwaite
+method, as recommended by Candlish et al. (2018).
+
+
+Deviations from the protocol
+The evaluation protocol outlined an iterative testing approach where we would conduct regular
+reviews with Foundations and Victim Support and consider changes to the trial’s design. During
+the trial’s delivery, we agreed the following amendments:
+
+   •   To introduce a secondary outcome measure for 13–17 year olds (the Social Support Scale),
+       once Victim Support reported they were confident it would be feasible and not unduly
+       burdensome to do so.
+   •   To increase the waiting time from referral to start of the group sessions from two to four
+       weeks, to allow each randomisation block to fill up more completely. We agreed this change
+       after slower-than-expected recruitment led to small block sizes.
+   •   To allow Victim Support to pool the WeMatter groups for blocks that were beginning
+       around the same time if they considered them to be underfilled, in order to have sufficient
+       CYP for the ‘group-based’ aspect of the intervention. In these cases, we used an indicator for
+       the pooled group to represent clustering in the treatment arm in our analysis.
+
+In addition, Victim Support implemented the following:
+
+   •   Varied the age ranges covered by blocks and introduced some mixed settings (i.e.
+       combining home and school delivery) to match demand at referral. This did not affect the
+       main analysis, but meant it was not possible to carry out the planned analysis exploring
+       how impact varies across age cohorts and settings.
+   •   Moved CYP (n = 33) between WeMatter groups so that intervention delivery was no longer
+       aligned with their block, sometimes with multiple baseline or endline measures being
+       collected. Victim Support reported that these changes were made when practical constraints
+       made (prompt) intervention delivery within that CYP’s block impractical – for example, in
+       the case of conflicting commitments not known at the time of triage. It was difficult to
+       discern from the data exactly what had happened in each of these cases. We therefore
+       agreed with Foundations to exclude these cases from our main analysis, but have also run a
+       sensitivity analysis that includes them.
+
+On reviewing the data, we also found evidence that in some cases the design set out in the
+evaluation protocol had not been adhered to properly:
+
+   •   A facilitator changed the trial arm that 11 CYP were randomised into, leading to their
+       exclusion from the analysis. The exact reason for this is unclear as the facilitator
+       subsequently left the WeMatter team.
+   •   Two CYP in the treatment arm had their baseline data taken after their first WeMatter
+       session, leading to their exclusion from the analysis.
+   •   Eight CYP in the waitlist control arm had their endline data taken after their first WeMatter
+       session, leading to their exclusion from the analysis.
+
+                                                29
+    •     The number of days between baseline and endline measures varied between CYP and
+          appeared to be systematically different between the two trial arms. For further details see
+          ‘Evaluation question 1: Can the impact evaluation design be improved?’
+    •     Victim Support confirmed it did not collect endline data from those CYP who withdrew
+          from WeMatter (which is not a part of its usual process, but was added specifically for the
+          evaluation), leading to higher levels of attrition in the treatment arm than in the control
+          arm. For further details see ‘Evaluation question 1: Can the impact evaluation design be
+          improved?’
+    •     In some instances, after the Social Support Scale was introduced as a secondary outcome,
+          facilitators did not collect it from eligible CYP aged 13 years or over. 9 Post hoc, Victim
+          Support suggests that these CYP may have had additional support or learning needs that
+          influenced the decision, but there is no record of why facilitators did not collect data in
+          particular instances.
+
+Lastly, as stated above, Foundations and Verian agreed to reduce the number of secondary/
+exploratory analyses to be carried out where those planned in the evaluation protocol would not
+yield useful insights given the lower-than-planned sample size.
+
+
+Findings
+Evaluation question 1: Can the impact evaluation design be
+improved?
+What did we expect?
+The evaluation protocol set out an evaluation design (described above and in greater detail in the
+evaluation protocol), with the potential to vary the design during fieldwork as required, in order to
+report on the design’s feasibility and recommend a design for a full trial.
+
+What did we find?
+
+Recruitment and consent
+
+The n = 312 CYP randomised fell below the planned sample size of 752. This is largely attributable
+to a lower-than-expected number of referrals: a total of 453 CYP were referred to Victim Support
+during the trial, against a projected 1,500 in the intervention protocol.
+
+Victim Support identified three key challenges that particularly impacted recruitment during the
+first three months of the trial:
+
+
+
+
+9 We cannot give an exact figure because we do not have participants’ ages at the time of data collection, just their year of
+
+ birth.
+
+
+                                                             30
+                 •                      Victim Support was unable to start (re)building referral networks/recruiting CYP into the
+                                        intervention until the start of the trial, due to a condition of the trial’s funding. They
+                                        estimate it takes at least three months to build a sufficient pipeline of CYP to enable
+                                        recruitment on the scale seen later in the trial.
+                 •                      The pre-election period for the 2024 UK general election exacerbated the problem of low
+                                        referrals early in the trial because Victim Support was prohibited from advertising the
+                                        intervention during the pre-election period between 25 May 2024 and 4 July 2024.
+                 •                      School summer holidays started shortly after the trial’s start (and the election),
+                                        complicating enrolment for CYP who opted for a school-based group.
+
+In addition to challenges early in the trial period, it was agreed that recruitment into the trial
+would need to stop before the end of the trial period in order to deliver the intervention to the full
+cohort of waitlist participants, per the evaluation design.
+
+These challenges are borne out in the recruitment figures, with fewer CYP randomised in the first
+three months of the trial than in subsequent months, and with recruitment tailing off in the final
+month (Figure 4). During those middle months when the referral process was fully set up, Victim
+Support was able to recruit and randomise between 45 and 59 CYP each month.
+
+Figure 4. Cumulative count of CYP randomised by month (go to accessibility
+text)
+
+                                       350
+                                                                                                                           312
+                                                                                                                290
+                                       300
+
+
+
+
+  Cumulative count of randomised CYP
+                                                                                                     245
+                                       250
+
+                                                                                          194
+                                       200
+
+                                                                               141
+                                       150
+
+
+                                       100                           82
+
+                                                          44
+                                        50     24
+
+                                        0
+                                             Jun-24     Jul-24     Aug-24     Sep-24     Oct-24    Nov-24     Dec-24     Jan-25
+
+
+Of the 453 CYP referred to Victim Support, 312 consented to take part and 51 did not give consent.
+A further 49 could not be reached and 24 did not meet the intervention’s eligibility criteria (also see
+the participant flow diagram in Figure 6). Lastly, 17 CYP were recruited before the trial’s start (i.e.
+before the consent process was launched), and so were not randomised into the trial – these CYP
+were not considered trial participants and have not been included in any subsequent analyses.
+
+
+                                                                                 31
+Figure 5. Intervention group sizes at randomisation (n of groups = 32)
+(go to accessibility text)
+
+              7
+
+
+              6
+
+
+              5
+
+
+
+
+  Frequency
+              4
+
+
+              3
+
+
+              2
+
+
+              1
+
+
+              0
+                  1    2      3          4        5        6        7           8   9        10
+                                  Size of group (number of treatment arm CYP)
+
+
+
+One consequence of referrals being slower than expected was that individual blocks did not fill up
+within the two-week window before baseline. (Later in the trial, we amended this window to four
+weeks to allow more time for blocks to fill.) Figure 5 gives a breakdown of group sizes for the
+treatment arm at randomisation, showing most blocks contained fewer than the 8–12 treatment
+CYP anticipated by the evaluation protocol.
+
+Attrition and exclusions
+
+Of the 312 CYP who consented to take part and were randomised into trial arms, only 165 (53%)
+could be included in the final sample. This was a higher attrition rate than we had expected, and it
+poses a risk of bias to any estimates of impact. For a discussion, see ‘Risk of error’.
+
+Between randomisation and baseline collection, 56 CYP were lost from the trial. Most of these (n =
+43) were cases who did not provide a baseline measure. We saw no evidence of differences between
+the trial arms at this stage (treatment arm no baseline n = 22, control arm no baseline = 21). A
+further 13 had to be excluded because the facilitator changed the trial arm they were randomised to
+(n = 11) or conducted their first treatment group session before taking a baseline measure (n = 2).
+
+Figure 6 shows the numbers of CYP recruited into the trial, randomised into each arm, and
+analysed, along with reasons for attrition and exclusion.
+
+That left a baseline sample of 256 CYP, of whom 50 did not complete the endline outcome
+measure. This stage of attrition occurred at a higher rate in the treatment arm (n = 34, 27.6% of
+those with baseline) than in the control (n = 16, 12% of those with baseline). One plausible
+explanation for this difference is that participants in the treatment arm who stopped attending
+
+                                                   32
+their WeMatter sessions did not attend a concluding one-to-one session, in which endline
+measures were taken. Consistent with that account: CYP in the treatment arm who did not
+complete their endline measure attended a mean of 2.03 sessions (of a maximum eight), compared
+with 6.49 by those who did complete the endline measure. Victim Support confirmed it did not
+obtain endline data collection from those CYP who withdrew from WeMatter during the pilot trial.
+
+A further eight CYP in the control arm were excluded because their first WeMatter group session
+took place before they provided an endline measure.
+
+Lastly, 33 CYP had their allocated WeMatter groups changed at some point following
+randomisation, and it was not clear from the data which CYP they had attended sessions with to
+inform clustering in the analysis. The reasons given for group changes were practical in nature,
+including changes to the day that the CYP was available for sessions, availability of schools as a
+venue (which could lead to all CYP in that group being moved), or combining multiple small groups
+that were too small to operate alone (especially when referral numbers were low). Because this
+information was used in the clustering of the main analysis model, we excluded these cases from
+the main analysis. However, we also conducted a sensitivity analysis that included them.
+
+
+
+
+                                               33
+Figure 6. Participant flow diagram for treatment and control arms (go to
+accessibility text)
+
+
+                                                 Referrals
+                                                 Referred
+                                                 n = 453
+
+                                                             Attended programme outside of trial
+                                                                           n = 17
+                                                                Did not meet eligibility criteria
+                                                                           n = 24
+                                                                      Could not contact
+                                                                           n = 49
+                                                                   Did not consent to trial
+                                                                           n = 51
+
+
+                                Randomised and completed baseline
+                                             Randomised
+                                               n = 312
+
+
+                          Treatment randomised              Control randomised
+                                n = 156                           n = 156
+
+          Randomisation applied                                          Randomisation applied
+               incorrectly                                                    incorrectly
+                  n=9                                                            n=2
+
+
+          No/incomplete baseline                                         No/incomplete baseline
+                 n = 22                                                         n = 21
+
+
+          Baseline collected after                                        Baseline collected after
+               first session                                                   first session
+                   n=2                                                             n=0
+
+                            Treatment baseline               Control baseline
+                                 n = 123                         n = 133
+
+                                                 Analysed
+                                                                          Endline collected after
+                                                                               first session
+                                                                                   n=8
+
+
+          No/incomplete endline                                           No/incomplete endline
+                 n = 34                                                          n = 16
+
+
+           Uncertain WeMatter                                              Uncertain WeMatter
+            group allocation                                                group allocation
+                  n=7                                                            n = 26
+
+                            Treatment analysed               Control analysed
+                                  n = 82                         n = 83
+
+
+
+
+                                                            34
+Between randomisation and analysis, the sample profile shifted to include a greater proportion of
+CYP allocated to a WeMatter group in a school setting (71.5% to 83.6%) and towards younger CYP
+(those born in 2012–2016 made up 61.9% of the sample at randomisation vs 75.2% at analysis). On
+other characteristics, however, the sample profile did not appear to change greatly throughout the
+course of the trial (see Table 4).
+
+Table 4. Summary of participant characteristics at randomisation and
+after attrition/exclusions. Percentages show column proportions within
+that characteristic
+
+                                                         Sample with
+                                     Randomised
+                                                         completed            Analysed sample
+                                     sample
+                                                         baseline
+                                                                              (n = 165)
+                                     (n = 312)
+                                                         (n = 256)
+
+
+Mean baseline Stirling score         -                   42.48                42.53
+
+
+Gender
+
+
+Woman                                156 (50.0%)         127 (49.6%)          83 (50.3%)
+
+
+Man                                  155 (49.7%)         128 (50.0%)          81 (49.1%)
+
+
+Trans-man                            1 (0.3%)            1 (0.4%)             1 (0.6%)
+
+
+Year of birth
+
+
+2007–2008                            25 (8.0%)           17 (6.6%)            9 (5.5%)
+
+
+2009–2011                            94 (30.1%)          73 (28.5%)           32 (19.4%)
+
+
+2012–2016                            193 (61.9%)         166 (64.8%)          124 (75.2%)
+
+
+Ethnicity
+
+
+Asian                                33 (10.6%)          27 (10.5%)           16 (9.7%)
+
+
+                                                  35
+                                                  Sample with
+                                Randomised
+                                                  completed     Analysed sample
+                                sample
+                                                  baseline
+                                                                (n = 165)
+                                (n = 312)
+                                                  (n = 256)
+
+
+Black                           8 (2.6%)          4 (1.6%)      3 (1.8%)
+
+
+Mixed                           34 (10.9%)        29 (11.3%)    16 (9.7%)
+
+
+White                           233 (74.7%)       192 (75.0%)   129 (78.2%)
+
+
+Other ethnic group              3 (1.0%)          3 (1.2%)      1 (0.6%)
+
+
+Prefer not to say               1 (0.3%)          1 (0.4%)      -
+
+
+Disability
+
+
+Has one or more disabilitiesa   112 (35.9%)       92 (35.9%)    59 (35.8%)
+
+
+FSM status
+
+
+Has FSM status                  210 (67.3%)       170 (66.4%)   109 (66.1%)
+
+
+Does not have FSM status        95 (30.4%)        80 (31.3%)    52 (31.5%)
+
+
+Prefer not to say               1 (0.3%)          1 (0.4%)      -
+
+
+Missing                         6 (1.9%)          5 (2.0%)      4 (2.4%)
+
+
+Public care status
+
+
+Looked-after child              4 (1.3%)          3 (1.2%)      2 (1.2%)
+
+
+
+
+                                             36
+                                                Sample with
+                              Randomised
+                                                completed     Analysed sample
+                              sample
+                                                baseline
+                                                              (n = 165)
+                              (n = 312)
+                                                (n = 256)
+
+
+Main language
+
+
+English                       308 (98.7%)       252 (98.4%)   164 (99.4%)
+
+
+Other                         4 (1.3%)          4 (1.6%)      1 (0.6%)
+
+
+Referral source
+
+
+School                        49 (15.7%)        40 (15.6%)    32 (19.4%)
+
+
+GP/health                     11 (3.5%)         10 (3.9%)     8 (4.8%)
+
+
+Internal Victim Support       106 (34.0%)       88 (34.4%)    52 (31.5%)
+
+
+Local authority               88 (28.2%)        68 (26.6%)    41 (24.8%)
+
+
+Other agency                  30 (9.6%)         26 (10.2%)    16 (9.7%)
+
+
+Police                        2 (0.6%)          1 (0.4%)      1 (0.6%)
+
+
+Referral by parent/guardian   26 (8.3%)         23 (9.0%)     15 (9.1%)
+
+
+Delivery setting
+
+
+Home                          88 (28.2%)        63 (24.6%)    27 (16.4%)
+
+
+School                        223 (71.5%)       193 (75.4%)   138 (83.6%)
+
+
+
+
+                                           37
+                                                                          Sample with
+                                                  Randomised
+                                                                          completed                 Analysed sample
+                                                  sample
+                                                                          baseline
+                                                                                                    (n = 165)
+                                                  (n = 312)
+                                                                          (n = 256)
+
+
+ Home/schoolb                                     1 (0.3%)                -                         -
+
+
+a A CYP would be marked as having a disability if they fell into one of the following categories: blind or partially sighted,
+
+deaf (Sign Language user), disclosed mental health problem, hearing impaired, ill health, physical frailty, learning
+difficulty, neurodiverse condition (e.g. autism, dyslexia), other long-term health condition, physical disability, other
+vulnerability.
+b CYP in this group accessed support from home but during school hours.
+
+
+
+During the course of the trial, Victim Support began conducting intervention delivery in ‘pooled’
+groups containing CYP in the treatment arm from multiple small blocks and some control CYP
+from blocks that had already finished the trial and had entered their intervention delivery under
+the waitlist design. This pooling, combined with some attrition of CYP assigned to smaller groups,
+led to higher group sizes on average in the final, analysable sample of treatment CYP than we saw
+in the randomised sample of treatment CYP at randomisation (Figure 7). Nonetheless, most group
+sizes remained smaller than the 8–12 size anticipated by the evaluation protocol.
+
+Figure 7. Intervention group sizes at analysis (n of groups = 28) (go to
+accessibility text)
+
+               7
+
+
+               6
+
+
+               5
+
+
+
+
+   Frequency
+               4
+
+
+               3
+
+
+               2
+
+
+               1
+
+
+               0
+                   1   2      3       4       5       6       7       8       9       10      11        12    13      14
+                                       Size of groups containing 1+ treatment arm CYP
+
+
+
+
+                                                              38
+Data collection and monitoring
+
+Although Victim Support initially expressed a preference for facilitators to collect the outcome
+measures, that proved to be more burdensome than anticipated (see ‘Implementation and process
+evaluation’). Consequently, later in the trial some endline data was collected by other Victim
+Support staff (see the ‘Deviations from the protocol’ section for further information).
+
+For the 165 CYP entered into the main analysis, there was a longer time between collection of
+baseline and endline data in the treatment arm (mean: 86.93 days, SD: 22.16) than in the control
+arm (mean: 61.90 days, SD: 12.34). This is a deviation from what we expected in the evaluation
+protocol, which anticipated an approximately 10-week interval between baseline and endline in
+both arms. An unequal intervention interval between the two arms presents a risk of bias because
+CYP wellbeing may improve or get worse over time on its own; and there was more time for that in
+the treatment arm.
+
+Victim Support regularly collated trial data for us to review throughout the course of the trial. None
+of the team had experience in data collection and management in the context of an evaluation. On
+review, the data contained errors and internal inconsistencies that affected a large number of cases.
+Despite multiple rounds of review and revision work by both Victim Support and Verian, we were
+unable to satisfactorily resolve all issues identified. The data was stored in multiple separate Excel
+sheets filled out by different facilitators, which Victim Support combined manually. This meant
+that errors that had been previously identified and fixed often reappeared in subsequent months.
+In addition to the process being burdensome for Victim Support, the poor quality of data combined
+with the low sample sizes made it difficult to discern problems arising with attrition and timeliness
+of data collection.
+
+Summary of feasibility findings and possible improvements to the evaluation
+design
+
+Below, we discuss key recommendations arising from the findings of Evaluation question 1. We
+highlight the key points in bold. Later in this report, we provide a more comprehensive set of
+feasibility findings and recommendations, drawing from all strands of the evaluation.
+
+The referral pipeline was insufficient to achieve the target sample size of 752 CYP. There was a
+need to (re-)establish referral networks, which hampered recruitment early in the trial. Dedicated
+funding for establishing and refreshing networks pre-trial might have increased the final sample
+size. However, even if 59 CYP had been randomised each month (the maximum achieved in any
+one month in this pilot), the pilot would not have met the target sample size envisioned in the
+evaluation protocol. If the observed rate of recruitment cannot be improved upon,
+extending the period over which the trial runs is the best way to recruit a larger
+sample of CYP overall. Attrition was high, with only 53% of those randomised being eligible for
+analysis. The main reasons for attrition were missing endline data, complications with the blocked
+design arising from the need to move CYP between groups, and critical deviations from the
+evaluation protocol on randomisation or data collection.
+
+Missing endline data was particularly concerning, because it appeared to occur more often in the
+treatment arm than in the control, and particularly for those CYP who were least engaged with the
+
+
+                                                 39
+intervention. It therefore presents a serious risk of bias. Victim Support did not contact these cases
+for endline measures after they withdrew from the intervention, but they would need to be
+contacted for data in a full trial. We recommend implementing a formal contact strategy
+that sets out how and when to contact CYP for endline measures, alongside a call log
+to monitor what has been done and what has worked. Offering CYP an incentive for
+completing the endline measures may also reduce missingness. Victim Support reported that all
+withdrawals seen in the pilot were explicitly withdrawals from the intervention rather than from
+the evaluation, but it is worth noting that the proposed change would not be appropriate for CYP
+who did wish to withdraw from the trial.
+
+Moving CYP between WeMatter groups presented a challenge for the evaluation because
+assignment to groups was connected to the blocked randomisation. In principle, the blocked design
+should have produced well-matched trial arms without affecting how the delivery partner operated
+the intervention. In practice, Victim Support found it restrictive (see ‘Implementation and process
+evaluation’ for more detail). A simpler randomisation design without up-front blocking
+would be less well powered but would allow the delivery partner greater flexibility.
+
+We identified a number of cases in which the evaluation protocol was not adhered to, or where
+poor data quality made it more difficult to identify problems as they arose. As discussed in the
+‘Implementation and process evaluation’, Victim Support found some of the trial processes very
+burdensome, especially manually consolidating the data collected by various facilitators and
+resolving problems with that data. There are several possible improvements one might make
+to mitigate these issues:
+
+   1. Embed a dedicated trial manager from the evaluation team within Victim Support, whose
+      chief responsibility is to ensure the trial is implemented properly (e.g. baseline and endline
+      measures collected at the right times), and to collate and monitor trial data as it comes in.
+   2. Reduce the need for Victim Support to manually collate outcome data by recording it in a
+      secure online form that goes straight to the evaluator.
+   3. Separate delivery of the trial from the intervention entirely by having the evaluator collect
+      baseline and endline outcome data, rather than Victim Support. During trial design, Victim
+      Support felt strongly that it needed to be the facilitators who conducted data collection
+      calls, but there were no obvious problems when they moved away from facilitators
+      collecting endline data partway into the pilot. For further evidence on the feasibility of
+      using independent assessors to collect outcome measures, see ‘Appendix H: Learnings from
+      the bridge funding period’.
+
+Evaluation question 2: What effect did WeMatter have on
+CYP’s mental wellbeing at Week 10 of the intervention?
+What did we expect?
+We expected that the intervention would improve CYP’s mental wellbeing compared with that of
+CYP in the control arm, as measured by the Stirling Scale.
+
+
+
+
+                                                 40
+What did we find?
+
+Primary outcome – the Stirling Children’s Wellbeing Scale
+
+Among CYP eligible for analysis, the Stirling score at endline was 45.93 (SD: 7.30) in the treatment
+arm, compared with 42.07 (SD: 7.35) in the control arm. The corresponding Stirling scores at
+baseline were 41.99 (SD: 7.04) and 43.07 (SD: 6.59), respectively.
+
+The primary ITT analysis found a statistically significant effect of WeMatter on endline Stirling
+scores, when accounting for baseline (fixed-effect coefficient: 4.62; SE: 1.07; 95% CI: 2.49 to 6.76;
+p < .001). This is equivalent to a standardised effect size of 0.74, expressed as Glass’s Delta, which
+is a moderate effect. See Table 5 for the full results of the main analysis model.
+
+Table 5. Mixed-effects linear regression model for the primary ITT
+analysis
+
+                                                                                                   95%
+                                                       Standard
+                                 Coefficient                                 p-value               confidence
+                                                       error
+                                                                                                   intervals
+
+
+ Treatment                       4.62                  1.07                  < .001                [2.49–6.76]
+
+
+ Baseline Stirling
+                                 0.61                  0.07                  < .001                [0.47–0.74]
+ score
+
+Note. The dependent variable is the endline Stirling score (ranging from 12 to 60). The treatment effect estimates the
+effect of being randomised into the WeMatter treatment arm. Baseline Stirling score was included as a control variable
+for any baseline differences.
+
+The estimated ICC for the treatment was 0.19, which was higher than the upper bound of the
+ranges used in the power calculations presented in the evaluation protocol (0.15). However, it
+should be noted that ICC estimation may not be wholly accurate when dealing with small cluster
+sizes (Candlish et al., 2018).
+
+Secondary outcome – the Social Support Scale
+
+In total, 31 CYP who were eligible for the main analysis completed the Social Support Scale at
+endline (14 in the treatment arm; 17 in the control arm). The mean Social Support Scale score at
+endline was 17.57 (SD: 2.62) in the treatment arm, compared with 17.24 (SD: 2.25) in the control
+arm. The corresponding Social Support Scale scores at baseline were 19.00 (SD: 1.84) and 15.88
+(SD: 3.53), respectively. Foundations and Verian agreed not to carry out inferential analysis on this
+outcome because the achieved sample size was so low.
+
+
+
+
+                                                           41
+How robust is this finding?
+
+Impact of missing data
+
+The final analysis only included 165 of the 312 CYP who were randomised (52.9%), so nearly half of
+those initially randomised are not accounted for in the estimates of impact presented above. There
+is therefore the potential for considerable bias in these estimates.
+
+One way to explore the risk of bias from missingness is to look at aggregate descriptive statistics on
+key participant characteristics to see if the sample used in the final analysis is measurably different
+from the sample originally randomised. Reassuringly, mean baseline Stirling scores for everyone
+who gave one (42.48; SD: 7.16) were very similar to those just in the analysed sample (42.53; SD:
+6.82). This was also the case in both trial arms, as shown in Table 6.
+
+Table 6. Comparison of mean baseline Stirling scores between everyone
+who provided baseline and those who were included in the analysis
+
+                                                                Treatment
+                                            Control arm                              Total mean
+                                                                arm mean
+                                            mean (SD)                                (SD)
+                                                                (SD)
+
+
+CYP with baseline Stirling scores
+                                            42.91 (7.42)        42.01 (6.86)         42.48 (7.16)
+(n = 256)
+
+
+CYP included in the analysis
+                                            43.06 (6.59)        41.99 (7.04)         42.53 (6.82)
+(n = 165)
+
+
+We also explored variation in other key participant characteristics collected by Victim Support and
+saw no clear signs of bias as a result of missing endline measures, except the shift towards the
+school setting and younger CYP, noted earlier (Table 4). Foundations and Verian agreed not to
+attempt any imputation of missing observations, since the number of cases to be imputed was large
+as a proportion of the whole sample, and the achieved sample offered little from which to
+generalise.
+
+It is important to note that the above analyses only consider bias as indicated on observable
+characteristics. This does not rule out the possibility that CYP who gave endline measures were
+systematically different from those who did not on some characteristic that was not measurable,
+and which is correlated with either the endline measure or sensitivity to treatment.
+
+Differential attrition between trial arms poses a particularly acute risk of bias. In this trial, 34 CYP
+in the treatment arm (27.6%) provided a valid baseline score but no endline measure, compared
+with 16 CYP in the control arm (12.0%). We know that Victim Support did not seek endline
+measures from CYP who had stopped attending their WeMatter sessions, and that this will only
+
+                                                   42
+have affected the treatment arm (because control CYP had endline measures taken before they
+started the programme). Indeed, 29 of the 34 treatment CYP who did not provide endline measures
+attended fewer than five sessions, with 19 attending either none or one.
+
+Taken together, the patterns of missing data in this trial pilot give good cause for caution about the
+robustness of its headline estimates of impact. Our recommendations for a future efficacy trial
+therefore have a strong emphasis on reducing missingness to produce findings that can be reported
+with greater confidence.
+
+Robustness to varying cases included
+
+We ran three sensitivity analyses varying the cases included in the primary model, and in each the
+main effect of treatment remained positive and statistically significant. Full statistical outputs for
+each of these models can be found in ‘Appendix C: Sensitivity analysis’.
+
+First, we excluded two control CYP who examination of Q-Q plots of residuals suggested might be
+outliers (fixed-effect coefficient: 4.67; 95% CI: 2.65 to 6.70; p < .001).
+
+Second, we re-ran the primary analysis model after excluding any CYP who had siblings also
+enrolled in the trial, since this posed a potential risk of contamination (fixed-effect coefficient:
+4.45; 95% CI: 1.89 to 7.01; p = .001).
+
+And third, we re-ran the primary analysis model, but this time did not exclude CYP where we
+cannot be certain which WeMatter group they attended (where we had multiple group identifiers
+for a CYP). For each of those CYP, we used the group identifier on a tab in the spreadsheet called
+‘CYP info’, which was the one that Victim Support was updating during the trial. That gave a total
+of n = 198 CYP (treatment: n = 89; control: n = 109). The results replicated those found in the
+primary analysis (fixed-effect coefficient: 4.65; 95% CI: 2.70 to 6.61; p < .001). This finding should
+be treated with extreme caution, because the assumed group informs the clustered error terms in
+the treatment arm.
+
+Exploratory statistical analyses
+The planned robustness test with block fixed effects and treatment by block interaction terms was
+not viable with the achieved sample, because the low overall sample size combined with some
+clusters (WeMatter groups) that were much smaller than planned meant the model did not
+converge. This was also true if we only included blocks containing at least six CYP (the minimum
+expected in the evaluation protocol).
+
+Given the relatively good balance between trial arms and the danger of overfitting when working
+with low sample sizes, Foundations and Verian agreed not to run further models with additional
+demographic predictor variables.
+
+Effect of non-compliance
+The above estimates are all on an ITT basis, which reflect the impact of offering CYP WeMatter
+rather than of them actually receiving it. Of the 82 CYP in the treatment arm who were eligible for
+analysis, only n = 28 attended all eight WeMatter group sessions. Victim Support advised that a
+CYP who had engaged with at least five sessions (excluding introductory and concluding sessions)
+
+                                                   43
+would be considered to have completed the programme. A total of n = 74 CYP in the treatment arm
+who were eligible for analysis met this threshold, with eight attending four or fewer sessions. The
+protocol gave an alternative definition of compliance, which is that a CYP attended any WeMatter
+group sessions. Only one analysable CYP in the treatment arm failed to meet this threshold, having
+attended no sessions before completing their endline measures.
+
+Using these two definitions of compliance, we estimated the effect of treatment on the treated
+(TOT), following the process set out in Bloom (2008). This process divides the ITT estimate of
+impact by the observed rate of compliance, effectively dividing the effect of WeMatter among those
+who attended the sessions. The estimated TOT effect is 5.12 (SE: 1.19), where compliance is defined
+as attending 5+ sessions, or 4.68 (SE: 1.08) using the protocol’s definition of compliance.
+
+The TOT estimate for those who attended 5+ sessions assumes those who attended 1–4 WeMatter
+sessions derived no benefit from doing so. It is unclear whether this is the case because the non-
+compliant treatment CYP gave lower mean Stirling scores at both baseline (non-compliant mean:
+39.00, SE: 6.87; compliant mean: 42.31, SE: 7.03) and endline (non-compliant mean: 43.00,
+SE: 6.12; compliant mean: 45.93, SE: 7.30). Table 7 summarises baseline and endline scores by
+dosage. Because of the low achieved sample sizes in each band, Foundations and Verian agreed not
+to conduct further dosage analyses.
+
+Table 7. Mean baseline and endline Stirling scores for CYP in the
+treatment arm, by dosage
+
+ Number of sessions attended      N of CYP        Mean baseline score     Mean endline score
+
+
+ 0 sessions                       1               39.00                   45.00
+
+
+ 1 session                        0               -                       -
+
+
+ 2 sessions                       1               34.00                   43.00
+
+
+ 3 sessions                       1               51.00                   53.00
+
+
+ 4 sessions                       5               37.60                   40.60
+
+
+ 5 sessions                       13              42.38                   49.77
+
+
+ 6 sessions                       12              38.58                   42.25
+
+
+ 7 sessions                       21              43.76                   46.76
+
+
+ 8 sessions                       28              42.79                   45.90
+
+
+
+
+                                                44
+It should be noted that compliance in this pilot was confounded with missingness because Victim
+Support did not collect endline data from most of those who stopped attending WeMatter sessions
+(discussed above). Furthermore, one participant interviewed as part of the IPE indicated that their
+child – who was in the control arm – received an additional support call from a facilitator during
+the waitlist period. We do not know how extensive this contamination was. However, taken
+together, the missingness and potential contamination mean the above TOT estimates should be
+treated with caution.
+
+Evaluation question 3: Did the effect of WeMatter on CYP’s
+mental wellbeing vary by age group and preferred setting of
+WeMatter delivery (school vs home)?
+What did we expect?
+This research question was exploratory, so the evaluation protocol did not set out any hypotheses
+as to how the impact of WeMatter would vary between CYP sub-groups.
+
+We expected to use the age groups and preferred settings associated with randomisation blocks to
+support these analyses but deviations from the planned delivery protocol meant that this
+information was not reliable. Victim Support varied the age ranges covered by the groups so that
+there were multiple overlapping age ranges for each delivery setting. Additionally, the data received
+from the delivery partner indicated that some CYP changed their preference for delivery setting
+following randomisation. We have therefore focused our analyses on two variables: the setting used
+for WeMatter delivery and CYP year of birth (in three bands). 10
+
+The evaluation protocol anticipated that sub-group analyses would be underpowered. Because the
+achieved sample size was much lower than we had originally planned, Foundations agreed to
+restrict these exploratory sub-group comparisons to descriptive analysis.
+
+What did we find?
+
+Variation by setting
+
+Of the 165 CYP analysed, 138 were assigned to WeMatter groups in a school setting (treatment
+n = 67, control n = 71), and the remaining 27 were assigned to sessions in a home setting
+(treatment n = 15, control n = 12).
+
+In both settings, mean endline Stirling scores were numerically greater in the treatment arm
+(school mean: 46.24, SD: 6.73; home mean: 44.53, SD: 9.59) than in the control arm (school mean:
+42.14, SD: 7.22; home mean: 41.67, SD: 8.40).
+
+
+
+
+10 The trial did not collect more granular information on participant age for data protection reasons. The
+
+three bands chosen for year of birth approximately align to the age groups originally intended to be used for
+intervention delivery.
+
+
+                                                      45
+In the school setting, Stirling scores increased by an average (mean) of 4.16 points in the treatment
+arm, and they decreased by 1.20 points in the control arm. In the home setting, the corresponding
+changes were +2.93 points (treatment) and +0.25 points (control).
+
+See Table 8 for a full summary of endline scores by setting, including change from baseline.
+
+Table 8. Summary of endline Stirling scores and the change from
+baseline Stirling scores broken down by delivery setting
+
+                                                      Treatment arm
+                           Control arm mean                                 Total mean
+                                                      mean endline
+                           endline (change                                  endline (change
+                                                      (change from
+                           from baseline)                                   from baseline)
+                                                      baseline)
+
+
+Total                      42.07 (−0.99)              45.93 (+3.94)         43.99 (+1.46)
+
+
+Delivery setting
+
+
+Home                       41.67 (+0.25)              44.53 (+2.93)         43.26 (+1.74)
+
+
+School                     42.14 (−1.20)              46.24 (+4.16)         44.13 (+1.41)
+
+
+Variation by banded year of birth
+
+Of the 165 CYP analysed, nine were born in 2007–2008 (treatment n = 4, control n = 5), 32 were
+born in 2009–2011 (treatment n = 17, control n = 15), and 124 were born in 2012–2016 (treatment
+n = 61, control n = 63).
+
+In each of these three groups, mean endline Stirling scores were numerically greater in the
+treatment arm (2007–2008 mean: 47.25, SD: 8.10; 2009–2011 mean: 43.71, SD: 6.70; 2012–2016
+mean: 46.46, SD: 7.41) than in the control arm (2007–2008 mean: 42.40, SD: 8.11; 2009–11
+mean: 39.33, SD: 7.01; 2012–16 mean: 42.70, SD: 7.34).
+
+For those born in 2007–2008, Stirling scores increased by an average (mean) of 3.50 points in the
+treatment arm and by 4.00 points in the control arm. For those born in 2009–2011, the
+corresponding changes were: +5.29 points (treatment) and −0.20 points (control), and for those
+born in 2012–2016: +3.59 points (treatment) and −1.57 points (control).
+
+See Table 9 for a full summary of endline scores by banded year of birth, including change from
+baseline.
+
+
+
+
+                                                 46
+Table 9. Summary of endline Stirling scores and the change from
+baseline Stirling scores broken down by year of birth
+
+                                                    Treatment arm
+                          Control arm mean                                    Total mean endline
+                                                    mean endline
+                          endline (change                                     (change from
+                                                    (change from
+                          from baseline)                                      baseline)
+                                                    baseline)
+
+
+Total                     42.07 (−0.99)             45.93 (+3.94)             43.99 (+1.46)
+
+
+Year of birth
+
+
+2007–2008                 42.40 (+4.00)             47.25 (+3.50)             44.56 (+3.78)
+
+
+2009–2011                 39.33 (−0.20)             43.71 (+5.29)             41.66 (+2.72)
+
+
+2012–2016                 42.70 (−1.57)             46.46 (+3.59)             44.55 (+0.97)
+
+
+Variation by other participant characteristics
+
+We also carried out exploratory descriptive analysis of endline Stirling scores. In each sub-group
+considered (gender, banded year of birth, ethnicity, disability status, FSM status, public care status,
+main language spoken, referral source, and delivery setting), mean endline Stirling scores were
+always numerically greater in the treatment arm than in the control arm (see Table 18 in ‘Appendix
+E: Stirling scores by CYP characteristics’).
+
+How robust is this finding?
+
+The descriptive analyses presented in this section are purely exploratory so their results should not
+be treated as robust standalone findings. Additionally, the achieved sample sizes for the home
+setting (n = 27) and for those born in 2007–2008 (n = 9) or 2009–2011 were small (n = 32), so any
+estimates coming from these groups would be subject to a considerable degree of random error,
+even if unbiased.
+
+
+Discussion
+Risk of error
+The risk of error in the trial’s results is high. In our responses to evaluation questions 1–3, we have
+identified two major risk factors for bias:
+
+                                                  47
+   1. High levels of missingness with evidence of differential attrition between the trial arms and
+      selective loss of CYP in the treatment arm who were least engaged with the intervention.
+   2. Low fidelity in implementation of the trial design, most notably a systematically shorter
+      interval between baseline and endline measurements in the control arm than in the
+      treatment arm.
+
+In addition to these two major risks of bias, the low sample size achieved combined with exclusions
+mean all trial estimates are imprecise, as indicated by the large confidence intervals shown in the
+responses to evaluation questions 2–3.
+
+Consistency of findings with previous studies
+This is the first RCT of a domestic abuse recovery intervention for children and young people
+conducted by an independent

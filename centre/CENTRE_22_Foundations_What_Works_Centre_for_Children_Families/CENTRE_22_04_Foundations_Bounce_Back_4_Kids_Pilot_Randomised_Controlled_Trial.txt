@@ -1,0 +1,2340 @@
+November 2025 | Report
+
+
+
+
+A pilot randomised
+controlled trial
+
+BOUNCE BACK 4 KIDS
+
+
+
+                         foundations.org.uk
+Authors
+Caitlin Webb, Millie Morgan, Sophie Johnston, Lori Tyson, Sashka Dimova, Kelsey Beninger, all
+from IFF Research.
+
+Acknowledgments
+We’d like to say thank you to all the parents, carers, children and practitioners who took part in
+our evaluation. We are also grateful to Luke and Kathryn, and colleagues, at PACT that gave
+invaluable assistance with the design and delivery of the evaluation. Thanks also to Professor
+Jane Callaghan for advisory support. Finally thank you to colleagues from Foundations, the
+national What Works Centre for Children & Families for their support.
+
+Funding and competing interests
+Foundations provided funding to PACT to deliver BB4K and to IFF Research to carry out an
+evaluation of the service. Foundations is funded by the Department for Education, England.
+
+About Foundations, the national What Works Centre for
+Children & Families
+Foundations, the national What Works Centre for Children & Families, believes all children
+should have the foundational relationships they need to thrive in life. By researching and
+evaluating the effectiveness of family support services and interventions, we’re generating the
+actionable evidence needed to improve them, so more vulnerable children can live safely and
+happily at home with the foundations they need to reach their full potential.
+
+About IFF Research
+IFF Research is an independent social research and evaluation agency.
+
+
+
+
+If you’d like this publication in an alternative format such as Braille, large print or audio, please
+contact us at: communications@foundations@org.uk
+
+
+
+                                                   2
+CONTENTS
+Executive Summary .............................................................................................................................9
+Introduction ....................................................................................................................................... 14
+   Background .................................................................................................................................... 14
+   Evaluation rationale ....................................................................................................................... 15
+   Evaluation design, aims, and objectives ........................................................................................ 15
+Intervention ....................................................................................................................................... 17
+   Participating sites, settings, and individuals ................................................................................. 21
+Impact evaluation .............................................................................................................................. 31
+   Evaluation questions ...................................................................................................................... 31
+   Evaluation method ......................................................................................................................... 31
+   Findings ..........................................................................................................................................32
+   Discussion ...................................................................................................................................... 45
+Implementation and process evaluation ........................................................................................... 47
+   Evaluation questions ...................................................................................................................... 47
+   Evaluation method .........................................................................................................................48
+   Findings ..........................................................................................................................................50
+   Discussion ...................................................................................................................................... 71
+   Conclusions .................................................................................................................................... 72
+Cost of BB4K ...................................................................................................................................... 74
+Interpretation..................................................................................................................................... 79
+   Delivery limitation.......................................................................................................................... 81
+   Recommendations and next steps ................................................................................................. 81
+   Lessons learned ..............................................................................................................................83
+References ......................................................................................................................................... 86
+Appendix A: Theory of change .......................................................................................................... 88
+Appendix B: Distribution of baseline scores......................................................................................94
+Appendix C: Breakdown of attrition by cohort .................................................................................. 97
+Appendix D: Summary of IPE qualitative fieldwork .........................................................................99
+Appendix E: Breakdown of referral sources from management information ................................. 100
+
+
+                                                                          3
+LIST OF TABLES
+Table 1. Description of BB4K using template for intervention description & replication _________        16
+
+Table 2. Recruitment by site and cohort                                   _______         ______        21
+
+Table 3. Trial flow                                                                       ______        22
+
+Table 4. Attrition                                                                        ______        24
+
+Table 5. Participant characteristics                                                      ______        25
+
+Table 6. TOPSE descriptives, 5 months post-randomisation compared to baseline, by treatment group       31
+
+Table 7. Estimates from a partially clustered mixed effects model of TOPSE score at endline_____        32
+
+Table 8. BAC-C descriptives, 5 months post-randomisation compared to baseline, by treatment group       34
+
+Table 9. Estimates from a partially clustered mixed effects model of BAC-C score at endline             35
+
+Table 10. CPR closeness scale descriptives, 5 months post-randomisation compared to baseline, by treatment
+group                                                           _______________________                37
+
+Table 11. Estimates from a partially clustered mixed effects model of CPRS closeness score at endline   37
+
+Table 12. Subgroup analysis: Child age group (n=46)                       _____________                 39
+
+Table 13. Subgroup analysis: Child’s gender (n=46)                                        _______       41
+
+Table 14. Logistic regression model assessing predictors of missing TOPSE scores at endline_____        42
+
+Table 15. Attendance and drop-out rates by group                                          ______        49
+
+Table 16. Start-up, prerequisite, and recurring delivery costs of BB4K Cohort 1   ____________          71
+
+Table 17. Start-up, prerequisite, and recurring delivery costs of BB4K Cohort 2   ____________          73
+
+Table 18. Non-monetary delivery costs of BB4K Cohort 1                            ____________          74
+
+Table 19. Non-monetary delivery costs of BB4K Cohort 2                            ____________          74
+
+
+
+
+                                                      4
+GLOSSARY OF TERMS / ABBREVIATIONS
+& ACRONYMS
+Abbreviation / acronym /
+                           Description
+terms
+
+
+Accessibility fund         The accessibility fund was a £1,200 grant provided by
+                           Foundations which PACT could use to help families access
+                           the programme who otherwise would not have been able
+                           to. For example, taxis for families who did not have a car to
+                           get to sessions.
+
+
+BAC-C                      The Brief Assessment Checklist for Children (BAC-C) is a
+                           measure that can be used by parents of children aged 4 to
+                           11 to screen and monitor mental health difficulties for
+                           children. Descriptions are given for 20 behaviours and
+                           feelings, and parents are asked to assess if the behaviour
+                           occurred in the last four to six months. The test takes
+                           around five minutes to complete. The total raw problem
+                           score ranges between 0 and 40, with high scores indicating
+                           that more problems are present. Further details on this
+                           outcome measure can be found here:
+                           https://www.corc.uk.net/outcome-measures-
+                           guidance/directory-of-outcome-measures/brief-
+                           assessment-checklist-for-adolescents-bac-a-bac-c/
+
+
+BB4K                       Bounce Back 4 Kids (BB4K) is a therapeutically informed
+                           group recovery programme for children aged 3 to 11 and
+                           their non-perpetrating parents who have experienced
+                           domestic abuse.
+
+
+Bounce platform            The Bounce platform is an online resource for families
+                           referred to BB4K, giving them secure access to a range of
+                           materials and activities related to the programme content
+                           they can use at home.
+
+
+CIN                        A Children in Need plan (CIN) is a support plan for a child
+                           who needs extra help (e.g. with health or development) but
+                           is not at immediate risk of harm.
+
+
+
+                                   5
+CP               A Child Protection plan (CP) is a plan for a child who is at
+                 risk of significant harm. It outlines actions to keep the
+                 child safe and promote their welfare.
+
+
+CPRS             Child Parent Relationship Scale (CPRS) is a parent self-
+                 report questionnaire that aims to assess the quality of a
+                 parent–child relationship. Further details on this outcome
+                 measure can be found here:
+                 https://www.bristol.ac.uk/media-
+                 library/sites/sps/documents/c-change/cprs.pdf
+
+
+DA               Domestic abuse
+
+
+Dyads            A dyad refers to a pair of individuals who are linked in
+                 some way and studied together as a unit – in this case, it
+                 refers to the parent and child.
+
+
+Fidelity         The degree to which the intervention is delivered as
+                 intended.
+
+
+Heart to Heart   An additional programme which can be offered to families
+                 to focus more on the parent–child attachment
+                 relationship. Practitioners attend training developed by
+                 children’s charity Clear Sky to enable them to run the
+                 groups. This is a group programme for children, teens and
+                 their parents to attend together across the age ranges of 5–
+                 9 years and 10–15 years.
+
+
+IPE              Implementation and process evaluation
+
+
+MI               Management information
+
+
+PACT             Parents and Children Together (PACT) is a charity
+                 organisation that specialises in supporting families
+                 through adoption and community projects. They
+                 developed and deliver BB4K.
+
+
+
+
+                         6
+Programme dosage         The amount of the intervention a participant receives,
+                         measured by factors such as the number, length, and
+                         frequency of sessions attended.
+
+
+RCT                      Randomised control trial (RCT) is the methodology used in
+                         the evaluation. The sample was randomised so 40 children,
+                         and their non-perpetrating parents received the
+                         intervention immediately, while 32 children-parent pairs
+                         were allocated to the waitlist and received the BB4k
+                         services at a later date.
+
+
+ToC                      A theory of change is a detailed framework that explains
+                         how and why a desired change is expected to occur in a
+                         specific context. It outlines the intended long-term impacts
+                         and outcomes of a programme, and how those impacts and
+                         outcomes are intended to be brought about by inputs,
+                         activities and outputs, the causal mechanism between
+                         these, including assumptions and contextual factors.
+
+
+TOPSE                    Tool of parental self-efficacy (TOPSE). A parental self-
+                         report measure based on the Likert scale of 0–10 points
+                         where 0 corresponds to completely disagree and 10
+                         completely agree. The questionnaire covers eight domains
+                         including emotion and affection, play and enjoyment,
+                         empathy and understanding, control, discipline and
+                         boundaries, external pressures on parenting, self-
+                         acceptance, and learning and knowledge. Further details
+                         on this outcome measure can be found here:
+                         https://www.topse.org.uk/site/wp-
+                         content/uploads/2019/01/Guide-to-using-TOPSEscoring-
+                         template.pdf
+
+
+Treatment group          The treatment group refers to the participants who receive
+                         the intervention immediately. This group is compared to a
+                         control group (waitlist control group) to assess the impact
+                         or effectiveness of the intervention.
+
+
+Waitlist control group   A waitlist control group is a group of participants who do
+                         not receive the intervention immediately but are scheduled
+                         to receive it after the initial evaluation period. This allows
+                         researchers to compare outcomes between those who
+                         received the treatment and those who are still waiting,
+
+
+
+                                 7
+while ensuring all participants eventually benefit from the
+intervention.
+
+
+
+
+        8
+EXECUTIVE SUMMARY
+Introduction
+Domestic abuse significantly harms children, a fact recognised in section 3(2) of the Domestic
+Abuse Act 2021, which identifies children as victims in their own right. Around one in five
+children in the UK are affected, making domestic abuse the leading cause for referrals to
+children’s social care and a key factor in ‘Children in Need’ assessments and child removals. 1
+The long-term effects can include emotional distress, developmental challenges, substance
+misuse, and future experiences of abuse. Interventions that support children’s recovery
+therefore have potential for reducing harm.
+
+Bounce Back 4 Kids (BB4K) is a trauma and therapeutically informed group approach that
+simultaneously supports both children (aged 3 to 11) and their non-perpetrating parents who
+have experienced domestic abuse. The delivery organisation, Parents and Children Together
+(PACT), does this through eight weekly themed sessions (or 12 sessions for children aged 3 to 5),
+lasting 90 minutes and delivered in-person. The programme aimed at improving parental self-
+efficacy, the child’s behaviour at home and parent–child closeness.
+
+BB4K has not been evaluated before. The aim of this pilot study is to therefore rigorously
+examine the child and parent benefits of BB4K.
+
+
+Evaluation objectives and design
+IFF Research evaluated the implementation, outcomes and costs of the BB4K programme
+delivered by facilitators and volunteers from PACT to children and their non-perpetrating
+parent who have experienced domestic abuse.
+
+Objectives
+The overall aims were:
+
+    •   To evaluate the effectiveness of BB4K compared with business as usual (the waitlist
+        control group)
+    •   To assess the process of implementing BB4K and the factors involved in successful
+        delivery and benefits to families
+    •   To assess the costs of BB4K.
+
+
+
+
+1 See: Office for National Statistics (2022) Domestic abuse prevalence and trends, England and Wales.
+
+ https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabuseprevalenceandtrend
+ senglandandwales/yearendingmarch2022
+
+
+                                                          9
+Design
+This was a waitlist randomised control trial delivered in three local authorities in England. This
+means half of eligible referred families were randomised to either receive BB4K when it was next
+delivered, or to be put on a waitlist and to receive BB4K at a later date.
+
+PACT trained practitioners and volunteers to deliver the programme across two cohorts. Cohort
+1 included two groups (8 parents and 8 children per group) held at different sites. Cohort 1
+received the intervention between May–July 2024, with waitlist participants receiving the
+intervention from January 2025. Cohort 2 included three groups (8 parents and 8 children per
+group), and began in September 2024, with waitlist participants receiving the intervention from
+March 2025.
+
+The primary outcome measured was parental self-efficacy, measured using the Tool of Parental
+Self-Efficacy (TOPSE) questionnaire. The secondary outcomes measured were child behaviour
+at home, measured using the Brief Assessment Checklist for Children (BAC-C), and parent–
+child closeness, measured using the Child Parent Relationship Scale (CPRS). The pilot study
+also examined various aspects of the implementation of the intervention, including fidelity,
+acceptability, scalability, and the cost of delivery.
+
+To assess impact, questionnaires were administered to eligible parents referred to BB4K, during
+the assessment stage, and during or immediately after the final session. Questionnaires were
+either administered online or through a telephone-assisted interview administered by an IFF
+interviewer. For the implementation process evaluation, focus groups and semi-structured
+interviews with referrers, delivery practitioners and managers, and parents were conducted. To
+capture the views of children, a focus group and session observation were conducted.
+Management information collected by PACT and analysed by the evaluation were used for both
+evaluations. Cost data for the delivery of BB4K was collected from PACT’s Finance and
+Fundraising Teams after the delivery of each cohort, through a simple form.
+
+Sample recruitment and selection criteria
+Participants were identified and referred to the pilot study by PACT’s referral partners. Parents
+and their child (3 to 11 years old) were eligible to participate if they had experienced domestic
+abuse, both spoke English, were not currently receiving support for ongoing domestic abuse and
+the perpetrator had left the family home.
+
+Out of 120 eligible referrals, 75 parent–child pairs were randomly allocated to either the
+treatment or waitlist control group (including three families identified as needing one-to-one
+support). Of these 75 pairs, 31 families either did not respond to contact or declined support. A
+further 21 families were randomly drawn from the remaining eligible referrals to replace them.
+In total, 65 parent–child pairs were recruited to take part in the pilot study (35 to the treatment
+group and 30 to the waitlist control group).
+
+Evaluation limitations
+This trial had several important limitations that should be considered when interpreting the
+findings. First, the pilot study was not designed to be sufficiently powered to detect small or
+
+                                                  10
+moderate effects with statistical confidence, limiting the strength of the conclusions that can be
+drawn. Second, the evaluation lacked longer-term follow-up, meaning it was not possible to
+assess the sustained impact of the intervention over time. Third, the tools used to measure
+parenting confidence, child behaviour, and parent–child closeness were not designed for
+families affected by domestic abuse. It’s possible that our audience may interpret concepts in the
+outcome measures differently than the audiences that the scales have been validated for,
+increasing the risk of systematic error and measurement bias.
+
+The findings may not apply to everyone because the group of parents in the study was limited in
+its diversity: parents involved were exclusively women, mainly White and referred through a
+small number of agencies from within a single region in the South East of England. The findings
+are not meant to reflect or apply to the wider population, including men, individuals from
+different ethnic backgrounds, or those accessing services through other pathways or in other
+geographic areas.
+
+Finally, external validity (whether the results apply to people, settings, or situations outside of
+the sample) was constrained by contextual factors related to the referral process. Not all parents
+were ready or willing to engage with the intervention at the point of referral, and the role of
+referral partners in identifying and referring participants may have influenced who ultimately
+took part. These factors may limit the applicability of the results to real-world service settings.
+
+Despite these limitations, the findings still provide valuable early evidence for a promising
+intervention.
+
+
+Key findings
+No statistically significant differences in the primary or secondary outcomes were observed
+between treatment and waitlist control groups between baseline and endline. The sample of 46
+parents who had completed both baseline and endline, although consistent with similar studies
+(e.g. Romano et al., 2021), was still too small to detect moderate effects. Nevertheless, the study
+found that families in the treatment group showed improvements in parental self-efficacy (the
+primary outcome measured by TOPSE) and child behaviour at home (a secondary outcome
+measured by BAC-C) when baseline scores were controlled.
+
+Furthermore, while endline differences were not statistically significant, midline results did
+show a moderate, statistically significant improvement in parental self-efficacy, and qualitative
+findings consistently supported positive experiences. One possible explanation for this pattern is
+that BB4K had a short-term positive effect on parents’ confidence, which diminished over time
+without further support. Another possible reason is related to the study method — the smaller
+number of participants at the end and the fact that some types of participants were more likely
+to drop out may have made it harder to see effects that were actually still there.
+
+No changes were observed in parent–child relationship (measured by CPRS), a key secondary
+outcome. Evidence collected through the IPE from parents supported this, indicating a desire
+for more emphasis on bonding and joint parent–child activities. The programme offered only a
+small number of joint sessions—just one for older children and weekly for younger ones—which
+
+
+                                                  11
+may not have been enough to make a real difference in this area. This contrasts with other
+studies that have found that interventions with more joint sessions tend to be more effective
+(Anderson & Van Ee, 2018). Future improvements to BB4K should look at adding more joint
+parent–child sessions, while still keeping the advantages of having separate sessions.
+
+The programme was carried out as planned, with only small changes to suit each family’s needs.
+Most parents thought the programme was helpful, though some suggested having more sessions
+and more focus on building relationships. Overall, attendance was high, with 60% attending all
+of the sessions.
+
+One of the most effective ways in which the programme brought about change was through the
+onboarding and triage process – where families are welcomed, and practitioners gather key
+information about their situation and assess their support needs. The home visit before the first
+session was particularly important: this early contact helped establish trust, significantly
+improving engagement, especially for children who might otherwise not have attended. Peer
+support emerged as another critical mechanism. Parents consistently cited group discussions as
+the most valuable aspect of the programme, highlighting the importance of shared experience,
+validation, and connection. Practitioners noted that these connections often continued
+informally after the programme via WhatsApp groups or social meetups.
+
+The findings from the interviews and group discussions support what other studies have found
+(Anderson & Van Ee, 2018) – that peer support is a key part of trauma-informed programmes.
+Even though strong results were not identified via the outcome measure, the way participants
+described their experiences – along with what other research says – adds confidence that
+BB4K’s core approach is working.
+
+The BB4K evaluation contributes valuable UK-based evidence to an area with historically
+limited research. BB4K provides a clear, structured programme, unlike the mixed approaches
+seen in past reviews (Austin et al., 2017) and the evaluation shows encouraging results similar to
+those found in international studies. However, important limitations remain. The sample lacked
+diversity (78% White), raising concerns about inclusion. PACT should focus on improving the
+number and types of referral pathways and overcoming access barriers for families from
+minoritised ethnic groups, parents and children who are neurodivergent or have mental or
+physical health conditions, and parents with English as an additional language, with other
+children who are not school age, or who work during school hours. Future versions should focus
+on being more culturally and language-friendly and provide more flexible scheduling to make
+sure families who need it most can take part.
+
+
+Recommendations and next steps
+   •   Strengthening evaluation design and reach
+       Future evaluations should prioritise recruiting more diverse families by partnering with
+       public services and community organisations, and addressing access barriers like
+       language, childcare, and scheduling.
+
+
+
+
+                                                 12
+•   Validation of outcome measures
+    Current tools like TOPSE, BAC-C, and CPRS need further validation for use specifically
+    with families affected by domestic abuse and, for CPRS, for use in UK contexts.
+•   Theory of change validation
+    Future research should examine whether BB4K content addresses gender norms
+    implicitly and whether making this mechanism more explicit could improve outcomes.
+•   Codesign and stakeholder involvement
+    Evaluations should embed codesign with parents, children, and delivery staff from the
+    outset to ensure the programme remains relevant and user-informed.
+•   Increasing the follow-up period
+    Longer-term follow-up on outcomes (e.g. 6, 12, and 18 months) is needed to capture
+    delayed or sustained impacts that short-term evaluations may miss.
+•   Capturing the child’s voice
+    Future studies should explore ethical, age-appropriate methods for better capturing
+    children’s perspectives, especially for those aged 3 to 11.
+•   Importance of a 6-month lead time for setup
+    A six-month setup period would support better planning, staff training, and engagement
+    with both treatment and waitlist groups, improving overall implementation.
+•   Additional resource for evaluation administration
+    Future evaluations should allocate a dedicated staff role to manage administrative tasks
+    and communication, maintain regular contact with the waitlist group, and thereby
+    reducing the burden on delivery partners and supporting better participant engagement.
+
+
+
+
+                                            13
+INTRODUCTION
+Background
+It is well established that domestic abuse is harmful to children, and this is reflected in section 3(2)
+of the Domestic Abuse Act 2021, which acknowledges children as victims of domestic abuse in their
+own right. 2 Evidence shows that domestic abuse is a pervasive problem in the UK: it is estimated to
+affect one in five children, and is the most common reason for referrals to children’s social care,
+and the most common factor in ‘Children in Need’ assessments and when children are removed
+from the care of their parents or carers (Office for National Statistics, 2022). Research shows that
+experiencing domestic abuse can have a wide-ranging devastating impact that can last into
+adulthood. Children who have experienced domestic abuse are more likely to have lower levels of
+emotional wellbeing, problems with behavioural, social and physical development, to misuse drugs
+or alcohol, and to experience domestic abuse in adult relationships (CAADA, 2014; Howard et al.,
+2010).
+
+The evidence on which programmes improve outcomes for children in families experiencing
+domestic abuse is limited. Previous feasibility work by Foundations, alongside the Oxford Rapid
+Review (Foundations, 2023a), shows over 100 domestic abuse programmes operate across the
+UK. However, only a small number have undergone robust impact evaluations, making it
+challenging for decision-makers to plan for services that support every child and adult
+experiencing domestic abuse (Foundations, 2023a; Foundations, 2023b). Foundations is
+committed to developing this evidence base through evaluating promising practices. The aim is
+to generate actionable evidence needed to improve services for vulnerable families so that more
+children can live safely at home and have happier, and healthier lives.
+
+Previous evaluations
+There have been no previous evaluations of Bounce Back 4 Kids (BB4K), but evaluations of
+similar programmes do exist. Holt et al. (2015, pp. 8–33) evaluated groupwork interventions for
+women and children affected by domestic abuse, finding them to be effective but potentially
+exclusionary due to practical and cultural barriers. Similarly, the NSPCC evaluated the Domestic
+Abuse Recovering Together (DART) programme (Smith et al., 2015), a 10-week intervention
+designed to rebuild the mother–child relationship following domestic abuse and support wider
+recovery. This evaluation provides a useful comparison, offering methodological insights
+through its quasi-experimental design and emphasis on real-world implementation of group-
+based interventions.
+
+
+
+
+2 See: https://www.legislation.gov.uk/ukpga/2021/17/section/3
+
+
+
+
+                                                        14
+Evaluation rationale
+While early reviews identified the need for rigorous evaluation of interventions addressing both
+mothers and children (Rizo et al., 2011), and recent reviews continue to find limited evidence
+particularly in UK contexts (Austin et al,. 2019), few programmes have undergone randomised
+evaluation. To address this gap, and as part of their commitment to improve the evidence base
+on ‘what works’ for children who are exposed to domestic abuse, Foundations commissioned
+this pilot RCT of BB4K.
+
+The programme was selected because it is representative of wider therapeutic interventions for
+domestic abuse across the UK, and, therefore, evaluation findings could have substantial sector
+interest. The pilot study also aimed to contribute to an evidence base on implementing and
+evaluating groupwork therapeutic programmes, and a better understanding of what makes it
+more difficult or easier for parents and children who have experienced domestic abuse to
+participate in these programmes.
+
+
+Evaluation design, aims, and objectives
+The evaluation assessed the impact of BB4K using a two-armed, randomised waitlist-controlled
+cohort trial 3 with 65 parent–child pairs. Participants were randomised post-consent into
+treatment or waitlist control groups, stratified by site and child age. Cohort 1 received the
+intervention between May to July 2024, with waitlist participants receiving the intervention
+from January 2025. Cohort 2 began in September 2024, with waitlist participants receiving the
+intervention from March 2025.
+
+The primary outcome measured was parental self-efficacy, measured using the TOPSE
+questionnaire. The secondary outcomes measured were child behaviour at home, measured
+using the BAC-C, and parent–child closeness, measured using CPRS.
+
+Ethical approval was obtained from Foundation’s Research Ethics Panel in April 2024. All
+families living within the study’s sites (Reading, West Berkshire, and Vale of the White Horse)
+on PACT’s existing waiting list were informed of the evaluation by email and were given the
+option to opt out of being randomised as part of the trial. Ahead of qualitative research
+exercises, participants were informed of the purpose of the research and were provided with full
+and complete information about it, in Participant Information Sheets. These information sheets
+were circulated to families ahead of interviews and focus groups and consent forms were signed
+by parents on behalf of themselves and their children by IFF researchers immediately before.
+
+The evaluation posed a moderate risk of distress to participants, so a robust safeguarding plan
+was implemented, with ethical oversight, trained staff, and flexible interview protocols.
+
+
+3 A randomised waitlist-controlled cohort trial is a type of study where families are randomly assigned to either start the
+
+ programme straight away or join a ‘waitlist’ and receive it later. This allows researchers to compare outcomes between
+ those who have already received the programme and those still waiting, helping to show whether changes are likely due
+ to the programme rather than other factors.
+
+
+                                                            15
+Stringent data security measures, including encryption and restricted access, were enforced to
+prevent breaches and protect sensitive information.
+
+The implementation and process evaluation (IPE) of the BB4K intervention examined whether
+the programme was delivered as intended, under what conditions it worked best, and how it
+could be improved. Using management information (MI) and qualitative research across two
+waves (2024–2025), the evaluation involved BB4K managers, practitioners, referrers, parents,
+and children.
+
+MI analysis assessed referral patterns, programme dosage, fidelity, and family characteristics,
+while qualitative research explored participant experiences, perceived outcomes, and
+implementation lessons. Qualitative research with parents covered referral experiences, overall
+programme satisfaction, group session content, use of optional features (e.g. Bounce platform),
+and outcomes. Qualitative discussions with children in the first wave included age-appropriate
+methods such as emoticon boards and storytelling to understand engagement and impact.
+Observation of a child’s group session replaced the focus group for younger cohorts due to
+opportunities to improve capturing the voice of these younger children identified in Wave 1.
+
+Interviews were analysed thematically using a framework aligned with the BB4K theory of
+change. We compared data across sources to identify trends, subgroup differences, and areas for
+refinement.
+
+MI data was collected at two timepoints to assess change over time, with descriptive analysis
+comparing Wave 1 and 2 results. A key protocol deviation was the shift from child focus groups
+to observations, which improved data quality for younger children.
+
+
+
+
+                                                16
+INTERVENTION
+BB4K is a group recovery programme for children aged 3 to 11 and their non-perpetrating
+parents who have experienced domestic abuse. It offers an alternative to individual and separate
+support services for children and their parents recovering from domestic abuse. It uses a trauma
+and therapeutically informed group approach to help families recover from the impact of
+domestic abuse.
+
+The programme targets children (aged 3 to 11) and their non-perpetrating parents who have
+experienced domestic abuse, and where the parent is no longer in a relationship with the
+perpetrating partner and not receiving other support for ongoing domestic abuse. It is available
+to families who live in Reading, Wokingham, West Berkshire, South Oxfordshire, Oxford City,
+and Vale of the White Horse. Further eligibility criteria can be found in the intervention protocol
+(Foundations, 2024). The primary aim of BB4K is to equip children and parents with the
+knowledge, confidence, and tools needed to have the relationships they need to keep safe.
+
+The intervention is delivered by PACT, an organisation that specialises in supporting families
+through adoption and community projects, as summarised in Table 1 below. Appendix A
+presents the full BB4K theory of change (ToC) and a discussion of the elements it encompasses.
+It was developed in collaboration with PACT and Foundations during the evaluation setup stage.
+More information on the intervention can be found in the intervention protocol (Foundations,
+2024).
+
+Table 1. Description of the BB4K Programme using the template for
+intervention description and replication (TIDieR checklist; Hoffman
+et al., 2014)
+
+Item                Item
+Number
+
+
+Name
+
+
+1                   Bounce Back 4 Kids (BB4K)
+
+
+Why
+
+
+2                   Group recovery programmes that support both children and their non-abusive
+                    parents or carers may be effective in reducing the harm experienced by children
+                    who have experienced domestic abuse.
+
+
+
+
+                                                   17
+Item           Item
+Number
+
+
+What
+
+
+3              BB4K is a therapeutically informed group recovery programme for children aged 3
+               to 11 and their non-perpetrating parents who have experienced domestic abuse.
+
+               Children aged 3 to 5 receive 12 weekly sessions (up to 1.5 hours) while children
+               aged 6 to 11 receive eight sessions. Support workers follow session plans with clear
+               learning objectives that follow the same structure to create a safe, predictable space
+               for children to share experiences of the hurting that has happened in their families.
+               Support Workers use bespoke age appropriate BB4K materials and therapeutic
+               activities (music, drama, puppets, group games, arts and crafts), with regular
+               breaks for discussions and refreshments. Where possible, activities are kept the
+               same between the different age groups. On occasion they may be varied to meet the
+               needs of a particular age cohort. For younger children (3 to 5s) the programme
+               includes a Play Therapist for the children’s elements to better understand the
+               behaviour and non-verbal communication displayed.
+
+               Each parents’ session takes place simultaneously to the children’s session. The staff
+               use trauma-informed activities and therapeutically informed techniques to
+               simultaneously support parent and child to express their feelings and experiences,
+               learn they aren’t to blame, and understand the impact of trauma. Parents are given
+               a resource pack with information materials to support their journey and have
+               access to the Bounce platform with further resources.
+
+
+Who provided
+
+
+4              Parents and Children Together (PACT) is an organisation that specialises in
+               supporting families through adoption and community projects. To facilitate
+               delivery of the whole BB4K programme, PACT employs two Service Leads, one
+               Manager, eight Support Workers, one Administrator, and one Play Therapist (as a
+               contractor). PACT also offers student placements and recruits volunteers who
+               support by attending groups and assisting with administration, setup and
+               preparatory work.
+
+               Each session is facilitated by two to three staff members, including a Support
+               Worker and at least one volunteer or student on placement. All Support Workers
+               and Play Therapists receive intensive inductions observation of facilitating a full
+               group and the following training:
+
+                   •   EduCare – Adverse Childhood Experiences Level 2
+                   •   EduCare – Domestic Abuse: Children and Young People
+                   •   West Berks Domestic Abuse Champion training
+
+
+                                               18
+Item          Item
+Number
+
+                    •   Training for delivering Healing Trauma (non-mandatory training)
+                    •   SEN training, e.g. Autism Spectrum Disorder Course, Dyslexia Course, etc.
+                    •   Keep Them Safe – Protecting children from child sexual exploitation.
+
+              All full-time frontline staff receive monthly supervision sessions with the BB4K
+              Service Lead. The BB4K Manager also conducts monthly supervision for all Service
+              Leads as well as staff in back-office roles. Additionally, all staff are offered group
+              clinical supervision. For part-time staff, supervision sessions are scheduled less
+              frequently, approximately every six weeks.
+
+
+How
+
+
+5             Each BB4K group supports up to eight adults and eight children and includes eight
+              weekly themed sessions (12 shorter sessions for 3 to 5s, due to their shorter
+              attention spans), lasting 90 minutes. Sessions are delivered in person in a
+              community venue, and each parents’ session takes place simultaneously with the
+              children’s session. BB4K for children aged 3 to 5 years old involves joint parent and
+              child sessions in the final portion of each session. The group starts together,
+              separates and then returns to do joint work in each session, finishing every week
+              with parent and child dyad work. BB4K for children aged 6 to 11 involves one joint
+              parent and child session during the final group session.
+
+
+Where
+
+
+6             All sessions are delivered face-to-face, with the majority in a group setting located
+              in private facilities, community halls, at schools or in other similar locations across
+              Reading, West Berkshire, and Vale of the White Horse.
+
+              The programme had previously been delivered in the first two locations, enabling
+              swift implementation due to established buy-in from local authorities and other
+              referral partners, the identification of suitable venues, and accessibility for existing
+              trained staff and volunteers. For the purpose of demonstrating scalability, a third
+              delivery location, Vale of the White Horse in Oxfordshire, was included. This area
+              was chosen because a number of referrals had been received from operational
+              partners in the area. There was no attrition of sites during the evaluation.
+
+
+When and how much
+
+
+
+
+                                               19
+Item            Item
+Number
+
+
+7               Groups are always delivered during school hours, during the school term and in the
+                same place to ensure they are easy to plan for and predictable for all. In addition to
+                the 8- or 12-week weekly programme, families are encouraged to put into practice
+                what they have learned during the sessions and use the private WhatsApp group to
+                share advice and encouragement with other service users.
+
+
+Tailoring
+
+
+8               Once a family has been accepted onto the programme, a Support Worker arranges
+                a home visit to build trust between the family and BB4K staff, encourage
+                engagement with the programme, and help them feel secure in the sessions they
+                will attend. Parents are able to communicate with BB4K staff via WhatsApp
+                messages between sessions and further support can be offered for families
+                struggling to attend the sessions (e.g. an Accessibility Fund can be used to cover
+                transport costs to the venue).
+
+                Staff are able to support all adult domestic abuse survivors, irrespective of gender.
+                Everyone is asked directly if they would feel comfortable being in a mixed gender
+                group and if not, they will be accommodated in a different group. In this pilot, one
+                male parent was referred.
+
+                If for some reason the needs and risk assessments conclude that PACT is unable to
+                provide a suitable group that meets the needs and circumstances, parents and
+                children will be offered individual (one-to-one) support which follows the same
+                themed modules and would be expected to achieve the same outcomes. This may
+                also be preferable to families living in more rural locations who may struggle with
+                transportation to the venue.
+
+
+Modifications
+
+
+9               For the purpose of demonstrating some amount of scalability, a third delivery
+                location, Vale of the White Horse in Oxfordshire, was included. This area was
+                chosen because of the number of referrals that had been received from operational
+                partners in the area.
+
+
+How well
+
+
+
+
+                                                20
+ Item                   Item
+ Number
+
+
+ 10                     Practitioners’ fidelity to the BB4K programme was measured by the number of
+                        assessment calls, triage meetings, home visits, groups sessions, post-session parent
+                        reflections, and end-assessments that were completed compared to the BB4K
+                        model. Adherence was monitored by the BB4K Manager who regularly attended
+                        group delivery and training, and scrutinised participant feedback, group
+                        outcomes/quarterly service reports, and waiting list demographics. They held
+                        regular supervision with the BB4K Service lead (who undertook regular
+                        supervision with all the BB4K Support Workers).
+
+
+
+Participating sites, settings, and individuals
+There were no significant changes made to PACT’s business as usual approach to recruitment
+and referrals for the purpose of this pilot study. As outlined in the intervention protocol
+(Foundations, 2024), BB4K accepts referrals into the service from local authorities (primarily
+children’s services, adult social care, and housing), schools, community partners, counselling
+services, and other charities. BB4K also accept self-referrals from parents. Referrals are
+submitted through a form on the PACT website which includes an in-built eligibility criteria
+checker. Children and their non-perpetrating parents were eligible to take part if they met the
+following criteria:
+
+      •   Children have witnessed and experienced domestic abuse, and children and parent
+          acknowledge that hurt has happened and are willing to talk about it
+      •   Parent or child has not exclusively experienced sexual abuse
+      •   Children are between ages 3 and 11 years old
+      •   Non-perpetrating parent and child speak English fluently
+      •   Non-perpetrating parent and child not currently receiving other support for ongoing
+          domestic abuse
+      •   Children and non-perpetrating parent live in Reading, West Berkshire, or Vale of the
+          White Horse in Oxfordshire
+      •   The perpetrator parent must have left the family home and be out of the relationship. 4
+
+The only additional eligibility criteria added for the purpose of this pilot study was that the
+family were available to participate in a group during the trial period and consented to them and
+their child participating in the evaluation. Ahead of randomisation all parents were made aware
+
+
+
+
+4 If the parent had split from the perpetrator recently, PACT will need to consider if safe engagement can be enabled.
+
+ PACT also monitors during delivery if parents re-engage with perpetrators: first, at the point of referral and triage, and
+ this is captured in their CMS, Lamp Light; and second, Support Workers document in their post-session notes.
+
+
+                                                            21
+of the evaluation and given the opportunity to opt out. Those who did not opt out went on to
+receive BB4K’s onboarding processes.
+
+Sites
+BB4K groups were delivered in three sites: Reading, West Berkshire, and Vale of the White
+Horse in Oxfordshire. One group was aimed at children aged 3 to 5 years and, due to the limited
+number of referrals for this age group, this group was recruited across all three sites and
+participants were supported to be able to access the group (via the accessibility fund) which took
+place in Reading. Table 2 shows final family recruitment numbers in each of these three sites. As
+shown, recruitment did not vary much between sites with all sites achieving recruitment of
+around 85% of the target.
+
+The programme had previously been delivered in the first two locations, enabling swift
+implementation due to established buy-in from local authorities and other referral partners, the
+identification of suitable venues, and accessibility for existing trained staff and volunteers. For
+the purpose of demonstrating a degree of scalability, a third delivery location, Vale of the White
+Horse in Oxfordshire, was included. This area was chosen because of the number of referrals
+that had been received from operational partners in the area. There was no attrition of sites
+during the evaluation.
+
+Table 2. Recruitment by site and cohort
+
+  Site                        Cohort 1                   Cohort 2                      Total
+
+
+                     Target     Achieved        Target       Achieved        Target       Achieved
+
+
+  Reading            16         14              8            6               24           20
+
+
+  West Berkshire     16         12              16           15              32           27
+
+
+  Vale of the        N/A        N/A             8            7               8            7
+  White Horse
+
+
+  All (3–5s group)   N/A        N/A             8            11              8            11
+
+
+  Total              32         26              40           39              72           65
+
+
+
+
+                                                    22
+Settings
+BB4K was delivered in a group setting. Group sessions took place in an in-person delivery
+setting which was easily accessible and close to families and deemed suitable by Support
+Workers. Examples included schools, community centres, and PACT-owned venues (such as
+family therapy rooms). There was no attrition of settings during the evaluation.
+
+As well as group settings, one-to-one support was offered for families who were not available at
+group times, or where there were additional support requirements that could not be facilitated
+in a group setting (such as behavioural challenges or learning difficulties). In Cohort 1, three
+families received one-to-one support and in Cohort 2, five families received one-to-one support.
+
+Individuals
+Participants were identified and referred to the pilot study by PACT’s referral partners. Parents
+and their child (3 to 11 years old) were eligible to participate if they had experienced domestic
+abuse, both spoke English, were not currently receiving support for ongoing domestic abuse,
+and the perpetrator had left the family home.
+
+Out of 120 eligible referrals, 75 parent–child pairs were randomly allocated to either the
+treatment or waitlist control group (including three families identified as needing one-to-one
+support). Of them, 31 families either did not respond to contact or declined support. A further 31
+families were randomly drawn from the remaining eligible referrals to replace them but only 21
+of these agreed to take part. Therefore, in total, 65 parent–child pairs were recruited to take part
+in the pilot study (35 to the treatment group and 30 to the waitlist control group).
+
+Table 3 shows the actual number of referrals, take-ups (those that agreed to take part in the
+evaluation and completed baseline), and outcome data collected compared to projected
+expectations produced as part of the intervention protocol drafted prior to this pilot study. As
+shown:
+
+   •   Fewer referrals to the programme than expected (120 families vs 200 families)
+   •   Slightly fewer families who took up the programme went on to complete it than expected
+       (92% vs 95%)
+   •   Slightly more outcome data from families completing the intervention than expected
+       (77% vs 75%).
+
+For further information about how these projected figures were estimated, please see the
+intervention protocol (Foundations, 2024).
+
+
+
+
+                                                  23
+Table 3. Trial flow
+
+                                                                 Projected                          Actual
+
+
+                                                        Over 100,000 families
+                                                                                          Over 100,000 families
+  (1) Estimated size of the eligible population         across the Thames Valley
+                                                                                          across the Thames Valley
+
+
+
+            (2) Of those, estimated number of
+            people with protected                       Over 70,000 (70% of (1))          Over 70,000 (70% of (1))
+            characteristics 5
+
+
+                                                                                          120 families (0.12% of
+  (3) Estimated number of referrals                     200 families (0.2% of (1))
+                                                                                          (1))
+
+
+                                                                                          44 families (based on
+            (4) Of those, estimated number of
+                                                        140 families (70% of (3))         adults characteristics)
+            people with protected characteristics
+                                                                                          (37% of (3))
+
+
+  (5) Estimated number of take-ups                      79 families (79% of (3))          65 families (54% of (3))
+
+
+                                                                                          20 families (based on
+            (6) Of those, estimated number of
+                                                        55 families (70% of (5))          adults characteristics)
+            people with protected characteristics
+                                                                                          (31% of (5))
+
+
+  (7) Estimated number of people completing
+                                                        75 families (95% of (5))          60 families 6
+  the intervention
+
+
+
+
+5 Actual figures were defined as anyone who is not-heterosexual, not White-English, anyone with a disability or does not
+
+ have English as a primary language. Projected figures were based on ONS data which suggests that 70% of the
+ population fall into this category. For ONS protected characteristics statistics see:
+ https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/adhocs/1139
+ 8protectedcharacteristicspopulationsuk2018
+6 This is the number of families who took up the intervention, minus the number of families who dropped out after the
+
+ intervention had started.
+
+
+                                                           24
+                                                             Projected                    Actual
+
+
+                                                                                  19 families (based on
+           (8) Of those, estimated number of
+                                                   53 families (70% of (7))       adults characteristics)
+           people with protected characteristics
+                                                                                  (32% of (7))
+
+
+  (9) Estimated number of people for whom we
+                                                   56 families (75% of (7))       46 families (77% of (7))
+  have outcome data
+
+
+                                                                                  16 families (based on
+           (10) Of those, estimated number of
+                                                   40 families (70% of (9))       adults characteristics)
+           people with protected characteristics
+                                                                                  (35% of (9))
+
+
+Table 4 shows a breakdown of participation and attrition from the programme and evaluation.
+As shown, five families assigned to the treatment group ended up dropping out during the BB4K
+programme, and therefore did not continue to participate in the evaluation. In all cases this was
+due to either parent or child’s poor mental or physical health. Overall, we saw different levels of
+attrition from the treatment group compared to the waitlist control group (20% vs 40%). Across
+treatment and waitlist control groups we saw around 30% attrition, resulting in collection of
+outcome data for 46 families (71% of those originally recruited to the evaluation). Please see
+Appendix C for a breakdown of attrition by cohort.
+
+Table 4. Attrition
+
+
+                                  Treatment                  Waitlist
+                                                                                    Total
+                                  group                      control group
+
+
+ Recruitment target               40                         32                     72
+
+
+ Initial achieved
+                                  35 (88% of target)         30 (94% of target)     65 (90% of target)
+ recruitment*
+
+
+ Attrition from the BB4K
+                                  5 (14% of recruited)       N/A                    5 (8% of recruited)
+ programme
+
+
+ Attrition from the                                          12 (40% of
+                                  2 (6% of recruited)                               14 (22% of recruited)
+ evaluation                                                  recruited)
+
+
+
+
+                                                        25
+Final number completing         28 (80% of               18 (60% of
+                                                                                 46 (71% of recruited)
+baseline and endline            recruited)               recruited)
+
+
+
+*Defined as those who consented to take part in the evaluation and completed the baseline survey.
+
+
+Descriptive statistics
+Table 5 presents the demographic characteristics of families recruited to the evaluation (except
+two treatment group dyads who were excluded from the evaluation after recruitment). Parents
+were mostly female (98%), White (78%), heterosexual (81%), and who had English as a primary
+language (90%). Only 11% were identified as having a disability. The sample of children was
+more diverse. Just over half (57%) of children were male and most (57%) were from a Black or
+minoritised ethnic group. Most (90%) spoke English as their primary language and 13% were
+identified as having a disability.
+
+When compared with Reading local authority census data, the sample underrepresented both
+ethnic and language diversity. While 46.5% of Reading’s population belong to Black or
+minoritised ethnic group (Reading Borough Council, 2021), only 22% of our sample did.
+Similarly, although 81.8% of Reading residents speak English as their primary language (Office
+for National Statistics, 2025), 90% of the sample reported English as their primary language.
+
+Table 5. Participant characteristics
+
+                                                               Waitlist              Total
+                                        Treatment
+                                                               control
+                                        group
+                                                               group
+
+
+Parent Gender: n (%)
+
+
+Female                                  31 (97%)               30 (100%)             61 (98%)
+
+
+Male                                    1 (3%)                 0 (0%)                1 (2%)
+
+
+Parent ethnicity: n (%)
+
+
+White                                   27 (82%)               22 (73%)              49 (78%)
+
+
+
+
+                                                   26
+                                                    Waitlist   Total
+                                    Treatment
+                                                    control
+                                    group
+                                                    group
+
+
+Black or minoritised ethnic group   6 (18%)         8 (27%)    14 (22%)
+
+
+Parent sexual orientation: n (%)
+
+
+Heterosexual                        30 (91%)        21 (70%)   51 (81%)
+
+
+Bisexual                            0 (0%)          1 (3%)     1 (2%)
+
+
+Not stated                          3 (9%)          8 (27%)    11 (17%)
+
+
+Parent disability: n (%)
+
+
+Has a disability                    6 (18%)         1 (3%)     7 (11%)
+
+
+Does not have a disability          21 (64%)        24 (80%)   45 (71%)
+
+
+Unknown                             6 (18%)         5 (17%)    11 (17%)
+
+
+Parent primary language: n (%)
+
+
+English                             31 (94%)        26 (87%)   57 (90%)
+
+
+Other                               2 (6%)          4 (13%)    6 (10%)
+
+
+Child gender: n (%)
+
+
+Female                              14 (42%)        11 (37%)   25 (40%)
+
+
+Male                                18 (55%)        18 (60%)   36 (57%)
+
+
+
+                                               27
+                                                    Waitlist   Total
+                                    Treatment
+                                                    control
+                                    group
+                                                    group
+
+
+Prefer not to say                   1 (3%)          0 (0%)     1 (2%)
+
+
+Child age: n (%)
+
+
+3–5s                                5 (15%)         6 (21%)    11 (18%)
+
+
+6–8s                                12 (35%)        14 (48%)   26 (41%)
+
+
+9–11s                               17 (50%)        9 (31%)    26 (41%)
+
+
+Child ethnicity: n (%)
+
+
+White                               14 (42%)        11 (37%)   25 (40%)
+
+
+Black or minoritised ethnic group   18 (55%)        18 (60%)   36 (57%)
+
+
+Unknown                             1 (3%)          0 (0%)     1 (2%)
+
+
+Child disability: n (%)
+
+
+Has a disability                    4 (12%)         4 (13%)    8 (13%)
+
+
+Does not have a disability          20 (61%)        22 (73%)   42 (67%)
+
+
+Unknown                             9 (27%)         3 (10%)    12 (19%)
+
+
+Child primary language: n (%)
+
+
+English                             32 (96%)        25 (83%)   57 (90%)
+
+
+
+                                               28
+                                                   Waitlist   Total
+                                   Treatment
+                                                   control
+                                   group
+                                                   group
+
+
+Other                              1 (3%)          4 (13%)    5 (8%)
+
+
+Social care status: n (%)
+
+
+Child Protection plan              3 (9%)          4 (13%)    7 (11%)
+
+
+Child in Need plan                 2 (6%)          6 (20%)    8 (13%)
+
+
+None                               5 (15%)         8 (27%)    13 (21%)
+
+
+Not applicable                     22 (67%)        11 (37%)   33 (52%)
+
+
+Unknown                            1 (3%)          0 (0%)     1 (2%)
+
+
+Housing situation: n (%)
+
+
+Permanent                          31 (94%)        21 (70%)   52 (83%)
+
+
+Temporary                          2 (6%)          5 (17%)    7 (11%)
+
+
+Police involvement at referral: n (%)
+
+
+Police involved                    5 (15%)         2 (7%)     7 (11%)
+
+
+No police involvement              28 (85%)        27 (90%)   55 (87%)
+
+
+
+
+                                              29
+Implications for the evaluation
+The evaluation aimed to recruit 72 families, and 65 were randomised. There was a higher level of
+participant drop-out than expected (30%). As a result, the smaller final sample makes it more
+challenging to detect any real effects of the intervention with statistical confidence.
+
+The final sample lacks significant representation of certain groups, including men, Black or
+minoritised ethnic groups, non-heterosexual relationships, those who speak English as an
+additional language, or those in temporary or unsupported accommodation. Therefore, it is
+unlikely that the sample is representative of the population of families experiencing domestic
+abuse, which impacts the findings generalisability. Furthermore, with such small sizes of
+minoritised ethnic groups, it will not be possible to draw any reliable conclusions about
+differences in experience or impact of the programme by different groups.
+
+
+
+
+                                                30
+IMPACT EVALUATION
+Evaluation questions
+The overall objective of the Impact Evaluation was to assess the effectiveness of BB4K compared
+with usual support. The research questions were:
+
+Impact evaluation Q1: To what extent do parents taking part in BB4K’s group sessions have
+improved self-efficacy measured by the Tool of Parental Self Efficacy (TOPSE) at five months
+post-randomisation compared to parents who do not receive the intervention? (Primary
+outcome, medium-term)
+
+Impact evaluation Q2: To what extent do children taking part in BB4K’s group sessions have
+reduced behavioural issues at home measured by the Brief Assessment Checklist for Children
+(BAC-C) at five months post-randomisation, compared to children who do not receive the
+intervention? (Secondary outcome, medium-term)
+
+Impact evaluation Q3: To what extent do parents and children taking part in BB4K’s group
+sessions have improved parent–child relationship and bonding measured by the closeness scale
+of the Child Parent Relationship Scale (CPRS) at five months post-randomisation, compared to
+parents and children who do not receive the intervention? (Secondary outcome, medium-term)
+
+Impact evaluation Q4: To what extent do the BB4K’s group sessions lead to improvements in
+all above areas at five months post-randomisation for certain groups of parents and children
+(including: children in the following age bands: 3–5; 6–8; 9–11; children’s gender and ethnicity)
+taking part in BB4K compared to the same groups of parent and children who do not receive the
+intervention? (Subgroup analysis)
+
+
+Evaluation method
+The impact evaluation used a two-armed randomised waitlist control cohort trial to assess the
+effectiveness of BB4K. Three local authority sites in England participated in the trial: Reading,
+West Berkshire and Vale of the White Horse. Randomisation was stratified by site and child age
+group. The analysis followed the intention-to-treat (ITT) principle, including all randomised
+participants in the groups to which they were assigned, regardless of attendance, drop-out, or
+variations in implementation. This approach is essential for reducing bias and maintaining the
+validity of comparisons between groups.
+
+Delivery took place in two staggered cohorts. Treatment group participants in Cohort 1 received
+BB4K between May and July 2024. The corresponding waitlist control group participants began
+BB4K in January 2025. Treatment group participants from Cohort 2 began receiving BB4K in
+September 2024, while the waitlist control group participants began BB4K in March 2025.
+
+The primary outcome was parental self-efficacy, measured by TOPSE. Secondary outcomes
+included child behavioural difficulties, measured by BAC-C, and parent–child closeness,
+
+                                                 31
+measured by CPRS closeness subscale. Group differences at endline were assessed using a linear
+mixed-effects model, adjusted for baseline values, age groups, and site, and summarised using
+Hedges’ g standardised effect sizes, with 95% confidence intervals to reflect uncertainty.
+
+The impact evaluation was a pilot study, which means it was mainly designed to test whether a
+larger study would be possible in the future, not to provide final proof that the programme
+works or not. Because of this, the study’s sample was not big enough to detect small or moderate
+changes in outcomes for families. So, if some results do not show a clear difference, we cannot
+tell at this stage whether this is because BB4K had no effect or because the study lacked the
+statistical power to detect an effect. Therefore, the findings should be interpreted with caution.
+While the results can offer useful early insights, they do not provide conclusive evidence about
+how effective or ineffective the programme is.
+
+Deviations from the protocol
+Subgroup analyses were planned based on child age, gender, and ethnicity. However, due to the
+very small number of participants in all ethnicity categories, we did not conduct subgroup
+analysis by ethnicity. This decision was made to preserve participant confidentiality and to avoid
+producing unreliable or misleading estimates based on insufficient data.
+
+
+Findings
+A total of 63 participants, out of 65 who consented to participate in the evaluation, provided
+usable outcome data at baseline (34 who received BB4K treatment, 29 in the waitlist control
+group). Of these, 46 provided outcome data at follow-up (28 who received BB4K treatment, 18
+in the waitlist control group). The intention-to-treat primary outcome analysis is based on these
+46 participants. Results are organised by evaluation questions. This means the analysis
+approach was based on the treatment assignment as randomised rather than the actual
+treatment received.
+
+Primary outcome: Parental self-efficacy (Impact Evaluation
+Q1)
+To address Q1, we used the Tool of Parental Self Efficacy (TOPSE). 7 This outcome examined
+whether participation in BB4K’s group sessions improves parents’ confidence and competence
+in their parenting role, relative to those in the waitlist control group who had not received BB4K
+at the time of follow-up (five months post-randomisation). A higher TOPSE score indicates
+greater parental self-efficacy.
+
+
+
+
+7 TOPSE is a parental self-report measure based on the Likert scale of 0–10 points where 0 corresponds to completely
+
+ disagree and 10 completely agree. The questionnaire covers eight domains including emotion and affection, play and
+ enjoyment, empathy and understanding, control, discipline and boundaries, external pressures on parenting, self-
+ acceptance, and learning and knowledge.
+
+
+                                                          32
+Descriptive data indicates that parental self-efficacy of parents receiving BB4K increased
+between the start of the programme and after the programme had finished; however, a lack of
+statistical significance compared to the waitlist control group means that we cannot conclude
+that this change was caused by the programme. As shown in Table 6, the waitlist control group
+had higher average scores at baseline (373) compared to the treatment group (354), suggesting
+slightly greater initial confidence in parenting among families assigned in the waitlist control
+group. This baseline difference is reflected in the distribution of TOPSE scores presented in
+Appendix B. By endline, the treatment group’s mean score increased by over 30 points to 386,
+while the waitlist control group showed a small decrease to 369. This pattern suggests a
+potential positive impact of BB4K on parental self-efficacy, but variability remained high in both
+groups. Furthermore, while the direction of change is promising, the lack of statistical
+significance and small sample size means that we cannot be confident that the change is due to
+the intervention.
+
+Table 6. TOPSE descriptives, 5 months post-randomisation compared
+to baseline, by treatment group
+
+                Baseline:           Baseline:             Endline:              Endline :
+
+                Treatment           Waitlist              Treatment             Waitlist
+                group               control group         group                 control group
+
+
+Mean            354                 373                   386                   369
+
+
+SD              71                  63.7                  69.6                  43.4
+
+
+Minimum         144                 257                   147                   275
+
+
+Maximum         480                 470                   473                   436
+
+
+N               28                  18                    28                    18
+
+
+A mixed-effect regression model was used to assess the treatment effect of BB4K participation
+on the endline TOPSE score. The model controlled for baseline TOPSE score, child age group,
+and accounted for cluster-level variation using a random intercept. Residual variances were
+allowed to differ by treatment group. The estimates of the model are presented in Table 7.
+
+
+
+
+                                                 33
+Table 7. Estimates from a partially clustered mixed effects model of
+TOPSE score at endline (n=46)
+
+                       Coef         SE          95 % C.I.                  t           df          p-value
+
+
+ Intercept             140.146      32.202      74.955       205.336       4.352       38          0.001
+
+
+ Treatment             25.167       11.023      -114.892     165.226       2.283       1           0.263
+
+
+ TOPSE Baseline         0.659       0.084       0.488        0.829         7.828       38          0.000
+
+
+ Age 6–8               -26.077      15.854      -58.172      6.017         -1.645      38           0.1083
+
+
+ Age 9–11              -17.003      15.876      -49.142      14.115        -1.071      38          0.291
+
+
+ Site: Vale of the     21.143       24.008      -283.907     326.193       0.881       1           0.540
+ White Horse
+
+
+ Site: West            3.009        11.921      -21.125      27.142        0.252       38           0.802
+ Berkshire
+
+
+ Random effects        Residual     ICC
+                       variance
+
+
+ Treatment             434.076      0.000
+
+
+ Waitlist control      1746.289     0.000
+
+
+ Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval; df: degrees of freedom;
+ ICC: intraclass correlation coefficient.
+
+
+The data does not provide evidence that participation in the BB4K programme has an effect on
+parental self-efficacy at endline. The treatment effect estimate was 25.167 (95% CI: -114.892,
+
+
+
+
+                                                     34
+165.226), favouring the treatment group. 8 This corresponds to a moderate standardised effect
+size (Hedge’s g = 0.613, 95% CI: 0.156, 1.071). However, the confidence intervals cross zero, and
+t-test of the null hypothesis of no effect (p = 0.26) indicates that there is no significant
+difference between the two groups at the 5% significance level. This means we cannot conclude
+with confidence that BB4K had a statistically significant effect on parental self-efficacy based on
+this data.
+
+The intraclass correlation coefficient (ICC) is a statistic that helps us measure how much of the
+variation in outcomes (TOPSE scores) is explained by group-level differences that may arise due
+to some parents attending the same group. The ICC for this random effects model was close to
+zero (ICC ≈ 0), indicating that there was little influence of the particular BB4K group attended
+on TOPSE scores. This suggests that individual-level factors (e.g. TOPSE scores at baseline) are
+far more influential in explaining the outcome than the group-level treatment effect. However, it
+is important to note that this was a small pilot study with limited number of groups, and the ICC
+is unstable, and the group-level effects may be under- or overestimated.
+
+Residual variance remained high, and the variance function indicated greater variability in the
+waitlist control group. This suggests that among waitlist control participants, changes in
+parental self-efficacy were more varied, while outcomes among treatment participants were
+more consistent.
+
+Early impact analysis (midline results)
+To assess impact at midline we used the same linear mixed-effects model as in the primary
+analysis. The only difference was the timing of outcome measurement. The midline
+questionnaire was completed by parents immediately after the BB4K programme ended for the
+treatment group, and while the waitlist control group had not yet received BB4K and were still
+on the waitlist.
+
+The data suggests that immediately after finishing the BB4K programme, parents who had
+received the programme had greater parental self-efficacy compared to those on the waitlist. At
+midline, the estimated TOPSE score was 23.908 points higher in the treatment group compared
+to the waitlist control group (95% CI: 2.76, 45.05; p = 0.027), after adjusting for covariates. This
+corresponds to a standardised effect size of 0.833 (95% CI: 0.118, 1.548), indicating a moderate
+positive effect in favour of the treatment group. The confidence interval does not include zero,
+providing statistically significant evidence of a treatment effect on parental self-efficacy at
+midline. These findings suggest that, by the midline timepoint, parents in the BB4K intervention
+group had higher levels of parental self-efficacy than those in the waitlist control group.
+
+
+
+
+8 TOPSE consists of 48 items, each rated on a scale from 0 to 10, giving a maximum score of 480. A 25-point difference is
+
+ roughly equivalent to an average increase of about half a point per item.
+
+
+                                                           35
+Secondary outcome: Child behaviour (Impact Evaluation
+Q2)
+To answer Q2, we used the Brief Assessment Checklist for Children (BAC-C), a parent-report
+tool designed to monitor general behavioural and emotional difficulties in children. This
+outcome addresses whether children who were assigned to the treatment group improved
+behaviour, relative to those in the waitlist control group at five months post-randomisation. A
+higher BAC-C score indicates greater child behavioural difficulties – therefore a lower score
+would indicate an improvement in behaviour.
+
+Results indicate a potential small improvement in child behaviour among families that took part
+in the BB4K programme; however, a lack of statistical significance and small sample size means
+that we can’t conclude with confidence that this change was due to the intervention. As shown in
+Table 8, both groups showed similar BAC-C scores at baseline, with mean scores of 15.6
+(treatment group receiving BB4K) and 14.9 (waitlist control group) indicating comparable levels
+of parent-reported concerns prior to BB4K delivery. This pattern was reflected in the score
+distribution of BAC-C scores (see Appendix B). By endline, the treatment group’s average score
+had decreased by about 2 points to 13.5, while the waitlist control group’s scores remained the
+same at approximately 14.6, suggesting a small potential improvement associated with the
+treatment despite high variability in both groups. As with TOPSE scores, while the direction of
+change is promising, the lack of statistical significance and small sample size means that we
+cannot be confident that the change is due to the intervention.
+
+Table 8. BAC-C descriptives, 5 months post-randomisation compared
+to baseline, by treatment group
+
+                Baseline:           Baseline:             Endline:             Endline:
+
+                Treatment           Waitlist              Treatment            Waitlist
+                group               control group         group                control group
+
+
+Mean            15.6                14.9                  13.5                 14.6
+
+
+SD              7.03                8.55                  7.16                 8.82
+
+
+Minimum         2                   1                     1                    2
+
+
+Maximum         30                  34                    29                   33
+
+
+N               28                  18                    28                   18
+
+
+
+
+                                                 36
+To estimate the treatment effect of BB4K on child behaviour at five months post-randomisation,
+we used a linear mixed effect regression consistent with the model used for the primary outcome
+analysis. The estimates of the model are presented in Table 9.
+
+Table 9. Estimates from a partially clustered mixed effects model of
+BAC-C score at endline (n=46)
+
+                 Coef        SE              95 % C.I.                t           df               p- value
+
+
+Intercept        -0.828      2.247           -5.377         3.72      -0.368      38               0.715
+
+
+Treatment        -1.902      1.603           -22.264        18.461    -1.187      1                0.446
+
+
+BAC-C            0.823        0.090          0.640          1.006     9.121       38               0.000
+Baseline
+
+
+Age 6–8          2.824       2.065           -1.357         7.006     1.367       38               0.180
+
+
+Age 9–11         3.109       2.063           -1.067         7.284     1.507       38               0.140
+
+
+Site: Vale of    0.769       2.981           -37.106        38.643    0.257       1                0.839
+the White
+Horse
+
+
+Site: West       1.770       1.653           -1.577         5.117     1.070       38               0.291
+Berkshire
+
+
+Random           Residual ICC
+effects          variance
+
+
+Treatment        14.238      0.030
+
+
+
+Waitlist         23.368      0.019
+control
+
+
+Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval; df: degrees of freedom;
+ICC: intraclass correlation coefficient.
+
+
+
+                                                       37
+Results indicate that there was no meaningful or statistically significant difference in parent-
+reported child behaviour at endline, between families who had received the programme and
+those on the waitlist. The treatment effect estimate was -1.902 (95% CI: -22.264, 18.461)
+indicating that after adjusting for baseline BAC-C scores, age group, and delivery site location,
+children in the treatment group had slightly lower BAC-C scores at endline compared to those in
+the waitlist control group as reported by their parents. 9 The difference between the treatment
+and waitlist control group was not statistically significant (p = 0.45), indicating that it cannot be
+concluded with confidence that BB4K improved child behavioural outcomes. The difference
+corresponds to a standardised effect size of -0.389 (95% CI: -1.031, 0.253) indicating that there
+was no meaningful difference in BAC-C scores between the treatment and waitlist control group.
+
+The ICC for the random effects model is relatively small, with ICC estimates ranging from 0.019
+to 0.030, depending on the group-specific residual variance. This implies that only 2–3% of the
+variance in endline BAC-C scores can be attributed to differences between groups (i.e. group-
+level effects), while the majority of the variance is explained by individual-level factors.
+
+Early impact analysis (midline results)
+Immediately after finishing the BB4K programme, child behaviour was moderately better
+among children who had received the intervention, compared to those on the waitlist; however,
+these results did not reach the level of statistical significance with the pilot sample size, and
+therefore we cannot conclude that the intervention has an impact on child behavioural outcomes
+at this timepoint. At midline, the estimated BAC-C score was 1.598 points lower in the treatment
+group compared to the waitlist control group (95% CI: –4.27, 1.07; p = 0.235), after adjusting
+for baseline scores, age groups, and site location. This corresponds to a standardised effect size
+of –0.612 (95% CI: -1.608, 0.384), suggesting a moderate but statistically non-significant effect
+in favour of the treatment group. The confidence interval includes zero, indicating no reliable
+evidence of an early treatment effect on child behavioural outcomes.
+
+Secondary outcome: Parent–child relationship and bonding
+(Impact Evaluation Q3)
+To answer Q3, we used the closeness scale from the Child-Parent Relationship Scale (CPRS), a
+parent self-report measure of perceived closeness in the parent–child relationship. A higher
+CPRS average indicates a closer bond between child and parent.
+
+Both parents who had received the BB4K programme and those on the waitlist reported high
+levels of parent closeness, at both baseline and endline, with a slight improvement between
+timepoints. At baseline, both treatment and waitlist control groups reported equally high
+closeness scores (mean = 4.2). The distribution of baseline scores is shown in Appendix B. By
+
+
+
+
+9 BAC-C consists of 20 items, each rated on a scale from 0 to 2, giving a maximum score of 40. A 2-point difference is
+
+ roughly equivalent to an average decrease of about 0.1 points per item.
+
+
+                                                           38
+endline, both groups showed slight increases. The average score for the treatment group was
+4.4, and for the waitlist control was 4.3, suggesting high levels of closeness (see Table 10).
+
+Table 9. CPR closeness scale descriptives, 5 months post-
+randomisation compared to baseline, by treatment group
+
+                     Baseline:           Baseline:                 Endline:             Endline:
+
+                     Treatment           Waitlist                  Treatment            Waitlist
+                     group               control                   group                control
+                                         group                                          group
+
+
+Mean                 4.29                4.19                      4.36                 4.31
+
+
+SD                   0.363               0.573                     0.424                0.289
+
+
+Minimum              3.5                 2.7                       3.3                  3.8
+
+
+Maximum              4.9                 4.8                       5                    4.9
+
+
+N                    28                  18                        28                   18
+
+
+To estimate the treatment effect, we used a linear mixed-effects model, consistent with the
+analysis.
+
+Table 10. Estimates from a partially clustered mixed effects model of
+CPRS closeness score at endline (n=46)
+
+                  Coef       SE               95 % C.I.                   t        df              p-value
+
+
+  Intercept       3.172      0.475            2.209        4.135          6.671    38              0.000
+
+
+  Treatment       -0.002     0.114            -1.454       1.449          -0.017   1               0.989
+
+
+  CPRS Baseline   0.286      0.117            0.049        0.522          2.443    38              0.019
+
+
+  Age 6–8         -0.081     0.177            -0.438       0.277          -0.458   38              0.649
+
+
+
+                                                      39
+                   Coef         SE              95 % C.I.                t           df               p-value
+
+
+  Age 9–11         -0.093       0.173           -0.444      0.257        -0.538      38               0.594
+
+
+  Site: Vale of    0.164        0.237           -2.848      3.175        0.690       1                0.616
+  the White
+  Horse
+
+
+  Site: West       0.036        0.127           -0.221      0.292        0.282       38               0.780
+  Berkshire
+
+
+  Random           Residual ICC
+  effects          variance
+
+
+  Treatment        0.090        0.000
+
+
+
+  Waitlist         0.164        0.000
+  control
+
+
+  Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval; df: degrees of freedom;
+  ICC: intraclass correlation coefficient.
+
+
+The data does not indicate any meaningful or statistically significant impact of attending BB4K
+on perceived child–parent closeness. The estimated treatment effect at endline was –0.002
+points (95% CI: –1.454, 1.499; p = 0.989), indicating no meaningful difference in CPRS
+closeness scores between the treatment and waitlist control group at five months post-
+randomisation. This corresponds to a standardised effect size of –0.005 (95% CI: –0.551,
+0.542). The wide confidence interval and lack of statistical significance suggest that the observed
+estimate does not provide reliable evidence of a true effect of BB4K.
+
+The residual variance was lower in the treatment group than in the waitlist group, suggesting
+that scores were more consistent within the treatment group. The ICCs were close to zero for
+both groups, indicating that very little of the variance was attributable to group-level factors;
+most of the variability occurred at the individual level.
+
+Early impact analysis (midline results)
+Immediately after finishing the BB4K programme, the child–parent relationship was
+moderately stronger among families who had received the intervention, compared to those on
+the waitlist; however, these results did not reach the level of statistical significance with the pilot
+
+
+                                                      40
+sample size, and therefore we cannot conclude that the intervention has an impact on child–
+parent relationship at this timepoint. At midline, the estimated CPRS closeness scale was 0.140
+points higher in the treatment group compared to the waitlist control group (95% CI: -0.05,
+0.33; p = 0.15), adjusting for baseline closeness scores and covariates. This corresponds to a
+standardised effect size of 0.459 (95% CI: -0.153, 1.071), indicating a small to moderate but
+statistically non-significant improvement in parent–child closeness following the BB4K
+intervention. The confidence interval includes zero, suggesting no conclusive evidence of early
+treatment impact on this outcome.
+
+Subgroup analysis (Impact Evaluation Q4)
+A subgroup analysis was conducted to explore whether the effect of BB4K on parental self-
+efficacy (TOPSE) varied by child’s age group or child’s gender. The analysis followed the same
+mixed-effects model as the primary outcome, including an interaction term between treatment
+group and child age or gender. The subgroup analysis was exploratory only and would not report
+statistical significance levels for the results. It was undertaken for the primary outcome measure
+only.
+
+Due to very small numbers, we did not investigate the effect of ethnicity, and no conclusions
+should be drawn about subgroup differences by gender or age due to the small sample sizes.
+
+Age groups
+This subgroup analysis examined whether the effect of BB4K on parental self-efficacy varied by
+child age, comparing parent of children aged 6 to 8 (treatment group n=10, waitlist group n=9),
+and 9 to 11 (treatment group n=13, waitlist group n=6) years to those with children aged 3 to 5
+(reference group; treatment group n=5, waitlist group n=3). Results are shown in Table 12.
+
+Overall, the findings suggest that the effect of BB4K on parental self-efficacy did not differ by
+child age group. Among the 6 to 8 age-group, a relatively larger estimated effect of BB4K was
+observed, but this result was not statistically significant, and therefore we cannot draw
+conclusions based on the current pilot; however, these findings may warrant further
+investigation in future research with larger samples.
+
+Compared to the reference group (children aged 3 to 5), the interaction term for the 6 to 8 age
+group was 38.661 (SE = 30.795; 95% CI:–23.793, 101.116). The corresponding effect size was
+moderate to large (0.89, 95% CI: –0.501, 2.287). While the point estimate suggests a potentially
+meaningful difference (higher parental self-efficacy in the 6 to 8 age group compared to those
+aged 3 to 5), the wide confidence interval that crosses zero indicates no statistically significant
+difference in effect compared to the 3 to 5 group.
+
+For the 9 to 11 age group, the interaction coefficient was 11.15 (SE = 33.23; 95% CI: –56.230,
+78.538). The corresponding effect size was small and also not significant, as the confidence
+intervals include 0 (0.26, 95% CI: –1.246, 1.762).
+
+
+
+
+                                                  41
+Table 11. Subgroup analysis: Child age group (n=46)
+
+                                            Coef           SE            95 % C.I.                     df
+
+
+Intercept                                   137.659        32.889        70.957         204.360        36
+
+
+Treatment                                   4.232          24.031        -301.111       309.574        1
+
+
+TOPSE Baseline                               0.690         0.087         0.513          0.866          36
+
+
+
+Age 6–8                                     -45.697        22.622        -91.576        0.181          36
+
+
+Age 9–11                                    -26.252        20.059        -66.934        14.430         36
+
+
+Treatment x Age 6–8                         38.661         101.116       -23.793        101.116        36
+
+
+
+Treatment x Age 9–11                        11.154         78.538        -56.230        78.538         36
+
+
+
+Site: Vale of the White Horse               22.431         343.588       -298.727       343.588        1
+
+
+
+Site: West Berkshire                        13.239         49.175        -22.698        49.175         36
+
+
+
+Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval; df: degrees of freedom.
+
+
+
+Child’s gender
+This subgroup analysis explored whether the treatment effect on parental self-efficacy differed
+by child’s gender. Specifically, we tested for an interaction between treatment assignment and
+whether the child was a girl (treatment group n=13, waitlist group n=4). The group of families
+where the child was a boy (treatment group n=14, waitlist group n=14) was a reference group.
+Results are shown in Table 13.
+
+The findings suggest that child gender did not meaningfully moderate the impact of BB4K on
+parental self-efficacy scores at five months post-randomisation. Compared to the reference
+group (boys), the interaction term for Treatment × Girls was –14.365 (SE = 30.250; 95% CI: –
+
+                                                      42
+75.716, 46.986), indicating that parents of girls in the treatment group had lower endline
+parenting self-efficacy scores compared to parents of boys. However, there’s no strong evidence
+that this effect was different for boys and girls as the confidence intervals are wide. Similar, the
+corresponding standardised effect size was negative but not significant (Hedges’ g = –0.288;
+95% CI: –1.475, 0.9), with a wide confidence interval reflecting high uncertainty around the
+estimate.
+
+Table 12. Subgroup analysis: Child’s gender (n=46)
+
+                       Coef            SE                    95 % C.I.                          df
+
+
+Intercept              138.773         30.226                77.472           200.074           36
+
+
+Treatment              34.818          10.239                14.053           55.582            2
+
+
+TOPSE Baseline         0.622           0.074                 0.472            0.770             36
+
+
+
+Treatment x Girls      -14.365         30.250                -75.716          46.986            36
+
+
+
+Site: Vale of the      15.765          21.335                -27.504          59.035            36
+White Horse
+
+
+Site: West             -1.639          9.954                 -21.827          18.549            36
+Berkshire
+
+
+Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval; df: degrees of freedom.
+
+
+
+
+Missing analysis (Impact Evaluation Q1)
+To examine whether missing endline data on TOPSE were systematically related to participant
+characteristics, a logistic regression model was fitted predicting missingness at follow-up TOPSE
+scores as a function of treatment group, age groups, and site location.
+
+As shown by Table 14, the model revealed a significant association between treatment group and
+missingness. Participants in the treatment group were significantly less likely to have missing
+endline TOPSE data compared to those in the waitlist control group. The associated odd ratio of
+0.212 (95% CI:0.04, 0.81, p = 0.034) suggests substantially lower odds of missing data in the
+treatment in comparison to the waitlist control group. There were no statistically significant
+
+                                                     43
+differences in missingness across age groups or site locations. However, participants from the
+Vale of the White Horse site showed a weak, non-significant trend toward increased missingness
+relative to participants in the Reading site.
+
+These findings suggest that missing data may not be missing at random but are related to
+treatment assignment, with participants in the waitlist control group more likely to have missing
+endline TOPSE data. This differential missingness could introduce bias in the estimated
+treatment effects. Specifically, if participants who dropped out from the waitlist control group
+had systematically different TOPSE scores than those who remained, the comparison between
+groups might be skewed. For example, if those with poorer TOPSE outcomes were more likely to
+drop out, the observed group differences could underestimate the true treatment effect.
+Conversely, if participants with better outcomes dropped out, the treatment effect might be
+overestimated. Therefore, results should be interpreted with caution, acknowledging this
+limitation.
+
+Table 13. Logistic regression model assessing predictors of missing
+TOPSE scores at endline
+
+                 Coef         St.           Odd           95% CI                    z-       p-
+                              Error         ratio                                   value    value
+
+
+Intercept        -0415        0.739         0.660         0.134       2.721         -0.562   0.574
+
+
+Treatment        -1.550       0.730         0.212         0.043       0.808         -2.125   0.034
+
+
+Age 6–8          0.048        0.946         1.050         0.160       7.207         0.051    0.959
+
+
+Age 9–11         0.081        0.939         1.084         0.175       7.492         0.086    0.931
+
+
+Site: Vale of
+the White        1.606        1.079         4.983         0.598       45.469        1.489    0.137
+Horse
+
+
+Site: West
+                 -0.340       0.745         0.712         0.160       3.147         -0.457   0.648
+Berkshire
+
+
+Notes: Coef: regression coefficient; SE: standard error; CI: confidence interval.
+
+
+
+
+                                                     44
+Discussion
+The pilot study aimed to test whether BB4K might help parents feel more confident in their
+parenting and improve children’s behaviour and strengthen parent–child bond. While the results
+suggest some promising trends, they should be interpreted with caution, as the study involved a
+small number of families.
+
+The results suggest that BB4K may boost parents’ self-efficacy in their parenting especially
+immediately after completing the programme. This improvement was statistically significant at
+midline, indicating a potential short-term effect. However, five months after the programme this
+improvement was no longer statistically significant, though the scores were still higher than at
+the start. This may reflect diminished benefits over time, or could be due to the small size of the
+study or the higher rate of missing data in the waitlist control group, which limits our ability to
+detect differences.
+
+Parents in the BB4K group reported slightly fewer behaviour problems in their children by the
+end of the study. While this trend is positive, the change was not statistically significant, and we
+cannot say with confidence that it was caused by the programme. A similar trend was observed
+at midline. This consistency across timepoints may reflect stability in parent-reported child
+behaviour, or it may suggest that any true impact of the programme on behaviour requires a
+longer period to emerge or may not be well captured by the BAC-C measure. Again, the small
+sample size may have made it hard to detect a real impact.
+
+The treatment and waitlist control group reported high levels of closeness with their children
+from the beginning. At midline, there was a small, non-significant improvement in closeness in
+the treatment group compared to the waitlist group. In contrast, the endline estimate showed
+that there was no difference in closeness between the treatment and waitlist control group. The
+lack of statistically significant change may be because many parents already reported strong
+bonds with their children, meaning that the outcome measure may not have been sufficiently
+sensitive to detect changes, or because the sample size was too small to pick up on more subtle
+improvements.
+
+When comparing results by child age or gender, no clear differences were found. However, the
+study was too small to draw conclusions – the largest two subgroups were only made up of n=14
+each (waitlist group boys, and treatment group boys). There was some indication that parents of
+children aged between 6 and 8 may have benefited more in comparison to parent of children
+aged between 3 and 5, but larger studies are needed to explore this further.
+
+Limitations
+There are several limitations of the impact evaluation which must be considered when
+interpreting results.
+
+Small number of families: This is a pilot study including a small number of families. As a
+result, the study was not large enough to detect real changes caused by the programme. A study
+with a larger sample of families is needed to confirm these findings.
+
+
+                                                  45
+Missing data: Analysis of missing responses revealed that endline outcome measures were
+more likely to be missing from parents on the waitlist control group. While we cannot determine
+whether those with missing data would have had better or worse outcomes than those who
+responded, this could affect the reliability of the results.
+
+Suitability of the outcome measures: The tools used to measure parenting confidence,
+child behaviour, and parent–child closeness were not designed for families affected by domestic
+abuse. Some of the concepts may not fully match the experiences of these families, which could
+affect how accurate or meaningful the results are. It is also important to note that the CPRS also
+originates from the US and has not been validated for UK families. It’s possible that our
+audience may interpret concepts in the outcome measures differently than the audiences that
+the scales have been validated for, increasing the risk of systematic error and measurement bias.
+
+Ceiling effect of the closeness score: Many parents reported very high levels of closeness
+with their children at the start of the programme, measured using the CPRS questionnaire,
+which left little room to show improvement after the programme. This could mean that the
+CPRS questionnaire used may not be sensitive enough to detect small but important changes in
+the parent–child relationship. This could be influenced by the fact that the tool is not validated
+for use in UK families who have experienced domestic abuse. Furthermore, the scale is self-
+reported, so parents could have inflated their answers for social desirability.
+
+Subgroup analysis by ethnicity: Finally, due to lack of diversity in the pilot sample, we
+could not conduct subgroup analysis by ethnicity. This also means that we cannot conclude that
+results are generalisable to the wider population, as the pilot study has not been conducted with
+a representative sample of families from ethnic minority backgrounds. Future studies should
+aim to recruit diverse families, to maximise likelihood of results being representative and
+generalisable to diverse populations.
+
+
+
+
+                                                 46
+IMPLEMENTATION AND PROCESS
+EVALUATION
+Evaluation questions
+The implementation and process evaluation (IPE) aimed to assess the process of implementing
+BB4K and the factors involved in successful delivery and benefits to families. The research
+questions were:
+
+IPE Evaluation Q1: Does the intervention work as intended?
+   •   1a. What is the proportion of families that attend all scheduled group sessions, and how
+       does attendance vary by family characteristics?
+   •   1b. To what extent is the BB4K theory of change validated? (evidence of outcome
+       pathways, including input, activities, outputs, and mechanisms, as detailed in the BB4K
+       theory of change)
+
+IPE Evaluation Q2: Does the intervention work differently in
+certain conditions?
+   •   2a. Do perceived outcomes (and experiences) vary by the three sites, and if so, reasons?
+   •   2b. Do perceived outcomes (and experiences) vary by characteristics of families (child
+       age group, type of abuse, children’s social care status, housing situation, and duration
+       taking part in intervention), and if so, reasons?
+
+IPE Evaluation Q3: To what extent was the intervention
+implemented as intended?
+   •   3a. Fidelity: To what extent was BB4K delivered as intended?
+   •   3b. Feasibility: What were the barriers and enablers to implementing BB4K, and how
+       were barriers addressed?
+   •   3c. Dosage: How much 1) group work, 2) support work, and 3) use of Bounce (the
+       digital tool) do families receive, compared with the intended dosage?
+   •   3d. Quality/responsiveness/acceptability: How acceptable do children and
+       parents find BB4K? (content, number/duration of sessions, group size, ratio of
+       worker/family, format of materials)
+   •   3e. Adaptations: What adaptations have been made to make BB4K more acceptable to
+       families and referring organisations?
+
+
+
+
+                                                47
+IPE Evaluation Q4: Can the intervention be improved?
+   •   4a. What (if any) changes are recommended to the design, procedures, or delivery
+       approach of the BB4K programme before the intervention is rolled out more widely or
+       scaled up?
+
+
+Evaluation method
+To answer the above evaluation questions, the evaluation used qualitative research with BB4K
+managers, practitioners, referrers, parents and children, and management information (MI).
+The use of diverse methods, such as focus groups, depth interviews, and management
+information (MI) analysis, allowed for triangulation of data. The strategy also incorporated
+innovative and sensitive techniques, such as activity-based methods for children and projection
+techniques for parents, to gather meaningful insights while mitigating risks of retraumatisation.
+
+We took a phased approach to fieldwork, with two waves of data collection aligning with the two
+cohorts design of the impact evaluation to capture insights at different stages of delivery. By
+aligning data collection with the intervention’s theory of change (ToC) and focusing on key
+implementation dimensions (e.g. adoption, fidelity, feasibility), the design ensured that findings
+were directly relevant to understanding and improving BB4K’s delivery and outcomes. More
+information on the evaluation method can be found in Appendix D.
+
+Qualitative research with PACT staff
+IFF researchers conducted online group discussions with BB4K senior staff and practitioners to
+gather insights into their programme implementation and delivery experiences. In Waves 1 and
+2, we engaged with four senior staff members for approximately 75 minutes each session.
+Discussions centred on their implementation approach, perceived outcomes, delivery
+reflections, and lessons learned for future scaling up.
+
+Additionally, we held online group discussions with BB4K practitioners, involving five
+participants in Wave 1 and three in Wave 2, each lasting around 90 minutes. Key themes
+discussed included awareness and understanding of BB4K, successes and challenges, reflections
+on the referral and triage process, delivery, perceived outcomes, and suggestions for
+improvement.
+
+Qualitative research with parents
+We conducted face-to-face focus groups with parents in the treatment group, each session
+lasting about an hour. These groups included five parents in Wave 1 and four parents in Wave 2.
+Discussions explored their overall experience with BB4K, referral experiences, group setup
+experiences, use of optional features like the Bounce platform, and perceived outcomes.
+
+We also carried out online interviews with four parents in the waitlist control group: two in each
+wave, lasting up to 45 minutes. These interviews focused on their referral experiences,
+engagement with support services, and suggestions for improvement.
+
+
+                                                 48
+Qualitative research with children
+Fieldwork with children in the treatment group aimed to explore their experiences of being
+involved with BB4K and assessed any impacts on children. In Wave 1, we conducted a focus
+group with five children (aged 6 to 11 years) lasting one hour, although we found these concepts
+were difficult for the children to articulate and therefore, we adapted our approach for Wave 2 to
+consist of an observation of the final BB4K session of four children (aged 3 to 5 years).
+
+Qualitative research with referrers
+In Wave 2, we completed online interviews with three referrers from a variety of backgrounds
+(e.g. schools, family charity, and family support worker), each interview lasting up to 45
+minutes. Discussions included the context of their role and organisation, their experience of the
+referral process and engaging with BB4K and lessons learned.
+
+Analysis
+During interviews, researchers used active listening to develop relevant follow-up questions and
+understand the implications for IPE questions. With consent, interviews were recorded,
+synthesised data and analysed by triangulating feedback, including non-verbal cues. We took a
+deductive approach by thematically analysing the synthesised data using a custom Excel
+framework based on the theory of change and research objectives. Inductive codes were created
+during analysis where unexpected themes arose. Interviews were summarised with verbatim
+quotes and reflections, allowing for comparison of experiences and exploration of subgroup
+differences by cohort, site, and child’s age. Further analysis involved three stages:
+
+   1. Description: identifying response variations and unexpected patterns
+   2. Mapping linkage: exploring data connections
+   3. Explanation: identifying reasons for data through participant accounts and inferred
+      logic.
+
+Management information (MI) analysis
+We analysed information relating to the implementation and delivery of the programme from
+the management information (MI) collected by PACT at two timepoints: early and late
+intervention delivery. This helped to provide quantitative evidence on the adoption, fidelity and
+integration of the intervention and provide the contextual basis for the qualitative research.
+More information on the data analysed and the research question it relates to can be found in
+the evaluation protocol (Foundations, 2024).
+
+We conducted initial checks of the data received from PACT against our analysis plan and
+followed up with PACT to fill data gaps and clarify any discrepancies. Once we were confident
+that we had the correct data, a data services team processed the data and created an SPPS file
+and tables for descriptive analysis. The process was repeated at Wave 2 and tables were created
+that show change between Waves 1 and 2.
+
+
+
+                                                 49
+Triangulation
+We took a systematic approach to the analysis of all strands of data collection to generate insight
+that covers both the breadth of all participating families and the depth of experiences and
+impacts for different types of families. To incorporate the information from all strands of data
+collection we designed an analysis framework that was set up to allow us to identify differences
+across parents and children and stakeholder groups. We conducted internal analysis workshops
+to triangulate the evidence gathered into a coherent set of findings, explore possible
+convergence and divergence of trends and themes and anticipate their plausible outcomes and
+draft recommendations for the programme.
+
+Deviations from the protocol
+The main change to the protocol was replacing the children’s focus group with an observation of
+their final BB4K session. This shift helped us better understand the children’s experiences. In
+Wave 1, the older children found the focus group challenging due to the time gap, session
+fatigue, and disruptions. Observing the final BB4K session during Wave 2 instead allowed
+researchers to gather meaningful data by directly witnessing group interactions. We observed
+the setting environment, session delivery and accessibility of the group, including any planned
+or unplanned adaptations made. This helped us to understand whether the group was delivered
+as intended, observe factors influencing child engagement, and capture mechanisms for change
+within the group.
+
+
+Findings
+1: Does the intervention work as intended?
+What did we expect?
+The BB4K ToC suggests the referral and triage process is essential to ensure parents and
+children have access to the appropriate support needed to access and maintain engagement in
+BB4K. The training enables staff to successfully provide support and deliver the weekly sessions.
+The group element of the sessions is considered an important mechanism for achieving
+outcomes because it provides adults and children with a supportive group environment where
+they can experience connection with other families with similar experiences. This is believed to
+help reduce loneliness for both the parent and child, and in turn can increase the parent’s
+agency and self-efficacy.
+
+Together, the BB4K group session content, facilitated group discussion and reflection exercises
+aim to improve the child’s and the parent’s abilities to identify healthy and unhealthy
+behaviours, to emotionally regulate, and to have a clearer understanding of each other’s
+responsibilities in the short term. As a result, it is anticipated that parents and children can
+avoid unhealthy behaviours and will seek support when needed. The ToC considers those
+improvements as essential elements for the medium-term and long-term outcomes to be
+realised.
+
+                                                 50
+What did we find?
+
+1a. What is the proportion of families that attend all scheduled group sessions,
+and how does attendance vary by family characteristics?
+
+Attendance was recorded by BB4K practitioners at each group session. As shown in Table 15,
+over half (60%) of families attended all scheduled group sessions. Discussions with practitioners
+and parents highlighted that there were some instances where families had to miss sessions on
+an ad hoc basis (such as sickness or issues with childcare in the case of multi-child families) but
+in those instances practitioners offered one-to-one sessions with the families to make up for any
+missed sessions. We did not collect information about whether these sessions happened.
+Parents with younger children who are not yet in school, and parents who work during the day
+also faced challenges with consistent attendance. PACT intended to offer childcare during
+sessions but practitioners struggled to find resource for the sessions. Nurseries and childcare
+providers were unable to offer limited half-day sessions and the range in ages for other siblings
+was too wide.
+
+          “We planned to [offer childcare initially]. We budgeted for it and then we couldn’t find
+           anyone in the entire South Oxfordshire that would provide childcare. And initially,
+           when they said they would, we then contacted them and they said, ‘oh no actually I
+                                   don’t think that we can’.” –Manager
+
+Other, less common, reasons for families missing a session were due to scheduling conflicts, for
+their child’s sport day or a school play.
+
+Table 14. Attendance and drop-out rates by group
+
+                   Cohort 1:       Cohort 1:      Cohort 2:        Cohort      Cohort     All
+                                                                   2:          2:         groups
+                   West            Reading        West
+                   Berkshire                      Berkshire        Vale of     3–5s
+                                                                   the
+                                                                   White
+                                                                   Horse
+
+
+  Allocated to     8               8              7                7           5          35
+  BB4K
+                   (100%)          (100%)         (100%)           (100%)      (100%)     (100%)
+  programme:
+  N(%)
+
+
+  Withdrew from    2               0              1                2           0          5
+  BB4K
+                   (25%)           (0%)           (14%)            (28.5%)     (0%)       (14%)
+  programme:
+  N(%)
+
+
+
+
+                                                 51
+                    Cohort 1:        Cohort 1:       Cohort 2:        Cohort       Cohort      All
+                                                                      2:           2:          groups
+                    West             Reading         West
+                    Berkshire                        Berkshire        Vale of      3–5s
+                                                                      the
+                                                                      White
+                                                                      Horse
+
+
+  Received one-     1                2               0                2            0           5
+  to-one support:
+                    (12.5%)          (25%)           (0%)             (28.5%)      (0%)        (14%)
+  N(%)
+
+
+  No. group         5.71 out of 8    6.88 out of 8   6.71 out of 8    7 out of 8   11.8 out of 6.59*
+  sessions                                                                         12
+                    (1–8)            (2–8)           (0–8)            (3–8)                    (0–8)
+  attended per
+                                                                                   (11–12)
+  participant:
+  Mean (range)
+
+
+  Attended all      3                4               5                5            4           21
+  scheduled
+                    (37.5%)          (50%)           (71%)            (71%)        (80%)       (60%)
+  group sessions:
+  N(%)
+
+
+  *Excludes children aged 3 to 5, for whom the programme consists of 12 sessions as opposed to eight.
+
+
+
+According to MI data, a common characteristic of families with lower attendance was the parent
+or child having a disability or a physical or mental health condition. In some cases, this made it
+hard for families to attend, leading to one-on-one support instead of group sessions, or families
+leaving the programme to focus on their health. In interviews, practitioners also expressed that
+some parents and children struggled to attend sessions if they were neurodivergent or had
+multiple needs, such as ADHD and autism, making it difficult to cope with group settings.
+
+There was no evidence to suggest that attendance varies by parent or child gender, parent sexual
+orientation, ethnicity, primary language, the Child Protection plan/Children in Need plan
+(CP/CIN), housing

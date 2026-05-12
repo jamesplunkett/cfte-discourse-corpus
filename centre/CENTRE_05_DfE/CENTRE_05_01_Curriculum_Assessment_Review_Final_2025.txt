@@ -1,0 +1,1800 @@
+Curriculum and
+Assessment
+Review
+
+
+
+
+Building a
+world-class
+curriculum
+for all
+Final Report
+
+
+
+
+November 2025
+
+
+
+
+                 1
+Table of contents
+
+Foreword                                                       5
+Executive summary                                              7
+Introduction                                                  14
+  Background                                                  14
+  Methodology                                                 15
+  Context: curriculum and assessment in England               17
+Towards a world-leading curriculum                            23
+  What is going well and should be maintained                 23
+  ‘High standards’ must mean high standards for all           25
+  Preparing learners for a changing world                     34
+Curriculum shape and content                                  44
+  Our view of the key stages                                  44
+  Curriculum principles                                       46
+  The national curriculum as a tool for teachers              52
+  Curriculum recommendations by subject                       55
+    Art and Design                                            55
+    Citizenship, RHE/RSHE and PSHE                            57
+    Computing                                                 62
+    Design and Technology, including Cooking and Nutrition    66
+    English, including Drama                                  73
+    Geography                                                 81
+    History                                                   84
+    Languages                                                 87
+    Maths                                                     92
+    Music                                                     96
+    Physical Education (PE), including Dance                 100
+    Religious Education (RE)                                 107
+    Science                                                  111
+  Key Stage 4 Technical Awards                               118
+                                            2
+Accountability, performance measures and assessment                              121
+  Accountability and performance measures                                        121
+  Primary assessment                                                             127
+  Secondary assessment                                                           131
+16-19 education                                                                  141
+  Level 3                                                                        141
+  Level 2                                                                        153
+  Level 1 and entry level                                                        157
+  16-19 Maths and English                                                        158
+  Non-qualification activity within 16-19 study programmes                       164
+Future curriculum reviews                                                        167
+Conclusion                                                                       171
+Annex 1: Accountability measures in England’s primary, secondary and 16-18 education
+system, 2024/25                                                                   172
+Annex 2: Stakeholder engagement                                                  175
+Annex 3: List of all recommendations                                             180
+
+
+
+
+                                           3
+Table of figures
+Figure 1. Curriculum subjects by key stage                                            18
+
+Figure 2. Participation in education, training and employment aged 16 and 17 in England,
+2024                                                                                  20
+
+Figure 3. National assessments and exams in England’s education system                21
+
+Figure 4. Key Stage 2 and Key Stage 4 disadvantage gap index                          26
+
+Figure 5. Percentage of state-funded mainstream schools with no entries into GCSE D&T
+in 2024/25                                                                         68
+
+Figure 6. Modern Foreign Language GCSE uptake as a proportion of all pupils at the end
+of Key Stage 4 by year                                                              88
+
+Figure 7. Proportion of Key Stage 4 students taking GCSE History, GCSE Geography,
+and GCSEs in at least one Modern Foreign Language                               122
+
+Figure 8. Additional employment in priority occupations between 2025 and 2030 by
+expected education level                                                             147
+
+Figure 9. Attainment of level 2 Maths and English by age 16 for the 2018/19 cohort   159
+
+Figure 10. Percentage of 16-19 learners who did not achieve level 2 in Maths and
+English by age 16 who achieved it by age 19, by free school meal status              160
+
+Figure 11. List of headline accountability measures in primary, secondary and 16-18
+education in England, academic year 2024/25                                         172
+
+Figure 12. Structure of the EBacc                                                    174
+
+
+
+
+                                             4
+Foreword
+The importance of our national curriculum cannot be overstated. It is an entitlement to the
+most important knowledge that we expect children and young people to learn, both for
+their benefit and for the benefit of the nation.
+
+The Review Panel and I have approached the task of reviewing the national curriculum,
+16-19 pathways, and their assessment mindful of this responsibility. We have sought to
+ensure the curriculum is fit for the future, addresses the rich knowledge and skills young
+people need to thrive in our fast-changing world, and encourages a love of learning.
+
+There are many strengths in our existing curriculum and assessment arrangements. We
+have sought to build on these strengths, in addition to identifying numerous opportunities
+for improvement; and we have taken an evidence-led approach in diagnosing problems
+and their solutions. We have also been mindful of the importance of the school
+curriculum beyond the national curriculum, and the important things that schools and
+colleges provide for their students every day: the enrichment activities, sports,
+performances, work experience and careers advice (to name a few) that provide young
+people with transferable skills, develop confidence, and bring their learning to life.
+
+It is vital that schools and colleges are able to innovate and respond to local needs, and
+that teachers have the flexibility to extend the curriculum and draw out its relevance for
+the young people in their classrooms. As such, we have been mindful both to ensure
+the national curriculum comprises an aspirational entitlement for all and that there is
+adequate space for schools and colleges to go beyond it.
+
+All the subjects in the national curriculum are valuable and play an important role in
+preparing young children for life and work. We have sought to balance breadth with
+depth, ensuring all young people have access to a portfolio of crucial knowledge
+balanced with the choice that facilitates a love of learning. We have also sought to
+ensure that these opportunities are open to all so that young people are not held back
+by background or circumstance.
+
+I want to thank the huge number of stakeholders that have engaged with the Review
+process: the schools and colleges that have hosted us; and the children and young
+people, parents and carers, education staff and leaders, experts and officials who have
+responded to our Call for Evidence, participated in our polling and attended our events
+and roundtables. Your passion and expertise have been both enlightening and inspiring.
+I also want to thank the members of the expert panel, with whom it has been an
+exceptional privilege to work.
+
+There are so many in our system striving to ensure that every young person has access
+to an excellent education and develops a thirst for learning that will remain with them for
+life. My hope is that the recommendations contained in this report will take us a step
+                                             5
+closer towards this aspiration by building a world-class curriculum and assessment
+system for all.
+
+
+
+
+Professor Becky Francis CBE, Chair of the Curriculum and Assessment Review
+
+
+
+
+                                           6
+Executive summary
+The national curriculum is an investment in all our young people, for their benefit and for
+the benefit of the nation. Education is inherently valuable and important for its own sake,
+but it also plays a crucial role in supporting individual success, in providing young people
+with the necessary knowledge and skills to build a prosperous economy and flourishing
+civil society, and in promoting social cohesion and democracy. For these reasons, it is
+imperative that the national curriculum provides all children and young people with a rich,
+aspirational, and challenging offer to support high and rising standards.
+
+In July 2024, the Government commissioned Professor Becky Francis CBE to convene
+and chair a panel of experts (the Review Panel) to conduct a review of the curriculum
+and assessment system in England (the Review), including qualification pathways,
+across the primary, secondary and 16-19 phases.
+
+The Review Panel recognises the hard-won successes and educational improvements of
+recent decades, but it is clear that these have not yet benefited all. We must promote
+high aspirations and raise standards for the significant group of young people for whom
+the current system creates barriers. In this way, we can ensure the best life chances for
+all young people, irrespective of their background.
+
+It is more than a decade since the national curriculum was last reviewed. It is timely that
+it is now refreshed so that it remains cutting edge and fit for purpose to equip young
+people for our rapidly changing world. In formulating our recommendations, we have tried
+to make sure our curriculum enables teachers to impart critical knowledge and inspire a
+love of learning. This will ensure that young people are supported to flourish as informed
+and fulfilled individuals, as contributors to our democratic society, and as members of a
+better qualified workforce that builds economic prosperity.
+
+As a defining feature, the Review has been determinedly evidence-led. Our deliberations
+have been informed by robust research evidence, analysis of large-scale datasets and a
+range of commissioned research and polling. We have drawn on a wealth of perspectives
+from experts, stakeholders and the public, including over 7,000 responses to our
+Call for Evidence. Our work has been undertaken in close consultation with education
+professionals and other experts, parents and carers, children and young people, and
+wider stakeholders such as employers, universities and trade unions.
+
+
+
+
+                                             7
+Towards a world-class curriculum and assessment system
+This Review represents an opportunity to build on what is working well, and to address
+what is not, to ensure that the curriculum and assessment system in this country is truly
+world class.
+
+In addition to refreshing the curriculum and ensuring that it reflects the knowledge and
+skills young people need to achieve and thrive, it is an opportunity to build excellence
+and support life chances.
+
+It is essential that more children and young people build strong foundations and a love of
+learning in the primary years, embarking on their secondary education with their literacy
+and numeracy secure, and with knowledge, confidence and enthusiasm sparked for other
+subjects.
+
+We must also facilitate more successful transitions into secondary education. Too many
+young people fall behind at this stage and so we must ensure that more of them maintain
+their momentum and enthusiasm across a rich and broad array of subjects.
+
+Finally, we must maintain the strong academic core for all that supports life chances and
+ensure that more young people secure the expected standards in Maths and English.
+However, we must also grasp the opportunity to ensure that more young people are able
+to choose qualifications that inspire them, and which speak to their strengths and the
+directions they wish to take.
+
+As our Interim Report noted, many aspects of the current system are working well. In
+comparison to other jurisdictions, we have a reasonably broad and balanced curriculum
+to age 16 which offers all children an entitlement to a core set of knowledge. International
+comparisons suggest that the present arrangements have had a positive impact on
+attainment, and we therefore intend to maintain and build on the knowledge-rich
+approach and on the coherent structural architecture established by the last review. 1
+
+The present architecture of key stages is generally working well and we recommend
+retaining it. Likewise, our national assessments and qualifications are, broadly, working
+well. We therefore recommend that the majority of the present framework arrangements
+and milestones for the curriculum and assessment remain.
+
+However, our analysis has also identified many areas that need attention. This includes
+areas where we see significant opportunities and need for improvement, including
+making improvements to the curriculum and assessment in primary and secondary
+education and more extensive changes to 16-19 qualifications.
+
+
+
+1
+ DfE (2011) - Framework for the national curriculum: A report by the Expert Panel for the national
+curriculum review
+                                                     8
+The current system is not working well for all
+The socio-economic gap in relation to educational attainment remains stubbornly wide,
+and young people with special educational needs and disabilities (SEND) make less
+progress than their peers. Whilst the explanations for this often lie outside the curriculum
+and assessment, the Review has worked to ensure that the system reflects high
+expectations for all and properly supports all young people’s progress and achievement.
+
+Our recommendations aim to improve curriculum quality for all young people but will
+particularly benefit those for whom the system is currently not working well. We have also
+made recommendations to support better equity, access and inclusivity in subject areas
+where we have identified specific barriers to progress. In addition, we have sought to
+ensure that the curriculum and assessment are helpful to teachers in supporting
+progress, momentum and successful outcomes as learners move from one key stage
+to the next.
+
+We also highlight the roles other government agencies and bodies can play in
+exemplifying how to meet diverse needs in an inclusive mainstream school and in
+supporting good practice.
+
+
+Curriculum shape and challenges with specific subjects
+Specific problems with content in some curriculum areas impede the quality of teaching
+and learning, as well as pupil outcomes. There are tensions with curriculum breadth and
+depth and, consequently, these present a challenge for schools and colleges in meeting
+the important local needs and enrichment provision which are highly valued by young
+people and their parents and carers.
+
+The statutory guidance for the current national curriculum says that it is ‘just one element
+in the education of every child’; 2 it was not intended to take up an entire school day. It is
+important that the national curriculum maintains its position as an ambitious entitlement
+for all. However, schools must have space to go beyond it to provide innovative practice,
+locally tailored content, and enrichment activities that help to ensure young people thrive
+in education and later life.
+
+Evidence supports the need to build secure foundations and mastery of key subject
+concepts to raise standards and enable the development of expertise. But, in some
+subjects, the current construction and balance of content appear to be inhibiting this.
+This may impede mastery and prevent young people developing an appropriate depth
+of understanding, hindering their progress and undermining standards.
+
+
+
+
+2
+    DfE (2013) - National curriculum: primary curriculum
+                                                       9
+The causes of the tension between breadth and depth are complex. 3 We have therefore
+discussed these subject by subject. Getting this right will have a beneficial impact on the
+capacity of schools to make sure children and young people have access to a full range
+of subjects, and to provide vital enrichment activities. Our recommendations are intended
+to ensure that teachers have enough flexibility to challenge high attainers and to make
+sure that those who are struggling with learning can master core concepts, thus ensuring
+that all children and young people get the best from the curriculum.
+
+Many submissions to our Call for Evidence have argued for improvements in a range of
+curriculum subjects, some minor, some more significant. We make recommendations to
+resolve the various subject-specific challenges the Review has identified.
+
+We have also taken steps to ensure that the curriculum (and related material) is inclusive
+so that all young people can see themselves represented. This should also help them to
+broaden their horizons and better understand the perspectives of others.
+
+Over the last two decades, some subjects have thrived and seen increased take-up; in
+others, take-up has declined. The reasons for this are complicated. However, it is clear
+that the English Baccalaureate (EBacc) performance measures have to some degree
+unnecessarily constrained students’ choices. This has affected their engagement and
+achievement, and limited their access to, and the time available for, arts and vocational
+subjects. We endorse the need for a broad and balanced academic curriculum up to
+16 for all, but we also recognise the need for a better balance between that entitlement
+and wider choice. As such, we recommend the removal of the EBacc measures but the
+retention of the EBacc ‘bucket’ in Progress 8 under the new title of ‘Academic Breadth’.
+
+
+The curriculum needs to respond to social and technological
+change
+In a world of rapid technological, environmental and social change, subject-specific
+knowledge remains the best investment. Being secure in core subjects such as Maths
+and Science will remain pivotal for young people, now and in the future, as will their
+understanding of human culture through the humanities, languages, and arts. However,
+additional knowledge and skills will be needed if we are to maximise young people’s
+opportunities and equip them to meet challenges presented by our fast-changing world.
+The rise of artificial intelligence (AI) and trends in digital information demand heightened
+media literacy and critical thinking, as well as digital skills. Likewise, global challenges,
+both social and environmental, require attention to scientific and cultural knowledge
+and skills.
+
+
+
+3
+ For example, in some cases, the problem is with over-specification and volume in subject curricula; in
+others, with under-specification, or other factors.
+                                                    10
+Young people and their parents or carers have been clear that they would like to see
+more applied knowledge in certain areas. We have examined the evidence to identify
+those most in need of critical attention. These include the areas mentioned above, plus
+important areas such as financial literacy and oracy. We have recommended ways to
+make sure these are properly incorporated into the curriculum through all key stages.
+We have also sought to make sure that the scale of the national curriculum does not
+prevent schools from providing enrichment activities, and building knowledge and
+transferable skills that are bespoke to their pupils’ local needs.
+
+
+16-19 education
+A Levels provide successful preparation for university study, whilst T Levels have
+introduced a new, high-quality, technical route for young people who are clear about
+their intended career destination. Although teething problems remain, T Levels show
+great promise. However, A Levels and T Levels are not appropriate for all students.
+Some have not decided on a career path but have an interest in a particular sector,
+whilst others want to pursue a career in a sector not currently supported by A Levels or
+T Levels. A significant proportion of young people take a mix of qualifications and some,
+although ready to study at level 3, cannot access A Levels or T Levels or seek more
+applied qualifications that provide a range of progression options. Given the complexity
+of the existing system, employers, the public and young people themselves are often
+unclear about suitable pathways.
+
+Furthermore, for young people who did not secure strong level 2 qualifications at school,
+including those who need to continue studying Maths and English, the quality of
+provision is uneven and many are not making progress. They include a disproportionate
+number of young people with SEND and those from socio-economically disadvantaged
+backgrounds. It is especially important that these challenges are resolved. We therefore
+recommend the development of a new third pathway at level 3 to sit alongside A Levels
+and T Levels.
+
+This pathway, based on new qualifications which we recommend calling V Levels,
+would contribute to a clearer set of pathways for young people during 16-19 education.
+It would incorporate an ambitious, high-quality and cohesive offer for those not pursuing
+three A Levels or a T Level to make sure they have access to meaningful and rewarding
+destinations. We make recommendations for the shape and principles for these
+pathways, as well as changes to pathways at level 2.
+
+We also make recommendations to drive greater nuance in Maths and English provision
+for those who have not secured level 2 (the equivalent of GCSE grade 4) in GCSE Maths
+and English Language at age 16. This includes introducing a level 1 stepped qualification
+
+
+
+                                            11
+at 16-19 for those who need greater support. 4 These recommendations are intended to
+ensure that more young people attain Maths and English at level 2 and make progress
+during 16-19 study.
+
+
+Assessment
+The Review has sought to ensure that the assessment system captures the strengths of
+every young person and the breadth of the curriculum and that it has the right balance
+of assessment methods. The system must maintain the important role of exams, which
+are the fairest way of assessing students nationally 5 and which mitigate the risks to
+assessment posed by generative AI. We consider that the system is broadly working
+well, with an appropriate balance of formative, diagnostic and summative assessments,
+and we recommend retaining the broad thrust of the existing arrangements. However,
+opportunities for improvement exist, such as improving the assessment of pupils’ writing
+at the end of Key Stage 2.
+
+We are keen to support transition into secondary education and students’ progress in
+Key Stage 3 so that more of them maintain their momentum during that key stage and
+succeed at Key Stage 4. This is especially critical in GCSE Maths and English, since
+these are a passport to further opportunities. We therefore recommend developing
+diagnostic Maths and English tests to be taken in Year 8. The aim is to support teachers
+in identifying and remedying any problems before students progress to Key Stage 4.
+
+England is by no means an international outlier in providing national exams at 16, and
+these remain important for discerning routes for 16-19. However, it is an outlier with
+regard to the volume of this assessment. The amount of time that young people spend in
+exams at Key Stage 4 has become excessive. We reject calls from campaigners to scrap
+exams at 16. However, time spent on them at GCSE level should be reduced, through a
+subject-by-subject approach where this can be done without materially affecting reliability
+and efficacy. We have also made recommendations for improvements to assessment in
+specific subject areas.
+
+
+
+
+4
+  The existing condition of funding requirements to study Maths and English are not impacted by this
+recommendation.
+5
+  UCL Centre for Education Policy and Equalising Opportunities (CEPEO) (2021) - Should we abolish
+GCSEs?
+                                                   12
+Conclusion
+All potential reforms to curriculum and assessment come with trade-offs, and it has
+been the job of this Review to weigh up and manage these carefully. We have therefore
+taken a considered approach of ‘evolution not revolution’ in our deliberations and
+recommendations, which has been widely welcomed. Our recommendations follow
+extensive consideration of the available options and a balanced appraisal of risk and
+reward.
+
+Our approach has allowed us to navigate the diverse and often conflicting views that
+stakeholders have expressed. Many of the matters are extremely complex. Furthermore,
+some elements of the education system and other factors outside the scope of this
+Review undoubtedly contribute to the outcomes we have observed.
+
+We also have sought to remain cognisant of the impact that substantial changes to the
+curriculum and assessment would have on the stability of the wider education system
+and on the workload of education staff. Our recommended changes are intended to lead
+to meaningful improvements in outcomes for learners without destabilising the system.
+
+A full list of our recommendations can be found here.
+
+We believe that our vision for a world-leading curriculum and assessment system in
+England and the recommendations we set out will have a positive impact on the
+educational experiences and outcomes of children and young people, supporting
+success for all.
+
+
+
+
+                                           13
+Introduction
+
+Background
+In July 2024, the Government commissioned Professor Becky Francis CBE to convene
+and chair a panel of experts (the Review Panel) to conduct a review of curriculum and
+assessment in England, including qualification pathways (the Review). At the outset of
+the Review, the Government published its Terms of Reference.
+
+In March 2025, the Review published its Interim Report, which presented initial findings
+and insights. Our subsequent work has involved further developing and expanding on
+this analysis to develop a set of recommendations that seek to build a world-leading
+curriculum and assessment system for all and address the most pressing issues
+impacting curriculum and assessment in England. This report sets out the Review’s
+methodology, evidence, deliberations and recommendations.
+
+
+The Review Panel 6
+      •   Professor Becky Francis CBE (Chair), CEO of the Education Endowment
+          Foundation (EEF)
+      •   Gary Aubin, Gary Aubin, Director of SEND for Whole Education
+      •   Professor Jo-Anne Baird, Director of the Oxford University Centre for
+          Educational Assessment
+      •   Professor Nic Beech, Vice-Chancellor of the University of Salford
+      •   Cassie Buchanan OBE, CEO of the Charter Schools Educational Trust
+      •   Professor Zongyi Deng, Professor of Curriculum and Pedagogy at the UCL
+          Institute of Education, University College London
+      •   Jon Hutchinson, Regional Director, East of England, at Reach Foundation
+      •   John Laramy CBE, Principal and Chief Executive of Exeter College
+      •   Dr Vanessa Ogden CBE, CEO of Mulberry Schools Trust
+      •   Lisa O’Loughlin, Principal and CEO of East Lancashire Learning Group
+      •   Funmilola Stewart, Trust Assistant Principal at Dixons Academies Trust
+      •   Sir Ian Bauckham CBE (Observer), Chief Regulator at the Office of Qualifications
+          and Examinations Regulation (Ofqual)
+In line with our Terms of Reference, the Review has considered Key Stage 1 through to
+Key Stage 4, and 16-19 education. In approaching assessment and accountability, we
+
+6
+    For detailed biographical information for all members, see: Curriculum and Assessment Review: Set-up
+                                                     14
+have focused on capturing the strengths of every student while ensuring a robust and
+fair system.
+
+Several important areas that relate to curriculum and assessment sit outside the scope
+of this Review, including the Early Years Foundation Stage, pedagogical approaches,
+careers advice and guidance, work experience and enrichment activities. Education
+funding, teacher training and development and workforce supply issues are also outside
+our Terms of Reference.
+
+
+Methodology
+The Review has been committed to an evidence-led approach. This has been critical in
+meeting the aims set out in the Terms of Reference to identify and prioritise the most
+pressing issues facing curriculum and assessment and to recommend practical and
+deliverable changes that will improve young people’s outcomes without destabilising the
+system.
+
+The Review Panel has undertaken an assessment of stakeholder input, polling
+data, secondary sources and expert consultation. This evidence base informed the
+identification of key themes, problem diagnosis and areas requiring support.
+The Final Report’s recommendations reflect a considered balance between stakeholder
+perspectives and empirical evidence.
+
+The Review used two main types of evidence:
+
+      •   Quantitative evidence, including large-scale national and longitudinal datasets
+          and commissioned polling.
+
+      •   Qualitative evidence gathered from education professionals and other experts,
+          parents and carers, children and young people, and stakeholders such as
+          employers, colleges, universities, and trade unions.
+
+We used publicly available data from the Department for Education (DfE), including
+national statistics on pupil entries, pupil characteristics, subject uptake, outcomes and
+post-16 destinations such as further education, apprenticeships and employment.
+To complement this, internal DfE datasets provided detailed qualification data linked to
+school census records and prior attainment. Similarly, a more granular view of curriculum
+access, subject availability, and learner progression was reached by using teacher
+feedback from the School and College Voice survey and by analysing 16-19 learners’
+progression using the Young Person’s Matched Administrative Dataset (YPMAD) and
+Longitudinal Education Outcomes (LEO).
+
+We also polled over 2,000 young people who had just completed their Key Stage 4 and
+16-19 exams in summer 2024, and their parents and carers. This polling was
+
+
+                                           15
+supplemented with surveys undertaken by other organisations, including Parentkind,
+which surveyed over 5,000 parents across the UK, Teacher Tapp, and Public First.
+
+In addition, the Review has been supported by academic research and policy analysis
+from organisations. These sources of data and evidence have played a crucial role in
+helping us to establish present trends, analyse trends over time and interrogate
+assumptions.
+
+We have gathered qualitative evidence through extensive engagement with the
+education sector and beyond. A major aspect of this was our Call for Evidence, which
+ran from 25 September 2024 to 22 November 2024. We received 7,021 responses,
+including 5,327 individual responses and 1,694 from organisations. This provided a
+wealth of evidence and feedback on a broad range of issues. 7
+
+In addition to the Call for Evidence, the Review Panel has:
+
+      •   Held public events across the country to discuss the themes of the Review as
+          laid out in the Terms of Reference, with over 3,600 attendees. Each roadshow
+          incorporated school and college visits where the Review Chair and members of
+          the Review Panel met students, teachers, lecturers, support staff and leaders to
+          seek their views. These have been supplemented by further school and college
+          visits carried out throughout the Review.
+      •   Hosted webinars, open to all, which reached more than 2,000 people.
+      •   Met with a range of subject and curriculum experts such as subject associations,
+          practitioners and academics to gather feedback and evidence about the subject-
+          specific challenges and opportunities for improvement.
+      •   Held issue-specific roundtables with employers, subject associations and
+          awarding organisations; and oral evidence sessions to gather evidence from
+          experts on key areas such as socio-economic disadvantage and SEND.
+      •   Engaged in external events and gave presentations at conferences.
+      •   Met with officials from other international jurisdictions to better understand their
+          curriculum and assessment systems, approaches to curriculum and assessment
+          reform, and the challenges other jurisdictions face.
+
+Annex 2 provides more details on stakeholder engagement.
+
+We have taken every step to ensure that a wide range of voices and perspectives have
+been heard. A balanced and considered approach has been taken, given the diverse and
+often conflicting views expressed by stakeholders.
+
+
+
+7
+    Curriculum and Assessment Review: Call for Evidence
+                                                   16
+Context: curriculum and assessment in England
+The following sections provide a brief account of the present curriculum, assessment
+and accountability system, to provide context for our subsequent analysis and
+recommendations.
+
+
+The national curriculum for Key Stages 1 to 4
+All state-funded schools in England are required to teach a ‘broad and balanced’
+curriculum, as stipulated by the Education Act 2002 8 and the Academies Act 2010. 9
+The national curriculum is divided into four key stages (Key Stages 1 to 4) 10 and sets
+out the Programmes of Study for all subjects in these key stages, covering what subjects
+should be taught and the standards that children and young people should reach in
+each subject. Different phases of the national curriculum are taught at each key stage
+and Figure 1 sets out the current national curriculum subjects across the four key stages,
+as well as the basic curriculum.
+
+The Education Reform Act 1988 introduced the national curriculum, including statutory
+Programmes of Study and non-statutory guidance for individual subjects. Successive
+governments have reviewed it in 1993-1995, 1997-1999, 2005-2009, and 2011-2013.
+Reviews have led to amendments and new requirements.
+
+The national curriculum is statutory for mainstream local authority maintained schools.
+All state-funded schools are also required to teach the ‘basic’ curriculum subjects of
+Religious Education (RE) and Health Education at every key stage, as well as
+Relationships Education (RHE) in primary education and Relationships and Sex
+Education (RSHE) in secondary education.
+
+
+
+
+8
+  The National Archives (2025) - Education Act 2002
+9
+  The National Archives (2025) - Academies Act 2010
+10
+   Key Stage 1 covers Years 1 and 2, Key Stage 2 Years 3 to 6, Key Stage 3 Years 7 to 9 and Key Stage 4
+Years 10 and 11. These key stages are bookended by the Early Years Foundation Stage and 16–19
+education.
+                                                  17
+                          Figure 1. Curriculum subjects by key stage
+
+
+     Subject                 Key Stage 1         Key Stage 2         Key Stage 3         Key Stage 4
+
+     Maths                   C                   C                   C                   C+
+
+     English                                                                             C+
+                             C                   C                   C
+     Drama   11                                                                          E
+
+     Science                 C                   C                   C                   C+
+
+     Physical Education      F                   F                   F                   F+
+
+     Dance 12                F                   F                   F                   E
+
+     Computing               F                   F                   F                   F+
+
+     Citizenship             F                   F                   F                   F
+
+     History                 F                   F                   F                   E+
+
+     Geography               F                   F                   F                   E+
+
+     Languages 13            -                   F                   F                   E+
+
+     Design and
+                             F                   F                   F                   E
+     Technology
+
+     Cooking and
+                             F                   F                   F                   -
+     Nutrition 14
+
+     Art and Design          F                   F                   F                   E
+
+     Music                   F                   F                   F                   E
+
+     Religious
+                             B                   B                   B                   B
+     Education
+
+
+
+
+11
+   Drama sits in English at Key Stages 1 to 4 and has a standalone qualification at Key Stage 4.
+12
+   Dance sits in PE at Key Stages 1 to 4 and has a standalone qualification at Key Stage 4.
+13
+   Ancient Languages and/or Modern Foreign Languages (MFL) are statutory at Key Stage 2, but only MFL
+is statutory at Key Stage 3. At Key Stage 4, students are entitled to study MFL, while either an Ancient
+Language or an MFL counts towards the EBacc.
+14
+   Cooking and Nutrition sits in D&T at Key Stages 1 to 3 and is a standalone qualification at Key Stage 4.
+                                                     18
+     Subject                  Key Stage 1          Key Stage 2         Key Stage 3         Key Stage 4
+
+     RHE/RSHE 15              B                    B                   B                   B
+
+
+ C     Core subjects: must be taught and are covered in more detail than foundation subjects.
+       At Key Stage 4, these subjects must be taught and are assessed.
+ F     Foundation subjects: must be taught but are covered in less detail than core subjects.
+       At Key Stage 4, these subjects must be taught but are not necessarily assessed; some
+       students will choose to study a qualification in them.
+ E     Entitlement subjects: at Key Stage 4, schools must offer students the chance to study
+       for a qualification in at least one subject from four subject groups. 16
+ B     Basic curriculum subjects: not in the national curriculum but must be provided by schools.
+       Parents and carers have the right to withdraw their child from some of these subjects.
+ +     EBacc subjects.
+
+
+As stated in the statutory national curriculum framework, the national curriculum ‘is just
+one element in the education of every child’ and it is intended that there is ‘time and
+space in the school day and in each week, term and year to range beyond the national
+curriculum specifications’. 17 The national curriculum sets out the Programmes of Study
+but it does not specify the amount of time that schools should teach each subject.
+Whilst the amount of time spent on different national curriculum subjects varies across
+the key stages, a strong focus on English and Maths is maintained across all key
+stages, reflecting the importance of good literacy and numeracy for learning and wider
+outcomes. 18
+
+For academies, although their curriculum must be ‘broad and balanced’, they do not
+currently have to follow the national curriculum. However, the Government’s Children’s
+Wellbeing and Schools Bill 19 contains a provision to require academies to teach the
+national curriculum. Academies’ funding agreements stipulate the teaching of English,
+Maths and Science, as well as the basic curriculum subjects of RHE, RSHE and RE.
+They are, however, like any state-funded schools, subject to inspection by the Office for
+Standards in Education, Children's Services and Skills (Ofsted) in relation to the intent,
+implementation and impact of their curriculum, which must be ‘at least as ambitious in
+breadth and depth as the national curriculum’. 20
+
+
+15
+   Primary schools must provide Relationships and Health Education (RHE), and secondary schools must
+provide Relationships, Sex and Health Education (RSHE).
+16
+   Arts (Art and Design, Music, Dance, Drama and Media Arts), Design and Technology, the Humanities
+(Geography and History) and MFL.
+17
+   National curriculum in England: framework for key stages 1 to 4 - GOV.UK
+18
+   In primary, the DfE’s School snapshot survey: summer 2018, the NEU’s Primary Curriculum Survey
+(2024) and responses to the Call for Evidence indicate a strong focus on English and Maths. At Key Stages
+3 and 4, Teacher workforce data shows that English and Maths occupy a large proportion of teaching time.
+19
+   UK Parliament (2024) - Children’s Wellbeing and Schools Bill
+20
+  Ofsted recently updated its Education inspection framework, which will be used from 10 November 2025.
+This includes updated inspection toolkits, operating guides and information.
+                                                       19
+The current national curriculum framework makes it clear that, with effective planning
+for pupils with SEND, ‘in many cases such planning will mean that pupils will be able
+to study the full curriculum’. For some pupils, including in education settings such as
+special schools and alternative provision, the curriculum may need significant appropriate
+adaptation to meet individual needs. The Special Education Needs (SEN) Code of
+Practice also states that schools should set out ‘details of how the curriculum is adapted
+or made accessible for pupils with SEN’. Where pupils have Education, Health and Care
+Plans, these should also detail ‘any appropriate modifications to the application of the
+National Curriculum’.
+
+
+16-19 qualifications and programmes
+16-19 study programmes 21 are designed to be flexible and tailored to individual needs,
+abilities and career goals, with learners able to pursue various 16-19 qualifications at
+different levels, including A Levels, Applied General Qualifications (AGQs), T Levels,
+Tech Levels, Technical Certificates and other vocational qualifications.
+
+     Figure 2. Participation in education, training and employment aged 16 and 17 in
+                                     England, 2024 22
+                                 5%                                        1%
+                          4%                                         8%
+                   2%                                           3%
+                 1%
+                                                           5%
+               3%
+                                                        5%
+                                                       1%
+                                                      1%
+                               16-year-olds                           17-year-olds
+                    22%
+                                                             11%
+                                                62%
+                                                                                     65%
+
+
+
+
+              Higher education                                  Level 3
+              Level 2                                           Level 1
+              Entry level                                       Apprenticeship or work based learning
+              Other qualification or training                   In employment
+              NEET
+
+
+
+
+Nearly two-thirds (62%) of young people start their 16-19 education studying towards a
+level 3 qualification, 22% a level 2 qualification and 4% a qualification at level 1 or below.
+However, this changes over the course of 16-19 studies, with some students advancing
+in their levels of study or leaving education to join the labour market.
+
+
+
+
+21
+     DfE (2025) - 16 to 19 study programmes guidance: 2025 to 2026 academic year
+22
+     DfE (2024) - Participation in education, training and employment age 16 to 18, calendar year 2024
+                                                      20
+A Level learners represent the largest group at level 3 (34% of 16-year-olds), with
+an additional 10% combining A Levels with AGQs as part of a mixed programme.
+T Level learners currently represent only a small proportion of the cohort (3%), 23 with
+a much larger share (15%) working towards other level 3 qualifications (e.g. AGQs
+and Tech Levels).
+
+For 16-19 learners who study a level 2 programme, many study towards GCSEs,
+either as their only level 2 qualifications (8% of 16-year-olds) or, more commonly, in
+combination with other types of level 2 qualifications, such as Technical Certificates
+(10% taking GCSEs and other level 2; 4% taking other level 2 only). These qualifications
+are supplemented by other non-qualification activities which can be used to broaden
+a learner’s experience. 24
+
+
+Assessment and accountability
+Figure 3 shows the range of assessments in England from Key Stage 1 to 16-19. 25
+
+     Figure 3. National assessments and exams in England’s education system
+
+
+
+
+23
+   T Levels were launched in September 2020 and take-up has been increasing each year since. Source:
+Extract from DfE (2024) - Participation in education, training and employment age 16 to 18
+24
+   Non qualification activities include mentoring and coaching, certificates such as the Duke of Edinburgh’s
+Award, work placement or experience and work-related activities like preparing CVs and practising
+interview skills and techniques, as well as personal and social development enrichment activities.
+25
+   The Early Years Foundation Stage (EYFS) is out of scope of this Review. During the EYFS, there are
+also statutory requirements for schools to complete the Reception Baseline Assessment (RBA) and the
+Early Years Foundation Stage Profile (EYFSP) for each child.
+                                                     21
+In primary, statutory assessments (Phonics Screening Check, Multiplication Tables
+Check and Key Stage 2 assessments) and non-statutory tests (Key Stage 1 tests) focus
+on English and Maths. 26 These assessments are taken to inform pupil attainment and
+progress, and, in the case of Key Stage 2 assessment, inform accountability measures.
+
+Learners take national exams at the end of Key Stage 4 and in their 16-19 studies.
+At Key Stage 4 they take GCSEs and may also take Technical Awards, and in 16-19
+education learners can choose from a range of academic qualifications (e.g. A Levels)
+and technical qualifications (e.g. T Levels, AGQs and Tech Levels) at different levels.
+These various qualifications are delivered by exam boards and awarding organisations
+which are independently regulated by Ofqual. Take up for different subjects changes over
+time, illustration of these trends is available here. 27
+
+National assessments and qualifications in England are linked to accountability
+measures. For example, qualifications at the end of Key Stage 4 are linked to
+performance measures such as the EBacc, Attainment 8 and Progress 8. Performance
+measures are typically used to measure the attainment, progress and/or destinations of
+learners. A list of performance measures across key stages can be found at Annex 1,
+which also includes an explanation of the subjects included in the EBacc measure.
+
+
+
+
+26
+   National curriculum assessments in primary schools are developed and delivered by the Standards and
+Testing Agency (STA), an executive agency of the DfE, and the Office of Qualifications and Examinations
+Regulation (Ofqual) has a regulatory responsibility for these assessments.
+27
+   Curriculum and Assessment Review - Department for Education - Citizen Space
+                                                  22
+Towards a world-leading curriculum
+
+What is going well and should be maintained
+Our present national curriculum provides a knowledge-rich offer, and international
+comparisons suggest that the present arrangements have had a positive impact on
+attainment. This builds on the commitment to high standards and the hard work of
+education professionals to realise improvement across the last quarter century.
+Despite disruption from the pandemic, England continues to show comparatively
+strong educational outcomes in international assessments: 28
+
+     •   England’s Year 5 pupils continue to perform significantly better than the
+         international average in reading. 29
+     •   For Year 5 and Year 9 pupils, there have been significant improvements in
+         performance in Science between 2019 and 2023, with Maths performance
+         remaining stable over the same period. 30
+     •   England’s 15-year-olds continue to perform above the Organisation for Economic
+         Cooperation and Development (OECD) average in reading, Maths and Science. 31
+     •   England’s 16- to 19-year-olds scored substantially better than the OECD average
+         in literacy and adaptive problem solving (and similar to the OECD average in
+         numeracy) in the 2023 OECD international Survey of Adult Skills, having made
+         significant improvements in literacy and numeracy since 2012. 32
+Of course, in some areas England’s performance has nevertheless fallen over time
+(especially during the pandemic), and as we shall discuss, there remain significant gaps
+according to social background, different levels of prior attainment and so on.
+Nevertheless, these outcomes provide a reasonably positive comparative picture.
+
+Subjects in England’s national curriculum are broadly in line with subjects studied in other
+OECD countries, including high-performing jurisdictions. 33 Likewise, national
+assessments and exams in both primary and secondary are common in most OECD
+countries. They are intended to provide a range of functions, including diagnostic
+information for teachers, monitor the education system, evaluate school performance,
+
+28
+   We recognise the various methodological complexities and limitations of international comparisons and
+resulting caveats. We also recognise that, in some cases, England’s performance has fallen, for example,
+for England’s 15-year-olds, performance Reading and maths have declined since 2018 and whilst
+performance in Science remained stable compared to 2018, it has declined compared to previous years.
+Nevertheless these outcomes provide a positive comparative picture.
+29
+   DfE - PIRLS 2021: National Report for England
+30
+   DfE - Trends in International Mathematics and Science Study (TIMSS) 2023: National report for England
+Volume 1
+31
+   DfE - PISA 2022: national report for England
+32
+   DfE - Survey of Adult Skills 2023 (PIAAC): national report for England
+33
+   OECD (2023) - Education at a Glance 2023 (see table D1.3 for primary and D1.4 for lower secondary)
+                                                  23
+provide formative feedback for parents and carers, and support students’ progression
+to tertiary education. 34
+
+There is much to celebrate in the current national curriculum. The breadth of subjects
+taught across Key Stages 1 to 4 has enabled children and young people to develop
+knowledge and skills across a wide spectrum. Responses to our Call for Evidence
+highlighted the value of this breadth, with stakeholders noting that it supports well-
+rounded development and offers multiple pathways for children and young people to
+achieve and thrive. In 2023/24, 89% of state-funded students studied eight or more
+qualifications at Key Stage 4, with the most common number being nine. 35 Polling also
+suggests that the majority of Key Stage 4 students (76%) were able to study the subjects
+they wanted, reflecting a curriculum that provides access and choice for many. 36
+
+We strongly affirm the value of all the subjects in the national curriculum and basic
+curriculum. Each plays a vital role in equipping children and young people with the
+knowledge and skills they need to navigate the world, while engaging and contributing
+to our society and culture, and pursuing their individual aspirations. Whether academic,
+creative, vocational or physical, every subject contributes to a rich and balanced
+education. Our recommendations build on the knowledge-rich approach and on the
+coherent structural architecture established by the previous Review. 37
+
+The current subject architecture provides a strong foundation, introduces subjects to
+young people at the appropriate stage, and allows them to pursue their interests once
+they have experienced the full range of subjects. Therefore, we recommend only minor
+amendments to the existing subject structure, ensuring continuity and stability whilst
+improving curriculum content and delivery. Our subject-level recommendations seek to
+support each of these subjects to flourish, while our recommendations on performance
+measures aim to balance breadth with flexibility and choice.
+
+We also value the holistic ethos of Key Stage 1 and broader primary education. Here,
+learning and social behaviours are developed, literacy and numeracy skills are
+established, and other subjects are introduced, encouraging a love of learning and
+enabling success. Children and their parents and carers tend to be happy with their
+primary education, and it is important we preserve this. 38 We consider that the present
+architecture of key stages is functioning effectively overall, and we propose its retention
+
+34
+   OECD (2013) - Synergies for Better Learning;
+OECD (2023) - Education at a Glance 2023: What assessments and examinations of students are in
+place?
+Suto, I., Oates, T. (2021) - High-stakes testing after basic secondary education: How and why is it done in
+high-performing education systems?
+35
+   Curriculum and Assessment Review: Final Report (Analytical annex)
+36
+   Curriculum and Assessment Review: Interim Report (Polling of Key Stage 4 and 16-19 learners and
+parents)
+37
+   DfE (2011) - Framework for the national curriculum
+38
+   Parentkind (2024) - The National Parent Survey 2024 – the underlying data shows that 81% of parents
+with primary school aged children are happy with the education their children receive from their schools
+                                                    24
+(see our view of the key stages). Likewise, our national assessments and qualifications
+are broadly working well, including the Phonics Screening Check, the Multiplication
+Tables Check, national tests at the end of Key Stage 2, GCSEs and Key Stage 4
+Technical Awards, A Levels and T Levels. 39
+
+Despite the strengths of our current system, our analysis has identified many areas that
+require attention. There are clear opportunities for improvement in curriculum and
+assessment across both primary and secondary education, as well as more substantial
+reform of 16-19 qualifications. The remaining sections of this report set out the key
+challenges and present targeted recommendations, with the aim of beneficial and lasting
+improvement across the education system.
+
+
+‘High standards’ must mean high standards for all
+A world-leading education system must deliver excellence for all young people,
+irrespective of background. Our curriculum and assessment system is working well in
+many respects, but it is not delivering high standards for all, and some gaps are widening
+rather than narrowing. In particular, a stubborn attainment gap remains between those
+that are socio-economically disadvantaged and their peers (Figure 4), while children and
+young people with special educational needs and disabilities (SEND) make less progress
+in comparison to those without SEND. 40
+
+
+
+
+39
+  EYFS and reception baseline assessment are out of scope of the Review.
+40
+  See ‘Attainment and progress by pupil characteristics’ in DfE (2023) - Key stage 2 attainment, Academic
+year 2022/23; DfE (2025) - Key stage 2 attainment, Academic year 2024/25 – please note: Key Stage 2
+progress scores were not published in 2023/24 and 2024/25 due to COVID-19; See disadvantage gap
+index and Progress 8 measure in DfE (2025) - Key stage 4 performance, Academic year 2024/25
+                                                   25
+               Figure 4. Key Stage 2 and Key Stage 4 disadvantage gap index
+
+                        5
+                             4.1 3.9
+                                     3.8 3.7 3.8 3.8 3.7 3.7 3.7 3.7 3.8 3.8 3.9 3.9 3.9
+                        4
+
+                        3    3.3 3.2
+                                     3.2 3.2 3.1 3.0 3.0                              3.2 3.2 3.1 3.1
+                                                         2.9 2.9
+     Disadvantage       2
+       gap index
+                        1
+
+                        0
+
+
+                                        Key Stage 2          Key Stage 4
+
+
+
+For socio-economically disadvantaged young people, slower progress between Key
+Stage 2 and Key Stage 4 (as indicated by their Progress 8 scores) widens the attainment
+gap that already existed between these pupils and their non-disadvantaged peers at Key
+Stage 2, with a gap of 15 points in their Attainment 8 scores broadly equivalent to one
+and half a grades per subject (Table 1).
+
+     Table 1. Key Stage 2 and Key Stage 4 attainment and progress, by disadvantage
+                       status (2024/25, unless stated otherwise) 41
+
+                                        All pupils         Disadvantaged       Not disadvantaged
+Key Stage 2 - % achieving
+the expected standards in:
+     Reading                                   75                  63                       81
+     Writing                                   72                  59                       78
+     Maths                                     74                  61                       80
+     Reading, Writing and Maths                62                  47                       69
+Key Stage 4
+     Average Attainment 8 score               45.9               34.9                     50.3
+     Average Progress 8 score
+                                             -0.03               -0.57                    0.16
+     (2023/24) 42
+
+
+
+
+41
+   DfE (2025) - Key stage 2 attainment, Academic year 2024/25; DfE (2025) - Key stage 4 performance,
+Academic year 2024/25
+42
+   Progress 8 is not being published in 2024/25 as Key Stage 4 pupils in this year did not have their Key
+Stage 2 assessments due to the COVID-19 pandemic.
+                                                      26
+Pupils with SEND also make less progress between Key Stage 2 and Key Stage 4
+compared with those without identified SEND, again widening the attainment gap that
+already existed at Key Stage 2. 43 These progress gaps are deeply concerning in a
+society that promotes equality of opportunity for all.
+
+   Table 2. Key Stage 2 and Key Stage 4 attainment and progress, by SEN status
+                        (2024/25, unless stated otherwise) 44
+
+                                          All pupils       SEN                  No identified SEN
+Key Stage 2 - % achieving
+the expected standards in:
+  Reading                                        75                 42                     85
+  Writing                                        72                 32                     84
+  Maths                                          74                 40                     84
+  Reading, Writing and Maths                     62                 24                     74
+Key Stage 4
+  Average Attainment 8 score                    45.9               28.1                   50.1
+  Average Progress 8 score
+                                               -0.03              -0.63                   0.10
+  (2023/24)
+
+
+We recognise these inequalities exist alongside, and intersect with, other factors
+(including ethnicity, sex 45 and geographical location), which result in poorer outcomes
+for particular groups - either generally or for specific subjects. For example, girls’
+attainment in the expected standards in the Key Stage 2 writing assessment is
+12 percentage points higher than boys’. This gap is even wider when comparing
+socio-economically disadvantaged pupils with their peers (a gap of 19 percentage
+points). For both boys and girls, disadvantaged Gypsy and Irish Traveller have some
+of the lowest Key Stage 2 writing outcomes, as have disadvantaged white and Black
+Caribbean-heritage boys. 46 Writing gaps therefore vary according to a range of
+characteristics. Some of these inequalities extend across subjects, both in terms of
+uptake and attainment. At Key Stage 4, rates of uptake differ across most non-core
+
+43
+   Slower progress is common across pupils with all types of SEND irrespective of prior attainment. Those
+with hearing impairments, visual impairments, and other physical disabilities are more likely to meet the
+expected standards at Key Stage 2 and have higher attainment at Key Stage 4 than those with speech,
+language or communication needs or autistic spectrum condition. Extract from DfE (2025) - Key Stage 2
+attainment, Academic year 2024/25; Extract from DfE (2024) - Key Stage 4 performance, Academic year
+2023/24. Note that within these statistical publications, autistic spectrum conditions are referred to as
+autistic spectrum disorder.
+44
+   DfE (2025) - Key Stage 2 attainment, Academic year 2024/25; DfE (2025) - Key Stage 4 performance,
+Academic year 2024/25; Progress 8 is not being published in 2024/25 as Key Stage 4 pupils in this year did
+not have their Key Stage 2 assessments due to the COVID-19 pandemic.
+45
+   The Department does not collect statistics on gender identity.
+46
+   DfE (2025) - Key stage 2 attainment, Academic year 2024/25
+                                                   27
+subjects, depending on factors such as protected characteristics, special educational
+needs and socio-economic status. For example, students from disadvantaged
+backgrounds or who have an identified SEND are much less likely to take a GCSE in a
+Modern Foreign Language compared with their peers, with 16 and 32 percentage point
+gaps respectively; and girls are much less likely to take Computer Science compared to
+boys, with boys being over three and a half times more likely to take the GCSE than
+girls. 47 Evidence also shows that disadvantaged young people tend to have less access
+to a broad curriculum, in both primary and secondary. 48
+
+Many explanations for the relative lack of progress for socio-economically disadvantaged
+children and young people and those with SEND lie beyond the curriculum. Most of
+the variation in outcomes stem from factors outside of school (for example, child poverty).
+Other sources of variation include educational factors such as pedagogy, school
+approaches and resources. 49 These factors are outside the scope of this Review.
+However, a well-structured and refreshed curriculum can still make a difference. When
+the curriculum is designed thoughtfully, it can reduce unnecessary inequities and barriers
+to learning, provide clarity and coherence for teachers, and better support young people
+with diverse needs. 50
+
+
+A commitment to social justice
+We think every child is entitled to high standards, including a rich curriculum that
+articulates what they should learn, and reliable assessments that support their learning
+and capture their achievements. An excellent national curriculum and a high-quality
+assessment and qualifications system are fundamental to achieving these ends.
+
+As set out in the Terms of Reference, the Review has a commitment to ‘Remediate
+existing blocks to progress and good outcomes, with an especial concern for
+equity and ensuring positive outcomes for children and young people who are from
+socio-economically disadvantaged backgrounds, have a special education need (SEN)
+or disability and/or are otherwise vulnerable’. We have applied a social justice lens to
+all aspects of our work, seeking to identify and remove barriers to progress within
+the curriculum and assessment system. In doing this we recognise that young people
+from both socio-economically disadvantaged backgrounds and those with SEND are
+not generalised groups. They contain individuals with a wide range of prior attainment
+and characteristics, strengths, interests, barriers to learning, and needs regarding
+the curriculum.
+
+
+47
+   Curriculum and Assessment Review: Final Report (Analytical annex)
+48
+   EPI (2018) - Key drivers of the disadvantage gap - Literature Review; Curriculum and Assessment
+Review: Final Report (Analytical annex)
+49
+   DfE (2024) - Factors influencing primary school pupils’ educational outcomes;
+DfE (2024) - Factors influencing secondary school pupils’ educational outcomes
+50
+   Luke, A., Woods, A. and Weir, K. (2012) - Curriculum, Syllabus Design and Equity
+
+                                                  28
+Throughout the Review, we have recognised the wider policy landscape and Government
+activity, considering our recommendations alongside the work of Dame Christine
+Lenehan, the DfE’s strategic adviser on SEND, Tom Rees, Chair of the Expert Advisory
+Group for Inclusion (EAG), and Professor Karen Guldberg, Chair of the Neurodivergence
+task and finish group.
+
+Promoting social justice brings with it a variety of dilemmas. The Review has faced the
+challenge of balancing our unequivocal commitment to high aspirations for all, while
+simultaneously providing the necessary flexibility to address young people’s diverse
+needs. On many occasions, the Review Panel heard convincing evidence of issues about
+inclusivity, yet further consideration revealed that potential solutions risk greater harms
+and inequities than the existing problem. An example is aspects of assessment, where
+the negative consequences of marking out some young people as underachieving must
+be balanced with the requirement for formative analysis, which is crucial for supporting
+further progress for individuals and benchmarking standards. A further area where this
+dilemma presents itself is performance measures, where incentivising particular
+behaviours may be beneficial but also have unintended consequences.
+
+Nevertheless, we have sought to make recommendations in many areas that will improve
+progress for groups disadvantaged in the present system, and where improvements
+to curriculum and assessment may contribute to narrowing gaps. The remainder of
+this section outlines several overarching recommendations designed to benefit all
+young people, but which are likely to be most beneficial to young people struggling
+with or disaffected from their learning, among whom those from socio-economically
+disadvantaged backgrounds and those with SEND are overrepresented. We have also
+made recommendations relating to specific subject areas that aim to support social
+justice and inclusion. These are detailed in the subject sections.
+
+
+A high-quality and inclusive curriculum for all
+Although a well-designed curriculum is important for all young people, it is particularly
+beneficial for those with SEND and those from socio-economically disadvantaged
+backgrounds. They suffer disproportionately when the curriculum is poorly articulated,
+overloaded, badly organised or depends on experiences outside the classroom.
+By ensuring that the volume of content in the national curriculum is appropriate for the
+teaching time that is available, we aim to give schools sufficient time to consolidate
+learning, as well as the space to provide the enrichment activities and life skills that
+prepare young people for life and work. This is important for enabling an accessible and
+inclusive school curriculum, and also to support engagement, particularly for secondary
+students. Evidence shows that there is a substantial drop in pupil engagement and views
+on the value of education as they transition from primary education, especially for those
+
+
+
+                                            29
+from socio-economically disadvantaged backgrounds. 51 In our chapter on curriculum
+principles, we therefore set out recommendations to improve the clarity, specificity and
+sequencing of the curriculum, ensuring space for mastery of core concepts (see
+curriculum principles). Of course, curriculum design is just one step in an inclusive
+learning experience. Adaptive teaching practices, teachers’ expertise, the engagement
+of parents and carers, the role of support staff and the classroom environment are
+examples of factors that also contribute to truly inclusive education.
+
+Access to the national curriculum should remain an expectation and an entitlement for
+all children and young people, including those in specialist and alternative provision.
+However, the Review acknowledges the ongoing need for the national curriculum to be
+appropriately adapted (and in certain cases in specialist settings, disapplied) to meet
+the specific needs of young people. It is therefore important that specialist, alternative
+and other education settings retain their freedom to adapt the national curriculum as
+appropriate, and that they are supported to be appropriately ambitious for pupils in
+how they use these freedoms. Therefore, as well as providing principles to support the
+refreshed drafting of the national curriculum, we make recommendations to foreground
+the role of wider guidance and exemplification to support practitioners, across all settings,
+to adapt the national curriculum where required (see the national curriculum as a tool for
+teachers).
+
+To better support high aspiration and success for young people from socio-economically
+disadvantaged backgrounds, and to ensure young people have the same opportunities to
+achieve and thrive, we are making a series of subject-specific recommendations where
+the design of the curriculum itself may be creating barriers to learning. In some cases,
+structural issues within the curriculum can unintentionally limit access or disadvantage
+certain groups. 52 These are explored in more detail in the subject-specific sub-sections
+(see curriculum recommendations by subject).
+
+Young people need to access an ambitious, broad and balanced curriculum that supports
+life chances, irrespective of background. To avoid their engagement or outcomes being
+unintentionally impeded, they also need access to subjects that best meet their individual
+interests and pathways. We need to strike the right balance between offering young
+people choices that allow them to follow their interests or pursue a particular future path,
+and making sure every young person has access to a broad and balanced curriculum
+that does not close off avenues. And we must particularly avoid facilitating trends for
+young people from some backgrounds to take routes that are narrower or less
+demanding. Our assessment of the evidence suggests that the English Baccalaureate
+(EBacc) performance measures - whilst well-intentioned - have not achieved this
+
+51
+   Jerrim, J. (2025) – Mind the Engagement Gap: A National Study of Pupil Engagement in England's
+Schools; Jerrim, J. (2025) - How engaged are low-income White children during secondary school?
+52
+   For example, access to GCSE Triple Science is not universal, which can restrict opportunities for some
+pupils wishing to pursue Science further. Similarly, high attainment in GCSE Music often depends on
+access to extra-curricular tutoring, which is not equally available to all students.
+                                                    30
+balance. Our recommendations on performance measures seek to do so, by removing
+the EBacc measures, whilst retaining an ‘Academic Breadth’ bucket within the Progress 8
+measure to maintain its various benefits (see accountability and performance measures).
+
+In addition, the assessment and qualification system must be inclusive and accessible
+so that all young people are able to demonstrate their learning. Our assessment
+recommendations emphasise the importance of embedding accessibility into the design
+of new specifications. This includes careful consideration of how subject content interacts
+with assessment methods, and the broader implications for teaching and learning for all
+groups of students, including pupils with SEND (see assessment).
+
+
+Smooth transitions that support progress
+Many factors contribute to the large attainment gaps for young people from socio-
+economically disadvantaged backgrounds and those with SEND. Two curriculum-related
+problems are the transition between primary and secondary school and insecure core
+knowledge and skills at this critical juncture.
+
+Strong teaching and a well-designed curriculum in the primary phase both play a vital
+role in establishing foundational knowledge in English and Maths. However, not all pupils
+complete Key Stage 2 with the secure foundations needed for confident progression.
+Students entering Key Stage 3 without these strong foundations often struggle to build
+momentum in their learning. Instead of progressing confidently, many begin to fall further
+behind. This highlights the need for coherence, responsiveness and effective support
+at the point of transition. 53 Other factors in Key Stage 3 compound this, such as the
+challenge for pupils to adapt to a larger school community and multiple teachers, and
+the tendency for the strongest teachers to be deployed in Key Stage 4. 54 Our
+recommendations to improve curriculum coherence, to make better use of data from
+Key Stage 2 assessments, and to transform the national curriculum into a digital tool that
+enables teachers to easily see links between phases and subject, should facilitate this
+more effective support across transitions.
+
+Securing level 2 in Maths and English by the age of 16 has a strong impact on young
+people’s life chances. 55 Yet too many struggle to achieve this, especially those from
+socio-economically disadvantaged backgrounds or those with SEND. We believe that
+far more are capable of reaching level 2 in English and Maths than - despite 12 years
+of schooling - do currently. It is imperative that we narrow this gap.
+
+Therefore, in addition to making recommendations to improve the Maths and English
+curriculum, we recommend the development of a diagnostic (formative) test in Maths and
+
+53
+   DfE (2024) - Factors influencing secondary school pupils’ educational outcomes
+54
+   Ofsted (2015) - Key stage 3: the wasted years?
+55
+   Department for Business Innovation & Skills (2016) - Further education qualifications in maths and
+English: returns and benefits - GOV.UK
+                                                    31
+English in Key Stage 3 (see curriculum recommendations by subject and Key Stage 3
+assessment). Evidence shows that formative assessments are an effective tool in
+raising attainment. 56 This would support teachers in identifying and addressing gaps in
+knowledge during Key Stage 3 at an earlier stage, ensuring more students are supported
+to progress successfully into Key Stage 4.
+
+
+High-quality pathways for all learners
+Given the importance of level 3 learning and qualifications in shaping life chances and
+supporting our economy, and recognising the longstanding complexity and inconsistency
+in this area, we make recommendations to establish clear, high-quality pathways at level
+3. We also recommend that the Government introduces a revised third pathway with
+a streamlined qualification offer at level 3, to sit alongside the academic and technical
+pathways. This pathway should provide an aspirational alternative to A Levels and
+T Levels and should be based on new vocational qualifications, which we recommend
+calling V Levels. This should also support the significant proportion of young people for
+whom these former routes are not suitable to pursue high-quality and rewarding level 3
+study. This group disproportionately includes those from socio-economically
+disadvantaged backgrounds and those with SEND. 57
+
+Our recommendations focused on level 2 pathways at 16-19 seek to support all young
+people to pursue high-quality routes into occupations or further study, reflecting the
+Review’s approach to improving social justice. Strengthened level 2 pathways will
+provide ambitious and clear opportunities for learners, especially benefitting those from
+socio-economically disadvantaged backgrounds and those with SEND.
+
+Finally, we make recommendations to support greater efficacy in the provision of Maths
+and English at 16-19 to help those young people who do not secure a level 2 qualification
+by 16 to achieve this at 16-19. This recommendation supports low prior attainers, among
+whom young people from socio-economically disadvantaged and those with SEND are
+over-represented (see 16-19 Maths and English).
+
+
+A curriculum that reflects our society
+The national curriculum is for all our young people. Our diversity and commitment to
+equality of opportunity and fairness are some of this country’s greatest strengths.
+Throughout the Review we are seeking to deliver a curriculum that reflects the issues
+and diversities of our society, ensuring all children and young people are represented, 58
+whilst also exposing them to a wide range of perspectives that broaden their horizons.
+
+56
+   OECD (2005) - Formative Assessment | OECD; EEF (2021) – Feedback; Baird, J., Andrich, D.,
+Hopfenbeck, T. & Stobart, G. (2017) - Assessment and learning: fields apart?; Kingston, N. & Nash, B.
+(2011) - Formative Assessment: A Meta‐Analysis and a Call for Research
+57
+   Curriculum and Assessment Review: Final Report (Analytical annex)
+58
+   Curriculum and Assessment Review: Set-up
+                                                   32
+Our recommendations seek to ensure that all young people feel included in and engaged
+by the national curriculum.
+
+The national curriculum already offers teachers scope to create inclusive learning
+experiences by weaving together topics and themes and drawing on case studies and
+exemplars. Often what is needed is greater exemplification and access to high-quality
+resources that support this work - including local exemplification that brings the
+curriculum to life. However, we have heard compelling arguments, some directly from
+young people in our roundtables, that the curriculum needs to reflect society, support
+equality of opportunity, and challenge discrimination.
+
+Young people have told us that not seeing themselves in the curriculum, or encountering
+negative portrayals, can be disempowering and demotivating, a point supported by wider
+evidence. 59 To foster engagement and support positive outcomes, it’s important that the
+curriculum covers a wide range of experiences and representation, as well as promoting
+our shared values, to build empathy and understanding of others. 60
+
+Representation must go hand in hand with broadening horizons; it should not mean
+limiting children and young people to narrow frames of reference based on their
+background. Inclusion is also fostered through shared experiences, creating connections
+and opportunities to explore a wide range of viewpoints. As such, mutual access to core
+knowledge, and curriculum coherence, efficacy and breadth for all children should remain
+central as we work to ensure the curriculum is more broadly representative. With this in
+mind, we make an overarching recommendation that the curriculum reforms should be
+guided by the principle that they reflect the diversity of our society and the contributions
+that have shaped it (see a curriculum for all).
+
+
+
+
+59
+   The Centre for Education and Youth [formerly LKMco] (2018) - ‘Boys on Track’: Improving support for
+white FSM-eligible and black Caribbean boys in London - CfEY
+60
+   Elliott, V., Nelson-Addy, L., Chantiluke, R. & Courtney, M. (2021) - Lit in Colour: Diversity in literature in
+English Schools; Sleeter, E. & Zavala, M. (2020) - What the Research Says About Ethnic Studies
+                                                        33
+Preparing learners for a changing world
+Our curriculum must equip young people for a world that is changing quickly. Rapid
+technological advancements, including the rise of Artificial Intelligence (AI), are likely
+to significantly change the way we work. The climate crisis brings wide-ranging, urgent
+challenges to address - but also opportunities to seize, as we seek to restore our
+environment. Global geo-politics and means of communication are also shifting. New
+media channels are enabling greater connectivity than ever before, whilst amplifying the
+risks posed by online harms or misinformation.
+
+Subject-specific knowledge remains the best investment in preparing young people for
+these challenges and opportunities: Science and Maths will remain crucial, as will an
+understanding of communication and culture, through the humanities, languages, and the
+arts. But the curriculum also needs to adapt to ensure that young people have the
+requisite knowledge and skills to shape our changing social and physical environment.
+
+Through responses to our Call for Evidence, our review of existing research and our
+public engagement and polling, the Review has heard repeated concerns that certain
+areas of applied knowledge and skills require more attention within the curriculum.
+Many areas have been raised, including those that fall beyond our Terms of Reference
+(such as careers education). Five areas have received the most attention from young
+people, parents and carers, and other stakeholders. These are the applied knowledge
+areas (frequently referred to as ‘life skills’) of financial literacy, digital literacy and
+media literacy; education on climate change and sustainability; and the skill of oracy.
+Young people also raised political knowledge frequently; this is addressed in our
+recommendations in Citizenship.
+
+We have reviewed where these applied knowledge areas already exist in the national
+curriculum and indicated where that provision should be updated or strengthened, setting
+out where gaps need addressing. We have also looked at non-qualification activity as
+part of 16-19 study programmes. While individual recommendations for the five areas
+are set out in greater detail in the subject-specific sections, our high-level findings are set
+out below.
+
+
+Financial education
+Financial education includes understanding core financial concepts such as budgeting,
+debt, interest, mortgages and pensions, alongside an awareness of how mathematical
+concepts can be applied to real-world scenarios. Greater financial literacy, which is a
+consequence of a suitable financial education, can bring benefits to both individuals and
+
+
+
+
+                                              34
+to the economy, 61 while lower levels of financial literacy can leave individuals less able to
+manage their finances effectively on a day-to-day basis or plan for the future. 62
+
+Financial education should not be delayed until later life. Research shows that children’s
+habits and attitudes towards money develop at an early age, including their disposition to
+spend or save, and this underpins their financial capability in adulthood. 63 At this critical
+time in their development, children are also increasingly making digital financial
+transactions themselves, with the majority of 7 to 17-year-olds (71%) making online
+purchases; of those who have bought online, two-thirds (67%) have done so without
+adult supervision. 64 Young people may also have to make significant financial decisions
+early on, such as deciding whether or not to apply for tuition fee loans for higher
+education. In addition, the likelihood that children and young people receive meaningful
+financial education at home varies according to their background. 65 Given these
+disparities, it is therefore vital that the curriculum provides young people with appropriate
+financial education from an early age.
+
+In 2014, financial education was made compulsory in the Citizenship curriculum for
+11 to 16-year-olds. Young people also receive some limited financial education through
+the Maths curriculum. In primary, the Maths curriculum promotes the use of financial
+contexts, while in secondary it requires some exemplification of using mathematical
+knowledge to interpret and solve problems. At 16-19, some providers typically offer
+learners support with career planning and financial education as part of non-qualification
+activity, alongside their substantive qualifications.
+
+Despite this, evidence suggests that, in practice, the financial education content which
+already exists in the national curriculum is not always taught, with only a third (33%) of
+children able to recall learning about money in school and finding it useful. 66 As a result,
+many young people are leaving education with low levels of financial capability. 67 The
+Review has consistently heard that children and young people would like more financial
+education at school, and this is supported by polling of young people and parents and
+
+
+61
+   Research by the Confederation of British Industry (CBI) suggested that greater financial literacy could
+add an additional £7 billion to the UK economy each year by boosting entrepreneurship and business
+formation, creating up to 123,000 jobs annually: CBI Economics (2022) - Paving the way to financial
+wellbeing
+62
+   Money Advice Service (now part of Money & Pensions Service) (2018) - Financial Capability Survey,
+2018
+63
+   Money & Pensions Service (2023) - Developing children and young people’s financial capability
+64
+   Money & Pensions Service (2024) - Literature Review: The impact of digital money on children and
+young people’s financial education | Money and Pensions Service
+65
+   Money & Pensions Service (2023) - UK Children and Young People’s Financial Wellbeing Survey:
+Financial Foundations
+66
+   Money & Pensions Service (2023) - UK Children and Young People’s Financial Wellbeing Survey:
+Financial Foundations; Over half (54%) of Year 7 to 11 pupils stated that they had been taught topics
+related to money since the start of secondary school: Parent, pupil and learner voice: omnibus surveys for
+2024 to 2025 - GOV.UK (December 2024)
+67
+   Money & Pensions Service - Hundreds of thousands of young people leaving school every year without
+money skills
+                                                    35
+carers. Nearly half (48%) of parent respondents to the National Parent Survey said that
+too little time is spent on financial management skills, 68 whilst finance and budgeting was
+the most commonly selected area cited for greater focus in the Review’s polling. 69
+
+Whilst the Review recognises the importance of building a strong foundation in numeracy
+for developing financial literacy, we have heard from stakeholders and learners that
+financial education’s main ‘home’ should not be in Maths. 70 Because financial education
+incorporates more applied concepts (such as how to manage money well, how to budget
+and how to use financial products), the Review recommends greater application of such
+concepts in the Citizenship Programme of Study. However, there are interdependencies
+between Maths and Citizenship. We therefore recommend that mathematical concepts
+relevant to financial education should be introduced in Maths before students are
+exposed to them in other subjects. For example, before the topic of compound interest
+arises in financial education, students should have first learnt about percentages in
+Maths. This would provide the foundational knowledge required before studying loans in
+Citizenship. The Citizenship and Maths Programmes of Study should reflect this through
+coherent sequencing.
+
+To ensure that all children have access to financial education and other critical elements
+of the Citizenship curriculum within primary education onwards, we recommend making
+Citizenship (including the financial education elements) part of the national curriculum at
+Key Stages 1 and 2 (see Citizenship). We also note the value of further exemplifying the
+effective teaching of financial literacy, through resources such as those created by Oak
+National Academy. 71
+
+At 16-19, we heard positive examples of developing financial literacy as part of the non-
+qualification activity element of learners’ study programmes, including initiatives delivered
+in collaboration with employers. Good practice like this should be encouraged, and our
+assessment of the evidence and recommendations for non-qualification activity at 16-19
+are set out in more detail (see 16-19 non-qualification activity).
+
+
+Digital literacy
+Digital literacy encompasses the knowledge, behaviours and confidence required to use
+technologies and computer systems creatively, safely and effectively. It also involves the
+ability to make well-informed critical judgements about the implications, risks and impact
+
+
+
+
+68
+   Parentkind (2024) - The National Parent Survey 2024
+69
+   Curriculum and Assessment Review: Interim Report (Polling of key stage 4 and 16-19 learners and
+parents)
+70
+   Two thirds (65-67%) of 11 to 18-year-olds indicated that they would prefer financial literacy to be taught
+outside of Maths. Source: Maths Horizons (2025) - Financial literacy report
+71
+   Oak National Academy (2025) - Free Key Stage 3 Financial education teaching resources
+                                                     36
+of how digital technology is used. 72 Being digitally literate empowers children and young
+people to adapt and thrive in a technology-driven world, use technology safely, and fully
+engage with learning across the whole curriculum.
+
+Currently, digital literacy is predominantly located within the Computing curriculum which
+comprises Computer Science (50%), Information and Communication Technology
+(ICT) (25%) and digital literacy (25%). As set out elsewhere, there is scope to refine the
+Computing curriculum to better reflect the knowledge and skills needed for everyday
+life, including commonly used technologies (see Computing). Elements of digital literacy
+also appear in other subjects. For example, Citizenship addresses misinformation and
+disinformation, while Relationships and Sex Education (RSHE) covers online safety,
+relationships and digital harms. Geography and Design and Technology incorporate
+digital tools such as Geographical Information Systems and 3-D modelling. At 16-19,
+learners may access enrichment activities that build digital confidence, although
+availability and support vary.
+
+The Review’s Call for Evidence and wider engagement highlights widespread concern
+that young people are not developing adequate digital literacy skills, which are essential
+both for everyday life and future employment. There are also significant concerns about
+the misuse of online technologies and its impact on young people’s wellbeing. 73
+
+In our polling, 41% of students said they would like greater emphasis on digital skills or
+computing. 74 Stakeholders expressed concern about the lack of specificity around digital
+literacy within the curriculum, particularly in the Key Stage 4 Computing Programme of
+Study. We heard that this lack of clarity is leading to inconsistent practice.
+
+A lack of digital literacy has a negative impact on the ability to safely use, and critically
+engage with, digital technology for personal and work-related purposes. Those who
+are digitally disengaged can struggle to navigate a digital society and access work
+opportunities. Evidence points to a growing but unmet demand for digital skills within
+the job market. For example, of vacancies reported to be a result of skills shortages,
+29% relate to a lack of digital skills, including 17% that relate to a lack of advanced digital
+skills. 75 The assumption that young people will acquire digital literacy automatically is
+
+
+
+72
+   We use ‘digital literacy’ over ‘digital skills’ as literacy includes knowledge as well as skills. With rapid
+technological change, skills alone can date quickly. The knowledge that underpins these skills, such as
+how systems work, is therefore a vital component.
+73
+   Education Select Committee (2024) - Screen time: impacts on education and wellbeing; Young Minds
+(2023) - Putting a stop to the endless scroll
+74
+   Curriculum and Assessment Review: Interim Report (Polling of key stage 4 and 16-19 learners and
+parents); DfE (2024) - Skills England report: driving growth and widening opportunities also reported that
+‘digital and computing occupations and were much more likely to be due to skills shortages (81%) than they
+were across all occupations (63%)’.
+75
+   EPI (2022) - Digital Skills Divided: Technical provision for 16 to 19-year-olds - Advanced digital skills
+refer to capabilities such as specialist hardware/software system knowledge, application programming,
+graphic design, data analysis and web development.
+                                                     37
+incorrect. 76 To prepare children and young people for life and work, the curriculum must
+offer more robust digital education.
+
+Recent advancements in AI and generative AI have made digital literacy even more
+critical. While the long-term impact of AI remains uncertain, young people should
+understand how it works, its capabilities and its limitations. They should learn how to
+use AI effectively, without becoming dependent on it, and be engaged in the developing
+knowledge about both AI’s strengths and limitations. 77 Currently the national curriculum
+contains limited references to AI, and we recommend this be addressed within the
+Computing curriculum (see Computing). We also recommend more frequent updates
+to the curriculum in subjects involving rapidly evolving digital technologies (see future
+curriculum reviews).
+
+The Review identifies Computing as the primary subject to deliver digital literacy content
+and recommends that it provides greater clarity on what should be taught at each key
+stage. This will ensure students build essential digital competencies for life and work.
+This recommendation applies to all key stages but is particularly important at Key Stage
+4, where the Computing Programme of Study presently consists of just three bullet
+points. We also recommend broadening the GCSE to incorporate the full breadth of the
+Computing curriculum. While other subjects should be enriched through the thoughtful
+use of digital technologies, such as using 3-D modelling in Design and Technology (D&T)
+and use of geographical information systems in Geography, the foundations must be
+developed through Computing. 78
+
+Responsible technology use and awareness of online harms and safety should be
+addressed in RSHE, where young people explore the social, emotional and ethical
+dimensions of digital life. 79 We also recommend that these topics be reinforced in
+Computing, given its central role in digital literacy. Critical evaluation of online content,
+essential for navigating misinformation and disinformation, should be covered in
+Citizenship (see also media literacy). To support teachers, optional resources are
+available from Oak National Academy and other providers. However, safeguarding
+young people in a digital world demands clear, consistent, and compulsory coverage
+across the curriculum.
+
+
+
+76
+   Allmann, K. (2022) - UK Digital Poverty Evidence Review – Digital Poverty Alliance
+77
+   Christodoulou, D. (2025) - ‘Are we living in a stupidogenic society?’
+Yan, L., Greiff, S., Teuber, Z. & Gašavić, D. (2024) - Promises and challenges of generative artificial
+intelligence for human learning
+UNESCO (2024) - Generative Artificial Intelligence in education: Think piece by Stefania Giannini
+Ahmad, S., Heesup, H., Alam, M., Rehmat M., Irshad, M., Arraño-Muñoz, M. & Ariza-Montes, A. (2023) -
+Impact of artificial intelligence on human loss in decision making, laziness and safety in education
+78
+   As with other recommendations for Computing, the Review notes that wider challenges, for example, the
+sufficiency of school infrastructure and access to technologies, will need to be considered in implementing
+our recommendations.
+79
+   Relationships Education, Relationships and Sex Education and Health Education guidance
+                                                    38
+Media literacy
+The Review considers media literacy to involve understanding and engaging critically
+with the messages conveyed through different media channels, including AI.
+This includes understanding how to identify and protect against misinformation and
+disinformation by questioning and applying critical enquiry to information and information
+sources. Having secure knowledge is essential to discerning truth from falsehoods
+and is one of the many reasons why a knowledge-rich curriculum is more, not less
+important in the modern world. In addition, it is important that learners utilise the
+processes of investigating sources, weighing evidence and applying an informed critical
+lens. This is essential in a world where misinformation is prevalent, and facts are
+increasingly disputed.
+
+Misinformation and disinformation can take many forms, including scientific (as in the
+case of anti-vaccine campaigns or climate change denial), political (as in the case of
+deepfake content of political figures or wider misrepresentation of current or historical
+events) or more general (such as the prevalence of unverified claims online). Research
+has shown this is a growing concern for young people, as well as for teachers and
+parents and carers. Over half of young people reported that they have encountered
+someone in their class (51%) or on social media (52%) who believes in a conspiracy
+theory and almost half of teachers (49%) reported they are at least moderately worried
+about a pupil expressing a belief in a conspiracy to them in the classroom. 80 Ofcom has
+observed reduced confidence among young people in identifying fake online content, 81
+and 42% of parents of Year 6 pupils are not confident that their child is being taught in
+school how to fact-check media. 82 As such, building media literacy is crucial to equip
+children and young people with the necessary tools to critically appraise and engage
+with media in all its forms. We recognise the important links to some elements of digital
+literacy, particularly when dealing with misinformation and disinformation online.
+
+Some subjects, such as History and Science, already support the development of the
+critical analysis which underpins media literacy. In History, students learn (through the
+process of historical analysis) to assess separate information sources while accounting
+for biases, reliability, perspective and inaccuracies. In Science, students are similarly
+taught to critically and empirically evaluate scientific claims. These processes are
+essential for encouraging the investigative process which underpins media literacy and
+teachers should be encouraged to make these links.
+
+
+
+80
+   Public First (2025) - Commission into Countering Online Conspiracies in Schools
+81
+   Ofcom (2025) - Children and parents: media use and attitudes report 2025. Misinformation and
+disinformation have resulted in less than half of UK adults (45%) feeling confident that they can judge
+whether sources of information are truthful (Ofcom (2024) - Understanding misinformation: an exploration
+of UK adults’ behaviour and attitudes).
+82
+   DfE (2023) - Parent, pupil and learner panel omnibus surveys for 2022 to 2023 - Parent, pupil and
+learner panel: 22/23 March/April wave
+                                                   39
+The national curriculum also has some direct media literacy coverage in Citizenship
+(Key Stage 3 and Key Stage 4), RSHE, Computing and English, and in the optional
+GCSE Media Studies. Together, these subjects aim to equip children and young people
+with the knowledge and skills required to become discerning consumers of media 83
+and to use information and communication technology creatively, purposefully and
+critically. Yet this coverage could be strengthened.
+
+To empower young people to engage critically with the messages they encounter through
+different media channels, the Review recommends that the Government strengthens
+the role of media literacy in English and Citizenship. We recommend that the nature and
+expression of emotive language be explored so that students can understand the various
+ways in which language can be used to persuade, and that GCSE English Language
+includes analysis of multi-modal and ephemeral text types. Media literacy should be
+better specified in both the primary and secondary Citizenship curriculum (and
+Citizenship should be added to the national curriculum in Key Stage 1 and 2). This
+coordinated approach will ensure all young people are equipped with the knowledge
+and skills they need for discerning and critical engagement with all forms of media.
+
+
+Climate education and sustainability
+The climate crisis is already impacting our physical landscape and many connected
+aspects of our lives. Given the significance of climate change for our society and the
+planet, it is crucial that young people benefit from an understanding of the climate crisis’s
+causes, consequences and possible solutions and that they are empowered with the
+necessary knowledge and skills to thrive in tomorrow’s industries and tackle the serious
+challenges facing our planet.
+
+There is currently minimal explicit inclusion of climate education in the national
+curriculum. For example, there are only limited references to climate science and
+scientific work to combat climate change in the Science curriculum, while climate change
+is not explicitly included in the purpose of study for Geography. There is also no statutory
+requirement to teach climate education in Key Stage 1 or 2 (beyond a non-statutory
+reference in Citizenship). Whilst there is some climate education at later key stages
+in the Programmes of Study for Geography and Science (Key Stage 3 and Key Stage 4),
+the depth of content is either minimal or out of date and therefore in need of refreshing.
+Similarly, D&T has no focus on sustainability, despite the importance of material choice
+and renewable supply chains in this subject. Teachers have said that the lack of visibility
+and emphasis on climate education within the national curriculum is a barrier to creating
+
+
+
+
+83
+   Kahne, J. & Bowyer, B. (2016) - Educating for Democracy in a Partisan Age: Confronting the Challenges
+of Motivated Reasoning and Misinformation: ‘media literacy learning experiences that aim to promote
+accurate judgment of truth claims appear to be helpful’.
+                                                  40
+an effective curriculum on climate education. 84 16-19 providers have also shared
+evidence of the need for stronger provision.
+
+Climate education is critically important to the economy and for providing learners with
+the knowledge they need for future work. The solutions to the climate crisis require the
+expansion of green technology, and this in turn is creating new industries and jobs, and
+affecting nearly all sectors of the economy. If young people are to make the most of
+these opportunities, it is crucial that they acquire the knowledge and skills necessary to
+do so. 85
+
+Young people have been clear about their desire for a greater focus on this area in their
+education. As well as being a common theme in our engagement with young people,
+polling emphasises their level of concern and significant appetite for further information
+on climate change and climate science, including their desire to support solutions. 86
+
+We therefore make recommendations to bolster the presence of climate education and
+sustainability in the Science and Geography curricula, and to emphasise sustainability in
+the D&T curriculum. Recommendations for earlier sequencing and refreshed content are
+set out in the relevant chapters of this report focusing on Geography, D&T and Science
+(see curriculum recommendations by subject). It is important to note that curriculum
+content is only one part of the issue: pedagogy has an important role in applying an
+engaging climate lens to existing curriculum content. The Review has seen excellent
+examples of individual schools and teachers showing leadership in this area, and this is
+to be encouraged. For 16-19 learners, the Review heard that opportunities in study
+programmes should build on updated content in the pre-16 national curriculum subjects
+and equip learners to rise to the challenges of a sustainable future.
+
+
+
+
+84
+   Elizabeth A. C. Rushton & Nicola Walshe (2025) - Curriculum making and climate change and
+sustainability education: a case study of school teachers’ practices from England
+85
+   The Confederation of British Industry (CBI) has expressed concern about a lack of awareness about the
+green economy and its potential for growth, and that it is a ‘huge task’ to educate the public about the path
+to net zero. Skills England has emphasised that the transition to net zero is likely to affect one in five jobs,
+yet despite employment in green industries growing rapidly, awareness of green jobs among young people
+remains low, with less than half (47%) of secondary students and learners saying they have heard of green
+job opportunities: DfE (2024) - Skills England: driving growth and widening opportunities. DfE (2024) -
+Parent, pupil and learner voice: May 2024
+86
+   A recent poll conducted by the British Science Association found that 85% of young people aged 14 to
+18 years think that climate change will affect their future (British Science Association (2020) - Future
+Forum: Ageing society, AI & data, clean growth and future of mobility). A survey by the Lancet (16 to 25-
+year-olds) similarly found four in five young people (84%) feel moderately to extremely worried about
+climate change, and over half (56%) feel powerless to tackle it: (Hickman, C., Marks, E., Pihkala, P.,
+Clayton, S., Lewandowski, E., Mayall, E. et al. (2021) - Climate anxiety in children and young people and
+their beliefs about government responses to climate change: a global survey). A survey by the Woodland
+Trust & YouGov (of 16 to 24-year-olds) found that over two-thirds (70%) of young people are worried about
+climate change and nearly half (46%) feel they have no influence over it (YouGov / Woodland Trust (2023)
+- Trust Results 230210); Youth Shadow Panel (2025) - Interim Report
+                                                      41
+Oracy
+The Review considers oracy to incorporate speaking, listening, and communication,
+including verbal as well as other forms of non-written communication, such as sign
+language, non-verbal and Alternative and Augmentative Communication (AAC).
+The evidence for the benefits of oracy for young people’s learning and life chances
+is well established. According to the Education Endowment Foundation (EEF), oracy
+interventions

@@ -1,0 +1,2095 @@
+Untitled-1 1   16/07/2025 11:39
+HM Revenue and Customs
+Annual report and accounts 2024 to 2025
+For the period 1 April 2024 to 31 March 2025
+
+Presented to the House of Commons pursuant to Section 6(4) of the Government Resources
+and Accounts Act 2000 and Section 2 of the Exchequer and Audit Departments Act 1921
+
+
+Ordered by the House of Commons to be printed on 17 July 2025
+
+
+
+
+HC 1039
+This is part of a series of departmental publications which, along with the Main Supply
+Estimates 2025 to 2026 and the document Public Expenditure: Statistical Analyses 2025,
+present the government’s outturn for 2024 to 2025 and planned expenditure for 2025 to 2026.
+
+
+
+
+© Crown copyright 2025
+This publication is licensed under the terms of the Open Government Licence v3.0 except
+where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-
+government-licence/version/3.
+Where we have identified any third party copyright information you will need to obtain
+permission from the copyright holders concerned.
+This publication is available at www.gov.uk/official-documents
+Any enquiries regarding this publication should be sent to us at HMRC Finance, 4th Floor,
+Teville Gate House, 25 Railway Approach, Worthing, BN11 1UR
+hmrcannualreport@hmrc.gov.uk
+HM Revenue and Customs Head Office: 100 Parliament Street, London SW1A 2BQ.
+ISBN 978-1-5286-5651-1
+E03341289    07/25
+Printed on paper containing 40% recycled fibre content minimum
+Printed in the UK by HH Associates Ltd. on behalf of the Controller of His Majesty’s Stationery
+Office
+                                                  CORRECTION SLIP
+Title: HM Revenue and Customs Annual Report and Accounts
+Session: 2024 to 2025
+HC 1039
+ISBN: 978-1-5286-5651-1
+Ordered by the House of Commons to be printed 17 July 2025
+Correction to page 131 – Figure 25:
+
+
+                                   Currently Reads
+                                     (Corrected
+                                       Online)         Should Read
+ Risk and Planning                             10%             99%
+ Customer Contact                              10%             67%
+ Case Progression                              10%             75%
+ Risk Resolution                               10%             92%
+ Penalty Action                                10%             92%
+ Cash Collection                               10%             85%
+ Revenue Loss Prevented                        10%             82%
+ Future Revenue Benefit                        10%             63%
+ No Customer Financial Impact                  10%             97%
+ Overall Compliance Rate %                     10%             84%
+
+The corrections below solely relate to the wording of The Trust Statement – Report of the Comptroller and Auditor
+General to the House of Commons; and to the wording of The Resource Accounts – Certificate and Report of the
+Comptroller and Auditor General to the House of Commons.
+Correction to page 173:
+Text currently reads (corrected online):
+Under International Standard on Auditing (UK and Ireland)
+Text should read:
+Under International Standard on Auditing (ISA UK)
+Correction to page 176:
+Text currently reads (corrected online):
+It was valued at £5.8 billions at 31 March 2025
+Text should read:
+It was valued at £5.8 billion at 31 March 2025
+Correction to page 179:
+Text currently reads (corrected online):
+Tax debt was £43 billion at 31 March 2025 (£42.8 billion at 31 March 2024), £0.2 billion (0.5%) higher than the
+debt reported at 31 March 2024.
+Text should read:
+Tax debt was £42.8 billion at 31 March 2025 (£43.0 billion at 31 March 2024), £0.2 billion (0.5%) lower than the
+debt reported at 31 March 2024.
+Correction to page 182:
+Text currently reads (corrected online):
+● the information given in in the ‘Performance Overview’, ‘Performance Analysis’ and ‘Our Accountability’ parts of
+the Annual Report
+Text should read:
+● the information given in the ‘Our Performance’ and ‘Our Accountability’ parts of the Annual Report
+Correction to page 183:
+Text currently reads (corrected online):
+I have not identified material misstatements in the ‘Performance Overview’, ‘Performance Analysis’ and ‘Our
+accountability’ parts of the Annual Report.
+Text should read:
+I have not identified material misstatements in the ‘Our Performance’ and ‘Our accountability’ parts of the Annual
+Report.
+Correction to page 183:
+Text currently reads (corrected online):
+As explained more fully in the Principal Accounting Officer’s responsibilities, the Principal Accounting Officer is
+responsible for:
+Text should read:
+As explained more fully in the Statement of Accounting Officer’s Responsibilities, the Accounting Officer is
+responsible for:
+Correction to page 187:
+Text currently reads (corrected online):
+● give a true and fair view of the state of the Department and the Departmental Group’s affairs as at 31 March
+2025 and their net operating expenditure for the year ended; and
+Text should read:
+● give a true and fair view of the state of the Department and the Departmental Group’s affairs as at 31 March
+2025 and their net expenditure for the year ended; and
+Correction to page 198:
+Text currently reads (corrected online):
+● Child Benefit – paragraphs 2.29 to 2.40
+Text should read:
+● Child Benefit – paragraphs 2.29 to 2.43
+
+
+Date of correction: 18 July 2025
+Contents
+
+5    Our performance                          72    Our accountability
+5    Foreword from the Exchequer              73    Governance statement
+     Secretary to the Treasury and Chair of   97    Statement of Accounting Officer’s
+     the HMRC Board
+                                                    Responsibilities
+7    Foreword from HMRC’s Chief
+     Executive and First Permanent            99    Principal Accounting Officer's report
+     Secretary                                112   HMRC Charter
+10   How we are organised                     120   Tax Assurance Commissioner's report
+12   Performance highlights: 2024 to 2025     133   Remuneration and staff report
+14   Chief Executive's Performance Report     154   Parliamentary Accountability
+14   Our new strategic objectives
+15   Closing the tax gap                      169   Our accounts
+24   Improving day-to-day performance and     170   The Trust Statement - Report
+     the experience of our customers                of the Comptroller and Auditor General
+37   Reforming and modernising Tax and              to the House of Commons
+     Customs administration                   187   The Resource Accounts - Certificate
+44   Building a high-performing                     and Report of the Comptroller and
+     organisation, with a skilled and               Auditor General to the House of
+     engaged workforce                              Commons
+50   Supporting wider government              199   Trust Statement
+     economic aims through HMRC’s work        227   Resource Accounts
+                                              278   Annex 1: Arm's length bodies
+57   Financial review                         279   Annex 2: Statistical tables
+67   Sustainability review                    283   Annex 3: Sustainability data tables
+                                                                                 Our performance
+
+
+
+
+   Foreword from the
+   Exchequer Secretary to
+   the Treasury and Chair
+   of the HMRC Board
+
+In 2024 to 2025 I was honoured to be appointed as Exchequer Secretary to the Treasury and
+Chair of HMRC's Board. In those roles I have seen the dedication and expertise that drives
+HMRC, and this Annual Report and Accounts demonstrates the department's critical
+contribution to funding our vital public services and facilitating trade and growth.
+I have set HMRC three priorities: closing the tax gap; improving day-to-day performance and
+the customer experience; and driving reform and modernisation of the UK’s tax and customs
+system. These are now enshrined in the department’s strategic objectives and business plan,
+demonstrating HMRC’s commitment to driving forward the change necessary to improve value
+for money, collect revenue more efficiently, and support economic growth.
+I am committed to challenging HMRC to go further and faster in meeting these priorities, and to
+championing its work to deliver the tax and customs system the country deserves. The tax gap
+- the difference between tax collected and theoretical tax liabilities - stood at 5.3%, or £46.8
+billion in 2023 to 2024 – and this year the government has announced the biggest ever
+package certified by the Office for Budget Responsibility to narrow this gap, including with the
+help of 5,500 new compliance staff and 2,400 colleagues in debt management over the next
+five years.
+This year we have also set out our plans to crack down on the worst behaviours, such as
+phoenixism, where businesses shut down to avoid paying debts, then start new ones to carry
+on trading, especially when done repeatedly to commit fraud or dodge liabilities. We have set
+out how we will use our resources more effectively, such as through the use of Artificial
+Intelligence (AI) to improve compliance targeting and help staff productivity. Collectively,
+measures to close the tax gap from Autumn Budget 2024 and Spring Statement 2025 will
+enable the organisation to bring in an additional £7.5 billion per year by 2029 to 2030.
+I am determined that HMRC meets the needs of customers by making it as easy as possible
+for businesses and individual taxpayers to pay the right tax. But I know that improving customer
+service cannot be achieved simply by recruiting ever more people to answer the phones.
+Transforming our digital services and enhancing the HMRC app will help us to reduce demand
+through phone and post and ultimately deliver a better experience for customers.
+That is why, underpinning HMRC’s activities is a commitment to reform and modernisation.
+HMRC’s long-term strategic and transformation plans, supported by investment in our
+technology, our people and their skills, will make it as easy as possible for individual taxpayers
+and businesses to pay the right tax from the outset, fixing problems at source and enabling us
+to make sure more of the money owed is paid.
+
+
+
+
+                                                                                                     5
+    Our performance
+
+
+
+
+At the end of 2024 to 2025, we marked HMRC’s 20th anniversary - a milestone which also
+coincided with important changes in its leadership. In March, we said farewell to Chief
+Executive and First Permanent Secretary, Sir Jim Harra, whose leadership was instrumental
+in steering the department through some very challenging times. In April we welcomed his
+successor, John-Paul Marks, who brings outstanding experience of leading major change
+projects and operational delivery across a twenty-year Civil Service career.
+This transition has come at a crucial moment, as HMRC steps up to fulfil its critical role in
+enabling the Prime Minister’s Plan for Change. The tax revenue that HMRC generates
+underpins the investment and reform necessary to deliver growth, ultimately putting more
+money in people’s pockets, getting the NHS back on its feet, securing our borders, and
+rebuilding Britain as part of a decade of national renewal.
+Whilst many challenges lie ahead, I am confident that with its clear vision, strong leadership,
+dedicated workforce and robust transformation plans, HMRC will continue to adapt, improve
+and deliver on its vital purpose. I invite you to read about HMRC’s work over the past year and
+the progress made towards building a trusted, modern tax administration system that is fit for
+the future.
+
+
+
+
+James Murray MP
+Exchequer Secretary to the Treasury
+Chair of HMRC Board
+
+
+
+
+6   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                Our performance
+
+
+
+
+   Foreword from HMRC’s
+   Chief Executive and First
+   Permanent Secretary
+
+It is my privilege to present HMRC’s Annual Report and Accounts for 2024 to 2025. It’s been
+a year of progress and we’re building on strong foundations to improve and accelerate
+modernisation and reform of the UK tax system.
+HMRC’s core purpose is to bring in the revenue that funds the UK’s public services and ensure
+the customs system supports the smooth flow of trade at the border. Alongside our work to
+reduce the cost of administration for businesses and improve compliance, this helps create the
+conditions to support economic growth. I’m proud of what the department has achieved over
+the last year and I recognise the need to go further in modernising and reforming HMRC and
+the tax system in the future.
+In terms of performance and impact, HMRC collected record revenues in 2024 to 2025 –
+£875.9 billion (an increase of 3.9% on the previous year) and protected £48.0 billion from fraud
+and other forms of non-compliance – while providing crucial financial support to people and
+businesses across the country. This was an increase from £41.8 billion in the previous financial
+year and exceeded the annual target of £45.4 billion. Next year we will go further, with our yield
+target increasing to £50.4 billion for 2025 to 2026, and we are determined to build on this
+through the Spending Review period.
+Investment announced at the Budget in October 2024 and the Spring Statement in March
+2025, enables us to recruit 5,500 additional compliance officers and further develop our
+capabilities, to bring in an additional £7.5 billion of tax revenue each year by 2029 to 2030.
+The tax gap stands at 5.3% based on the latest available data (2023 to 2024) and we are
+determined to close it further. This new investment will also enable us to mitigate the risks as
+reported in this report, helping HMRC to improve control, resilience and the level of assurance
+in the years ahead.
+We are focused on improving our efficiency and effectiveness. For example, HMRC resolved
+more than £96.7 billion of debt in 2024 to 2025, compared to £48.4 billion in 2019 to 2020, and
+tax debt as a proportion of total tax receipts fell from 5.2% in 2023 to 2024, to 5.0% in 2024 to
+2025. It’s estimated that the government’s investment of almost £630 million in HMRC’s ability
+to recover debt, will allow over £11 billion more to be collected by the end of 2029 to 2030. We
+are determined to see debt fall further as a proportion of total tax receipts in the years ahead.
+
+We are also determined to fulfil our digital-first potential. 2024 to 2025 saw HMRC continue
+improving and expanding 24/7 online services, which rate consistently above 80% for customer
+satisfaction. The HMRC app now has over 5.9 million users, while more than 1.2 million
+families have claimed Child Benefit through it or via GOV.UK. In 2024 to 2025, 83% of claims
+were made digitally, demonstrating the progress we can achieve.
+
+
+
+                                                                                                    7
+    Our performance
+
+
+
+
+Supporting more customers to self-serve online or in the HMRC app frees up our advisers to
+help customers who need extra support or have more complex queries, enabling us to deliver
+a better experience for all. This helped us make progress on improving our day-to-day support
+for customers during 2024 to 2025, particularly in quarter 3 when we met our service standard
+on phones, achieving 85% of telephony adviser attempts handled, and were just shy of
+meeting our correspondence target. We are committed to sustaining this improved trajectory.
+More customers typically need our help in quarter 4 due to the annual tax cycle, and while this
+was anticipated and planned for, demand and call-handling times on specific lines were higher
+than planned and this impacted on our performance in January and February, with the
+percentage of telephony adviser attempts handled falling to 73%. By the end of March 2025,
+however, this had gone back up to 80%, closer to the service standard. We are focused on
+improving this, so our customers see more consistent performance in the future.
+I’m clear about where we need to improve, and this report points to several further priority
+areas. For example, we have implemented policy and operational changes in R&D reliefs,
+including additional information requirements and increasing R&D compliance capacity and
+activity. As a result, the overall estimate of the level of error and fraud in R&D tax relief
+schemes in 2022 to 2023 has reduced to 9.9% (£759 million). And while we achieved efficiency
+savings of £724 million over the last Spending Review period, we know we need to continue
+reducing cost and improving productivity and efficiency, if we’re to meet our target of £886
+million of cumulative annual efficiency savings from 2026 to 2027 to 2028 to 2029.
+We are committed to reform and modernisation of the tax and customs system to improve how
+we support our customers, make HMRC more productive and efficient and strengthen the
+security, and resilience of our systems. Our transformation plans will deliver digital services
+that improve the experience for individuals and businesses in the UK. Taken together, as set
+out in our Spending Review 2025 settlement, we expect to increase the proportion of customer
+interactions that are automated or digital self-serve from around 76% in 2024 to 2025 to over
+90% by 2029 to 2030.
+Technology is essential to our transformation, and we’ve made progress with testing Making
+Tax Digital (MTD) for income tax and consulting on plans to introduce e-invoicing, which will
+help simplify processes, reduce errors and enable businesses to get paid faster. We’re driving
+forward pilots to test how we can use technology to deliver a simpler tax and customs system
+that is easier to navigate. This includes exploring the use of generative Artificial Intelligence
+(AI) to summarise customer calls and working with wider government to continue testing the
+use of AI chatbots to direct customers to suitable guidance on GOV.UK. To drive service
+improvements, we’re harnessing advanced technology, analytics, and customer insight so we
+can enhance the way we predict, assess, and target support for compliance and debt risks.
+Our transformation is also about building a high-performing organisation with a skilled and
+engaged workforce and we’re doing this through the development of capability academies.
+Our Digital Academy (launched in 2023) ensures that our people have the skills they need
+to work in this more digital, data-driven world; and in May 2025 we introduced a Leadership
+and Management Capability Academy and a Tax, Customs and Compliance Academy,
+which will ensure that we continue to develop and deepen our core tax, customs and
+compliance professionalism. We’ve also already exceeded our Places for Growth
+commitments, with 57% of our senior civil servant roles already outside of London and we
+are aiming to exceed 60% by 2030.
+
+
+
+
+8   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                               Our performance
+
+
+
+
+So, we’re building from good foundations, but we have more to do to engage, to listen, and to
+build trust with customers and stakeholders, guided by our Charter standards. We remain
+absolutely committed to our Charter and to delivering better outcomes for those who try to get
+their tax right, while dealing firmly with those who don’t follow the rules and try to cheat the
+system. To help us maintain our relentless focus on improving the customer experience at
+every touchpoint, in April 2025 we announced the appointment of HMRC’s first Chief Customer
+Officer and the creation of a dedicated Customer Experience Directorate.
+Today the results of our annual customer surveys will be published along with this report
+(www.gov.uk/government/collections/hmrc-customer-surveys). I have read these carefully, as
+well as the Adjudicator’s assessment of how HMRC currently embeds Charter standards. I am
+clear that to achieve our vision we must put customers first, understand their needs and do
+even more to make sure our Charter commitments are built into everything we do; and in 2025
+to 2026 I will lead the department to be even more focused on the customer experience.
+I am pleased to see the many ways we support customers in this report and in the Public
+Sector Equality Duty (PSED) report (www.gov.uk/government/collections/equality-and-
+diversity#equality-act-2010), which we’re publishing shortly. The PSED report sets out more
+detail on the work that HMRC has delivered for customers and colleagues over the last year,
+to ensure we continue to make progress to become a more inclusive, respectful and
+representative organisation.
+We’ll continue working closely with our partners and stakeholders to build a tax and customs
+department that is productive, agile and efficient in serving the UK public. I’m also looking
+forward to working even more closely with the Valuation Office Agency (VOA), as we
+re-integrate it into the department next year.
+We’re well placed to continue improving, meeting challenges and contributing to the
+government’s missions, while acting with integrity, empathy and fairness, in line with our
+Charter standards and Civil Service values. I’m confident we have the vision, ambition and
+investment we need to build our capabilities and improve experiences and outcomes in
+the future.
+
+
+
+
+John-Paul Marks
+Chief Executive and First Permanent Secretary HM Revenue and Customs
+15 July 2025
+
+
+
+
+                                                                                                 9
+     Our performance
+
+
+
+
+How we are organised
+Our department is made up of 5 core customer-focused groups, supported by corporate
+services, as set out below.
+
+ Our core customer groups
+ Customer Services                Supports customers to pay the right tax and get the right benefits and
+                                  helps those who have built up debt to pay what they owe
+ Customer Compliance              Ensures the right tax is paid and intervenes when there is a risk of that
+                                  not happening
+ Borders and Trade                Supports UK international trade and the collection of taxes and duties on
+                                  imports, working closely with Home Office Border Force
+ Customer Strategy and            Works closely with HM Treasury to develop and deliver policy reforms
+ Tax Design                       to the UK tax system in support of government priorities, underpinned
+                                  by high quality customer insight and analysis
+
+ Valuation Office                 Executive agency which provides expert, independent valuation and
+ Agency                           property advice to the Government and Local Authorities in England and
+                                  Wales to support taxation and benefits
+
+ Our corporate services
+ Change Delivery Group            Drives HMRC’s core transformational change through the delivery
+                                  of major change programmes and projects
+
+ Chief People Officer             Designs, develops and oversees implementation of HR policies and
+ Group                            services to build a skilled and engaged workforce, supporting HMRC
+                                  to be a high-performing organisation
+ Chief Finance Officer            Includes our Finance and Commercial functions, as well as Banking
+ Group                            services provided to HMRC and other government departments
+ Chief Digital and                Designs, develops and runs digital and information services for our
+ Information Officer              people and our customers while ensuring we hold data in a way that is
+ Group                            secure and meets legal requirements
+ Enterprise                       Responsible for driving HMRC to realise its vision, deliver its purpose
+ Transformation Group             more effectively and to change faster - ensuring that organisational
+                                  strategy and ministerial policy is delivered
+ HMRC Legal Group                 Provides legal services to HMRC alongside technical accountancy
+                                  and forensic services
+ Communications and               Provides communications advice, support and services to HMRC and
+ Guidance                         manages the provision of up-to-date, accessible guidance for HMRC’s
+                                  customers, their tax advisers and HMRC customer service colleagues.
+                                  Incorporates HMRC’s Sustainability Team
+
+Our departmental group had 65,987 full-time equivalent employees at the end of financial year
+2024 to 2025, 62,224 in HMRC and 3,763 in the VOA.
++ Read more about the VOA on pages 108 to 109.
++ Find out about our staff numbers and costs on pages 143 to 144.
+
+
+
+
+10   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                              Our performance
+
+
+
+
+Our purpose and vision
+HMRC is your tax service. We collect the money that pays for the UK’s public services and give
+financial support to people.
+Our vision is to be a trusted, modern tax and customs department.
+
+ Our Values
+ •    We are professional
+
+ •    We act with integrity
+
+ •    We show respect
+
+ •    We are innovative
+
+ Our strategic objectives
+ •    Close the tax gap
+
+ •    Improve day-to-day performance and the overall customer experience
+
+ •    Reform and modernisation of tax and customs administration
+
+ •    Build a high-performing organisation with a skilled and engaged workforce
+
+ •    Support wider government economic aims through HMRC’s work
+
+ Our Charter
+ The HMRC Charter sets out the standards our customers can expect when interacting with
+ us and the experience we want to deliver. The Charter commits us to the following.
+ •    Getting things right
+     0B
+
+
+
+
+ •    Making things easy
+     1B
+
+
+
+
+ •    Being responsive
+     2B
+
+
+
+
+ •    Treating customers fairly
+     3B
+
+
+
+
+ •    Being aware of customers’ personal situations
+     4B
+
+
+
+
+ •    Recognising that customers can appoint someone to represent them
+     5B
+
+
+
+
+ •    Keeping customers’ data secure
+     6B
+
+
+
+
++ Read the HMRC Charter at www.gov.uk/government/publications/hmrc-charter
+
+
+
+
+                                                                                                11
+     Our performance
+
+
+
+
+Performance highlights: 2024 to 2025
+An overview of the progress made towards our vision of being a trusted
+modern tax and customs department
+
+
+
+
+Strategic Objective 1:
+Close the Tax Gap
+
+
+£875.9bn
+total tax revenues – 3.9% increase
+on 2023 to 2024
+
+5.3%
+the tax gap in 2023 to 2024
+
+£48.0bn
+tax protected by tackling avoidance,
+evasion and error
+
+310
+prosecutions brought as a result of our                           Strategic Objective 2:
+criminal investigations, securing 281                             Improve day to day performance and the
+convictions with a 91% success rate                               overall customer experience
+in court
+                                                                  76.2%
+                                                                  proportion of customer service interactions
+                                                                  made through automated or digital self-
+                                                                  serve channels
+
+                                                                  79.7%
+                                                                  customer satisfaction for digital, webchat
+                                                                  and telephony contact
+
+                                                                  97.3%
+                                                                  proportion of Self Assessment returns
+                                                                  completed online
+
+                                                                  2.8m
+                                                                  number of new HMRC App users
+
+
+
+12   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                   Our performance
+
+
+
+
+Strategic Objective 3:                  Strategic Objective 4:
+Reform and modernisation of Tax         Build a high-performing organisation,
+and Customs administration              with a skilled and engaged workforce
+
+
+30m+                                    56%
+the number of VAT returns processed     employee engagement score
+by Making Tax Digital for VAT
+
+135m+                                   80,000+
+                                        number of courses completed by colleagues
+individual customer records brought     on our Digital Academy site
+together to view data across
+5 different taxes                       110,000+
+26-40                                   PAYE schemes supported through our
+                                        model office approach, helping to reduce
+hours saved per year, on average, for   tax reporting errors
+each business using fully functional
+MTD for VAT software
+
+
+
+
+                                        Strategic Objective 5:
+                                        Support wider government economic aims
+                                        through HMRC’s work
+
+
+                                        78m
+                                        number of declarations made on
+                                        HMRC’s Customs Declaration Service
+
+                                        25,000+
+                                        number of workers protected against
+                                        underpayment of National Minimum Wage
+
+                                        £5.1m
+                                        value of financial penalties issued for non-
+                                        compliance with money laundering regulations
+
+
+
+                                                                                     13
+     Our performance
+
+
+
+
+Chief Executive’s Performance Report
+This report provides an overview and analysis of our performance in 2024
+to 2025, including information about our new strategic objectives and our
+progress in delivering against the priorities set by the Exchequer Secretary
+to the Treasury.
+
+                                 Our new strategic objectives
+                                7B
+
+
+
+
+                                Following last July’s change of government, we refocused some of
+                                our activities to ensure we were delivering against the 3 priorities set
+                                for us by the Exchequer Secretary to the Treasury. We also updated
+                                HMRC’s strategic objectives, to guide us through the Spending
+                                Review period. They build on the progress we’ve already made and
+                                reflect how we’re meeting the government’s challenge for the Civil
+                                Service to be more productive, agile and efficient in serving the
+                                British public.
+
+
+
+
+14   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                 Our performance
+
+
+
+
+Closing the tax gap
+In this chapter we report on our work in 2024 to 2025 on closing the tax gap,
+including what we’ve done to make it easier for our customers to meet their
+tax obligations and prevent non-compliance.
+
+  “Our compliance work secured a record £48.0 billion of tax
+  revenue in 2024 to 2025, up from £41.8 billion in the previous
+  financial year. An increasing proportion of this comes from
+  our work to step in earlier to help customers get it right first
+  time, or prevent people getting it wrong.
+  This offers a better experience for our customers, stops
+  deliberate non-compliance as early as possible, and frees up
+  our compliance professionals to focus on those who choose
+  to deliberately try to pay less than they should, or claim
+  money to which they are not entitled.
+  The investment announced at Autumn Budget and Spring
+  Statement to help us close the tax gap has seen us welcome
+  over 500 of the 5,500 additional compliance officers by 2029
+  to 2030, and we have begun laying the foundations for the
+  modernisation of our IT and data infrastructure, which will
+  allow us to be more digital, and more efficient and effective.”
+  Penny Ciniewicz
+  Director General, Customer Compliance Group
+
+
+How we are working to close the tax gap
+We already bring in around 95% of the tax that’s due, according to the latest available estimate
+for the UK’s tax gap (2023 to 2024) – and in 2024 to 2025 we brought in £48.0 billion of tax that
+would have gone unpaid if HMRC hadn’t stepped in. Most tax is paid in full and on time, either
+automatically through PAYE, customers self-serving by using our online services, or by using
+third party software. However, non-compliance still happens for a variety of reasons, from
+honest mistakes to deliberate evasion. Our compliance work aims to make sure everyone pays
+the right amount of tax and takes many forms, from prompting customers to avoid common
+mistakes to investigating cases of international tax fraud.
+But we face challenges. The number of taxpayers in the system is growing, and more of them
+have increasingly complex tax affairs. Both the global economy and the world of work have
+changed significantly in the last decade. This is an age of multiple incomes, side hustles, digital
+transactions, artificial intelligence and cryptocurrencies. As the economy and our customers’
+working patterns evolve, so must our compliance approach.
+In response to these challenges, we are prioritising the prevention of non-compliance and
+promotion of good compliance. We call this ‘upstream compliance’ as it increases the likelihood
+of customers getting things right before they submit their tax return or makes it harder for them
+to get it wrong. This approach includes changing policies and processes, providing clear
+guidance, building user-friendly digital interfaces, improving the quality and standard of tax
+intermediaries, and nudging customers to file correctly.
+
+
+
+                                                                                                   15
+        Our performance
+
+
+
+
+We are recruiting an additional 5,500 caseworkers into our compliance workforce and expect
+this investment to help us raise an additional £6.8 billion of tax revenue over the next 5 years.
+In 2024 to 2025, our first year of growth, we recruited over 500 new compliance officers, from
+trainees to more experienced external tax specialists, who will strengthen HMRC’s expertise in
+managing complex tax risks. We’re also boosting our criminal investigation capacity, by training
+new recruits in criminal justice skills, through HMRC’s Counter Fraud Academy.
+
+     Figure 1: Compliance yield1
+
+     In 2024 to 2025, we secured £48.0 billion of ‘compliance yield’, which is revenue that we
+     have collected and protected that would have been lost to the Exchequer without our
+     interventions. This exceeded our annual target of £45.4 billion, which is set to be
+     consistent with the Office for Budget Responsibility’s economic forecasts and the
+     assumptions they make about a stable tax gap. Our compliance work returned, on
+     average, £23 for every £1 spent on our compliance workforce in 2024 to 2025.
+     Compliance yield from activities designed to promote compliance, prevent errors from
+     occurring, and the deterrence of our litigation activity (known as ‘upstream compliance’)
+     has grown as a proportion of our compliance yield target from 24% in 2019 to 2020 to 43%
+     in 2024 to 2025. Compliance yield consists of several components as shown below.
+        £m
+                                                                48,004
+     50,000
+
+
+                                                    41,780
+
+     40,000                                                     14,741
+
+                                        34,031      10,201
+
+                30,450      30,792
+                                         5,335                   4,788
+     30,000                                             3,466
+                 3,056       3,890
+                                         3,278
+                                                        4,819    4,809
+                 5,925       5,417                                        Upstream
+                                         4,748                            operational yield
+     20,000
+                 5,905       5,161                               9,490    Upstream product
+                                                    10,863
+                                                                          and process yield
+                                        10,555
+                                                                          Future revenue
+                 8,174      10,345                                        benefit
+     10,000
+                                                    12,431      14,175    Revenue losses
+                                        10,115                            prevented
+                 7,389       5,979
+          0                                                               Cash expected
+               2020-21     2021-22     2022-23     2023-24      2024-25
+
+     ¹ Numbers may appear not to sum due to rounding.
+     Upstream product and process yield: estimated annual impact on net tax receipts of legislative changes to close tax
+     loopholes and changes to our processes which reduce opportunities to avoid or evade tax.
+     Future revenue benefit: estimated effect of our past compliance work on customers’ compliance in the current tax year.
+     Revenue losses prevented: revenue that we prevented from being lost to the Exchequer through our compliance work,
+     such as where a fraudulent or erroneous claim to a relief or repayment is either reduced or refused. It also recognises
+     the estimated value of refused registrations, disruption of criminal activity and the revenue value of seized goods.
+     Upstream operational yield: estimated impact of operational activities undertaken to promote compliance and prevent
+     non-compliance before it occurs. Does not include yield from legislative or process changes.
+     Cash expected: additional revenue due when we identify past non-compliance, with a reduction to reflect revenue that
+     we estimate will not be collected. Cash expected for 2020-21 also includes accelerated payments.
+
++ Read more on modernising HMRC’s debt management systems on page 23
++ Read more in our technical notes on compliance yield and tax by different customer groups at
+  www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2024-to-2025
++ Read our latest tax gap report at www.gov.uk/government/statistics/measuring-tax-gaps
+
+
+
+16     HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                            Our performance
+
+
+
+
+How we are helping customers to get their tax right
+Error and ‘failure to take reasonable care’ are
+still the main reasons for customers not paying    Simplifying and modernising
+the right amount of tax. That’s why our focus
+remains on making sure as many customers as
+                                                   tax administration
+possible get their tax right from the outset,      In 2024 to 2025 we:
+reducing the need for us to step in and fix
+problems after they have filed their tax return.   • Announced in March that Income Tax
+                                                     Self Assessment reporting thresholds
+We want to do much more of this. Besides             for trading income will rise to £3,000
+delivering more of what our customers need           during this Parliament, meaning up to
+through quick and easy to use online channels        300,000 taxpayers will no longer be
+(read more from page 24), we continuously            required to file a tax return
+improve our guidance and we’re expanding our       • Launched the Making Tax Digital
+approach to educating citizens about their tax       (MTD) for Income Tax test service in
+obligations. Providing accurate, consistent and      readiness for the service going live
+clear information to customers is a key element      for mandated customers with over
+of the HMRC Charter (read more on our                £50,000 qualifying income from April
+Charter from page 112).                              2026 (read more on page 38)
+                                                   • Announced the expansion of MTD for
+In 2024 to 2025, we worked with customers            Income Tax to sole traders and
+and their representatives to help small              landlords with income over £20,000
+businesses get their tax right, including:           from April 2028
+•   a new tool and guidance to help the self-      • Helped customers get their tax right
+    employed understand what taxes may               through digital ‘nudges’, which
+    apply to them depending on their                 highlight to customers if they enter
+    circumstances, helping them plan for their       data that differs from what we’re
+    tax bill and what records to keep                expecting. These nudges have helped
+                                                     more than 6 million customers pay the
+•   guidance and general education campaigns         right tax at the right time in 2024 to
+    to help people understand when they pay          2025 – resulting in over £448 million
+    tax on additional income from other sources      of additional tax being paid
+    – such as side jobs, hobbies, online           • Required online marketplaces, such
+    platforms or starting a small business           as Vinted and eBay, to collect and
+                                                     verify information on their users and
+•   supporting over 600,000 small business           share this with HMRC. This helps
+    customers with a nudge towards simplified        sellers to keep track of the total
+    guidance, helping them correctly account         income they have generated from
+    for the private use of business expenses         these online platforms, enabling them
+    at the point of filing their Self Assessment     to complete their returns more
+    return                                           accurately
+
+We estimate that this, and other work to improve guidance, has helped increase the number of
+customers who use our guidance without then going onto one of our “contact us” pages, within
+5 days, to over 95%.
+
+
+
+
+                                                                                              17
+     Our performance
+
+
+
+
+We continued to promote good compliance by increasing our customers’ understanding of tax
+through targeted tax education campaigns. These included writing to remind new landlords to
+register for Self Assessment and delivering an educational programme to support employers
+with their National Minimum Wage obligations. We also continued raising awareness and
+understanding of tax among children and young people through our award-winning Tax Facts
+programme. In 2024 to 2025, our Tax Facts materials were downloaded 9,000 times, and
+colleagues delivered 270 sessions to an estimated 20,000 young people.
+Helping customers not to get caught out by tax avoidance
+Tax avoidance involves ‘bending’ tax rules to try and gain a tax advantage that was never
+intended by Parliament and denies funds for our vital public services. Most tax avoidance
+schemes simply do not work to save tax and those who use them may end up paying more
+than the tax they tried to avoid, including penalties and interest.
+We use a variety of legislation and tools to challenge promoters and others in the tax
+avoidance supply chain. Our work has led to a number of organisations that promote tax
+avoidance leaving the marketplace entirely. And when others start up, we use our powers to
+quickly shut down their schemes too. We also regularly publish information on tax avoidance
+schemes, those who promote them and others connected to avoidance schemes, to help
+customers identify and steer clear of them, or leave them.
+In 2024 to 2025, we published the details of 83 tax avoidance schemes, 82 promoters, and
+26 connected persons such as directors and those in control of the promoting entity. We also
+issued 40 stop notices to promoters, requiring them to stop promoting the tax avoidance
+scheme specified in the notice. Promoters may face penalties of over £1 million if they do not
+comply with the stop notice, and possible criminal sanctions if they continue to sell the scheme
+after receiving a stop notice.
+In 2024 to 2025, we refreshed our ‘Don't get caught out’ tax avoidance campaign, introducing
+new content on social media and other platforms. We also wrote to those who we suspected of
+being involved in avoidance, advising them of the risks and urging them to speak to us if they
+wanted to leave the avoidance scheme.
+Following announcements at Autumn Budget 2024, the government launched a consultation on
+26 March 2025 on a package of measures to close in on promoters of tax avoidance, including
+new powers focused on those who own or control promoter organisations and exploring
+options to tackle legal professionals behind avoidance schemes.
++ We publish the names of tax avoidance schemes, promoters, enablers and suppliers at
+  www.gov.uk/government/publications/named-tax-avoidance-schemes-promoters-enablers-and-suppliers
+
+Raising standards in the tax advice market
+There are approximately 85,000 tax advice firms in the UK, providing advice and services
+to 12 million taxpayers. High-quality tax advisers are crucial partners for HMRC in tax
+administration. We want taxpayers to have confidence that any adviser they choose will help
+them get their tax right, and we want to stop the minority who cause disproportionate harm
+to the tax system by assisting the non-compliance of their clients.
+We have taken action to raise standards in the tax advice market and improve the service
+HMRC provides to tax advisers. At Autumn Budget 2024, the government announced
+mandatory registration of all tax advisers who interact with HMRC. This will help to ensure that
+advisers meet a minimum standard. We have also introduced a new requirement, from April
+2025, for advisers to obtain an advanced electronic signature from their client if they wish
+to use the nominations process for certain income tax repayment forms. This gives greater
+assurance to both HMRC and the taxpayer that the customer has authorised the tax adviser
+to submit the claim and receive the payment.
+
+
+18   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                             Our performance
+
+
+
+
+HMRC’s Standard for Agents, updated in May 2024, clearly sets out the expectations of all
+professional tax advisers when interacting with HMRC. The Standard also sets out how we
+will respond when advisers do not meet these expectations. In 2024 to 2025, we suspended
+or blocked access to HMRC services 1,285 times and made 43 public interest disclosures
+concerning misconduct to the relevant professional body. We also conducted 183
+investigations into the tax affairs of advisers, generating £1.75 million in compliance yield.
+While HMRC has existing powers to tackle tax advisers who harm the tax system, they are not
+always suitable in all cases. That is why the government recently consulted, from March to May
+2025, on options to enhance HMRC’s powers to take swifter and stronger action against
+advisers who facilitate non-compliance in their clients’ tax affairs. The government is grateful
+for contributions made to the consultation and will respond in due course.
++ Read the consultation document at www.gov.uk/government/consultations/enhancing-hmrcs-ability-to-tackle-tax-
+  advisers-facilitating-non-compliance/enhancing-hmrcs-powers-tackling-tax-advisers-facilitating-non-compliance
+
+Addressing non-compliance
+Alongside preventing non-compliance from
+occurring in the first place, we are continually
+                                                            Policies to drive compliance
+evolving our approach to fixing mistakes after              New policies were announced in 2024
+they have been made. For example, in 2024                   to 2025 to help close the tax gap.
+to 2025, we wrote to 243,000 individuals                    These included:
+asking them to check and amend Self
+Assessment returns for previous years where                 •   amending anti-avoidance rules to
+we believe they had been completed                              ensure shareholders cannot extract
+incorrectly or were missing. We also carry out                  funds untaxed from closed companies
+compliance checks to ensure the right tax is                •   changing tax rules on liquidations to
+paid and ensure a level playing field for                       ensure that the gains preceding
+everyone. In 2024 to 2025, we completed                         contribution of an asset into a Limited
+316,000 compliance checks.                                      Liability Partnership (LLP), are taxed
+In cases where we believe a business or                         when the LLP liquidates and the assets
+individual is deliberately not complying or                     are disposed of
+trying to cheat or defraud the tax system, we               •   preventing non-compliance from the
+use a range of civil and criminal powers and                    transfer overseas of UK tax-relieved
+specialist investigative capabilities to recover                pension funds, by removing the
+the money owed.                                                 exclusion from the Overseas Transfer
+In 2024 to 2025 we received 164,670 reports                     Charge for transfers to Qualifying
+of alleged fraud from the public via our Fraud                  Recognised Overseas Pension
+Reporting Gateway, where we assess all                          Schemes in the European Economic
+reports and take relevant action. There are                     Area or Gibraltar. This addresses the
+times when it is in the public interest for us                  risk of individuals receiving double tax-
+to make payments to people for providing                        free allowances
+us with information, and this year, these
+payments were worth a total of £852,438.
++ Information on reporting tax fraud or avoidance to HMRC can be found at www.gov.uk/report-tax-fraud
+
+
+
+
+                                                                                                                  19
+     Our performance
+
+
+
+
+Tackling serious fraud and economic crime
+HMRC has extensive powers and specialist investigation capabilities to uncover the most
+complex and determined frauds. We focus our resources on where we can deliver the greatest
+impact. Usually, that means using our civil powers to assess tax and civil penalties, including
+imposing fines of up to 200% of the tax liable. Our Fraud Investigation Service tackles the most
+high-value, high-harm fraud cases. In 2024 to 2025 we opened over 11,000 new civil
+investigations into suspected fraud.
+We will also open criminal investigations, seeking prosecutions and confiscations to recover
+the proceeds of crime, where they are an effective, proportionate or necessary response. The
+number of criminal investigations opened increased by 3.7% compared to 2023 to 2024. This
+year we:
+•    opened 446 new criminal investigations
+•    achieved 557 positive charging decisions and 310 prosecutions brought as a result of our
+     criminal investigations, securing 281 convictions with a 91% success rate in court
+•    had 275 individuals under criminal
+     investigation as part of our work to tackle                  Tackling offshore tax evasion
+     wealthy tax evaders                                          – case study
+•    secured and protected £2,430 million from                    Two property developers were handed
+     our civil work and £1,516 million from our                   prison sentences, fined and disqualified
+     criminal investigations                                      as company directors for stealing more
+•    recovered £191 million from the proceeds                     than £3.2 million in an offshore tax scam.
+     of crime and our Code of Practice 9 civil                    They used offshore companies in
+     investigations                                               overseas territories to hide money from
+                                                                  the sale of land to evade paying tax.
+At Autumn Budget 2024, the government
+                                                                  As part of HMRC’s Code of Practice 9
+announced investment in HMRC’s compliance
+                                                                  process, they were offered the chance to
+work which will include increasing the size of
+                                                                  come clean about their tax affairs, but
+our Fraud Investigation Service, enabling us
+                                                                  they failed to respond in full, so the
+to do even more to tackle the highest value
+                                                                  investigation was converted to a criminal
+and most harmful tax fraud. Additionally,
+                                                                  enquiry.
+investment in counter-fraud technology,
+including digital tools, analytics, and                           HMRC investigators proved that offshore
+automation, means HMRC will be better able                        companies were used to facilitate the tax
+to keep one step ahead of organised                               fraud. The perpetrators paid back the
+criminals who are increasingly using                              entire amount they had stolen and paid
+technology to commit ever-more sophisticated                      prosecution costs.
+frauds and transfer illicit funds through global
+financial systems.
++ Read more about our Fraud Investigation Service’s approach to tax compliance and fraud in our technical note at
+  www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2024-to-2025
+
+Partnerships
+HMRC works with partner organisations to tackle tax fraud and threats to the United Kingdom’s
+economic security. They include law enforcement agencies such as the National Crime Agency
+and National Economic Crime Centre, financial institutions, professional bodies, other
+government departments such as the Serious Fraud Office, regulatory bodies such as the
+Financial Conduct Authority, the UK intelligence community, and international tax and customs
+
+
+20   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                Our performance
+
+
+
+
+authorities. We also work with the devolved governments through joint enforcement efforts,
+legislative measures and sharing of expertise to ensure a coordinated approach to preventing
+and investigating tax fraud across the United Kingdom.
+Using Automatic Exchange of Information to address offshore non-compliance
+The UK also plays a leading role in international cooperation on tax transparency. In 2024 to
+2025, we received Common Reporting Standard (CRS) information (relating to calendar year
+2023) on over 10 million financial accounts from 106 jurisdictions. We analyse this CRS data,
+as well as other data and intelligence we hold, and compare it with customers’ data. This
+deters non-compliance, helps us support customers to get their tax right, and prompt those
+who may have got it wrong to correct any undeclared offshore tax, for example through the
+Worldwide Disclosure Facility (WDF). In 2024 to 2025, we sent 20,000 letters to customers
+who may not have declared all their foreign income and brought in £80.1 million in compliance
+yield through the WDF. We have secured £1 billion in compliance yield directly from
+international automatic exchange of information agreements since we first started receiving
+CRS data in 2016 to 2017.
+Preventing phoenixism
+HMRC works to tackle phoenixism, where the same business or directors trade successively
+through a series of companies which liquidate or dissolve leaving debts unpaid. We estimate
+that tax losses from phoenixism, in 2022 to 2023, accounted for about 22% of losses – which
+consists of a combination of write-offs and remissions (see page 23 for further detail on
+losses). This updates the previously published estimate of 15% of losses, due to a spike in the
+number of insolvencies being deferred from earlier years.
+Losses attributable to phoenixism are lagged and we expect the proportion of losses resulting
+from phoenixism to return to the previous range of 10% to 15% and emerging data indicates
+that this is likely to be the case for 2023 to 2024. We will publish an estimate of this when
+a more complete dataset for that year is available and we will continue to review and improve
+the methodology for estimating these losses, so estimates are subject to change.
+In 2024 to 2025, HMRC, Companies House, and the Insolvency Service agreed a joint plan to
+tackle those using contrived insolvencies to evade tax and write off debts owed to others. This
+includes increasing the use of upfront payment demands (securities), doubling the amount of
+tax protected to £250 million by 2026 to 2027, making more directors personally liable for
+company taxes during 2025 to 2026, and increasing the number of Insolvency Service
+enforcement sanctions in phoenixism cases.
+
+Collecting debt
+It is important that all taxpayers pay their taxes when they are due. Additional investment
+in HMRC’s debt collection is enabling us to collect high levels of outstanding debt.
+In 2024 to 2025, we resolved around £97 billion of debt. The vast majority of these resolutions
+are due to the debt being paid, with some also from losses (read more on page 23).
+Tax debt as a proportion of total tax receipts fell from 5.2% in 2023 to 2024, to 5.0% in 2024
+to 2025 and we are determined to reduce it further. By the end of 2024 to 2025, the total debt
+balance had reduced to £44.0 billion, from £44.6 billion at the end of March 2024.
+
+
+
+
+                                                                                                  21
+       Our performance
+
+
+
+
+     Figure 2: Debt balance and receivables
+
+     When customers owe taxes, duties, tax credits, penalties, charges, determinations or
+     assessments to us, we call these amounts ‘receivables’ for accounting purposes (this
+     becomes a debt if the amount owed becomes overdue and is not under appeal). At 31
+     March 2025, gross receivables amounted to £70.3 billion, compared to £63.1 billion at 31
+     March 2024. This includes our total debt balance of £44.0 billion, of which 14% is in an
+     instalment process. The total debt balance is made up of tax debt (£42.8 billion) and
+     personal tax credit debt (£1.2 billion). Further information on each of these categories can
+     be found on page 210.
+
+        £bn
+
+        80
+
+                69.6                                               70.3
+                 1.0                                                1.8
+        70
+                 1.3                                                1.2
+                                          62.9        63.1
+                 3.2                      0.9          1.3
+                                                                    8.8
+                 6.5                      1.5          2.4
+        60
+                             54.6         4.0
+                 3.0          0.9                      7.8
+                              1.6
+                                          10.6                     14.5
+        50                    3.7
+                                                       7.0
+                              6.7         2.1
+                                                       1.6          1.2
+        40                    2.4
+                                                                           Receivables under investigation
+
+        30                                                                 Receivables not impaired
+                 54.5
+                                                                           Receivables unlikely to be
+                                          43.9         43.0        42.8    collectable
+        20                   39.2
+                                                                           Receivables not overdue
+
+                                                                           Personal tax credit debt
+        10
+                                                                           Tax debt
+
+         0
+               2020-21     2021-22      2022-23      2023-24     2024-25
+
+
+
+
+Being aware of our customers’ personal situations and providing extra support if needed is one
+of our Charter standards (read more on our Charter standards in the Charter annual report on
+page 112), so we take a supportive approach to customers with tax debts. The government has
+agreed extra investment for 2,400 HMRC debt management staff, which will allow us to contact
+more customers to understand their circumstances and take the appropriate action.
+We support customers by offering flexible Time to Pay payment plans, which allow them to
+pay off their debt in affordable and sustainable instalments. These payment plans are available
+to businesses and individuals who are unable to pay their tax on time due to temporary
+financial difficulties.
+To make it easier and faster to pay, our online Time to Pay service allows customers to set
+up payment plans without needing to call us. We continue to extend this service to more
+customers, and it now includes those with higher value debts or who need longer payment
+plans. In 2024 to 2025,122,000 payment plans were set up online.
+
+
+
+
+22    HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                            Our performance
+
+
+
+
+Over 90% of Time to Pay payment plans are completed successfully and by the end of 2024
+to 2025, we were supporting over 913,000 customers in this way, an increase of around
+11,000 compared with the end of 2023 to 2024.
+We take firm action against the small minority who ignore us or choose not to pay when they
+can afford to. For example, we are currently working on restarting the ‘direct recovery’ of tax
+debts owed by individuals and companies who have the ability to pay but choose not to.
+Sometimes it’s not possible to collect debts that are owed to us. Where we can’t, it becomes
+a ‘tax loss’ – which consists of ‘write-offs’ and ‘remissions’. In 2024 to 2025, tax losses were
+£7.2 billion, of which £6.0 billion was from write-offs and the remainder remissions. We define
+remissions as money owed to us which we have decided not to pursue any further because it
+doesn’t represent value for money to do so. Write-offs is the term we use for money owed but
+for which there are no means of pursuing the debt, such as following a company liquidation or
+personal bankruptcy – this would include losses from phoenixism (read more on page 21).
+Most insolvencies are voluntary with customers responsibly using insolvency procedures to
+resolve their financial affairs. Tax losses this year were £1.6 billion higher than in 2023 to 2024
+as voluntary insolvencies stayed high and more debts met the criteria for being remitted. Tax
+losses as a proportion of new debts remains lower than the pre-pandemic average.
+Our published strategic approach to debt sets out how we are working to minimise the volume
+and value of debt, by preventing tax debt, tailoring debt collection activity and making our
+processes more effective and efficient. In 2024 to 2025, we made progress in implementing
+this strategy – for example, we began using data purchased from credit reference agencies
+to tailor our approach when contacting customers about their debt.
+At Autumn Budget 2024 and Spring Statement 2025, we secured a further £629 million of
+funding, which was a record amount of investment from the government in our debt collection
+activities. This will help us collect over £11 billion more debt by the end of 2029 to 2030. The
+funding was made up of £376 million to retain and recruit more debt management colleagues;
+£87 million to increase our debt management capacity by investing in our existing partnerships
+with private sector debt collection agencies; £154 million to modernise our debt management
+case system; and £12 million to acquire further credit reference data, so we can continue to
+better target our debt collection activities.
++ Read our tax debt strategy at www.gov.uk/government/publications/the-hmrc-tax-debt-strategy/hmrcs-
+  tax-debt-strategy
+
+
+
+                                                                                                              23
+       Our performance
+
+
+
+
+Improving day-to-day performance and the experience
+of our customers
+This chapter reports on the progress we made in 2024 to 2025 on improving
+day-to-day performance and the experience of our customers, by building
+a more effective, agile and digitally focused HMRC.
+
+     "More and more customers are using our always-available
+     online services. Last year, around three quarters of all
+     interactions with customers were through our digital services.
+     Customers who use our online services like them - they
+     consistently have a customer satisfaction rating above 80%.
+     By expanding and improving our online services, as well
+     as highlighting them through targeted communications
+     campaigns, we’re helping more customers interact with
+     us digitally. We’re also helping people by improving
+     our guidance.
+     We recognise some customers are unable to use digital
+     services and some have complex queries so our helplines
+     and post remain important channels. Improvements on
+     helpline and post performance mean customers are getting
+     a better service, but we have more to do and we are
+     determined to improve further.”
+  Myrtle Lloyd
+  Chief Customer Officer and Director General,
+g Customer Services
+
+
+A digital-first organisation
+People and businesses rightly expect to be able to interact with us in a way that is as simple
+and convenient as possible, whether that’s to meet their own or their clients’ tax obligations,
+claim benefits or conduct trade at the border. We’re doing everything we can to improve the
+experience for anyone who needs to interact with HMRC, while delivering value for money
+to taxpayers.
+That’s why we’re continuing to evolve into a more modern, digital-first organisation. We’re
+investing in our technology, to go further in modernising the tax and customs system
+and help us become more productive, agile and efficient.
+
+
+
+
+24    HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                                                    Our performance
+
+
+
+
+  Figure 3: Customer interactions through automated or digital self-serve channels (%)1
+
+  Our digital-first customer service strategy aims to enable as many customers as possible
+  to self-serve online. We made good progress on implementing this strategy in 2024 to
+  2025, expanding and enhancing our digital services and driving up their usage. In 2024
+  to 2025, 76.2% of our customer interactions were made through automated or digital
+  self-serve channels, building on the upward trend in recent years and towards our aim
+  of 90% by 2029 to 2030.
+
+   millions
+   700                                                                              90%
+
+                                                                       76.2%        80%
+   600                                                   73.2%
+
+                                           66.6%                            533
+               64.7%                                                                70%
+                            63.4%
+   500                                                       476
+                                                                                    60%
+
+   400                                         379
+                                                                                    50%
+                                                                                            Volume of interactions on
+                    313          316                                                        advisor led channels
+   300                                                                              40%
+
+                                                                                    30%
+                           182           190                                                Volume of interactions on
+   200        170                                      175            167                   automated or digital self-serve
+                                                                                    20%     channels
+
+   100
+                                                                                    10%     % of customer interactions
+                                                                                            made through automated or
+      0                                                                             0%      digital self-serve channels
+              2020-21      2021-22       2022-23       2023-24        2024-25
+
+  1 Over the course of 2024 to 2025 we have worked to improve the quality of the data included within the metric. This change in
+  methodology means that it now captures more digital interactions than previously included, resulting in an increase of 2 to 5 percentage
+  points in each year.
+
+
+
+Delivering a better online customer experience
+Customer feedback shows that people and businesses who self-serve online via GOV.UK or
+the HMRC app appreciate being able to get what they need quickly and easily at a time and
+place that suits them. Online self-service also frees up more of our advisers to help people who
+need extra support, like those who are particularly vulnerable or who cannot access online
+services, and those who have more complex queries.
+In 2024 to 2025, 97.3% of Self Assessment returns were completed online, compared to 97.0%
+last year. Our business and personal tax accounts, and the HMRC app, were accessed 302
+million times. Customers rate our app highly - with a current rating of 4.8 out of 5 on the Apple
+App store, 4.6 out of 5 on the Google Play store - and satisfaction with our other digital services
+is consistently over 80% (see figure 5). The majority of customers also find our digital services
+easy to use (see figure 4).
+
+
+
+
+                                                                                                                                             25
+     Our performance
+
+
+
+
+Here is what some customers have said about the HMRC app.
+•    “Brilliant app (5-star rating) This year is the first time I completed the self assessment
+     myself instead of using an accountant. I have found the information on the HMRC app
+     extremely useful, and really helped me to understand how my tax payments were
+     calculated in previous years. The extra bonus was the easiness in processing my tax
+     payment through the HMRC app. Very happy indeed!”
+•    “Great App (5-star rating) I’m an ‘older’ user so don’t like complicated stuff but this App has
+     been so easy for me to use. I would urge everyone to download it. I really feel like I’m in
+     control and the information I need is at my fingertips.”
+•    “Quick and easy (5-star rating) I just paid my tax in the app and it couldn’t have been any
+     quicker or easier. Nicely integrated into my banking app and it was all done in about two
+     minutes. I was expecting a much more arduous process. Thank you.”
+We now have more than 5.9 million users of
+the HMRC app and the number continues to                           Improving our guidance
+rise. We're promoting the app and other online
+services with innovative, targeted marketing                       Enhancing our published guidance is
+campaigns, and breaking down barriers to                           also an important part of delivering a
+their use.                                                         better customer experience, and helps
+                                                                   reduce the need for customers to
+Customers can now use the HMRC app to view                         contact us directly for common or
+their PAYE tax code, claim a tax refund if                         straightforward issues.
+they’re owed one, pay Self Assessment
+liabilities, or claim and manage Child Benefit,                    In 2024 to 2025, we significantly
+as well as download their National Insurance                       enhanced our online Self Assessment
+number to an Apple or Google wallet.                               services to address 2 major drivers of
+                                                                   phone calls: people asking how to claim
+The app is also a platform for customers to                        tax refunds and people wanting to check
+manage their tax payments, with over £1 billion                    the progress of existing claims.
+of Self Assessment and Simple Assessment              Since making our Self Assessment
+paid in this way during 2024 to 2025. New             guidance clearer and promoting self-
+users are increasingly proactive in using the         service tools to enable the tracking of
+app to manage their financial responsibilities,       claims, we've seen over 60,000 more
+signalling a shift towards digital engagement in      customers use our guidance without the
+personal finance management. To continue              need to contact us.
+developing the app, we’ve developed new push
+notifications for mobile users. HMRC app users
+will receive a notification on their mobile phone to provide reassurance that we’ve received
+their claim to Child Benefit, reducing the need for them to call to check on progress. We will
+expand use of these features across different taxes and customer groups throughout 2025.
+Simplifying access to our online services
+Making it easier for customers to access our online services is important too and to that end,
+GOV.UK One Login enables people to access multiple government online services via a single
+sign-in and identity checking service. HMRC will begin onboarding to GOV.UK One Login in
+2025, starting with customers who are new to HMRC online services and do not already have
+an individual Government Gateway account.
+
+
+
+
+26   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                  Our performance
+
+
+
+
+In March 2025 we began trialling Voice Biometrics, which involves collecting customers’ voice
+recordings, so they can be used as their passwords – making it quicker and easier for them to
+get through the authentication process when they need to contact us.
+
+
+  Key digital service improvements in 2024 to 2025
+  •   Enhanced digital services for PAYE customers. We’re making it easier to check and
+      update incomes, allowances, reliefs, and expenses. These services enable customers
+      to understand what information we hold and make changes to ensure they are paying
+      the right tax on their salary or pension.
+      The first improvements were released in January 2025 to a limited number of
+      customers to test these changes with regular enhancements planned throughout the
+      year. Future releases will simplify the process for PAYE customers to claim expenses,
+      including the ability to upload supporting documents to verify their claims. This will build
+      on the 6.3 million customers who had expenses in their tax codes for 2024 to 2025.
+  •   New features in the digital Child Benefit service which was launched in May 2023.
+      Previously, 75% of claims were received by post but in 2024 to 2025, 83% of new
+      claims were made online. In 2024, we added further security features to prevent fraud
+      and gave customers the option to digitally opt in or out of the High-Income Child
+      Benefit Charge.
+  •   We began to upgrade online services for customers telling us they no longer
+      need to file a Self Assessment return. Pre-populated information and
+      communications have improved the online process and reduced the need for calls and
+      manual processing by advisers. We will expand these improvements to help customers
+      registering for Self Assessment and make the process for appealing penalties easier.
+  Read about how we’re modernising how businesses and individuals interact with us from
+  page 38.
+
+
+
+
+                                                                                                     27
+       Our performance
+
+
+
+
+     Figure 4: Customer experience: Net Easy for digital, webchat and telephony contact
+
+     This metric is based on a survey offered to customers after every telephone, webchat and
+     digital interaction asking the question: ‘How easy was it to deal with us today?’. The score
+     represents the total of positive responses minus the total of negative responses, to
+     achieve a net score. Our overall score of +62.2 was below our service standard of +70,
+     with our digital services rated as the easiest route to deal with us.
+
+                                                Overall score +62.2 2024-25
+                                                                                          Target
+                                                                                          +70
+                                                Overall score +59.2 2023-24
+
+
+                                                Webchat: +54.2 2024-25
+
+                                                Webchat: +53.7 2023-24
+
+
+                                                Digital services: +69.6 2024-25
+
+                                                Digital services: +69.5 2023-24
+
+
+                                              Telephony:
+                                               Telephony: -11.9 2024-25
+                                              47.5% very satisfied or satisfied 2024-25
+
+                                                Telephony: -21.5 2023-24
+
+
+
+
+     Figure 5: Customer satisfaction for digital, webchat and telephony contact
+
+     Another key measure of our customer experience is customer satisfaction, which was
+     79.7% in 2024 to 2025, close to our target of 80%. When we break this down further to the
+     satisfaction levels on each of our different channels – phone, webchat and digital – we can
+     see that the increasing number of customers using our online services to manage their tax
+     affairs are generally very satisfied with them.
+
+
+                   Overall score 79.7% very satisfied or satisfied 2024 -25
+                                                                                            Target
+                                                                                            80%
+                   Overall score 78.6% very satisfied or satisfied 2023 -24
+
+
+                   Webchat: 74.9% very satisfied or satisfied 2024 -25
+
+                   Webchat: 74.5% very satisfied or satisfied 2023 -24
+
+
+                   Digital services: 82.9% very satisfied or satisfied 2024 -25
+
+                   Digital services: 83.1% very satisfied or satisfied 2023-24
+
+
+                   Telephony:
+                   47.5% very satisfied or satisfied 2024-25
+                   Telephony:
+                   42.9% very satisfied or satisfied 2023-24
+
+
+
+
+28    HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                        Our performance
+
+
+
+
+Improving service levels and the customer experience
+While a digital self-serve experience remains our ambition for the majority of our customers,
+we recognise that this is not always the best option for everyone. Improving customer service
+performance across our telephone and post services remains a key priority for HMRC, and we
+made strong progress on this during 2024 to 2025 (this is explained in the box below). In 2024
+to 2025, 71.5% of callers who wanted to speak to one of our advisers were able to do so,
+which was an increase from 66.4% the previous year, but short of our 85% target (see figure
+6). Our average call wait time in 2024 to 2025 was 18 minutes and 38 seconds, compared with
+23 minutes and 14 seconds in 2023 to 2024.
+In 2024 to 2025, we also improved the proportion of customer correspondence that we turned
+around within 15 working days to 76.9%, from 76.3% in 2023 to 2024, against a service
+standard of 80% (see figure 7). Our correspondence on hand reduced through the year
+from 2.57 million items in April 2024 to 2.29 million in March 2025. Acting promptly on post
+queries is really important, as it reduces the need for customers to contact us to ask for
+a progress update.
+The funding we have secured for 2025 to 2026 means that we expect to see improved and
+more consistent performance throughout the year.
+
+  Figure 6: Telephony adviser attempts handled and call volumes
+
+  Telephony Adviser Attempts Handled percentage (AAH) measures the proportion of callers
+  who got through to an adviser after hearing the automated messages and choosing to
+  speak to an adviser (adviser attempts). Our performance in 2024 to 2025 was 71.5%,
+  lower than our service standard of 85%, but an improvement on 2023 to 2024 (66.4%).
+
+
+
+
+    90%                                                      60
+                                             Target 85%
+
+    80%     77.3%
+                        71.1%                       71.5%    50
+    70%                             66.4%
+
+
+    60%                  38.3                                40
+                                    36.7
+             35.2
+                                                     33.5
+    50%
+                                                             30
+                                                                  Volume of calls
+    40%
+                                                                  (millions)
+
+    30%                                                      20
+                                                                  Volume of adviser
+                                                                  attempts (millions)
+    20%      26.9        28.8
+                                    24.4             22.0    10   Proportion of
+    10%                                                           adviser attempts
+                                                                  handled
+     0%                                                      0
+            2021-22    2022-23     2023-24         2024-25
+
+
+
+
+                                                                                                          29
+       Our performance
+
+
+
+
+     Telephony performance through the year
+     Our telephony performance improved from where it was at the beginning of 2024 to 2025.
+     In the first half of the year our performance remained below the service standard of 85%,
+     with 64.7% of callers who queued for an adviser having their call answered. In quarter 3
+     we met our target, with 85.1% of callers who wanted to speak to an adviser being able to
+     do so.
+     However, demand is typically higher in January, February and March due to the annual
+     tax cycle, and although we anticipate and plan for this, we experienced more calls on
+     some of our telephony lines than expected, which impacted performance in those months.
+     Performance improved in March 2025, with 80.2% of callers who wanted to speak to an
+     adviser doing so.
+     The progress we made this year was largely due to our ongoing efforts to reduce demand
+     for traditional contact channels like post and telephone, improvements to our digital
+     services and the deployment of additional customer service advisers.
+       Proportion of
+      adviser attempts
+          handled
+
+
+          100%
+                                                                                       Target 85%
+           90%
+           80%                                                  85.4% 84.7% 85.1%
+                                                                                                  80.2%
+           70%                                          77.9%
+                                                74.9%                               72.9% 72.8%
+           60%                          66.9%
+                          60.4% 59.5%
+           50%    53.5%
+           40%
+           30%
+           20%
+           10%
+            0%
+
+
+
+
+30    HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                              Our performance
+
+
+
+
+  Figure 7: % of customer correspondence responded to within 15 and 40 working days
+  of receipt
+
+  We improved the proportion of customer correspondence that we responded to within
+  15 working days from 76.3% in 2023 to 2024 to 76.9% in 2024 to 2025, although this is
+  still below our 80% service standard. Similarly, we responded to 88.2% of customer
+  correspondence within 40 days, a slight reduction on our 2023 to 2024 levels, and below
+  our service standard of 95%.
+
+      Includes priority 1                   Includes priority 1
+      and priority 2 post              and priority 2 post and iForms
+    100%
+                                                                          40 working days
+                                                                          target 95%
+     90%
+
+                                      89.4%        88.9%         88.2%    15 working days
+     80%
+                                                                          target 80%
+               85.3%
+     70%
+
+     60%
+                            64.1%
+     50%
+
+                                                                           % of correspondence
+     40%                                           76.3%         76.9%
+                                      72.7%                                received by HMRC that
+               64.4%                                                       has been cleared within
+     30%                                                                   40 working days
+                            45.5%
+     20%                                                                   % of correspondence
+                                                                           received by HMRC that
+     10%                                                                   has been cleared within
+                                                                           15 working days
+      0%
+              2020-21       2021-22   2022-23     2023-24       2024-25
+
+
+
+
+Improving the experience for tax advisers
+We recognise that tax advisers such as accountants and bookkeepers play a substantial role in
+maintaining a healthy tax system, performing a range of functions on behalf of taxpayers and
+helping their clients to pay the right amount of tax at the right time. It is therefore important that
+we provide them with the services they need – both analogue and digital – to support their
+clients effectively.
+At Autumn Budget 2024, the government announced a £36 million investment to modernise
+HMRC’s tax adviser registration services. This investment will help reduce delays in
+registration, simplify and secure the process for accessing services, and set the foundation
+for future improvements.
+
+
+
+
+                                                                                                                31
+       Our performance
+
+
+
+
+This year we have strengthened the security and foundations of our Agent Services Account
+and the enhancements we’ve delivered have enabled:
+•     advisers to more efficiently self-serve by having the ability to update their contact and
+      anti-money laundering details
+•     the decommissioning of the old VAT authorisation route via the Online Agents
+      Authorisation service
+•     automated digital checks of advisers on sign-in to the Agent Services Account
+•     reductions in print and postal costs
+By the end of 2024 to 2025, a total of 6,922 advisers had updated their details and a total
+of 2,683 had updated their anti-money laundering supervision status.
+We also improved digital transactional services, allowing advisers to manage their clients’
+affairs more effectively; and, since April 2025, customers have been able to authorise multiple
+advisers to assist with their income tax obligations, which supports Making Tax Digital for
+Income Tax.
+We developed a new service to provide an escalation route for advisers with Self Assessment
+and PAYE queries over 4 weeks old. Launched in March 2025, this new service built on the
+changes announced in October 2024, which included a dedicated option for repayment
+progress chasing on our agents’ helpline, and enhanced agent webchat.
+While we are making progress, we recognise there is more to do to provide tax advisers
+with the services they need, and we remain committed to working with them and their
+representative bodies to continue improving our services.
+
+
+     Meeting our Charter Standards
+     Our Charter sits at the heart of what we do, setting out the standards of service and
+     behaviours that customers should always expect from us. It explains how we aim to get
+     things right, make things easy for customers and be fair, responsive and aware of their
+     personal situations. The Charter also recognises that customers may want someone else
+     to represent them and provides reassurance that we will always keep their data secure.
+     Delivering to our Charter standards is essential to us ensuring a good customer
+     experience. While we recognise there is more work to do to truly embed these standards
+     across the department, we are committed to upholding them to earn and maintain public
+     trust (see figure 8 below). Read the report on page 112 for more information on how we
+     performed against the HMRC Charter in 2024 to 2025.
+
+
+
+
+32    HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                                                    Our performance
+
+
+
+
+  Figure 8: Trust in HMRC1
+
+  Public trust in the tax and customs system is crucial in order for us to do our job effectively.
+  The graph below shows how small, mid-sized and large businesses, individuals and
+  agents rated us when asked whether HMRC is an organisation they trust. We introduced
+  this question into our customer surveys in different years. Individuals’ rating of trust in
+  HMRC has decreased since 2022 however we have seen positive improvements in trust
+  amongst small and mid-sized businesses, and agents, in 2024. We are focusing on
+  improving day to day performance and the customer experience, whilst taking into account
+  the individual circumstances of our customers, to build and earn trust.
+
+
+
+     90%        86%
+
+
+
+     80%
+
+                                                                             72%
+                                70%               71%         70%
+     70%                                                                         70%
+                                                  68%
+                                   65%                     65%
+                                                                              69%
+
+                   64%             61%           64%             64%
+     60%                                                                      57%
+                                                                                            Individuals
+                                                  55%
+                                                                                            Large businesses
+                                                             49%
+                                       52%      54%
+     50%                                                                                    Agents
+
+                                                                                            Mid-sized businesses
+                                                             47%                 43%
+                                                                                            Small businesses
+     40%
+                2020            2021           2022           2023           2024
+
+
+
+
+  1 2023 mid-sized score has been revised to exclude ‘not applicable’ answers and therefore differs to the previously published figure
+
+
+
+Being transparent about our performance
+We aim to increase transparency and build public trust by publishing data and information on
+how we are performing, such as our monthly and quarterly performance data published on
+GOV.UK. We also share findings from our external research programme, our evaluations and
+a range of official and national statistics.
+In 2024 to 2025, we published 17 research reports covering issues such as customers’
+experience of dealing with HMRC and evaluations of policy changes. Some of the results of our
+customer surveys, relating to specific Charter standards, are shown below.
+
+
+
+
+                                                                                                                                         33
+       Our performance
+
+
+
+
+     How do customers rate their experience with us?
+                                                                  HMRC Charter standard: getting
+     HMRC Charter standard: making
+                                                                  things right and treating you fairly
+     things easy
+     Ease of dealing with tax issues                              Confidence in the way HMRC are doing
+                                                                  their job
+
+                       2023                  2024                                    2023                2024
+
+      Individuals      52% positive**        44% positive           Individuals      41% positive 40% positive
+      Small            70% positive*         73% positive           Small            52% positive 63% positive
+      business                                                      business
+      Agents           38% positive*         62% positive           Agents           27% positive 37% positive
+
+     Overall experience of dealing with HMRC                      HMRC are professional
+     over the last 12 months
+
+                       2023                  2024                                    2023                2024
+
+      Individuals      58% positive          52% positive           Individuals      54% positive 49% positive
+      Small            70% positive          68% positive           Small            84% positive 80% positive
+      business                                                      business
+      Agents           37% positive          33% positive           Agents           63% positive 57% positive
+
+     Ease of finding information from HMRC                        HMRC treated my business fairly
+
+                       2023                  2024                                    2023                2024
+
+      Individuals      51% positive*         48% positive           Small            80% positive 76% positive
+                                                                    business
+      Small            58% positive*         58% positive
+      business
+      Agents           45% positive*         45% positive
+
+     * Question wording amended in 2024 and comparisons should be made with caution. See published report for
+     further details
+     ** Question was asked to all those surveyed in 2024, but only to a subset within 2023. Comparisons should be made with
+     caution. See published report for further details
+     + Read our customer surveys at www.gov.uk/government/collections/hmrc-customer-surveys
+
+
++ Read quarterly performance updates at www.gov.uk/government/collections/hmrc-quarterly-performance-updates
++ Read our annual statistics publication plan at www.gov.uk/government/statistics/schedule-of-updates-for-hmrcs-
+  statistics
++ Read our research reports at www.gov.uk/government/organisations/hm-revenue-customs/about/research#hmrc
+  research-reports
+
+
+
+
+34     HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                            Our performance
+
+
+
+
+Improving support for customers who need extra help
+As set out in the HMRC Charter, we are committed to being aware of customers’ wider
+personal situations and will provide extra support if customers need it. We appreciate that
+dealing with tax, financial hardship, or debt can be stressful.
+All HMRC advisers are given training and guidance on how to identify customers who need
+extra help and how to either provide tailored support themselves or refer the customer to
+HMRC’s specialist extra support provision. We increased the size of our extra support team
+by 28% over 2024 to 2025.
+HMRC also provides specific adjustments for customers who need alternative communication
+methods (translation, Braille, or large print for example), who may need a third party to act on
+their behalf, or who may need extra time or help filling in forms. In 2024 to 2025, our dedicated
+Customer Service Extra Support team helped over 150,000 of our customers in vulnerable
+circumstances to get what they need from us. In addition, our Customer Compliance Extra
+Support team also provided specialist support for almost 4,000 customers going through
+a compliance check.
+HMRC also directly funds 12 Voluntary and Community Sector organisations, with £5.5 million
+invested over 2024 to 2027, to help customers make claims and understand and comply with
+their tax obligations, offer support if a customer cannot use HMRC digital services, or give
+specialist support if a customer has disabilities, language barriers, or complex enquiries. During
+2024 to 2025, about 40,000 customers were supported by HMRC funded Voluntary and
+Community Sector organisations.
+HMRC has also invested in training delivered by the Samaritans that equips advisers and
+caseworkers with the skills and confidence to have supportive conversations with vulnerable
+people and help them to build confidence in supporting those customers effectively via
+correspondence.
+We have also introduced a new bereavement service to support customers during difficult
+times, ensuring they have access to a streamlined, once-and-done approach when we identify
+this need. In 2024 to 2025, this service assisted over 3,000 individuals. In 2025 to 2026 we are
+introducing a dedicated helpline to enable customers to reach the service directly.
++ Read our principles of support for customers who need extra help at www.gov.uk/government/publications/hmrc-
+  charter/hmrcs-principles-of-support-for-customers-who-need-extra-help
+
+Improving our complaints process
+We want to get things right for customers first time, in line with our Charter standards, but when
+this doesn’t happen, we have a straightforward and accessible complaints process. This year
+we enhanced our service by enabling tax advisers to complain via an online form. We
+automated our SMS text message service to update customers on the progress of their
+complaint. We’re also piloting a webchat service for complaints.
+Our operational teams are focused on doing more to resolve customer issues at the first point
+of contact to prevent complaints escalating. In 2024 to 2025, new complaints increased by
+1.5% compared to the previous year, with our average response time decreasing to 27 days,
+from 36 days.
+
+
+
+
+                                                                                                                 35
+     Our performance
+
+
+
+
+We’re working continuously to improve our handling of complaints. For example, we proactively
+contacted customers to resolve older complaint cases and identify any new vulnerabilities. We
+explored how to better support customers with historical tax credit debt and responded quickly
+when an HMRC failure impacted customer payments to ensure no one suffered financially as
+a result.
+We’re trialling new ways of handling complaints, testing a single-tier complaints process within
+our compliance function. We work closely with the Adjudicator’s Office, strengthening the
+governance around our complaints handling and responding to their independent feedback and
+we’ve forged closer working relationships with other government departments to improve the
+experience our customers receive. We value the insight we receive from the Adjudicator, which
+this year led to us collaborating to improve our handling of repayments.
+
+
+
+
+36   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                             Our performance
+
+
+
+
+Reforming and modernising Tax and Customs administration
+This chapter looks at how we’re making the most of new and exciting
+advancements in technology to modernise HMRC and drive changes to
+make us more productive, agile and efficient in delivering our core purpose,
+closing the tax gap and improving the customer experience.
+
+  “In 2024 to 2025, we continued to transform our services and
+  ways of working to meet new and evolving challenges.
+  We’ve invested in more resilient IT systems and developed
+  our digital services; testing and using artificial intelligence
+  solutions to further improve HMRC services.
+  We’ve also taken time to invest in our people and identify the
+  skills we’ll need to run the digital tax service of the future,
+  putting in place plans to further reform and modernise the UK
+  tax and customs system.”
+  James Mitton
+  Director General Enterprise Transformation group
+
+
+
+Why we are modernising and reforming
+The UK’s tax and customs system is changing. The number of customers with increasingly
+complex tax affairs is growing and third-party intermediaries are playing an increasingly
+important role in the tax system.
+It is vital that the tax and customs system keeps pace with evolving customer expectations. Our
+ambition is to become a digital-first organisation where most customers who need to interact
+with HMRC will do so through digital self-serve. Customers also expect their data to be stored
+safely and securely, and for our systems to be joined up.
+That’s why reform and modernisation are fundamental to improving HMRC’s day-to-day
+performance and the customer experience, and to closing the tax gap.
+
+
+
+
+                                                                                               37
+     Our performance
+
+
+
+
+Modernising how businesses and
+individuals interact with us                                       Our transformation plans
+Businesses are increasingly using digital tools                    We are committed to reforming and
+to improve cash flow, track invoicing,                             modernising tax and customs
+communicate with customers, and manage in a                        administration. This includes delivering
+cashless society. And they are using software,                     a range of digital services that will
+provided either through their banks or                             improve customer experience. For
+purchased separately, to run their businesses.                     example, in 2025 to 2026, we will:
+Through Making Tax Digital (MTD) we have                           •    improve the digital Self Assessment
+stimulated the tax software market, with 23 new                         registration service and make the
+products being launched to help integrate the                           process simpler for customers who
+running of a business with the effective                                want to tell us they no longer need
+management of their tax affairs.                                        to file a Self Assessment return
+MTD encourages businesses and landlords to                         •    add new digital self-serve options into
+keep accurate digital records - saving them                             the PAYE digital service enabling
+time and helping to reduce the number of                                customers to notify HMRC of income
+errors being made – and is a key part of                                changes, check what allowances
+modernising how business and individuals                                or deductions they are receiving
+interact with HMRC.                                                     and ensure they are paying the
+                                                                        correct tax
+We’ve already delivered MTD for VAT,
+processing to date more than 30 million VAT                        •    introduce digital tracking services, for
+returns via this route.                                                 example, in 2025 to 2026 we plan to
+                                                                        deliver the technology so that Child
+MTD for VAT is currently predicted to deliver
+                                                                        Benefit customers will be able to
+cumulative tax revenue of over £4 billion from
+                                                                        track their claims and view their
+2019 to 2020 up to the end of 2029 to 2030
+                                                                        payments in real time
+by reducing taxpayer errors, based on a
+methodology that has been certified by the
+Office for Budget Responsibility.
+In February 2025 we published our final evaluation, which found that most businesses reported
+at least one benefit of MTD for VAT, including greater confidence in managing their tax affairs
+and time saved, which we estimate to be 26-40 hours per year on average for each business
+using fully functional software. We estimate the financial value of this time to be between £603
+and £915 million.
+At Autumn Budget 2024, the government reaffirmed the timetable for rolling out MTD for
+Income Tax to sole traders and landlords with income over £50,000 from April 2026 and
+over £30,000 from April 2027. Reporting business income and expenses through MTD for
+Income Tax will reduce the opportunity for error and help sole traders and landlords pay
+the right amount of tax. We also expect it to help with business planning and support
+business productivity.
++ Read the Making Tax Digital for VAT evaluation at www.gov.uk/government/publications/making-tax-digital-for-vat-
+  final-evaluation
+
+
+
+
+38   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                  Our performance
+
+
+
+
+At Spring Statement 2025, the government
+announced its intention to expand MTD for          Next steps towards our
+Income Tax to those with a turnover above          digital future
+£20,000 from April 2028 and confirmed:
+                                                   At Autumn Budget 2024, the government
+•   improvements to MTD’s design, which boost      announced further investment to support
+    the innovative potential of commercial         our modernisation and improve the
+    software, requiring customers to complete      customer experience. The design work
+    the entirety of their Self Assessment          is underway for a number of these
+    obligations in MTD-compatible software         enhancements and we will report
+•   a number of deferrals and exemptions,          progress on delivering them in future
+    including for small groups of customers who    years. The changes include:
+    may have faced disproportionate barriers to    •   digitalising Individual Savings
+    operating MTD                                      Accounts (ISAs) to create a modern,
+This announcement provides stakeholders with           digital reporting system for HMRC
+certainty on key policy and design issues, and         and its customers. The aim is to close
+we will continue to engage with them to address        the ISA tax gap by helping to identify
+any questions and provide further assurance.           and address errors closer to real
+                                                       time. We’re currently designing digital
+In the last two years we have taken extensive          ISA reporting, registration
+action to assure the delivery of MTD for Income        and penalties
+Tax, working with stakeholders, customers and
+                                                   •   pre-populating Self Assessment
+the software industry to improve the design of
+                                                       tax returns with Child Benefit data
+the service. In 2024 to 2025, we recruited
+                                                       for the purposes of the High-Income
+volunteers to begin testing our digital services
+                                                       Child Benefit Charge. This will help
+for MTD for Income Tax. This has enabled us to
+                                                       customers by ensuring the charge is
+drive forward improvements and prepare for
+                                                       accurately calculated and reported
+public testing. We’ve also engaged software
+providers to actively participate in our testing   •   digitalising the Inheritance Tax
+service. We are progressing activities to              service from 2027 to 2028, to
+support our customers and tax advisers to be           provide a more modern system,
+ready for the service to go live in April 2026.        which makes it quicker and easier
+                                                       to file returns and pay the tax due
+How we are improving our data and
+                                                   •   modernising voluntary Self
+using new, innovative technology                       Assessment pre-payment via the
+Our customers should not have to give us the           HMRC app. This will allow Income
+same information multiple times across multiple        Tax Self Assessment taxpayers to
+channels. As our systems and data have built           make voluntary advance payments
+up over several decades, however, one of the           in instalments
+challenges for us has been ensuring that we        + To read about upcoming policy changes that will
+have a full view of each customer’s record           help us to close the tax gap see page 19, and to
+when we interact with them.                          read about how we have improved our online
+                                                     offering for customers in 2024 to 2025 see
+Our Unique Customer Record programme is              page 24.
+tackling this and has brought together over
+135 million individual customer records into our new Central Customer Registry (CCR). For the
+first time, we can view customer data across
+5 different taxes.
+
+
+
+
+                                                                                                        39
+     Our performance
+
+
+
+
+In bringing those records together we can now see what themes we have across different taxes
+and crucially, where the gaps are in the data that can lead to issues. This will save customers
+from having to contact us because of incorrect or missing names, addresses or other basic
+customer details, helping to reduce the half a million calls to our phone lines each year for
+these reasons.
+The CCR data has now been connected to HMRCs customer call handling system, so that our
+telephony advisers can see it when handling customer calls. This allows our advisers to correct
+data quality issues in real time or refer them to a specialist team for further action, helping to
+improve our customer data and reduce the costs to customers of dealing with the tax system.
+We have also started to use data purchased from credit reference agencies to improve the
+accuracy of how we categorise our customers to better identify their risks and needs. This
+enabled us to tailor our approach when contacting around 1.5 million Self Assessment
+customers about their payments on account.
+Exploiting AI and advanced technologies
+There is huge potential for Artificial Intelligence (AI) and other developing technologies to be
+used to improve how organisations operate and give customers a better experience. AI is the
+use of technology to create systems capable of performing tasks commonly thought to require
+human intelligence and we’ve been using ‘traditional’ AI for decades at HMRC. More recently
+we’ve also started making use of generative AI (GenAI), which is a subset of AI that can
+generate new information, such as text or images.
+To test this new technology, we’re focusing on safer, internal uses of AI that drive better
+customer experience, internal productivity and improve our operations. This year we have:
+•    explored call summarisation, to support telephony advisers, testing the ability to reduce the
+     time spent on customer call wrap-up through real-time call summaries, and better
+     categorising calls
+•    supported a cross-government AI chatbot pilot aiming to make it easier to access guidance
+     on GOV.UK
+•    enhanced compliance targeting, debt prediction, and fraud detection through advanced
+     AI analytics tools
+•    played a key role in international approaches to the use of AI, by pulling together examples
+     of AI use from Tax Authorities and contributing to the Trustworthy AI Framework which will
+     be tested in 2025
+•    built an internal generative AI landing zone to help us safely exploit AI, whether internally
+     or for customer-facing services
+There is a clear ambition across government to improve how we deliver services, by exploiting
+technology to solve problems and enhance the customer experience. We are exploring how
+we can engage differently with the market, for example, to innovate in an agile way with
+a range of suppliers – including running a new ‘data science competition’ on tax compliance,
+from July 2025.
+We also recognise the importance of reassuring customers and the wider public about how
+we’re using AI. We have an AI Ethics Working Group, which is responsible for establishing
+mandatory processes, challenging projects, and reporting on progress. We have sought
+
+
+
+
+40   HM Revenue and Customs – Annual Report and Accounts 2024 to 2025
+                                                                                Our performance
+
+
+
+
+additional assurance of our approach to AI from our Professional Standards Committee, whose
+members include ethics experts and non-executives.
+Where we use AI in a way that could impact customer outcomes, we always ensure that the
+result is explainable, that there’s a human in the loop, and that it complies with our data
+protection, security, and AI ethical standards. We will continue to build on our existing AI
+framework and align with and contribute to cross-government best practice and guidance.
+
+How we’re strengthening our IT resilience
+At HMRC we run a vast 24/7 operation and have one of the largest and most complex IT
+estates in the UK. Continually modernising and updating our infrastructure, and ensuring it
+remains fit for purpose, is essential to meeting the evolving needs of customers and keeping
+their data secure.
+
+
+  “HMRC will deliver more of what our customers need through
+  quick and straightforward digital channels, improving their
+  experience and making it easier to get their tax right, first
+  time. To help us do this we’re modernising our systems,
+  streamlining our IT governance, and working in more agile
+  ways to deliver the outcomes HMRC needs sooner.
+  We’ve already moved many of our services to cloud hosting
+  and we remain fully committed to exiting our legacy data
+  centres as we build a modern IT estate. We’ll have fewer
+  technologies providing our IT platforms, so that we can scale
+  them up more easily and cost-efficiently.
+  Those platforms

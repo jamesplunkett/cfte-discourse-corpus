@@ -1,0 +1,1875 @@
+March 2026 | Report
+
+
+
+
+Final report
+FAMILY GROUP CONFERENCES:
+SERVICE DESIGN AND FAMILY
+EXPERIENCE
+                      foundations.org.uk
+Authors
+Max Stanford (Coram) and Elizabeth Raws (Coram).
+
+
+Project team
+Lorna Stabler (Cardiff University), Sam Shorto (Coram), Hannah Lawrence (Coram), Cathy Ashley
+(Family Rights Group), Beverley Campbell (Family Rights Group), Sean Haresnape (Family Rights
+Group), Nicola Lines (Family Rights Group) Pam Ledward (Family Rights Group), and Lucy
+Hutchinson (Family Rights Group).
+
+
+Acknowledgements
+First and foremost, we would like thank the parents and kinship carers who took part in our
+research. We would also like to thank our Experts by Experience Advisory Group, including our Co-
+Researchers for their invaluable input throughout the study. Additionally, we are grateful to all
+those who took part in the research from our partner deep-dive local authorities and in particular
+the Family Group Conference service leads – they all went above and beyond to support the study.
+Finally thank you to colleagues from Foundations – What Works Centre for Children & Families,
+for their support.
+
+
+Funding and competing interests
+Foundations provided funding to Coram, in partnership with Family Rights Group and Lorna
+Stabler from Cardiff University, to explore whether and how Family Group Conferences are offered
+to families in England and the factors influencing their decision to take up or turn down this offer.
+Foundations is funded by the Department for Education, England.
+
+
+
+
+                                                  2
+About Foundations – What Works Centre for Children
+& Families
+Foundations, the national What Works Centre for Children & Families, believes all children should
+have the foundational relationships they need to thrive in life. By researching and evaluating the
+effectiveness of family support services and interventions, we’re generating the actionable evidence
+needed to improve them, so more vulnerable children can live safely and happily at home with the
+foundations they need to reach their full potential.
+
+
+About Coram
+Coram is the first and longest-continuing children’s charity, established as The Foundling Hospital
+– the birthplace of children’s social care – in 1739. Coram’s vision for children is a society where
+every child has the best possible chance in life, regardless of their background or circumstances
+and the Coram Institute for Children is instrumental in realising this vision by turning insight into
+impact.
+
+
+About Family Rights Group
+Family Rights Group is a national charity working to ensure children can live safely and thrive in
+their family, and children in the care system have loving relationships they can turn to throughout
+life. The charity is the leading authority on Family Group Conferences in the UK having introduced
+the approach into the UK in the 1990s. The charity hosts the national Family Group Conference &
+Lifelong Links Network and runs a quality accreditation scheme for FGC services.
+
+
+
+
+ If you’d like this publication in an alternative format such as Braille, large print or audio, please
+ contact us at: communications@foundations.org.uk.
+
+
+
+                                                   3
+CONTENTS
+Glossary of terms/Abbreviations and Acronyms ........................................................ 7
+
+Executive summary .................................................................................................... 9
+
+Introduction............................................................................................................... 9
+
+Objectives................................................................................................................... 9
+
+Methods ................................................................................................................... 10
+
+Key findings ............................................................................................................. 10
+
+  Overview of the national picture .................................................................................................... 10
+
+  Being referred to an FGC service ....................................................................................................11
+
+Recommendations and next steps ............................................................................ 12
+
+What is a Family Group Conference? ........................................................................15
+
+What is the evidence base for FGCs and access to FGCs? .......................................... 18
+
+Research rationale, aims, and questions .................................................................. 20
+
+  Research rationale ......................................................................................................................... 20
+
+  Research aims ................................................................................................................................ 21
+
+  Research questions......................................................................................................................... 21
+
+Methodology ............................................................................................................ 22
+
+  Research design..............................................................................................................................22
+
+  Methods .......................................................................................................................................... 25
+
+  Sample recruitment and data collection ........................................................................................29
+
+  Analysis ..........................................................................................................................................32
+
+  Ethics ..............................................................................................................................................34
+
+  Deviations from the protocol .........................................................................................................34
+
+  Limitations ..................................................................................................................................... 35
+
+Findings ................................................................................................................... 37
+
+Overview of FGC availability .................................................................................... 37
+
+  How was the new Family Group Decision Making (FGDM) legislation perceived by
+  professionals? .................................................................................................................................39
+
+Being referred to an FGC service .............................................................................. 41
+
+
+
+                                                                          4
+  Which families were being referred for an FGC? ...........................................................................42
+
+  How were referrals made and by whom? .......................................................................................50
+
+  How was an FGC introduced and offered to families?................................................................... 52
+
+  What were the barriers to making a referral and offering an FGC to parents/kinship carers?..... 56
+
+  What were the enablers to making a referral and offering an FGC to parents/kinship carers?.... 61
+
+Consenting, accepting, and taking up an FGC ........................................................... 64
+
+  How did parents/kinship carers consent to an FGC? ....................................................................66
+
+  How many FGC referrals were consented to and subsequently took place? ................................ 68
+
+  What were the enablers to parents/kinship carers accepting an FGC offer? ............................... 80
+
+  What were the barriers to parents/kinship carers accepting an FGC offer? ................................. 87
+
+  How were children engaged in their FGC? ................................................................................... 90
+
+Discussion................................................................................................................ 97
+
+National context ....................................................................................................... 97
+
+  Implementing the FGDM legislation ............................................................................................. 97
+
+What, how, by whom, and when ............................................................................... 98
+
+  How and by whom were FGCs offered? ........................................................................................ 98
+
+  When were FGCs offered? ............................................................................................................. 98
+
+  Which offers were consented to and took place? .......................................................................... 98
+
+  Why were some families not offered an FGC? ...............................................................................99
+
+Barriers and enablers .............................................................................................. 99
+
+Equity of access ....................................................................................................... 101
+
+  Improving equity and access ........................................................................................................ 103
+
+Participatory approach and co-design .................................................................... 104
+
+Recommendations and next steps .......................................................................... 105
+
+Recommendations ................................................................................................. 105
+
+  Equity of access and take-up of FGCs .......................................................................................... 105
+
+  Consent quality, voluntariness, and informed participation ....................................................... 105
+
+  Access and take-up of FGCs at different stages of children’s social care involvement ................ 106
+
+  Access and take-up of FGCs at pre-proceedings .......................................................................... 106
+
+  Perspectives of children in the referral, offer, consent and conference itself .............................. 106
+
+
+                                                                   5
+  Data and monitoring to improve practice and equity .................................................................. 107
+
+  Supporting local authorities to improve their data collection and analysis ................................ 107
+
+Lessons learnt ........................................................................................................ 108
+
+Bibliography .......................................................................................................... 109
+
+
+
+
+                                                            6
+GLOSSARY OF TERMS/ABBREVIATIONS
+AND ACRONYMS
+Abbreviation/
+                        Description
+acronym/term
+
+Advocate                An advocate may be involved in a Family Group Conference (FGC) to support
+                        someone involved in the FGC (child, young person, or adult) to be able to
+                        participate fully and have their views and needs communicated.
+
+Child in Need (CiN)     A statutory status given to a child if their health or development is unlikely to
+                        reach or maintain a reasonable standard, or is likely to be significantly
+                        impaired, without the provision of services from the local authority.
+                        Section 17 of the Children Act 1989 places a general legal duty on children’s
+                        services departments to work to keep children safe, well cared for, and at
+                        home unless this would place them at risk. To help achieve this, children’s
+                        services must provide a range and level of services in their local area to help
+                        children in need and their families (section 17(1) Children Act 1989).
+
+Child Protection Plan   A written plan developed when a child is judged to be at risk of significant
+(CPP)                   harm. If a Child Protection Conference decides a child is at risk of significant
+                        harm, a Child Protection Plan must be drawn up. The aim of the plan is to:
+
+                            •   Make sure the child is safe from harm and well cared for, both now
+                                and in the future
+                            •   Promote the child’s health and development
+                            •   Support the family and wider family members to keep the child safe
+                                and promote the child’s welfare.
+
+Early help and Family   Non-statutory services provided to families who need additional support but
+Help                    do not meet the threshold for statutory social care intervention. These
+                        services aim to prevent problems from escalating to crisis point by providing
+                        targeted support to families facing challenges, which may include parenting
+                        support, counselling, housing advice, or help accessing other services.
+                        The 2022 independent review of children’s social care recommended that
+                        early help services be combined with Child in Need services (see above) and
+                        called ‘Family Help’. The government has confirmed Family Help as national
+                        policy, with Family Help including targeted early help and Child in Need
+                        services under Section 17 of the Children Act 1989.
+
+Family Group            A family-led meeting in which the family and friends network come together
+Conference (FGC)        to make a plan for a child. The process is supported by an independent
+                        Coordinator who helps the family prepare for the FGC and facilitates the
+                        meeting. The family-led meeting includes private time for the family network
+                        to draw up the plan. Children are involved in their own FGC, often with
+                        support from an advocate. An FGC is a voluntary process.
+
+FGC ‘agenda’            In preparation for the Family Group Conference meeting, the FGC
+                        Coordinator works with the referrer to understand the reasons for the referral
+
+
+                                                 7
+Abbreviation/
+                        Description
+acronym/term
+                        to the FGC service. This includes questions that the family network should
+                        address in the plan that they draw up at the FGC meeting. This information is
+                        then written up into an ‘agenda’ or information document for families. It
+                        should be written in family friendly language and shared with parents/
+                        kinship carers for their input ahead of it being shared with the wider network.
+
+Family Group            An umbrella term for different methods of engaging families in decisions
+Decision Making         about their children. Family Group Conferences (FGCs) are a family-led
+(FGDM)                  process, underpinned by clear principles and seen as the gold standard of
+                        FGDM.
+                        FGDM can also include family team meetings, Family Network Meetings,
+                        family unity meetings, family team conferences, team decision making, and
+                        emergency family meetings; some of these can be professionally led one-off
+                        meetings that sometimes do not follow a clear practice protocol.
+
+Initial Child           A meeting held when agencies believe that a child may be at risk of significant
+Protection Conference   harm or has suffered significant harm. The aim of the conference is for the
+(ICPC)                  family and professionals to meet and share information with each other about
+                        the risks and the strengths. They will then think about and decide – with the
+                        family and, where appropriate, the children and young people – what will
+                        ensure the safety and wellbeing of the children and young people.
+                        The timescale for convening an ICPC following a strategy discussion is 15
+                        working days. This is a national timescale set by the government, and all local
+                        authorities in England are expected to meet it. The urgency of the situation,
+                        however, may dictate a shorter timescale.
+
+Kinship carer           Kinship care is any situation in which a child is being raised in the care of a
+                        friend or family member who is not their parent. The arrangement may be
+                        temporary or longer term. Kinship carers can be grandparents, uncles, aunts,
+                        older brothers and sisters, or other adults who have a connection to the child,
+                        such as neighbours or family friends. Kinship carers are sometimes called
+                        family and friends carers.
+
+LA                      Local authority/ies.
+
+Pre-proceedings         Pre-proceedings refers to a formal process that the local authority must follow
+                        if they are considering applying to the Family Court to initiate care
+                        proceedings for a child Also known as the Public Law Outline (PLO) process,
+                        its main goal is to provide families with support and resources to make
+                        necessary changes to protect a child’s welfare and resolve concerns, thereby
+                        avoiding formal court intervention. The process typically involves a Letter
+                        Before Proceedings (LBP) outlining social services’ concerns, a pre-
+                        proceedings meeting to discuss a plan for improvement, and ongoing
+                        monitoring to ensure the plan is followed.
+
+
+
+
+                                                8
+EXECUTIVE SUMMARY
+Introduction
+Family Group Conferences (FGCs) are a type of decision-making process used in children’s social
+care in the UK and internationally, involving voluntary meetings led by family members to plan
+and make decisions for a child where there are concerns. FGCs are most commonly used when a
+child is in need of support or is at risk of harm or abuse. In 2023, the largest randomised-
+controlled trial (RCT) of FGCs found them to be effective at diverting children from entering care
+when they were completed at the pre-proceedings stage (Taylor et al., 2023).
+
+In November 2024, the UK government announced that local authorities will be required to offer
+Family Group Decision Making (FGDM) to all families where there are child welfare concerns that
+have reached the pre-proceedings stage (DfE, 2024). FGDM is an umbrella term for different
+methods for engaging families in decisions about their children, of which FGCs are an evidence-
+based model. This requirement is soon to be mandated in law as part of the Children’s Wellbeing
+and Schools Bill. The Bill mandates the offer of FGDM to all families before a local authority
+applies for a care or supervision order (unless the local authority deems it not to be in the child’s
+best interest). Keeping families together through FGDM is also a central pillar of the government’s
+Families First Partnership (FFP) programme guide, which outlines delivery expectations for
+safeguarding partners in England.
+
+Despite the strong evidence base on the effectiveness of FGCs, there is limited data on exactly
+whether, when, and how families are presented with an offer of an FGC and why families choose to
+take up the offer or refuse it. In particular, the experiences of families with different demographics
+and needs – for example, those from minoritised ethnic backgrounds or children or parents/
+kinship carers with a known disability – being offered an FGC, and in turn the influencing factors
+in the FGC being taken up, are not well understood.
+
+The UK government’s plan to mandate FGDM, combined with the evidence in support of the use of
+FGCs, means it is likely that the number of FGCs being offered by local authorities will increase.
+This explorative research was therefore an opportunity to better understand families’ experiences
+of the offer of an FGC to support all local authorities in implementing them effectively and
+equitably.
+
+Foundations commissioned Coram, in partnership with Family Rights Group and Lorna Stabler
+from Cardiff University, to carry out this explorative research. The research began in October 2024
+and concluded in September 2025.
+
+
+Objectives
+We aimed to examine the context in which FGCs are offered to families and gain a better
+understanding of the factors that influence whether, when, and how families are offered FGCs and
+why they may or may not choose to participate in them.
+
+
+
+
+                                                  9
+The main aims were:
+
+   •   To understand the organisational and service context that influences whether, how, when,
+       and by whom FGCs are offered at pre-proceedings stage and stages before pre-proceedings
+   •   To understand the intersectional barriers and enablers that impact families being offered
+       and/or accepting an FGC
+   •   To understand families’ experiences in being offered and engaging in an FGC at pre-
+       proceedings stage and stages before pre-proceedings
+   •   To co-produce evidence-based solutions with key stakeholders (including Experts by
+       Experience and sector partners) in order to highlight best practice; support equitable
+       access; and increase the take-up both at pre-proceedings and before pre-proceedings, so
+       that more children and families can benefit from the FGC process.
+
+
+Methods
+The research had three phases: inception, discovery, and co-design of solutions. The project used a
+mixed-methods, multi-disciplinary approach to answering the research questions, including:
+
+   •   A rapid review of existing evidence on families’ experiences of being offered an FGC
+   •   Deep dives with six local authorities, which included focus groups and interviews with FGC
+       Managers, FGC Coordinators, Social Workers, and other practitioners who referred families
+       to an FGC
+   •   Interviews and focus groups with parents/kinship carers
+   •   Interviews with sector experts and academics
+   •   Consultations with an Experts by Experience Advisory Group (people with lived experience
+       of FGCs and/or the children’s social care system)
+   •   National data collection from local authorities on their FGC referral and consent processes,
+       as well as aggregated data on the number of FGCs and children involved in them where
+       there was an FGC referral, consent, and an FGC meeting
+   •   Co-design workshops with local authorities and the Experts by Experience Advisory Group
+       on the solutions to barriers identified in the research.
+
+We used thematic analysis to analyse qualitative data and descriptive statistics to explore data from
+the national local authority data collection.
+
+
+Key findings
+Overview of the national picture
+   •   FGC services were widespread but not universal: 80.4% of local authorities in
+       England currently provide an FGC service (with a further 5.2% establishing one).
+   •   The number of children referred for an FGC was small compared with the
+       number of referrals to children’s social care, the number of Children in Need,
+       and children subject to a Child Protection Plan.
+
+
+
+
+                                                 10
+Being referred to an FGC service
+  •   There was significant variation between local authorities in both the number of
+      FGC referrals and the number of children referred.
+  •   Local authorities had a range of eligibility criteria, with the main distinction being
+      whether they accepted referrals only from children’s social care statutory services or from a
+      broader range of services such as early help.
+  •   Many professionals and parents/kinship carers felt the pre-proceedings stage
+      was too late for an FGC and felt FGCs should be offered as an early intervention tool
+      helping to prevent families from needing more intensive support.
+  •   According to the local authority data collection, most children referred for an FGC were
+      subject to a Child Protection enquiry, had a Child Protection Plan (41%), or were Children
+      in Need (28%).
+  •   Of all children referred for an FGC only 1 in 10 were in pre‑proceedings at the time
+      of referral (10%).
+  •   Younger children were more likely to be referred than older children.
+  •   There was some evidence to suggest inequity of access for an FGC referral for
+      children from Black ethnic backgrounds.
+  •   Although there were data quality issues, evidence suggested inequity of access for an
+      FGC referral for children or parents/kinship carers with a known disability.
+  •   There was considerable variation in how FGCs were introduced both within and across local
+      authorities. In most areas, the referring professional (not the FGC Coordinator) introduced
+      and initially offered the FGC.
+  •   Families could be offered an FGC at several points during their engagement with services;
+      some required additional support, such as medication, to enable them to go on to accept the
+      offer of an FGC.
+  •   The main barriers to families being offered or referred for an FGC included: local
+      authority service capacity and funding limitations, alongside local eligibility criteria which
+      restricted referrals to social work teams; limited referrer understanding, knowledge, and
+      awareness of FGCs; and high workloads and high turnover of referrers.
+  •   The main enablers to families being offered or referred for an FGC included: a local
+      authority‑wide culture of promoting FGCs; senior leadership support; FGC educational
+      activities and materials – trigger mechanisms prompting referrals; and strong relationships
+      between FGC services and referral teams.
+  •   Some referrers demonstrated a limited understanding of the FGC consent
+      process, and in a small number of cases consent appeared compromised.
+  •   The local authority data collection found that just over three-quarters (79%) of all referrals
+      were consented to (comprising 75% of children that were referred), with just over half
+      (53%) of all referrals leading to an FGC in 2023/24 (comprising 54% of children that were
+      referred). This suggests that there were sizeable numbers of FGC referrals that were
+      not consented to or did not then take place.
+  •   Children referred by statutory services appeared to be more likely to have an
+      FGC consented to and ultimately take place than those referred from non-statutory teams.
+  •   Children in pre-proceedings at the time of referral were less likely to have an
+      FGC consented to and ultimately take place than those not in pre-proceedings.
+
+
+
+                                                11
+   •   Families of younger children were more likely to consent to and proceed with an FGC
+       than those of older children. White children had the lowest rates of consent and
+       progress to a conference as a proportion of referrals made, whereas Asian children had
+       the highest. Children from Black ethnic backgrounds had the largest gap
+       between the proportion of FGCs consented to and those that go on to have an
+       FGC. A high proportion of missing data on children and parents/kinship carers with
+       disabilities meant there remains an evidence gap regarding equity of consent and take‑up.
+   •   Enablers to parents/kinship carers taking up an FGC offer included:
+       understanding what an FGC was, its process and benefits; wanting to get support from their
+       network; seeing the FGC service as independent from social care; a positive relationship
+       with the referrer, Coordinator, or both; a clear understanding of FGC, including its focus on
+       their child’s needs; feeling empowered, safe, and listened to; a fear (real or perceived) that
+       their children would be removed from their care or they would be seen as uncooperative if
+       they did not take up the offer. Additionally, reasons that supported ongoing engagement in
+       the FGC process included working flexibly and offering alternative methods, and ensuring
+       accessibility for all network members.
+   •   Barriers to parents/kinship carers taking up an FGC offer were varied and
+       complex and included past negative experiences of receiving support; delays in the
+       process; a poor relationship and/or communication with their referrer; concerns about
+       information being shared with their network; anxiety about conflict between family
+       members; feeling stigma or shame about social services involvement or aspects of their
+       situation like mental illness; feeling overwhelmed; finding the wording ‘Family Group
+       Conference’ confusing or off-putting. Changing family circumstances caused some
+       parents/kinship carers to withdraw from the process.
+   •   Children’s engagement: The consent process and general practice for involving children
+       in FGCs varied across local authorities and understanding of legal and ethical obligations
+       for involving children was inconsistent. Where children did not or only partly attended,
+       Coordinators used alternative processes to capture children’s views.
+   •   Fathers’ participation: Data showed wide variation in father attendance at FGCs, with
+       low response rates highlighting the need for better data and for future measures to capture
+       fathers’ engagement in the FGC process, not just physical attendance. Common barriers to
+       father participation included inability to take time off work, safeguarding concerns, or
+       domestic abuse (leading to split conferences, mediation, or exclusion of abusive fathers
+       from major involvement).
+
+
+Recommendations and next steps
+Recommendations for further research include:
+
+   •   Improve understanding of equity of access and take-up by examining which child,
+       family, practitioner, and local authority factors influence whether an FGC is offered and
+       accepted, including disparities linked to ethnicity, disability, and age.
+   •   Investigate age-related differences, particularly why younger children are more
+       frequently referred and proceed to FGCs, and how access and consent could be improved
+       for older children, including those supported by youth services or youth justice.
+
+
+
+                                                 12
+   •   Explore cultural and disability-related inequities, including reasons for lower take-
+       up among some ethnic minority families and barriers experienced by disabled
+       children and disabled parents/kinship carers, and identify effective, culturally
+       responsive, and accessible practice.
+   •   Examine intersectional barriers for families experiencing multiple disadvantages (e.g.
+       older disabled children, neurodiverse families from minoritised ethnic backgrounds) and
+       determine whether disparities persist after accounting for age, stage, service capacity, and
+       local practices.
+   •   Conduct deep-dive analyses using individual-level data across multiple local
+       authorities to understand variation in referral, consent, and take-up, including differences
+       in the target populations for FGCs (early help vs statutory).
+   •   Investigate how FGCs can support families with small or dispersed networks,
+       identifying what good practice looks like when network size is a barrier to referral.
+   •   Strengthen understanding of consent quality and voluntariness, including how
+       informed, ongoing consent is obtained, what helps safeguard voluntariness, and families’
+       reasons for declining.
+   •   Explore access and take-up at different stages of children’s social care involvement,
+       especially early help, reunification, kinship, and leaving-care pathways, including what
+       supports families to accept an FGC (e.g. mediation).
+   •   Examine low take-up in pre-proceedings and assess the impact of the FGDM
+       mandate, including barriers and enablers to offering and accepting FGCs once the duty is
+       implemented.
+   •   Prioritise children’s perspectives, ensuring participatory, co-designed research to
+       understand children’s experiences across referral, offer, consent, and conference stages,
+       and what helps or hinders their involvement.
+   •   Improve FGC data and monitoring, exploring how better data quality, consistency,
+       and analysis can strengthen practice, support equity monitoring, and inform service
+       improvement.
+
+Overall, lessons learnt include:
+
+   •   Significant data gaps and inconsistent definitions across local authorities limit the
+       ability to evaluate equity and take-up; stronger national data standards are needed.
+   •   Participatory, lived-experience-led approaches improved the quality and richness of
+       findings; future research should embed co-design and include families who decline or are
+       not offered an FGC.
+   •   An intersectional approach is required to understand how age, ethnicity, disability, and
+       other overlapping factors shape access and take-up.
+   •   Referrer understanding and confidence play a major role in whether families are
+       offered or accept an FGC; improved training and clearer, independent explanations are
+       essential.
+   •   Early intervention pathways require development, because the pre-proceedings stage
+       is often too late and early help referrals remain limited.
+   •   Consent practices vary, and voluntariness is sometimes compromised; future work must
+       strengthen how informed, ongoing consent is secured and safeguarded.
+
+
+
+                                                13
+•   Children’s participation is a key evidence gap; future research should be co-designed
+    with children to understand their experiences across the whole FGC process.
+
+
+
+
+                                           14
+WHAT IS A FAMILY GROUP
+CONFERENCE?
+An FGC is a family-led decision-making approach used in the UK and internationally to help
+families plan for the safety, wellbeing, and stability of their child. The approach originated in
+Aotearoa, New Zealand, which had experienced disproportionate removal of children from the
+Māori community into state care by an institutionally racist state system (Fulcher, 1999). The
+approach was developed as a way to support family-led decision-making, drawing on Māori
+community knowledge and strengths to make a plan to care for their children.
+
+FGDM is an umbrella term for different methods of engaging families in decisions about their
+children. An FGC is an evidence-based form of FGDM that is proven to divert children from the
+care system (Taylor et al., 2023). FGCs are often referred to as the gold standard of FGDM and are
+distinct for using independent Coordinators and incorporating private family time for decision
+making.
+
+In the UK, FGCs and FGDM are used in many different contexts. This report focuses on the use of
+FGCs in children’s social care. FGCs in this context involve a family-led meeting in which the
+family network (family members and friends) come together to make a plan for a child where there
+is concern for their wellbeing or safety. It is a voluntary process that allows a family and their
+network to draw on their strengths and resources to make a safe plan for a child/ren. 1
+
+There are typically five stages of an FGC: the referral; appointment of the independent FGC
+Coordinator; preparation; the conference; and review of the plan (see Figure 1). 2
+
+
+
+
+1 See: https://frg.org.uk/family-group-conferences/what-is-a-family-group-conference
+
+
+2 For more information, see Family Rights Group: https://frg.org.uk/family-group-conferences/what-is-a-
+
+family-group-conference
+
+
+
+                                                   15
+Figure 1. The five stages of a Family Group Conference 3
+(go to accessibility text)
+
+
+
+
+A key principle of the FGC process is that the family are experts about their own circumstances and
+the process aims to ensure that they are the key decision makers. An independent FGC Coordinator
+is appointed to support the family through the process and helps them prepare for the FGC. This
+Coordinator is independent of any role in any children’s services decision making for the children
+or adults involved. Their independence is a core part of the FGC approach, to ensure power is held
+by the family.
+
+The Coordinator undertakes preparation work to identify the family, friends, and community
+networks. The Coordinator supports the family to understand the purpose of the FGC, including
+the concerns of the referring agencies and how the family can contribute to the plan for the child.
+Children are usually involved in their own FGC and are often supported by an advocate or
+supporter. The FGC Coordinator works to ensure the child or young person’s voice, wishes, and
+feelings are central to the process at all times, even if they do not attend the conference themselves.
+
+The FGC itself includes an information-sharing stage, which is an opportunity for the family
+network to hear clear information from practitioners about the concerns that need to be addressed
+and the external support available to them. The FGC also includes private family time, which is
+when the family network makes a plan with and for the child. The plan draws on the family’s
+strengths, as well as agency and family resources. Figure 2 sets out the seven quality standards
+from Family Rights Group that are used as a basis to assess local children’s social care FGC services
+when they are accredited by Family Rights Group in the UK.
+
+
+
+
+3 Family Rights Group, 2022.
+
+
+
+
+                                                  16
+Figure 2. The seven quality standards from Family Rights Group that
+are used to assess local FGC services when they are accredited
+(go to accessibility text)
+
+
+
+
+In the UK, FGCs are used in many areas of the child welfare system where it is deemed safe to do so
+– including early help and preventative services, when there are safeguarding concerns, and with
+children in care and care leavers. This includes at the pre-proceedings stage, 4 when local
+authorities consider applying to the Family Court for a care order to protect a child/ren from
+significant harm or the risk of significant harm. FGCs are believed to improve outcomes in several
+ways: they aim to make decisions in a fair and transparent way, provide clearer information, and
+share power more equally with families. They focus on the child’s needs, value the family’s
+knowledge and insights, and draw on support from the wider family network. FGCs also seek to
+build greater trust and stronger partnerships between families and professionals (Taylor et al.,
+2023).
+
+In November 2024, the government published the command paper ‘Keeping children safe, helping
+families thrive’, outlining its plans to reform aspects of children’s social care (Department for
+Education, 2024). It includes a commitment to involve families in decision making at the earliest
+stage possible and throughout a child’s involvement with children’s services. In addition, the
+government has set out in its Children’s Wellbeing and Schools Bill a new duty for local authorities
+to offer all families, where concerns have been raised about child wellbeing and safety, an FGDM
+meeting at the pre-proceedings stage. The Bill is currently progressing through Parliament (UK
+
+
+
+4 The pre-proceedings process is a formal stage where a local authority’s children’s services outline concerns
+
+about a child’s wellbeing and agree a plan with parents/carers to avoid care proceedings being taken to court.
+
+
+
+                                                      17
+Parliament, 2024–2026). If the current drafting is finalised, children’s services will not be able to
+start care proceedings for a child until an offer of FGDM has been made to the child’s parents, or
+those with parental responsibility for them, unless the local authority considers that it would not be
+in the child’s best interests for the offer to be made.
+
+
+What is the evidence base for FGCs and access to
+FGCs?
+There is growing evidence base for the effectiveness of FGCs in the UK, particularly at the pre-
+proceedings stage. Foundations commissioned Coram, in partnership with Daybreak, to conduct
+the largest RCT of FGCs (Taylor et al., 2023). The study measured the impact of FGCs at pre-
+proceedings stage on child and parental outcomes for over 2,500 children in approximately 1,500
+families across 21 local authorities in England. It found that children whose families were offered
+an FGC at pre-proceedings stage were less likely to go into care than those who were not offered
+one, 12 months after entering pre-proceedings. Those who were offered an FGC and did spend time
+in care spent six months less time in the care system following care proceedings than those who
+were not offered an FGC. FGCs at the pre-proceedings stage were also found to be cost-effective, by
+lowering the likelihood that children who are the subject of the pre-proceedings process would go
+into care.
+
+Despite the growing evidence base for the effectiveness of FGCs in preventing children going into
+care, not all local authorities in England currently provide an FGC service. A study in 2022 looked
+at the provision of FGCs and estimated that 82% of local authorities in England had an FGC service
+(Wood et al., 2022). Of the 82 local authorities that provided data, 93% stated they offered an FGC
+at the pre-care proceedings stage (Wood et al., 2022). The report highlighted that a large number
+of families in England currently miss out on being able to access an FGC due to living in an area
+which does not have an FGC service.
+
+The study also found that there were substantial variations in the number of FGCs taking place
+across local authorities: between 20 and 800 FGCs per local authority (with an average of 163).
+This suggests that many families have limited access to an FGC because they live in an area where
+only a small number of FGCs are offered and subsequently take place. Our local authority data
+collection findings from the research presented in this report update some of these numbers to
+illustrate the current provision of FGCs in England (see Table 8).
+
+Only a small minority of families involved with children’s services are currently offered an FGC
+(Wood et al., 2022). And whether a family is offered an FGC is largely dependent on where they
+live. Whether a local authority has an FGC service, how large it is, and who can access it depend on
+several factors. One of the most important is the level of commitment from senior leaders,
+including the approach they support and the values they promote. This can be further complicated
+by a lack of awareness or understanding of, or even misconceptions about, the FGC approach. In
+some areas, a dynamic FGC service Manager may be instrumental in the growth of the service and
+its sustainability. Similarly, external factors such as awareness of FGCs among family judges may
+influence the approach taken by a local authority. Financial pressures have caused some FGC
+services to contract, despite evidence from Foundations’ RCT of their impact on cost savings,
+
+
+
+
+                                                 18
+whereas others have chosen to invest in their FGC service precisely because of their economic as
+well as social impact.
+
+A number of studies (Munro et al., 2017; Sen and Webb, 2019; Nurmatov et al., 2020; Martin-
+Denham, 2021; Taylor et al., 2023; Stanford, 2024) suggest there are a range of contextual,
+organisational, service-, and family-level factors that may influence variation in the numbers of
+families that accept an FGC offer. Service-level factors may include maturity and expertise of the
+service, understanding of the FGC offer and relationships with referral partners, referral
+mechanisms, capacity, how the service is designed, and whether there are any structural or
+systemic characteristics that contribute to discrimination. Studies have highlighted issues of
+intersectional discrimination, inequality, deprivation, and structural oppression, which might
+influence how families interact with services (Valenti, 2016).
+
+Other children’s service-level factors may include what the offer is, how it is communicated, when
+it is made, who to, and by whom, as well as in what context. How services define and establish
+‘informed consent’ from someone with parental responsibility may also be an important factor.
+However, limited evidence has looked at how and when the offer of an FGC is made, particularly in
+the UK context.
+
+The RCT of FGCs in pre-proceedings found that just over half of families (56%) accepted an FGC
+when they were offered one at the pre-proceedings stage, ranging from 23% to 78% across local
+authorities (Taylor et al., 2023). Although some elements of the offer were atypical, 5 the RCT
+demonstrated, as with other previous research (Lawrence et al., 2020), that there are factors that
+affect why parents/kinship carers accept the offer of an FGC.
+
+The RCT also included interviews with families and highlighted that some families felt
+“overwhelmed”, viewing FGCs as “another meeting”. Some families reported that the purpose and
+the benefits of an FGC were not explained to them, and they weren’t clear about how an FGC could
+help them. In some cases, families expressed that FGCs seemed “pointless” (Taylor et al., 2023).
+
+Other important factors undermining equitable access and uptake may include language and
+cultural barriers, bias from organisations and professionals, and wider intersectional
+discrimination, inequality, and structural oppression that families experience when they engage
+with children’s services and in their wider lives. Previous evidence has suggested that these can
+include a family’s prior involvement with social care, the reasons for social care involvement (for
+example, substance abuse), and issues of shame and the hidden nature of a presenting problem
+(Bohling et al., 2020; Martin-Denham, 2021).
+
+It is unclear how a family’s race or ethnicity may impact their experience of an FGC offer and their
+likelihood to accept. Valenti (2016) and O’Shaughnessy, Collins, and Fatimilehin (2009) found that
+although FGC was created within Māori communities in Aotearoa, New Zealand, as a means of
+responding to families’ needs in a culturally appropriate and sensitive way, there has been little
+
+
+
+
+5 For example, 40% of FGCs in the trial were online due to COVID-19 restrictions and timescales from
+
+referral to FGC were constrained by the trial.
+
+
+
+                                                    19
+examination of its use with other minoritised ethnic groups (O’Shaughnessy, Collins, and
+Fatimilehin, 2009; Valenti, 2016).
+
+Timing of the offer in relation to pre-birth referrals and pre-proceedings may also influence
+acceptance, as can family dynamics, including parental separation and parent/kinship carer
+immigration status and incarceration. There are important differences related to when an FGC is
+offered to a family in pre-proceedings and in other circumstances in the child’s social care
+continuum (such as in early help, Child in Need, Child Protection, and reunification). There may be
+unique factors that influence the likelihood of an offer being made and accepted at each stage, or
+the same factors might have different levels of influence at different stages. At pre-proceedings
+specifically, these include legal representation and other obligations put on families, in addition to
+barriers at a service level, such as statutory duties, timelines, and the workload of Social Workers.
+
+There are gaps in knowledge about which local authorities are offering FGCs, the scale of the
+service, and when and to which families they are being offered. This research project was designed
+to help provide data to address these evidence gaps, building on previous work commissioned by
+Foundations and conducted by Coram looking at local authority data and monitoring of FGCs
+(Stanford, 2025).
+
+Alongside the question of whether families within a local authority are offered an FGC, there is a
+clear evidence gap about why, within authorities, some families are less likely to be offered an FGC
+than others. Another is why some families are less likely to accept one. There is also a need to
+understand families’ experiences in being offered an FGC, including the organisational and service
+context. We also need to understand how and when FGCs in pre-proceedings are offered, and the
+intersectional barriers and enablers that impact families being offered and/or accepting an FGC.
+This is critical to co-producing evidence-based solutions, including highlighting best practice, to
+support local authorities and the sector to deliver more equitable access and high take-up at the
+pre-proceedings stage so that more children and families can benefit from the FGC process.
+
+
+Research rationale, aims, and questions
+Research rationale
+Despite this strong evidence of the impact of FGCs, there is currently limited data on exactly
+whether, when, and how families are presented with an offer of an FGC. Among those families
+involved with children’s services that are offered an FGC, there is also limited evidence on why
+families choose to take up this offer or refuse it. Furthermore, the experiences of those from
+different demographic groups and with different needs, such as minoritised ethnic families or
+those with disabilities, being offered an FGC are not well understood. The government’s
+announcements on FGDM, including its legislative programme, and the evidence in support of the
+FGC approach make it likely that the number of families offered an FGC by local authorities will
+soon increase. As such, this research presents a timely opportunity to both better understand
+families’ experiences with the offer of FGC and support all local areas to implement them
+effectively and equitably.
+
+
+
+
+                                                 20
+Research aims
+The research aims were to:
+
+      •   Understand the organisational and service context that influence how, when, and by whom
+          FGCs are offered at pre-proceedings stage and stages before pre-proceedings
+      •   Understand the intersectional barriers and enablers that impact families being offered
+          and/or accepting an FGC
+      •   Understand families’ experiences of being offered and engaging in an FGC at pre-
+          proceedings stage and stages before pre-proceedings
+      •   Co-produce evidence-based solutions with key stakeholders (including Experts by
+          Experience and sector partners) to highlight best practice, support equitable access, and
+          increase take-up at both pre-proceedings and before pre-proceedings, so that more children
+          and families can benefit from the FGC process.
+
+Research questions
+Table 1 below presents the research questions for the study. The research questions were revised
+during the study, after the protocol was published. 6 The changes were small and mainly focused on
+making the language clearer and reducing repetition. The revisions did not meaningfully change
+the aims of the study, nor the way it was conducted.
+
+
+
+Table 1. Summary of the study’s research questions
+(go to accessibility text)
+
+
+    Research questions
+
+    What, how,         RQ 1. Regarding FGC, what exactly is or is not offered to parents/kinship carers, how is it
+    by whom,           offered, by whom is it offered, and when is it offered, including at pre-proceedings stage
+    and when           and before pre-proceedings?
+
+    Barriers and       RQ 2. What are the barriers and enablers for LAs (including Social Workers, other
+    enablers           professionals, and FGC services) in offering FGCs to parents/kinship carers of children
+                       at the pre-proceedings stage and before pre-proceedings?
+
+                       RQ 3. What are the barriers and enablers for parents/kinship carers agreeing to an FGC
+                       at the pre-proceedings stage and before pre-proceedings?
+
+                       RQ 4. What are the barriers and enablers for other family members (including children)
+                       to agreeing to be part of an FGC at the pre-proceedings stage and before pre-
+                       proceedings?
+
+
+
+
+6The protocol can be found here: http://foundations.org.uk/wp-content/uploads/2025/02/family-group-
+conferences-service-design-and-family-experience-protocol.pdf
+
+
+
+                                                          21
+    Research questions
+
+    Equity of    RQ 5. What can we learn about families who are less likely to be offered an FGC or decide
+    access       not to take up FGC at pre-proceedings?
+
+                 RQ 6. Why are some families not offered an FGC? What eligibility criteria are used by
+                 LAs when deciding whether to make an offer, and how has this differed across LAs?
+
+
+                 RQ 7. What factors relating to FGC services appear to impact whether a family is offered
+                 an FGC?
+
+                 RQ 8. How do families/professionals think the FGC offer could be made more equitable
+                 for families or easy for them to take up? Are there elements of this process that could
+                 better meet the needs of families from different diverse backgrounds/with different
+                 needs?
+
+
+
+Methodology
+Coram, in partnership with Family Rights Group and Lorna Stabler from Cardiff University,
+developed a research protocol which was published in March 2025. 7 This section outlines the
+study’s methodology, approach for ethics approval, and limitations, and provides the rationale for
+deviations from the protocol.
+
+Research design
+The project involved a mixed-methods approach over three chronological phases:
+
+      •An inception phase, during which we set up the project, including liaising with the six
+       deep-dive local authorities and meeting with the Experts by Experience Advisory Group,
+       and conducted a rapid evidence review
+   • A discovery phase, where we conducted deep dives with six local authorities, which
+       included focus groups and interviews with FGC Managers, FGC Coordinators, Social
+       Workers and other practitioners who referred families to an FGC, and parents, as well as
+       interviews with sector experts and academics. We also conducted and analysed a national
+       data collection of local authority FGC data and held Experts by Experience Advisory Group
+       meetings
+   • A co-design of solutions phase, which comprised three co-design workshops with local
+       authorities, and meetings with the Experts by Experience Advisory Group and Co-
+       Researchers.
+The research design is summarised in Figure 3 below.
+
+
+
+
+7The protocol can be found here: http://foundations.org.uk/wp-content/uploads/2025/02/family-group-
+conferences-service-design-and-family-experience-protocol.pdf
+
+
+
+                                                   22
+Figure 3. Summary of the research design
+(go to accessibility text)
+
+
+                             Rapid evidence
+                             analysis              Interviews/focus groups with local authority
+    Inception                                      professionals
+      phase                  Research set up       FGC Service Managers
+                                                   FGC Coordinators
+                                                   Referrers – Early Help Practitioners and Social
+                             Deep dives with six   Workers
+                             local authorities
+                                                                                                        Five
+    Discovery                Sector and academic
+                                                   Interviews/focus groups with between 10           workshops
+                                                   and 15 parents/carers                                with
+      phase                  interviews                                  Co-led by Co-Researchers
+                                                                                                     Experts by
+                             National survey of    Local authority individual level data analysis    Experience
+                             FGC services          of equity of access to FGCs (ongoing)              Advisory
+                                                                                                       Group
+                             Sector and academic
+   Co-design                 interviews
+  of solutions
+                             Co-Design
+     phase                   Workshops with FGC
+                             Service Managers
+
+
+
+
+Experts by Experience Advisory Group
+A fundamental part of our approach was the co-design and co-production with Experts by
+Experience. To facilitate this, we established an Experts by Experience Advisory Group. Members
+included individuals from Family Rights Group’s parents and kinship carers panels, who provided
+critical insights into the FGC data project, which explored what data local authorities were
+collecting on FGCs (Stanford, 2024). Additionally, we recruited members from Hertfordshire
+County Council’s established parent and kinship panels. In total, the advisory group was made up
+of six parents/kinship carers with experience of interacting with children’s services, many of whom
+had experience of the FGC process. The group included a mix of parents and kinship carers with
+different demographics and family circumstances.
+
+Advisory group members met throughout the lifecycle of the project (and those who felt
+comfortable doing so also attended co-design workshops) to ensure they shaped the project not
+only at the outset, but throughout. This included at:
+
+    •    Project inception phase via an introductory session to explain the project and get initial
+         thoughts on the design of the research
+    •    Project design phase to support our approach to local authority deep dives and research
+         material for fieldwork
+    •    Midway through fieldwork to reflect on findings from the evidence review and support with
+         any identified issues
+    •    End of fieldwork to discuss emerging findings, recommendations, and outputs.
+
+
+
+                                                        23
+Family Rights Group and Hertfordshire County Council’s Parent/Kinship Carer Coordinator was
+responsible for organising, facilitating, and supporting the group before, during, and after meetings
+via their family participation officer with additional support as needed. Members were paid (£25
+an hour, in line with National Institute for Health and Care Research guidance 8) for their input.
+
+Co-Researchers with lived experience
+As set out above, Co-Researchers were brought into the project team following a strong
+recommendation from the Experts by Experience Advisory Group, who felt that this would make
+parents/kinship carers feel more comfortable in interviews. Some were interested in taking on this
+role in the project in addition to participating in the Advisory Group.
+
+After presenting this suggestion to Foundations, we secured increased project funding to recruit,
+train, and pay Co-Researchers for their valuable contribution to the research. We created a job
+description for the Co-Researcher role and distributed this to the Experts by Experience Advisory
+Group with an invitation to them to apply if they were interested. Three applied but one dropped
+out due to personal circumstances. We interviewed the two remaining applicants before appointing
+them as Co-Researchers.
+
+Two members of the Coram Institute ran the Co-Researcher training, which comprised around five
+hours across two sessions. During these two sessions, Co-Researchers learnt about:
+
+    •   Research methods
+    •   Ethical research and consent
+    •   Data security
+    •   Qualitative interviewing and how to prepare for an interview
+    •   The research project design and research questions.
+
+Following completion of this training, each Co-Researcher was given a certificate.
+
+We held a 30-minute planning meeting ahead of each interview to discuss how the Co-Researcher
+wanted to approach the interview in terms of their level of involvement – they could choose to lead
+the interview or listen and discuss afterwards, for example. We also had a 30-minute debrief
+meeting after each interview, so the Researcher and Co-Researcher could reflect on how the
+interview went and the Co-Researcher could be supported through any emotional difficulties that
+had arisen for them during the interview.
+
+We had hoped that Co-Researchers would each co-lead some of the focus groups with local
+authority staff in addition to co-leading every parent/kinship carer interview. However, because of
+the project’s tight timeline, the difficulty of aligning parent/kinship carer availability with Co-
+Researcher working hours, and the short notice at which many interviews were arranged due to
+families’ varying needs, Co-Researchers were only able to co-lead on two parent/kinship carer
+interviews each. One Co-Researcher was able to attend a local authority focus group.
+
+
+
+
+8 See: National Institute for Health and Care Research ‘Payment guidance for researchers and professionals
+
+involving people in research’: www.nihr.ac.uk/payment-guidance-researchers-and-professionals.
+
+
+
+                                                    24
+Co-Researchers were paid £25 per hour for their work on the project, which included training,
+interviews, and any required meetings.
+
+Methods
+We used a mixed-methods, multi-disciplinary approach to answer the research questions. This
+included:
+
+   •   A rapid evidence review
+   •   Deep dives with six local authorities, including interviews and one focus group with
+       parents/kinship carers
+   •   Interviews with sector and academic experts
+   •   National data collection of local authorities
+   •   Co-design workshops.
+
+Rapid evidence review
+To inform the rest of the study, a rapid evidence review was undertaken at the start of the project.
+
+This evidence review synthesised the literature on families’ experiences of being offered an FGC, to
+inform the wider research study design and address the research questions. It aimed to look at
+what influences families’ decisions to turn down or take up the offer, especially families from
+marginalised groups, such as those from minoritised ethnic groups or with disabled family
+members.
+
+The methodology of a rapid evidence assessment was employed (Connelly et al., 2014). This is a
+way of conducting a literature review in a much shorter time than a traditional review would take,
+by deliberately choosing a limited set of criteria for research papers to be included in the review,
+which has an impact on the representativeness of the review.
+
+The findings from this rapid evidence review were published separately (Raws, 2025) and informed
+the following stages of our research, including the deep-dive fieldwork topic guides and the
+national data collection template content. 9
+
+Deep dives with six local authorities
+Our research design aimed to work with local authorities to gather a broad and deep understanding
+of which families are offered an FGC and take up the offer. This included undertaking deep dives in
+six local authorities.
+
+To select these local authorities, a short mapping exercise was undertaken based on our
+partnership’s collective knowledge of local authorities’ FGC services and their engagement with
+families. We collected information on the following criteria:
+
+   •   The diversity of the local authority population
+
+
+
+9 See: https://foundations.org.uk/our-work/publications/families-experiences-of-family-group-conferences-
+
+rapid-evidence-review
+
+
+
+                                                   25
+    •   FGC maturity and current FGC delivery model
+    •   Maturity of the parent/kinship carer participation/advocacy within the FGC service.
+
+Information on these criteria was obtained through publicly available data, 10 Family Rights
+Group’s knowledge of FGC services, and our previous research (Taylor et al., 2023; Stanford,
+2024). Based on these criteria, we identified six local authorities with a diverse population and a
+range of maturity in terms of their FGC service and the parent/kinship carer participation work.
+Three of these local authorities were unable to participate due to capacity issues and therefore we
+identified a further three who were able to take part in the deep dives.
+
+The deep dives consisted of interviews with FGC Managers, followed by focus groups with FGC
+Coordinators and referring practitioners (held separately). Interviews with FGC Managers and
+team leads were often single- or two-person interviews, with focus groups usually containing about
+three to 10 practitioners, with some containing more than this – group size varied considerably
+between sessions. These took place between March 2025 and May 2025, with the majority taking
+place online.
+
+The topics covered in deep-dive interviews and focus groups included:
+
+    •   What is the current FGC offer? How, by whom, and when is an FGC offered to
+        parents/kinship carers at pre-proceedings stage? How is ‘informed consent’ established?
+        How does this differ when offered at an earlier stage? Would a mandatory offer for FGC
+        change professionals’ attitudes?
+    •   What impacts do they anticipate the new mandatory offer duty will have – on their teams,
+        on families, on referral partners, etc.? What changes might need to be made to facilitate
+        meeting the new obligation to offer FGDM in the form of an FGC to all families at pre-
+        proceedings?
+    •   What are the referral pathways for FGCs? How do FGC services work with referral partners
+        and what is communicated to their practitioners in terms of the referral process?
+    •   What is communicated to families about FGCs? Are there any specific communication
+        approaches for specific groups?
+    •   How are other members of the family (including children and young people) engaged with
+        about an FGC?
+    •   What is done to address cultural/other equity, diversity, and inclusion issues?
+    •   How do FGC services engage families in feedback on the FGC service and improvements to
+        it?
+
+Engagement with parents/kinship carers
+We were led by the local authorities in terms of sampling and approaching parents/kinship carers.
+We asked FGC Service Managers to contact parents/kinship carers who had been offered an FGC to
+tell them about the research and invite them to participate. We conducted seven interviews with
+
+
+
+10 For example, Office for National Statistics population profiles for local authorities in England, available at:
+
+www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/articles/p
+opulationprofilesforlocalauthoritiesinengland/2020-12-14
+
+
+
+                                                        26
+individual parents/kinship carers and one focus group with seven parents/kinship carers from one
+of the deep-dive local authorities. We were flexible around carrying these out online or in person,
+depending on what felt most suitable for the participants. All but one chose to have the interview
+online.
+
+We took a tailored and reflexive approach to interviews, testing the interview guide with our
+Experts by Experience Advisory Group and adjusting parts of it based on their feedback. We sent
+parents/kinship carers a £25 thank-you voucher.
+
+Key lines of enquiry focused on the experiences of parents/kinship carers regarding receiving an
+FGC offer, as well as the barriers and enablers to them and other family members accepting an
+FGC offer. This included how the FGC process was explained to them, how they were given
+information, and whether they clearly understood the process.
+
+Sector and academic interviews
+We had one interview with FGC academic Mary Mitchell (University of Edinburgh), as well as an
+interview with the Head of Services at Daybreak, Claire Cooper. The interview with Mary Mitchell
+took place following the rapid evidence review and during early fieldwork. We spoke to her about
+the findings of the rapid evidence review and to help inform the choice of topics to include in the
+discussions with local authority staff. The interview with Claire Cooper happened towards the end
+of fieldwork and we used it to ask about her reflections on what we had learnt through the focus
+groups with local authorities, interviews with parents/kinship carers, and analysis of the national
+data collection.
+
+Local authority data collection
+The project was designed to address a lack of adequate data about how many local authorities offer
+an FGC service, how many children are the subject of a referral, and how many FGCs take place. It
+also attempted to provide insight into whether referrals and take-up differ by characteristics of the
+child or family.
+
+Previously, Foundations had commissioned a report exploring what data on FGCs is currently
+collected by local authorities and what methods are used to store this data. The report (Stanford,
+2025) recommended several options for how this data could be routinely collected across England
+to provide a national picture of FGC service provision. This included the option of voluntary data
+collection at an aggregated or child level, or the collection of child-level data through an existing
+national data collection.
+
+Building on the FGC data project recommendations, we conducted a voluntary national data
+collection from all local authorities in England. The collection asked for aggregated data on the
+number of FGC referrals, the number of FGCs that were consented to, and the number that were
+taken up in the 2023/24 reporting year (March 2023–April 2024). We also asked for the number
+of: children that were referred for an FGC; children subject to an FGC that was consented to and
+that took place in 2023/24; and re-referrals; as well as the number of children who were in pre-
+proceedings at the time of being referred. We also asked for the number of children by legal status
+(i.e. a Child in Need or subject to a Child Protection inquiry or Plan), age, ethnicity, and whether
+the child or one of the parents/kinship carers were disabled. We also asked for the number of FGCs
+that were not accepted and reasons why. In order to understand whether the FGC service operated
+
+
+                                                  27
+in line with key FGC principles and standards, we also asked a number of questions based on the
+FGC quality standards framework (Figure 2).
+
+The local authority data collection was designed in November 2024 and piloted at the December
+2024 Family Rights Group National FGC Network meeting. It was launched in January 2025
+alongside guidance, a joint press release, and communications by Foundations, Coram, and Family
+Rights Group around the publication of the previous research study (Stanford, 2024). 11 It was also
+sent to all FGC services in Family Rights Group’s FGC Network, as well as all Directors of
+Children’s Services. We provided detailed written guidance on completing the data collection and
+offered email correspondence and meetings with them, where these were requested. The deadline
+was originally set for April 2025, but was extended to the end of May 2025 in order to increase
+response rates. Data was cleaned and analysed in June–July 2025 to inform co-design workshops
+in August–September 2025.
+
+Co-design workshops
+We brought together emerging findings from the deep dives, evidence review, and data collection
+along with initial recommendations, solutions, and best practice. These were used to facilitate co-
+design workshops with FGC Service Managers. These took place with the six deep-dive local
+authorities, as well as the three local authorities that had been invited to be deep-dive areas but
+had declined due to capacity.
+
+   •   Workshop 1: presented and discussed findings and emerging solutions about the referral
+       process, working with referrers, and consent.
+   •   Workshop 2: presented and tested findings and emerging solutions about equity of access.
+   •   Workshop 3: designed recommendations based on the research findings.
+
+These workshops were co-designed with the Experts by Experience Advisory Group and members
+of the group were invited to take part. They instead chose to have a separate meeting with us to
+discuss the recommendations, particularly those on consent and flexibility around supporting
+families with different needs.
+
+We also held a co-design workshop with Family Rights Group’s National FGC Network members,
+which was attended by approximately 70 people.
+
+Workshops were online and involved presentations and testing of findings. These were validated
+and challenged by participants in discussions. Emerging recommendations and solutions from
+fieldwork were also presented and discussed. The workshops also directly fed into the development
+of a practice briefing, another output of this project.
+
+
+
+
+11 See: www.coram.org.uk/news/data-gaps-on-family-group-conferences
+
+
+
+
+                                                 28
+Sample recruitment and data collection
+Qualitative data (interviews and other fieldwork)
+We recruited FGC Coordinators and referrers by asking managers of local FGC services to reach
+out to teams within children’s social care to tell them about the research. We provided an
+information sheet for them to distribute and invitations to participate in focus groups. FGC Service
+Managers also assisted with arranging the times and dates for these focus groups to best fit the
+availability of these teams.
+
+We recruited sector experts and academics by contacting them via email, including an information
+sheet about the research.
+
+We recruited parents/kinship carers by asking FGC Service Managers to consider parents/kinship
+carers they had worked with and who among them might be interested in taking part in the
+research. They then approached these parents/kinship carers on our behalf to inform them about
+the research and invite them to take part.
+
+We provided information sheets about the project that FGC Service Managers could give to
+parents/kinship carers. In some cases, FGC Service Managers invited parents/kinship carers to
+contact them to arrange an interview and in others they provided the project team with contact
+details of parents/kinship carers and then we contacted them over email or by phone to ask if they
+would like to participate and arrange an interview.
+
+
+
+Table 2. Characteristics of LAs that took part in focus groups
+(go to accessibility text)
+
+
+                             Size of the FGC team*               Number     Internal or external
+                                                                 of FGC
+                                                                 Managers
+
+ Local Authority A           Small (recruiting 2 more, which     2          In-house
+                             would make medium)
+
+ Local Authority B           Large (+ actively recruiting more   3          Recently moved in-house
+                             FGC Coordinators)
+
+ Local Authority C           Small                               1          In-house
+
+ Local Authority D           Large                               4          External
+
+ Local Authority E           Small                               2          In-house
+
+ Local Authority F           Medium                              2          In-house
+
+
+
+
+                                                            29
+* Size of the FGC team (by number of people employed – mix of full- and part-time): Small: 1–10;
+Medium: 11–20; Large: 21+.
+
+** Data taken from the local authority-level data collection run as part of this study.
+
+Table 3. Qualitative fieldwork achieved sample
+(go to accessibility text)
+
+
+ Area                        Focus groups   Focus groups     Focus groups         Engagement
+                             with FGC       with FGC         with FGC             with parents/
+                             Managers       Coordinators     referrers            kinship
+                                                                                  carers*
+
+ Local Authority A           1              1                1                    2 parents/kinship
+                                                                                  carers interviewed
+
+ Local Authority B           1              1                1                    1 parent/kinship
+                                                                                  carer interviewed
+
+ Local Authority C           1              1                1                    1 parent/kinship
+                                                                                  carer interviewed
+
+ Local Authority D           1              1                2                    Focus group with
+                                                                                  7 parents/kinship
+                                                                                  carers
+
+ Local Authority E           1              1                2                    1 parent/kinship
+                                                                                  carer interviewed
+
+ Local Authority F           1              1                4 – 3 with           1 parent/kinship
+                                                             different social     carer interviewed
+                                                             work teams and 1
+                                                             with referrers who
+                                                             work at the pre-
+                                                             proceedings stage
+
+ Total                       6              6                11                   7 focus groups/
+                                                                                  interviews with
+                                                                                  a total of 14
+                                                                                  parents/kinship
+                                                                                  carers
+
+* All parents/kinship carers presented as female.
+
+
+
+Quantitative data (data collection)
+Information on the data collection, including guidance on completing the template and
+instructions on how to participate, was shared on the Foundations website, and linked in a joint
+press release from Foundations, Coram, and Family Rights Group which was published on each
+
+
+                                                  30
+organisation’s website. It was also sent to all FGC services in Family Rights Group’s FGC Network
+and to all Directors of Children’s Services in England.
+
+We received data from 92 local authorities out of the 153 local authorities in England (60% of all
+local authorities in England). With checks and information from Family Rights Group, we were
+able to confirm whether local authorities that did not provide any data have an FGC service. As
+shown in Table 4, of the local authorities that did not provide data, 31 (20% of all local authorities
+in England) were understood to have an FGC service, 8 (5%) told us they were establishing an FGC
+service, and 22 (14%) stated they did not have an FGC service.
+
+
+
+Table 4. Local authority data collection response rates
+(go to accessibility text)
+
+
+ Response rate                            Count                   % of all LAs in England
+                                                                  (n=153)
+
+ Provided data on their FGC service       92                      60.1%
+
+ Did not provide data: has an FGC         31                      20.3%
+ service
+
+ Did not provide data: establishing an    8                       5.2%
+ FGC service
+
+ Did not provide data: does not have an   22                      14.4%
+ FGC service
+
+ Total                                    153                     100%
+
+Looking only at the local authorities that we understand to have an FGC service (123 local
+authorities), Table 5 shows that we were provided with data from 75% of local authorities we
+understand have an FGC service (92 out of 123 local authorities); with 25% (31 local authorities)
+understood to have an FGC service not providing data.
+
+
+
+Table 5. Local authority data collection response rates for local
+authorities with an FGC service
+(go to accessibility text)
+
+
+ Response rates of local authorities with an FGC Service              Count      % of
+                                                                                 responding
+                                                                                 LAs
+
+ Provided data                                                        92         75%
+
+
+
+
+                                                  31
+ Did not provide data                                                 31         25%
+
+ Total                                                                123        100%
+
+
+Analysis
+Qualitative data analysis
+We recorded the deep-dive interviews and focus groups, and then transcribed the data, with
+anonymisation happening at the point of transcription. In only one parent/kinship carer interview
+did the participant not feel comfortable being recorded, so the researcher took detailed notes
+during the conversation, taking care not to note down any potentially identifying details.
+
+Analysis of qualitative data involved data collation, sorting, and coding from transcribed fieldwork
+and thematic investigation against the key lines of enquiry. These transcripts and notes were then
+imported into NVivo and thematically coded using both an inductive and deductive approach. Two
+of the research project team who had conducted most of the focus groups came up with an initial
+code frame based on the themes they had identified. They then developed and refined this code
+frame as they coded the transcripts. We used reflexive thematic analysis guided by Braun and
+Clarke’s six-stage process of reflexive thematic analysis to generate findings (Braun and Clarke,
+2019). This involved assessing commonalities and differences in participant groups, unpicking the
+reasons for these, and supporting identification of any unexpected themes. We conducted within
+and between case analyses (e.g. both within and across local authorities), bringing together the
+views of the different participants (e.g. referring professionals, FGC staff, parents/kinship carers).
+Analysis was fully documented, ensuring the evidence claims can be traced back to the original
+data source.
+
+For the analysis of the local authority data collection, we thoroughly checked and cleaned the data
+provided. Analysis was undertaken using Microsoft Excel and provided a detailed descriptive
+picture and explored variations in response patterns by key variables.
+
+We then brought together the qualitative and quantitative data, and explored where findings
+validated or undermined each other in relation to the key research questions. We reflected these
+consistencies or inconsistencies and discussed within the project team what they revealed with
+reference to the research questions. These were tested in the co-design workshops. Subsequently,
+we also considered what gaps still remained and how any inconsistencies suggested that further
+research was needed.
+
+Quantitative data analysis
+We undertook extensive quality assurance of the returns by cleaning and checking data and
+querying data errors with local authorities.
+
+We analysed data from the local authority data collection using descriptive statistics including
+counts, frequencies, means, medians, and ranges. We also undertook thematic analysis on the two
+open text response questions relating to how FGC referrals are made and how FGCs are offered to
+parents/kinship carers in each local authority, to draw out common themes as well as quantify
+some of the common processes local authorities referred to.
+
+
+                                                  32
+In an attempt to explore local social care context and equity of access to an FGC referral for local
+authorities that provided us with data, we looked to compare the number and characteristics of
+children referred for an FGC in 2023/24 with those that potentially were eligible for an FGC. As
+there is no published data on the number of children eligible for an FGC, and (as highlighted in this
+report) the eligibility criteria are not consistent across local authorities, we used a number of
+different nationally available statistics, including:
+
+   •   The number of referrals and children with a referral to children’s social care services in
+       2023/24
+   •   The number of children with an episode of need at any point during 2023/24 and at the end
+       of 2023/24
+   •   The number of children being at risk of harm and becoming the subject of a Child
+       Protection Plan at any point in 2023/24
+   •   The number of public care applications received by Cafcass and number of children on
+       these applications in 2023/24
+   •   The number of children looked after at the end of 2023/24.
+
+At the start of the research, a rapid evidence review of families’ experiences of FGCs was
+undertaken and published separately (Raws, 2025). It highlighted a number of evidence gaps,
+including whether there were differences in equity of access to FGCs and the experiences of FGCs
+within the referral and offer process for families with different characteristics. This included those
+at different points within children’s social care and those from more marginalised groups, such as
+those from minoritised ethnic groups, or those who might face additional barriers to engagement
+such as those with disabled family members.
+
+In an attempt to fill the evidence gap, the local authority data collection was used to explore equity
+of access to FGCs. It asked local authorities to provide data on the characteristics of children who
+were referred for an FGC, an FGC that was consented to, and an FGC that took place.
+Characteristics included the age, gender, and ethnicity of the child, and whether they or one of
+their parents/kinship carers had a disability. Equity of access was explored in two ways:
+
+   1. Looking at equity of access to an FGC referral by comparing the characteristics of
+      children referred for an FGC with those who potentially were eligible for an FGC. As there is
+      no published data on the number of children eligible for an FGC, we used national data on
+      the number of Children in Need as an indication of the eligible population for comparison.
+      Note that the proportions provided were for all local authorities (not just those that
+      provided data) because this data is not available at a local authority level.
+   2. Looking at equity of access to an FGC once a referral took place by comparing the
+      characteristics of the number of children referred for an FGC with the number of children
+      where an FGC was consented to and the number of children where an FGC took place.
+
+Equity of access was also explored in fieldwork in the deep-dive areas, the co-design sessions, and
+with the Experts by Experience Advisory Group.
+
+To understand the number of children with a disability who could be eligible, we looked at the
+number of children who had an Education Health and Care Plan (EHCP) in both the Child in Need
+census and National Pupil Database.
+
+
+
+
+                                                  33
+All data was analysed in Excel. Formulas, analytical outputs, and the logic of the analysis were
+checked for accuracy by a second researcher.
+
+Ethics
+Coram’s independent Research Ethics Committee, chaired by Professor Jonathan Portes, approved
+the study in December 2024. The ethical application process involved submitting a comprehensive
+ethics application, with accompanying research tools and materials, and presenting to the ethics
+committee and taking critical questions. No research fieldwork began until ethical approval was
+received.
+
+Deviations from the protocol
+The research deviated from the protocol in several ways, largely as a result of parts of the project
+taking longer than expected. The project timeline had to be extended to account for changes to the
+project design and fieldwork approach, with report publication moved from August 2025 to March
+2026.
+
+We originally intended to conduct the fieldwork in two separate ‘waves’, where we would conduct
+deep dives with local authority FGC teams with whom we had previously worked (see Stanford,
+2024) for the first wave and then conduct fieldwork in the other local authorities for the second
+wave. However, it took longer than expected to set up the fieldwork in some of the first-wave local
+authorities due to their limited capacity and one needing an application to their ethics panel. As a
+result, the fieldwork was conducted in one continuous period with interviews with FGC Managers
+taking place first before focus groups with FGC Coordinators and referrers and then interviews and
+focus groups with parents.
+
+The Experts by Experience Advisory Group suggested at its second meeting that it would help to
+have Co-Researchers on the project who were parents/kinship carers who had experience of
+children’s services involvement. They felt this may help parents/kinship carers being interviewed
+to feel more comfortable. The rationale was that some may have had negative experiences with
+children’s services and may feel better understood and able to engage with the research if
+interviews were co-led by people who had similar experiences to their own. As a result, we
+recruited the two Co-Researchers from the Experts by Experience Advisory Group. The
+recruitment process involved a short application form and informal interview. We followed this up
+with two training sessions for the Co-Researchers on research methods and the role they would
+take on the project. More information on this process is in an addendum report 12 accompanying
+this report.
+
+Finally, we planned to hold two workshops with local authorities during the co-design phase, with a
+Delphi exercise between the first and second workshops. Local authorities fed back that they had
+low capacity to complete additional work outside the two workshops. As a result, we decided not to
+undertake the Delphi exercise and instead held an additional co-design workshop, which
+
+
+
+12 See: https://foundations.org.uk/wp-content/uploads/2026/03/fgc-service-design-and-family-experience-
+
+addendum-report.pdf
+
+
+
+                                                  34
+specifically focused on discussing findings and recommendations related to equity of access to
+FGCs. This resulted in three co-design workshops that involved comprehensive discussions and
+were able to inform valuable, actionable recommendations.
+
+Limitations
+There are a number of methodological limitations that should be considered when interpreting the
+report’s findings.
+
+Short timescales: The project had a short timeline. The project started in October 2024, with
+fieldwork running from January to July 2025 and co-design taking place in August and September
+2025. This meant very limited time for each phase, and for each element of fieldwork. As a result,
+we were limited in the amount of data collection and co-design that could take place, as well as the
+areas we could focus on.
+
+Deep-dive areas: We took a pragmatic approach to sampling given that we wanted to hear from
+a range of local authorities. Local authorities were chosen to be broadly illustrative in terms of
+geographic spread, diversity of their population, FGC delivery models (for example, externally
+commissioned or in-house), and the number of years the FGC service has been running. However,
+given the small number of deep-dive areas, it is possible that they may have had practices which
+differ from that in other or even most local authorities.
+
+Interview and focus group sample: Participants were invited to focus groups and had the
+choice to participate in them or not. Therefore, there could be an element of self-selection, making
+it possible that we heard from professionals and parent/kinship carers who had stronger, more
+positive views on FGCs or were more knowledgeable about FGCs. In addition, local authorities
+guided sampling of parents/kinship carers for interviews in relation to FGC experience, which may
+have biased the sample.
+
+Families who did not have an FGC: We were unable to interview families who did not take up
+or engage in the FGC process when offered, or those that were eligible but were not offered an FGC.
+This is an important gap in our research and one which should be prioritised in future research.
+
+Children’s and young people’s voices: Due to the time and ethical constraints we were unable
+to speak directly to children and young people about the consent and engagement process in FGCs.
+
+Local authority data collection: We were able to achieve a good response rate from FGC
+services, considering that the collection was voluntary and novel and the detailed data that we
+requested is not required for statutory reporting purposes. However, the data collection did not
+include all local authorities in England. We received data from 92 out of 153 local authorities,
+representing 60% of local authorities. Some of the remaining 40% did not provide data because
+they do not have an FGC service or are setting one up. There were some local authorities with an
+FGC service that did not provide data. From this we understand that we have data from 75% of
+local authorities with an FGC service (92 out of 123 local authorities that have an FGC service).
+Although this is a majority of local authorities with an FGC service, it is not all of them and
+therefore our data collection findings are not representative of all FGC services in England and
+should be treated with caution.
+
+
+
+
+                                                 35
+Within the data provided, some local authorities were unable to provide a complete set of data.
+This mainly concerned data on disability and ethnicity, but also concerned data on fathers’
+participation in FGCs and reasons families did not take part in a conference. In addition, although
+extensive cleaning and checking of local authority responses took place, a number of local
+authorities did provide data with discrepancies which could point to issues of data quality in the
+responses we received.
+
+Focus on access: The aim of the research was to explore understanding of the factors that
+influence when and how families are offered FGCs, including at the pre-proceedings stage, and why
+they may or may not choose to participate in them. As a result, it focused on how FGCs are offered
+to families and what affects their decision to take up or turn down this offer. The research did not
+focus on the conference itself or the subsequent outcomes of the conference and only touched on
+some of the factors that influence taking part in an FGC. Other research, as highlighted in our rapid
+evidence review (Raws, 2025), has focused on those elements.
+
+
+
+
+                                                 36
+FINDINGS
+As outlined above, the study’s research questions were organised into three groups: 1) the what,
+why, whom, and when of FGC referrals and consent process; 2) barriers and enablers; and 3)
+equity of access. Some questions in these sections relate to the broader national picture, others
+relate to how the system is working, and others closely examine individual-level experiences. In
+some cases, the research questions overlap with different parts of the journey a family experiences
+from being offered an FGC to participating in that FGC.
+
+Therefore, the findings section begins with an overview of what the data collection tells us about
+the national picture of FGCs. It then presents findings across the three overarching stages of a
+family’s journey through the FGC process – from being referred, to consenting/accepting the
+offer, and taking up an FGC. The focus of the research was on referring, offering, and consenting
+to an FGC, and what influences families to take part in the actual conference. The findings include
+insights related to equity of access for different groups of children and parents/kinship carers at
+each stage of the FGC process, including children’s status at the time of their referral, their age,
+gender, and ethnicity, and whether the child or parent/kinship carer had a known disability.
+
+
+Overview of FGC availability
+ Key findings
+     •   FGC services are widespread but not universal: 80.4% of local authorities in
+         England currently provide an FGC service (with a further 5.2% establishing one).
+     •   The number of children referred for an FGC was small in comparison with the
+         number of referrals to children’s social care, the number of Children in Need, and
+         children subject to a Child Protection Plan: in 2023/24, responding local authorities
+         recorded 18,470 FGC referrals (involving 33,128 children), resulting in 9,818 FGCs
+         taking place. In comparison, in these local authorities there were 344,782 requests for
+         services to be provided by children’s social care in 2023/24 (involving 308,034 children,
+         with 62,118 children being at risk of harm and becoming the subject of a Child Protection
+         Plan at any point in 2023/24).
+
+From our national data collection, we received data from 92 local authorities, 60% of all 153 local
+authorities in England. With Family Rights Group, who work with a significant number of local
+authorities with an FGC service, we were able to ascertain whether local authorities who had not
+provided data had an FGC service. From this we calculate that there are 123 local authorities in
+England (80% of all local authorities) that currently have an FGC service, 8 local authorities (5%)
+that are currently establishing an FGC service, and 22 local authorities (14%) that do not offer an
+FGC service – as shown in Table 6.
+
+
+
+
+                                                 37
+Table 6. Number and percentage of local authorities that have an FGC
+service
+(go to accessibility text)
+
+
+ FGC service                                            Count     %
+
+ Provides an FGC service                                123       80.4%
+
+ Establishing an FGC service                            8         5.2%
+
+ Does not offer an FGC service                          22        14.4%
+
+ Total                                                  153       100%
+
+From this we calculated that of the local authorities that provide an FGC service, 92 (75% of local
+authorities with an FGC service) provided us with data on their FGC service. It should therefore be
+noted that although this is not all local authorities with an FGC service, it is a large proportion.
+Data provided in this report should as a result be seen as illustrative of FGC services and not be
+treated as representative.
+
+The data collection of local authorities asked how many FGC referrals were made for the reporting
+year 2023/24 as well as how many children were referred, and re-referred into an FGC service. As
+shown in Table 7, for the local authorities that responded to this question, a total of 18,470
+referrals were made for 33,128 children.
+
+The local authority data collection gathered information on the number of FGC referrals that were
+consented to by parents/kinship carers and the number of resulting FGC meetings for the year
+2023/24. It is important to note that the definition of what is classed as a referral, as well as what is
+categorised as ‘consent’, and the way consent is obtained and by whom, varies between local
+authorities. There may also be FGCs that were consented to in 2023/24 which took place in the
+subsequent year (2024/25) and therefore will not have been counted in the data.
+
+From the local authorities that provided data, Table 7 shows the number of FGC referrals (18,470),
+the number of FGCs consented to by parents/kinship carers (14,619), and the number of FGCs that
+took place as a result of a referral in 2023/24 (9,818).
+
+It also shows the number of children who were referred for an FGC (33,128), number where an
+FGC was consented to by a parent/kinship carer (24,687), and the number that took place in
+2023/24 as a result of a referral (17,900).
+
+
+
+
+                                                   38
+Table 7. Number of FGC referrals, consents, and FGCs taking place as
+well as the number of children subject to a referral, consent, and FGC
+meeting for local authorities that provided data for 2023/24
+(go to accessibility text)
+
+
+                             Number             Number of
+                                                children
+
+ FGC referrals               18,470             33,128
+
+ FGCs consented to by        14,619             24,687
+ parents/kinship carers
+
+ FGCs taking place           9,818              17,900
+
+To put this into context, for the local authorities that provided data on the number of children
+referred for an FGC in 2023/24 (83 local authorities), there were:
+
+    •    344,782 requests for services to be provided by children’s social care and 308,034 children
+         referred to children’s social care services 13
+    •    402,776 children with an episode of need at any point during the year
+    •    228,427 children who were classed as a Child in Need at year end
+    •    62,188 children assessed as being at risk of harm and the subject of a Child Protection Plan
+    •    6,332 care applications with 10,597 children on care applications 14
+    •    48,320 children looked after at the end. 15
+
+Although none of this data provides an exact estimate for the number of children eligible for an
+FGC in the local authorities that provided data, it does give an indication of the number of children
+who could be considered for an FGC by local authorities.
+
+See Figure 4 for data from our local authority data collection on the number of referrals received
+from different teams within the local authority.
+
+How was the new Family Group Decision Making (FGDM)
+legislation perceived by professionals?
+In 2024 the government announced a plan as part of ‘Keeping children safe, helping families
+thrive’ (Department for Education, 2024) to place a duty on local authorities in England to offer all
+families where concerns have been raised about a child’s wellbeing and safety Family Group
+
+
+13 See: https://explore-education-statistics.service.gov.uk/find-statistics/children-in-need/2024
+
+
+14 See: www.cafcass.gov.uk/about-us/our-data/annual-data-summaries
+
+
+15 See: https://explore-education-statistics.service.gov.uk/find-statistics/children-looked-after-in-england-
+
+including-adoptions/2024
+
+
+
+                                                      39
+Decision Making at the pre-proceedings stage. Several forms of FGDM exist, but local authorities
+with an established FGC service or who regularly commission external Coordinators will probably
+use FGC specifically to meet this mandate. We asked professionals what impact they thought this
+would have on equity and accessibility of FGC for families.
+
+There were misperceptions around the new legislation
+In two deep-dive local authorities, referrers in focus groups were not aware of the new legislation
+and how it related to FGC. In one, they felt that the mandate would lead to more Family Network
+Meetings (another form of FGDM) rather than FGCs to meet the timescales.
+
+Across many deep-dive local authorities when discussing the new mandate with referrers, there
+was often a repeated perception that families would be forced to have an FGC or another form of
+FGDM at the pre-proceedings stage. Some felt that the legal mandating of the offer would be
+perceived negatively by families, who may feel increased pressure to say yes to the offer even
+though they are not required to by the mandate.
+
+         “I think we would have to be very careful in how Social Workers would introduce
+         the FGC service to the families, rather than having to say, ‘This is something that
+         you must do because, you know, you have to do it; everyone has to do it’, which
+         automatically strips the autonomy and the power away from the families and
+         puts them back into a seat where they’re not in control. And that is the complete
+         opposite message to what we deliver as FGC service, so that that’s something to
+         consider.”
+         – Coordinator, Local Authority E
+
+In co-design it was highlighted that it is important to have clarity among practitioners and families
+about the new mandate, to avoid adding to this misunderstanding
+
+Professionals were concerned about capacity
+Many FGC Service Managers, Coordinators, and referrers believed the new mandate would cause
+the number of FGC referrals at pre-proceedings to increase and felt that FGC services would need
+to grow to meet this need. Some FGC Managers were concerned that an increased number of
+referrals would exceed their capacity, especially because many had already experienced recent
+periods where they had to use a waiting list for families because there were no Coordinators
+available. Some also felt it was an opportunity to secure additional funding to expand their FGC
+service.
+
+On the other hand, some Coordinators and referrers felt that the legislation would make no
+difference because they already had a local mandate to offer all families FGC at or by the pre-
+proceedings stage.
+
+Professionals felt that FGCs should be offered earlier in the system
+Many professionals told us they felt the pre-proceedings stage is too late for an FGC and that it is
+important to offer FGCs to parents/kinship carers at an earlier point. They felt an FGC should be
+offered as an early intervention tool and some had experience of early FGCs helping to prevent
+families from needing more intensive support.
+
+
+
+                                                  40
+Being referred to an FGC service
+ Key findings
+   •   There was significant variation between local authorities in both the number of FGC
+       referrals and the number of children referred – with an average of 202 referrals per local
+       authority, involving an average of 399 children. There was large variation in the number
+       of referrals from a low of 7 to a high of 1,144.
+   •   Local authorities have a range of eligibility criteria, with the main distinction being
+       whether they accept referrals only from children’s social care statutory services or from a
+       broader range of services such as early help.
+   •   Many professionals and parents/kinship carers felt the pre-proceedings stage was too
+       late for an FGC and felt FGCs should be offered as an early intervention tool helping to
+       prevent families from needing more intensive support.
+   •   From the local authority data collection, most children referred were subject to a Child
+       Protection enquiry or had a Child Protection Plan (41%) or were Children in Need (28%).
+   •   Of all children referred for an FGC only 1 in 10 were in pre‑proceedings at the
+       time of referral (10%).
+   •   Younger children were more likely to be referred than older children.
+   •   There was some evidence to suggest inequity of access for an FGC referral for children
+       from Black ethnic backgrounds.
+   •   Although there are data quality issues, evidence suggests inequity of access for an FGC
+       referral for children or parents/kinship carers who have a known disability.
+   •   Referrals were usually made by Social Workers, but could be made by a range of
+       practitioners including early help or SEND teams.
+   •   Referral processes were broadly similar for children in pre‑proceedings and other stages.
+   •   There was considerable variation in how FGCs were introduced both within
+       and across local authorities. In most areas, the referring professional (not the FGC
+       Coordinator) introduced and initially offered the FGC.
+   •   There was awareness among referrers that how they introduced FGC to
+       parents/kinship carers could have a major influence on how likely they were
+       to take up the offer.
+   •   Families could be offered an FGC at several points during their engagement with
+       services, with some requiring additional support to engage effectively with the process.
+   •   Barriers to being offered or referred for an FGC included:
+          -   Service capacity and funding limitations restricted the ability to accept more
+              referrals
+          -   Local eligibility criteria that limited referrals from outside children’s social care
+          -   Limited referrer understanding, knowledge, and awareness of FGCs reduced
+              referrer confidence and accuracy when informing families
+          -   High workloads and high turnover of referrers
+
+
+
+
+                                                41
+                -    Safeguarding concerns influenced whether practitioners felt an FGC was
+                     appropriate
+                -    The short timescales and dynamics of non-statutory support and mismatched
+                     processes between services created additional steps that discouraged referrals
+                -    Misconceptions about the availability of a family’s support network.
+      •    Enablers to being offered or referred for an FGC included:
+                -    A local authority‑wide culture of promoting FGCs, supported by senior leadership
+                -    Educational activities and materials for referrers
+                -    Trigger mechanisms (formal and informal) helped prompt referrals
+                -    Strong relationships between FGC services and referral teams enabled consistent
+                     referral pathways
+      •    Ensuring information was shared sensitively with the family network supported
+           engagement.
+
+
+Which families were being referred for an FGC?
+There was significant variation between local authorities in both the
+number of FGC referrals and the number of children referred for an
+FGC
+The data collection of local authorities asked how many FGC referrals were made for the reporting
+year 2023/24 as well as how many children were referred, and re-referred into an FGC service. As
+shown in Table 8, for the local authorities that responded to this question, the average (mean)
+number of referrals per local authority was 220, with a large range, between 7 and 1,144 per local
+authority. The average (mean) number of children referred for an FGC per local authority was 399,
+with a range of 15 to 1,820 per local authority. These
