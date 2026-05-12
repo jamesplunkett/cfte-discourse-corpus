@@ -1,12 +1,12 @@
 # CFTE Discourse Corpus
 
-A comparative corpus of public discourse from UK central-government bodies ("centre") and community-led alternatives ("edge"), built for the Centre for the Edge research project.
+A comparative corpus of public discourse from UK central-government bodies and innovative organisations working around the edges, built for the Centre for the Edge initiative.
 
 ## About the project
 
-The Centre for the Edge (CFTE) is a joint initiative between Kinship Works and the Joseph Rowntree Foundation, co-led by James Plunkett and Sophia Parker. It examines how central-government institutions in the UK relate to innovative alternatives growing at the edges of the public and civic sphere, drawing on DiMaggio and Powell's framework of institutional isomorphism.
+The Centre for the Edge (CFTE) is a joint initiative between Kinship Works and the Joseph Rowntree Foundation. It examines how central-government institutions in the UK relate to innovative alternatives growing at the edges of the public and civic sphere. You can read more at: www.centrefortheedge.org
 
-This corpus underpins the project's discourse analysis strand: a comparative study of the language, mental models, and assumptions that characterise centre and edge organisations.
+This corpus underpins the project's discourse analysis: a comparative study of the language, mental models, and assumptions that characterise centre and edge organisations.
 
 ## What's in the corpus
 
@@ -14,9 +14,9 @@ Version 3, May 2026.
 
 - 265 documents
 - 57 organisations: 30 centre, 27 edge
-- Over one million words in total
+- 2.4 million words in total
 
-The centre sample covers UK central-government departments, regulators, and other public bodies. The edge sample covers community-led, civic, and innovative alternatives operating at the periphery of the public sector.
+The centre sample covers UK central-government departments, regulators, and other public bodies. The edge sample covers community-led, civic, and other innovative alternatives operating at the periphery of the public sector and civic sphere.
 
 ## Folder structure
 
